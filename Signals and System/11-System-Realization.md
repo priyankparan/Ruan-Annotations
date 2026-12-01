@@ -4,6 +4,31 @@
 
 ---
 
+```mermaid
+mindmap
+  root((System Realization))
+    Building Blocks
+      "Summer and Subtractor"
+      "Scalar Multiplier (Gain K)"
+      "Integrator (1/s)"
+      "Why Avoid Differentiators"
+    Direct Forms
+      "Direct Form-I (Zeros then Poles)"
+      "Non-canonical (N + M integrators)"
+      "Direct Form-II (Poles then Zeros)"
+      "Canonical (N integrators)"
+    Modular Forms
+      "Cascade Form (Product of Biquads)"
+      "Parallel Form (Partial Fractions)"
+      "Low Coefficient Sensitivity"
+      "Canonical (N integrators)"
+    Engineering Tradeoffs
+      "Hardware and Memory Cost"
+      "Pole Sensitivity"
+      "Independent Tuning"
+      "Latency and Dynamic Range"
+```
+
 ## 11.1 Introduction
 
 In earlier chapters, we represented linear time-invariant (LTI) systems abstractly using differential equations, impulse responses $h(t)$, and transfer functions $H(s)$. **System realization** (also called *system synthesis* or *implementation*) is the process of translating an abstract mathematical description—most commonly a rational transfer function $H(s)$—into an explicit **block diagram** (or signal-flow graph) constructed from elementary hardware or software building blocks.
@@ -138,6 +163,13 @@ We now place the **all-pole (denominator) section** $H_2(s)$ **first**, followed
    - Total number of integrators required:
      $$\text{Integrators in Direct Form-II} = \max(N, M) = N \quad (\text{for any causal proper system } M \le N)$$
 
+```mermaid
+flowchart LR
+    DF1["Direct Form-I: H1(s) then H2(s)"] -->|"Two separate chains (N + M integrators)"| Commute["Commute LTI Blocks: H2(s) then H1(s)"]
+    Commute -->|"Same intermediate signal W(s)"| Merge["Merge Redundant Integrator Chains"]
+    Merge --> DF2["Direct Form-II: Canonical (N integrators)"]
+```
+
 > **[ INSERT FIGURE HERE ]**
 > *Figure 11.3: General Direct Form-II (canonical) realization of an N-th order continuous-time LTI system. A single shared chain of N integrators generates W(s), s^-1 W(s), ..., s^-N W(s); the left-hand feedback paths implement the poles (coefficients -a_k) and the right-hand feed-forward paths implement the zeros (coefficients b_k).*
 
@@ -223,97 +255,13 @@ For an $N$-th order causal proper system ($M \le N$, assuming distinct poles for
 | **Modularity / Tuning** | Low (coupled polynomials) | Low (coupled polynomials) | **High** (independent pole–zero sections) | **High** (independent pole sections) |
 | **Signal Latency** | 2 stages in series | 1 shared stage | $L$ stages in series | **1 stage** (all branches in parallel) |
 
----
-
-### Complete Worked Example: Realizing a 3rd-Order System in All Four Forms
-
-Consider the 3rd-order continuous-time LTI system with transfer function:
-
-$$H(s) = \frac{Y(s)}{X(s)} = \frac{2s^2 + 18s + 40}{s^3 + 6s^2 + 11s + 6}$$
-
-Here, the denominator order is $N = 3$ and the numerator order is $M = 2$ ($M < N$, so the system is strictly proper).
-
----
-
-#### 1. Direct Form-I Realization
-
-Divide numerator and denominator by $s^3$ to express $H(s)$ in terms of integrators $s^{-1}$:
-
-$$H(s) = \frac{2s^{-1} + 18s^{-2} + 40s^{-3}}{1 + 6s^{-1} + 11s^{-2} + 6s^{-3}}$$
-
-Split $H(s) = H_1(s) H_2(s)$ with numerator first:
-- **Feed-forward (all-zero) section:**
-  $$W(s) = \left(2s^{-1} + 18s^{-2} + 40s^{-3}\right) X(s) = 2s^{-1}X(s) + 18s^{-2}X(s) + 40s^{-3}X(s)$$
-- **Feedback (all-pole) section:**
-  $$Y(s) = \frac{W(s)}{1 + 6s^{-1} + 11s^{-2} + 6s^{-3}} \implies Y(s) = W(s) - 6s^{-1}Y(s) - 11s^{-2}Y(s) - 6s^{-3}Y(s)$$
-
-Notice that the input chain requires $3$ integrators (to form $s^{-1}X(s), s^{-2}X(s), s^{-3}X(s)$) and the output chain requires $3$ integrators (to form $s^{-1}Y(s), s^{-2}Y(s), s^{-3}Y(s)$), for a total of **$6$ integrators** (non-canonical). *(Note: if we factor $s^{-1}$ out of $H_1(s)$ as $s^{-1}(2 + 18s^{-1} + 40s^{-2})$ and combine $s^{-1}$ carefully, or count strictly by $N+M$ where $M=2$ in $s$-polynomial degree, a minimal Direct Form-I variant can use $N + M = 5$ integrators; using the standard $s^{-3}$ alignment uses $2N = 6$ integrators.)*
-
----
-
-#### 2. Direct Form-II (Canonical) Realization
-
-Reverse the order so the all-pole section comes first, sharing a single chain of $N = 3$ integrators with intermediate signal $W(s)$:
-
-- **Feedback equation (left side):**
-  $$W(s) = X(s) - 6s^{-1}W(s) - 11s^{-2}W(s) - 6s^{-3}W(s)$$
-- **Feed-forward equation (right side):**
-  $$Y(s) = 2s^{-1}W(s) + 18s^{-2}W(s) + 40s^{-3}W(s)$$
-
-This requires only **$N = 3$ integrators** (canonical).
-
-> **[ INSERT FIGURE HERE ]**
-> *Figure 11.6: Worked example H(s) = (2s^2 + 18s + 40)/(s^3 + 6s^2 + 11s + 6) realized in (a) Direct Form-I (two separate integrator chains, 6 integrators) and (b) Direct Form-II (single shared integrator chain, 3 integrators).*
-
----
-
-#### 3. Cascade Form Realization
-
-Factor both the numerator and denominator of $H(s)$:
-- Numerator: $2s^2 + 18s + 40 = 2(s^2 + 9s + 20) = 2(s + 4)(s + 5)$
-- Denominator: $s^3 + 6s^2 + 11s + 6 = (s + 1)(s + 2)(s + 3)$
-
-Thus:
-$$H(s) = 2 \cdot \frac{(s + 4)(s + 5)}{(s + 1)(s + 2)(s + 3)}$$
-
-We can group this into a gain $K = 2$, one **first-order section** $H_1(s)$, and one **second-order section** $H_2(s)$:
-
-$$H(s) = 2 \cdot \underbrace{\left(\frac{s + 4}{s + 1}\right)}_{H_1(s)} \cdot \underbrace{\left(\frac{s + 5}{s^2 + 5s + 6}\right)}_{H_2(s)}$$
-
-Expressing each section in terms of integrators ($s^{-1}$):
-- **Section 1 (1st-order):**
-  $$H_1(s) = \frac{1 + 4s^{-1}}{1 + s^{-1}} \implies \begin{cases} W_1(s) = X_1(s) - s^{-1}W_1(s) \\ Y_1(s) = W_1(s) + 4s^{-1}W_1(s) \end{cases}$$
-  (Uses $1$ integrator in Direct Form-II.)
-
-- **Section 2 (2nd-order):**
-  $$H_2(s) = \frac{s^{-1} + 5s^{-2}}{1 + 5s^{-1} + 6s^{-2}} \implies \begin{cases} W_2(s) = Y_1(s) - 5s^{-1}W_2(s) - 6s^{-2}W_2(s) \\ Y(s) = s^{-1}W_2(s) + 5s^{-2}W_2(s) \end{cases}$$
-  (Uses $2$ integrators in Direct Form-II.)
-
-Total integrators: $1 + 2 = 3$ (canonical).
-
----
-
-#### 4. Parallel Form Realization
-
-Since $M = 2 < N = 3$, there is no constant term ($C = 0$). Perform Partial Fraction Expansion on $H(s)$:
-
-$$H(s) = \frac{2(s+4)(s+5)}{(s+1)(s+2)(s+3)} = \frac{A}{s+1} + \frac{B}{s+2} + \frac{C_3}{s+3}$$
-
-Using the cover-up (Heaviside) method:
-- $A = \left.\frac{2(s+4)(s+5)}{(s+2)(s+3)}\right|_{s=-1} = \frac{2(3)(4)}{(1)(2)} = \frac{24}{2} = 12$
-- $B = \left.\frac{2(s+4)(s+5)}{(s+1)(s+3)}\right|_{s=-2} = \frac{2(2)(3)}{(-1)(1)} = -12$
-- $C_3 = \left.\frac{2(s+4)(s+5)}{(s+1)(s+2)}\right|_{s=-3} = \frac{2(1)(2)}{(-2)(-1)} = \frac{4}{2} = 2$
-
-Therefore:
-$$H(s) = \frac{12}{s + 1} - \frac{12}{s + 2} + \frac{2}{s + 3} = \underbrace{\frac{12 s^{-1}}{1 + s^{-1}}}_{H_1(s)} + \underbrace{\frac{-12 s^{-1}}{1 + 2s^{-1}}}_{H_2(s)} + \underbrace{\frac{2 s^{-1}}{1 + 3s^{-1}}}_{H_3(s)}$$
-
-Each of the three first-order sections is realized in Direct Form-II with $1$ integrator:
-- **Branch 1:** $W_1(s) = X(s) - s^{-1}W_1(s), \quad Y_1(s) = 12 s^{-1}W_1(s)$
-- **Branch 2:** $W_2(s) = X(s) - 2s^{-1}W_2(s), \quad Y_2(s) = -12 s^{-1}W_2(s)$
-- **Branch 3:** $W_3(s) = X(s) - 3s^{-1}W_3(s), \quad Y_3(s) = 2 s^{-1}W_3(s)$
-- **Output Summer:** $Y(s) = Y_1(s) + Y_2(s) + Y_3(s)$
-
-Total integrators: $1 + 1 + 1 = 3$ (canonical).
-
-> **[ INSERT FIGURE HERE ]**
-> *Figure 11.7: Worked example H(s) = (2s^2 + 18s + 40)/(s^3 + 6s^2 + 11s + 6) realized in (a) Cascade Form (gain K = 2, one 1st-order Direct Form-II section, and one 2nd-order Direct Form-II section; 3 integrators total) and (b) Parallel Form (three 1st-order Direct Form-II branches summed at the output; 3 integrators total).*
+```mermaid
+flowchart TD
+    Start["Start: Proper Rational H(s) of Order N"] --> Q1{"Low Order (N <= 2)?"}
+    Q1 -->|"Yes"| Q2{"Minimize Integrators?"}
+    Q2 -->|"Yes"| DF2["Direct Form-II (Canonical, N Integrators)"]
+    Q2 -->|"No, Need W(s) = B(s)X(s)"| DF1["Direct Form-I (Non-Canonical, N + M Integrators)"]
+    Q1 -->|"No (N >= 3): Avoid High Pole Sensitivity"| Q3{"Need Minimum Latency / Parallelism?"}
+    Q3 -->|"Yes"| Par["Parallel Form (Sum via Partial Fractions, N Integrators)"]
+    Q3 -->|"No, Need Independent Pole-Zero Tuning"| Cas["Cascade Form (Product of 1st/2nd-Order Biquads, N Integrators)"]
+```

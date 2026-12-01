@@ -4,6 +4,30 @@
 
 ---
 
+```mermaid
+mindmap
+  root((Chapter 10 Z-Transforms))
+    "Fundamentals and ROC"
+      "Bilateral vs Unilateral"
+      "s-Plane to z-Plane Mapping"
+      "DTFT as Unit Circle"
+      "8 ROC Properties"
+    "Common Pairs and Properties"
+      "Impulse, Step, Ramp"
+      "Exponentials and Sinusoids"
+      "14 Transform Properties"
+      "Initial and Final Value"
+    "Inverse Z-Transform"
+      "Long Division"
+      "Partial Fraction Expansion"
+      "Cauchy Residue Method"
+      "Convolution Method"
+    "LTI System Analysis"
+      "System Function H(z)"
+      "Causality and BIBO Stability"
+      "LCCDEs with Initial Conditions"
+```
+
 ## 10.1 Introduction
 
 ### Motivation and Origin
@@ -364,13 +388,6 @@ This gives three distinct cases:
    Contains both positive powers ($n < 0$) and negative powers ($n > 0$) of $z$. It diverges at both $z = 0$ and $z = \infty$:
    $$\text{ROC: } 0 < |z| < \infty \quad (\text{entire } z\text{-plane except } z = 0 \text{ and } z = \infty)$$
 
-**Worked Example:**
-Find the Z-transform and ROC of $x[n] = \{2, -1, \underset{\uparrow}{3}, 4, 5\}$ (so $n = -2, -1, 0, 1, 2$):
-
-$$X(z) = 2z^2 - z + 3 + 4z^{-1} + 5z^{-2}$$
-
-Since $X(z)$ contains both $z^2$ (diverges at $z = \infty$) and $z^{-2}$ (diverges at $z = 0$), the **ROC is $0 < |z| < \infty$**.
-
 ---
 
 ## 10.5 Properties of ROC
@@ -708,6 +725,21 @@ where the interchange of limit and sum is valid precisely when $(1 - z^{-1}) X(z
 
 The formal inverse Z-transform is the contour integral $x[n] = \frac{1}{2\pi j} \oint_C X(z)\, z^{n-1}\, dz$. In practice, four standard methods are used to invert $X(z)$ given its ROC.
 
+```mermaid
+flowchart TD
+    A["Given X(z) and its ROC"] --> B{"Need closed-form formula in n?"}
+    B -- "No, only first few samples" --> C["Long Division Method"]
+    C --> C1["ROC |z| > r_max: expand in z^-1"]
+    C --> C2["ROC |z| < r_min: expand in z"]
+    B -- "Yes, closed-form expression" --> D{"Form of X(z)?"}
+    D -- "Rational N(z)/D(z)" --> E["Partial Fraction Expansion"]
+    E --> E1["Expand X(z)/z, use ROC per pole"]
+    D -- "High-order or repeated poles" --> F["Cauchy Residue Method"]
+    F --> F1["Sum residues inside contour C in ROC"]
+    D -- "Product X1(z) * X2(z) of known pairs" --> G["Convolution Method"]
+    G --> G1["Compute x1[n] * x2[n]"]
+```
+
 ### 10.7.1 Long Division Method
 
 Also called the **power series expansion method**, this directly expands $X(z)$ into a Laurent series $\sum_{n=-\infty}^{\infty} x[n]\, z^{-n}$ and reads off $x[n]$ as the coefficient of $z^{-n}$.
@@ -716,25 +748,6 @@ Also called the **power series expansion method**, this directly expands $X(z)$ 
 - **If ROC is $|z| < r_{\min}$ (anti-causal / left-sided):** Write numerator and denominator in **ascending powers of $z$** (starting with the lowest power of $z$) and divide to obtain positive powers $z^0, z^1, z^2, \ldots$.
 
 > **Limitation:** Long division gives sample values one by one ($x[0], x[1], x[2], \ldots$), rather than a closed-form formula in $n$.
-
-**Worked Example:**
-Find the first four non-zero samples of $x[n]$ for $X(z) = \frac{1}{1 - 1.5 z^{-1} + 0.5 z^{-2}}$ for:
-**(a) ROC: $|z| > 1$ (causal)** and **(b) ROC: $|z| < 0.5$ (anti-causal)**.
-
-- **(a) ROC: $|z| > 1$:** Divide $1$ by $(1 - 1.5 z^{-1} + 0.5 z^{-2})$ in ascending powers of $z^{-1}$:
-  - Quotient term 1: $1 \implies$ remainder $1.5 z^{-1} - 0.5 z^{-2}$
-  - Quotient term 2: $+1.5 z^{-1} \implies$ remainder $(2.25 - 0.5)z^{-2} - 0.75 z^{-3} = 1.75 z^{-2} - 0.75 z^{-3}$
-  - Quotient term 3: $+1.75 z^{-2} \implies$ remainder $(2.625 - 0.75)z^{-3} - 0.875 z^{-4} = 1.875 z^{-3} - 0.875 z^{-4}$
-  - Quotient term 4: $+1.875 z^{-3} \implies \cdots$
-  $$X(z) = 1 + 1.5 z^{-1} + 1.75 z^{-2} + 1.875 z^{-3} + \cdots$$
-  Hence $x[0] = 1,\; x[1] = 1.5,\; x[2] = 1.75,\; x[3] = 1.875$ (and $x[n] = 0$ for $n < 0$).
-
-- **(b) ROC: $|z| < 0.5$:** Rewrite $X(z) = \frac{z^2}{z^2 - 1.5 z + 0.5} = \frac{z^2}{0.5 - 1.5 z + z^2}$ and divide in **ascending powers of $z$**:
-  - $\frac{z^2}{0.5} = 2z^2 \implies$ remainder $3z^3 - 2z^4$
-  - $\frac{3z^3}{0.5} = 6z^3 \implies$ remainder $7z^4 - 6z^5$
-  - $\frac{7z^4}{0.5} = 14z^4 \implies \cdots$
-  $$X(z) = 2z^2 + 6z^3 + 14z^4 + \cdots$$
-  Reading off the coefficients of $z^{-n}$: $x[-2] = 2,\; x[-3] = 6,\; x[-4] = 14,\; \ldots$ (and $x[n] = 0$ for $n \ge -1$).
 
 ---
 
@@ -752,20 +765,6 @@ When $X(z)$ is a rational function $X(z) = \frac{N(z)}{D(z)}$, we decompose it i
      $$C_{m-j} = \frac{1}{j!} \left. \frac{d^j}{dz^j} \left[ (z - p)^m \frac{X(z)}{z} \right] \right|_{z = p}, \qquad j = 0, 1, \ldots, m - 1$$
 3. Multiply both sides by $z$ to obtain $X(z)$.
 4. Use the **ROC** to decide whether each pole $p_k$ corresponds to a **right-sided** term ($|z| > |p_k| \implies p_k^n u[n]$) or a **left-sided** term ($|z| < |p_k| \implies -p_k^n u[-n-1]$).
-
-**Worked Example:**
-Find $x[n]$ for $X(z) = \frac{z(z + 1)}{(z - 0.5)(z - 2)}$ with **ROC: $0.5 < |z| < 2$**.
-
-1. Divide by $z$:
-   $$\frac{X(z)}{z} = \frac{z + 1}{(z - 0.5)(z - 2)} = \frac{A}{z - 0.5} + \frac{B}{z - 2}$$
-2. Compute residues:
-   $$A = \left.\frac{z + 1}{z - 2}\right|_{z = 0.5} = \frac{1.5}{-1.5} = -1, \qquad B = \left.\frac{z + 1}{z - 0.5}\right|_{z = 2} = \frac{3}{1.5} = 2$$
-3. Multiply by $z$:
-   $$X(z) = -\frac{z}{z - 0.5} + \frac{2z}{z - 2}$$
-4. Apply ROC $0.5 < |z| < 2$:
-   - Pole at $0.5$: ROC satisfies $|z| > 0.5 \implies$ causal: $-(0.5)^n\, u[n]$.
-   - Pole at $2$: ROC satisfies $|z| < 2 \implies$ anti-causal: $2\big(-(2)^n\, u[-n - 1]\big) = -2 \cdot 2^n\, u[-n - 1]$.
-   $$x[n] = -(0.5)^n\, u[n] - 2^{n+1}\, u[-n - 1]$$
 
 ---
 
@@ -787,21 +786,6 @@ where $C$ is a counterclockwise closed contour inside the ROC encircling the ori
 > **[ INSERT FIGURE HERE ]**
 > *Figure 10.6: Counterclockwise integration contour C in the z-plane lying inside an annular ROC r_1 < |z| < r_2, enclosing the origin and all poles with |p_k| ≤ r_1 (while excluding poles with |p_k| ≥ r_2).*
 
-**Worked Example:**
-Find $x[n]$ for $n \ge 0$ for $X(z) = \frac{z^2}{(z - 0.5)(z - 0.25)}$, **ROC: $|z| > 0.5$**.
-
-For $n \ge 0$, $X(z) z^{n-1} = \frac{z^{n+1}}{(z - 0.5)(z - 0.25)}$ has no pole at $z = 0$ (since $n + 1 \ge 1$), and both simple poles $z = 0.5$ and $z = 0.25$ lie inside $C$ ($|z| > 0.5$):
-
-$$\operatorname{Res}(z = 0.5) = \frac{(0.5)^{n+1}}{0.5 - 0.25} = \frac{(0.5)^{n+1}}{0.25} = 2 (0.5)^n$$
-
-$$\operatorname{Res}(z = 0.25) = \frac{(0.25)^{n+1}}{0.25 - 0.5} = \frac{(0.25)^{n+1}}{-0.25} = -(0.25)^n$$
-
-Therefore, for $n \ge 0$:
-
-$$x[n] = \big[2(0.5)^n - (0.25)^n\big]\, u[n]$$
-
-*(Check: $x[0] = 2 - 1 = 1$, matching $\lim_{z\to\infty} X(z) = 1$.)*
-
 ---
 
 ### 10.7.4 Convolution Method
@@ -809,19 +793,6 @@ $$x[n] = \big[2(0.5)^n - (0.25)^n\big]\, u[n]$$
 By the Convolution Property (10.6.8), if $X(z)$ can be factored as a product $X(z) = X_1(z)\, X_2(z)$ where $x_1[n] = \mathcal{Z}^{-1}\{X_1(z)\}$ and $x_2[n] = \mathcal{Z}^{-1}\{X_2(z)\}$ are known, then:
 
 $$x[n] = x_1[n] * x_2[n] = \sum_{k=-\infty}^{\infty} x_1[k]\, x_2[n - k]$$
-
-**Worked Example:**
-Find $x[n]$ for $X(z) = \frac{1}{(1 - a z^{-1})(1 - b z^{-1})}$ with $a \ne b$ and **ROC: $|z| > \max(|a|, |b|)$**.
-
-Factor $X(z) = X_1(z)\, X_2(z)$ with:
-- $X_1(z) = \frac{1}{1 - a z^{-1}} \implies x_1[n] = a^n\, u[n]$
-- $X_2(z) = \frac{1}{1 - b z^{-1}} \implies x_2[n] = b^n\, u[n]$
-
-Convolve for $n \ge 0$:
-
-$$x[n] = \sum_{k=0}^{n} a^k\, b^{n - k} = b^n \sum_{k=0}^{n} \left(\frac{a}{b}\right)^k = b^n \cdot \frac{1 - (a/b)^{n+1}}{1 - a/b} = \frac{b^{n+1} - a^{n+1}}{b - a}\, u[n] = \frac{a^{n+1} - b^{n+1}}{a - b}\, u[n]$$
-
-*(If $a = b$, the sum has $n + 1$ identical terms $a^n$, giving $x[n] = (n + 1) a^n\, u[n]$.)*
 
 ---
 
@@ -878,21 +849,6 @@ $$H(z) = \frac{Y(z)}{X(z)} = \frac{\sum_{m=0}^{M} b_m\, z^{-m}}{\sum_{k=0}^{N} a
 - **FIR (Finite Impulse Response) / All-zero system:** $a_k = 0$ for $k \ge 1$, so $H(z) = \sum_{m=0}^{M} \frac{b_m}{a_0} z^{-m}$ has poles only at $z = 0$.
 - **IIR (Infinite Impulse Response) system:** At least one $a_k \ne 0$ for $k \ge 1$, introducing non-zero poles.
 
-**Worked Example:**
-An LTI causal system is described by $y[n] - \frac{3}{4} y[n - 1] + \frac{1}{8} y[n - 2] = 2 x[n] - x[n - 1]$. Find $H(z)$, its poles and zeros, and $h[n]$.
-
-1. Take the Z-transform:
-   $$\left(1 - \frac{3}{4} z^{-1} + \frac{1}{8} z^{-2}\right) Y(z) = \left(2 - z^{-1}\right) X(z)$$
-2. Form $H(z)$ and factor:
-   $$H(z) = \frac{2 - z^{-1}}{1 - \frac{3}{4} z^{-1} + \frac{1}{8} z^{-2}} = \frac{z(2z - 1)}{\left(z - \frac{1}{2}\right)\left(z - \frac{1}{4}\right)}$$
-   - **Zeros:** $z = 0,\; z = \frac{1}{2}$.
-   - **Poles:** $z = \frac{1}{2},\; z = \frac{1}{4}$.
-   *(Notice pole-zero cancellation at $z = \frac{1}{2}$!)*
-3. After cancellation:
-   $$H(z) = \frac{2z}{z - \frac{1}{4}} = \frac{2}{1 - \frac{1}{4} z^{-1}}$$
-4. Since the system is causal, the ROC is $|z| > \frac{1}{4}$, giving:
-   $$h[n] = 2\left(\frac{1}{4}\right)^n u[n]$$
-
 ---
 
 ## 10.9 Stability and Causality
@@ -935,6 +891,22 @@ Both poles lie strictly inside the unit circle if and only if:
 
 $$|a_2| < 1, \qquad 1 + a_1 + a_2 > 0, \qquad 1 - a_1 + a_2 > 0$$
 
+```mermaid
+flowchart TD
+    S["s-Plane to z-Plane: z = e^(s T_s)"] --> S1["LHP (sigma < 0) maps to |z| < 1"]
+    S --> S2["jOmega-axis (sigma = 0) maps to |z| = 1"]
+    S --> S3["RHP (sigma > 0) maps to |z| > 1"]
+    R["Rational LTI System H(z) with ROC"] --> C{"Is ROC exterior |z| > r_max and M <= N?"}
+    C -- "Yes" --> C_YES["Causal System"]
+    C -- "No" --> C_NO["Non-Causal System"]
+    R --> ST{"Does ROC include unit circle |z| = 1?"}
+    ST -- "Yes" --> ST_YES["BIBO Stable System"]
+    ST -- "No" --> ST_NO["Unstable System"]
+    C_YES --> BOTH{"All poles satisfy |p_k| < 1?"}
+    BOTH -- "Yes" --> CS["Causal and BIBO Stable"]
+    BOTH -- "No" --> CU["Causal but Unstable or Marginal"]
+```
+
 ---
 
 ## 10.10 Solution of Difference Equations Using Z-Transforms
@@ -951,62 +923,3 @@ $$\mathcal{Z}_u\{y[n - k]\} = z^{-k} Y^+(z) + \sum_{m=1}^{k} y[-m]\, z^{-(k - m)
    - **$Y_{\text{zs}}^+(z)$** depends *only* on the input $x[n]$ (with zero initial conditions, so $Y_{\text{zs}}^+(z) = H(z) X^+(z)$).
 3. **Perform partial fraction expansion** on $Y^+(z)$ and take the inverse Z-transform to obtain $y[n]$ for $n \ge 0$.
 4. Optionally classify terms into **transient response** (decays to $0$ as $n \to \infty$, from poles with $|p_k| < 1$) and **steady-state response** (persists as $n \to \infty$, from poles of $X^+(z)$).
-
-### Complete Worked Example (Non-Zero Initial Conditions)
-Solve the difference equation:
-
-$$y[n] - \frac{5}{6} y[n - 1] + \frac{1}{6} y[n - 2] = u[n], \qquad n \ge 0$$
-
-given initial conditions $y[-1] = 1$ and $y[-2] = 0$.
-
-**Step 1: Take the unilateral Z-transform.**
-- $\mathcal{Z}_u\{y[n]\} = Y^+(z)$
-- $\mathcal{Z}_u\{y[n - 1]\} = z^{-1} Y^+(z) + y[-1] = z^{-1} Y^+(z) + 1$
-- $\mathcal{Z}_u\{y[n - 2]\} = z^{-2} Y^+(z) + y[-1] z^{-1} + y[-2] = z^{-2} Y^+(z) + z^{-1}$
-- $\mathcal{Z}_u\{u[n]\} = \frac{1}{1 - z^{-1}}$
-
-Substitute into the difference equation:
-
-$$Y^+(z) - \frac{5}{6}\big(z^{-1} Y^+(z) + 1\big) + \frac{1}{6}\big(z^{-2} Y^+(z) + z^{-1}\big) = \frac{1}{1 - z^{-1}}$$
-
-**Step 2: Group $Y^+(z)$ and separate ZIR and ZSR.**
-
-$$\left(1 - \frac{5}{6} z^{-1} + \frac{1}{6} z^{-2}\right) Y^+(z) - \frac{5}{6} + \frac{1}{6} z^{-1} = \frac{1}{1 - z^{-1}}$$
-
-Note that $1 - \frac{5}{6} z^{-1} + \frac{1}{6} z^{-2} = \left(1 - \frac{1}{2} z^{-1}\right)\left(1 - \frac{1}{3} z^{-1}\right)$. Solving for $Y^+(z)$:
-
-$$Y^+(z) = \underbrace{\frac{\frac{5}{6} - \frac{1}{6} z^{-1}}{\left(1 - \frac{1}{2} z^{-1}\right)\left(1 - \frac{1}{3} z^{-1}\right)}}_{Y_{\text{zi}}^+(z)} + \underbrace{\frac{1}{\left(1 - z^{-1}\right)\left(1 - \frac{1}{2} z^{-1}\right)\left(1 - \frac{1}{3} z^{-1}\right)}}_{Y_{\text{zs}}^+(z)}$$
-
-**Step 3: Partial fraction expansion.**
-
-For $Y_{\text{zi}}^+(z)$ (multiply numerator and denominator by $z^2$ and divide by $z$):
-
-$$\frac{Y_{\text{zi}}^+(z)}{z} = \frac{\frac{5}{6} z - \frac{1}{6}}{\left(z - \frac{1}{2}\right)\left(z - \frac{1}{3}\right)} = \frac{A_1}{z - \frac{1}{2}} + \frac{A_2}{z - \frac{1}{3}}$$
-
-- $A_1 = \left.\frac{\frac{5}{6}z - \frac{1}{6}}{z - \frac{1}{3}}\right|_{z=1/2} = \frac{\frac{5}{12} - \frac{2}{12}}{\frac{1}{2} - \frac{1}{3}} = \frac{3/12}{1/6} = \frac{3}{2}$
-- $A_2 = \left.\frac{\frac{5}{6}z - \frac{1}{6}}{z - \frac{1}{2}}\right|_{z=1/3} = \frac{\frac{5}{18} - \frac{3}{18}}{\frac{1}{3} - \frac{1}{2}} = \frac{2/18}{-1/6} = -\frac{2}{3}$
-
-Thus:
-
-$$y_{\text{zi}}[n] = \left[ \frac{3}{2}\left(\frac{1}{2}\right)^n - \frac{2}{3}\left(\frac{1}{3}\right)^n \right] u[n]$$
-
-For $Y_{\text{zs}}^+(z)$:
-
-$$\frac{Y_{\text{zs}}^+(z)}{z} = \frac{z^2}{(z - 1)\left(z - \frac{1}{2}\right)\left(z - \frac{1}{3}\right)} = \frac{B_0}{z - 1} + \frac{B_1}{z - \frac{1}{2}} + \frac{B_2}{z - \frac{1}{3}}$$
-
-- $B_0 = \frac{1^2}{(1 - 1/2)(1 - 1/3)} = \frac{1}{(1/2)(2/3)} = 3$
-- $B_1 = \frac{(1/2)^2}{(1/2 - 1)(1/2 - 1/3)} = \frac{1/4}{(-1/2)(1/6)} = -3$
-- $B_2 = \frac{(1/3)^2}{(1/3 - 1)(1/3 - 1/2)} = \frac{1/9}{(-2/3)(-1/6)} = 1$
-
-Thus:
-
-$$y_{\text{zs}}[n] = \left[ 3 - 3\left(\frac{1}{2}\right)^n + \left(\frac{1}{3}\right)^n \right] u[n]$$
-
-**Step 4: Total response ($n \ge 0$).**
-
-$$y[n] = y_{\text{zi}}[n] + y_{\text{zs}}[n] = \left[ 3 - \frac{3}{2}\left(\frac{1}{2}\right)^n + \frac{1}{3}\left(\frac{1}{3}\right)^n \right] u[n]$$
-
-**Verification (direct recursion check):**
-- At $n = 0$: Formula gives $y[0] = 3 - \frac{3}{2} + \frac{1}{3} = \frac{11}{6}$. Recursion gives $y[0] = \frac{5}{6}(1) - \frac{1}{6}(0) + 1 = \frac{11}{6}$. ✓
-- At $n = 1$: Formula gives $y[1] = 3 - \frac{3}{4} + \frac{1}{9} = \frac{85}{36}$. Recursion gives $y[1] = \frac{5}{6}\!\left(\frac{11}{6}\right) - \frac{1}{6}(1) + 1 = \frac{55}{36} + \frac{30}{36} = \frac{85}{36}$. ✓
-- Steady-state as $n \to \infty$: $y_{\text{ss}} = 3$ (matching Final Value Theorem: $\lim_{z\to 1} (1 - z^{-1}) Y^+(z) = \frac{1}{1 - 5/6 + 1/6} = 3$). ✓

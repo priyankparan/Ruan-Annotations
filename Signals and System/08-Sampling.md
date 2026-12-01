@@ -4,6 +4,38 @@
 
 ---
 
+```mermaid
+mindmap
+  root(("Chapter 8 - Sampling"))
+    "Sampling Fundamentals"
+      "Uniform Sampling"
+      "Sampling Rate fs and Period Ts"
+      "Impulse-Train Model"
+    "Sampling Theorem"
+      "Band-Limited Signal"
+      "Spectral Replication"
+      "Nyquist Rate fN = 2fm"
+      "Over, Critical, Under-Sampling"
+    "Aliasing and Anti-Aliasing"
+      "Under-Sampling Overlap"
+      "Frequency Folding"
+      "Irreversible Distortion"
+      "Analog Anti-Aliasing Filter"
+    "Sampling Techniques"
+      "Ideal Impulse Sampling"
+      "Natural Sampling"
+      "Flat-Top Sample-and-Hold"
+      "Aperture Effect and Equaliser"
+    "Data Reconstruction"
+      "Ideal LPF and Sinc Interpolation"
+      "Zero-Order Hold"
+      "ZOH Droop and Linear Phase"
+    "Bandpass Sampling"
+      "Sub-Nyquist Sampling"
+      "Valid Sampling Intervals"
+      "Integer-Band Positioning"
+```
+
 ## 8.1 Introduction
 
 Most physical signals in nature—speech, music, ECG/EEG waveforms, radio waves, temperature, and pressure—are **continuous-time (analog)** signals: they are defined at every instant of time $t \in \mathbb{R}$ and take values over a continuum of amplitudes. Modern signal processing, communication, and control hardware (microprocessors, DSPs, FPGAs, and computers), however, operates on **discrete-time digital** sequences—lists of finite-precision numbers indexed by integers $n \in \mathbb{Z}$.
@@ -17,6 +49,16 @@ Together, these three steps form an **Analog-to-Digital Converter (ADC)**. After
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 8.1: End-to-end digital signal processing chain: continuous-time input $x(t)$, anti-aliasing filter, sampler, quantiser/encoder (ADC), digital signal processor (DSP), DAC / reconstruction filter, and reconstructed output $\hat{x}(t)$.*
+
+```mermaid
+flowchart LR
+    A["Continuous-Time Input x(t)"] --> B["Analog Anti-Aliasing LPF (f <= fs/2)"]
+    B --> C["Sampler / ADC (t = nTs)"]
+    C --> D["Digital Processing (DSP)"]
+    D --> E["DAC / Zero-Order Hold (ZOH)"]
+    E --> F["Analog Smoothing LPF (+ Equaliser)"]
+    F --> G["Reconstructed Signal x_hat(t)"]
+```
 
 This chapter focuses on the **sampling** and **reconstruction** stages. The central question we answer is:
 > *Under what conditions can a continuous-time signal $x(t)$ be completely represented by its discrete samples $x(nT_s)$ without any loss of information, and how do we recover $x(t)$ exactly from those samples?*
@@ -167,31 +209,6 @@ For a real low-pass signal band-limited to a maximum frequency $f_m$ Hz ($\omega
 > **[ INSERT FIGURE HERE ]**
 > *Figure 8.4: Sampled spectrum $X_s(\omega)$ in the three regimes: (a) over-sampling ($\omega_s > 2\omega_m$) with guard band, (b) critical sampling ($\omega_s = 2\omega_m$) with touching replicas, and (c) under-sampling ($\omega_s < 2\omega_m$) with overlapping replicas (aliasing).*
 
-### Worked Examples: Finding Nyquist Rate and Nyquist Interval
-
-**Example 8.1 (Sum of sinusoids):**
-Find the Nyquist rate and Nyquist interval for $x(t) = 3\cos(100\pi t) + 5\sin(300\pi t) - \cos(500\pi t)$.
-- Individual angular frequencies: $\omega_1 = 100\pi$, $\omega_2 = 300\pi$, $\omega_3 = 500\pi\text{ rad/s}$.
-- Maximum frequency: $\omega_m = 500\pi\text{ rad/s} \implies f_m = \frac{500\pi}{2\pi} = 250\text{ Hz}$.
-- **Nyquist rate:** $f_N = 2f_m = 500\text{ Hz}$ (or $\omega_N = 1000\pi\text{ rad/s}$).
-- **Nyquist interval:** $T_N = \frac{1}{500} = 2\text{ ms}$.
-
-**Example 8.2 (Product and squaring of band-limited signals):**
-Suppose $x_1(t)$ is band-limited to $f_1 = 100\text{ Hz}$ and $x_2(t)$ is band-limited to $f_2 = 150\text{ Hz}$. Find the Nyquist rate of:
-1. $y_1(t) = x_1(t) + x_2(t)$:
-   $$f_m = \max(f_1, f_2) = 150\text{ Hz} \implies f_N = 2(150) = 300\text{ Hz}$$
-2. $y_2(t) = x_1(t) \cdot x_2(t)$:
-   Multiplication in time corresponds to convolution in frequency: $Y_2(f) = X_1(f) * X_2(f)$. The support of the convolution of $[-f_1, f_1]$ and $[-f_2, f_2]$ is $[-(f_1 + f_2), \, f_1 + f_2]$.
-   $$f_m = f_1 + f_2 = 250\text{ Hz} \implies f_N = 2(250) = 500\text{ Hz}$$
-3. $y_3(t) = x_1^2(t)$:
-   $$f_m = 2f_1 = 200\text{ Hz} \implies f_N = 2(200) = 400\text{ Hz}$$
-
-**Example 8.3 ($\text{sinc}$ signals):**
-Find the Nyquist rate for $x(t) = \text{sinc}(200t) + \text{sinc}^2(100t)$, where $\text{sinc}(u) = \frac{\sin(\pi u)}{\pi u}$.
-- $\mathcal{F}\{\text{sinc}(200t)\} = \frac{1}{200}\text{rect}\left(\frac{f}{200}\right)$, which is band-limited to $|f| \le 100\text{ Hz}$.
-- $\text{sinc}^2(100t) = \text{sinc}(100t)\cdot\text{sinc}(100t)$ has spectrum given by the convolution of two $\text{rect}(f/100)$ pulses, each band-limited to $|f| \le 50\text{ Hz}$, yielding a triangular spectrum band-limited to $|f| \le 50 + 50 = 100\text{ Hz}$.
-- Hence $f_m = \max(100, 100) = 100\text{ Hz}$, so $f_N = 2f_m = 200\text{ Hz}$ and $T_N = 5\text{ ms}$.
-
 ---
 
 ## 8.5 Effects of Under-Sampling: Aliasing
@@ -232,13 +249,6 @@ The mapping from any true input frequency $f_0 \ge 0$ to its apparent frequency 
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 8.5: (a) Frequency folding diagram plotting apparent (aliased) frequency $f_a \in [0, f_s/2]$ versus input frequency $f_0$, showing folding at odd multiples of $f_s/2$. (b) Spectral overlap in $X_s(\omega)$ when $\omega_s < 2\omega_m$, showing high-frequency tails folding into $[-\omega_s/2, \omega_s/2]$.*
-
-### Worked Example: Aliasing Calculation
-Suppose $x(t) = \cos(2\pi \cdot 300 t) + \cos(2\pi \cdot 700 t) + \cos(2\pi \cdot 1200 t)$ is sampled at $f_s = 1000\text{ Hz}$ (folding frequency $f_s/2 = 500\text{ Hz}$), and then passed through an ideal LPF with cutoff $500\text{ Hz}$.
-- $f_1 = 300\text{ Hz} < 500\text{ Hz} \implies f_{a1} = 300\text{ Hz}$ (unaliased).
-- $f_2 = 700\text{ Hz} \implies |700 - 1(1000)| = 300\text{ Hz} \implies f_{a2} = 300\text{ Hz}$ (aliases onto $f_1$!).
-- $f_3 = 1200\text{ Hz} \implies |1200 - 1(1000)| = 200\text{ Hz} \implies f_{a3} = 200\text{ Hz}$.
-- Reconstructed output: $\hat{x}(t) = 2\cos(2\pi \cdot 300 t) + \cos(2\pi \cdot 200 t)$.
 
 > **Key Facts about Aliasing:**
 > - **Aliasing is irreversible:** Once high frequencies fold into $[0, f_s/2]$ during sampling, they become mathematically indistinguishable from true baseband frequencies. No post-sampling digital filter can undo aliasing.
@@ -396,6 +406,17 @@ $$H_{\text{eq}}(f) = \frac{1}{\text{sinc}(f\tau)} = \frac{\pi f \tau}{\sin(\pi f
 | **Baseband distortion** | None | None | Yes (**aperture effect** $\text{sinc}(f\tau)$) |
 | **Equaliser needed?** | No | No | Yes ($H_{\text{eq}}(f) = 1/\text{sinc}(f\tau)$) |
 | **Physical realisability** | Unrealisable | Practical (analog switch) | Most practical (Sample-and-Hold) |
+
+```mermaid
+flowchart TD
+    S["Continuous-Time Band-Limited Signal x(t)"] --> I["Ideal Sampling: Multiply by Impulse Train"]
+    S --> N["Natural Sampling: Gate with Pulse Train p(t)"]
+    S --> F["Flat-Top Sampling: Sample-and-Hold x_s(t) * h_pulse(t)"]
+    I --> I1["Uniform Replicas (1/Ts) - Zero Distortion (Unrealisable)"]
+    N --> N1["Weighted Replicas sinc(n*fs*tau) - Zero Baseband Distortion"]
+    F --> F1["Continuous Envelope sinc(f*tau) - Aperture Effect Droop"]
+    F1 --> F2["Requires Equaliser H_eq(f) = 1 / sinc(f*tau)"]
+```
 
 ---
 
@@ -574,25 +595,3 @@ $$f_{s,\min} = \frac{2f_H}{k} = \frac{2f_H}{\lfloor f_H / B \rfloor}$$
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 8.13: Bandpass sampling: (a) bandpass spectrum on $[-f_H, -f_L] \cup [f_L, f_H]$, (b) interleaved spectral replicas for $f_s = 2f_H/k$ showing the $(k-1)$-th and $k$-th negative-frequency replicas straddling $[f_L, f_H]$ without overlap, and (c) normalised allowable sampling rate $f_s/B$ versus $f_H/B$ (the classic bandpass sampling wedge diagram).*
-
-### Worked Examples: Bandpass Sampling
-
-**Example 8.4 (Non-integer $f_H/B$):**
-A bandpass signal occupies $f_L = 20\text{ kHz}$ to $f_H = 35\text{ kHz}$. Find the minimum sampling rate and all valid sampling rate intervals.
-- Bandwidth: $B = f_H - f_L = 35 - 20 = 15\text{ kHz}$.
-- Ratio: $\frac{f_H}{B} = \frac{35}{15} = 2.333 \implies k_{\max} = \lfloor 2.333 \rfloor = 2$.
-- **Minimum sampling rate** (at $k = 2$):
-  $$f_{s,\min} = \frac{2f_H}{k_{\max}} = \frac{2(35)}{2} = 35\text{ kHz}$$
-  *(Notice that $2B = 30\text{ kHz}$ would cause aliasing here, because $f_H = 35\text{ kHz}$ is not an integer multiple of $B = 15\text{ kHz}$!)*
-- **All valid intervals:**
-  - $k = 1$: $f_s \ge 2(35) = 70\text{ kHz}$ (low-pass Nyquist range).
-  - $k = 2$: $\frac{2(35)}{2} \le f_s \le \frac{2(20)}{2 - 1} \implies 35\text{ kHz} \le f_s \le 40\text{ kHz}$.
-- Notice the forbidden gap $(40\text{ kHz}, 70\text{ kHz})$: for instance, $f_s = 50\text{ kHz}$ is *higher* than $35\text{ kHz}$, yet it causes aliasing!
-
-**Example 8.5 (Integer-band positioning):**
-A bandpass signal occupies $f_L = 10\text{ MHz}$ to $f_H = 12\text{ MHz}$.
-- Bandwidth: $B = 12 - 10 = 2\text{ MHz}$.
-- Ratio: $\frac{f_H}{B} = \frac{12}{2} = 6$ (exact integer) $\implies k_{\max} = 6$.
-- **Minimum sampling rate:**
-  $$f_{s,\min} = \frac{2(12)}{6} = 4\text{ MHz} = 2B$$
-- Valid interval for $k = 6$: $\frac{24}{6} \le f_s \le \frac{20}{5} \implies 4\text{ MHz} \le f_s \le 4\text{ MHz}$ (single point $f_s = 4\text{ MHz}$). In practice, one adds a small guard band around $B$ before applying bandpass sampling so $f_s$ sits comfortably inside a non-zero-width interval.

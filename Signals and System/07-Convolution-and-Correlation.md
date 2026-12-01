@@ -4,6 +4,37 @@
 
 ---
 
+```mermaid
+mindmap
+  root(("Chapter 7 Convolution and Correlation"))
+    "7.2 Concept of Convolution"
+      "CT Convolution Integral"
+      "DT Convolution Sum"
+      "Causal Systems and Inputs"
+    "7.3 Properties"
+      "Commutative, Associative, Distributive"
+      "Time Shift and Impulse Identity"
+      "Width, Area, Differentiation"
+    "7.4 Convolution Theorems"
+      "Time Convolution to Freq Multiplication"
+      "Freq Multiplication to Time Convolution"
+    "7.5 Graphical Procedure"
+      "Fold, Shift, Multiply, Integrate"
+    "7.6 Correlation"
+      "Cross-Correlation R12"
+      "Autocorrelation Rxx"
+    "7.7-7.9 Spectral Density and Wiener-Khinchin"
+      "Energy Spectral Density ESD"
+      "Power Spectral Density PSD"
+      "ACF and ESD or PSD Fourier Pair"
+    "7.10-7.12 Noise and Filtering"
+      "Matched Filter Realization"
+      "Periodic Signal Detection"
+      "Wiener and Comb Extraction"
+```
+
+---
+
 ## 7.1 Introduction
 
 **Convolution** and **correlation** are two of the most fundamental integral/summation operations in Signals and Systems. Although their mathematical formulas look remarkably similar, they answer completely different physical and engineering questions:
@@ -72,33 +103,6 @@ The discrete-time derivation follows the exact same logic, with integrals replac
 
 - For a **causal DT system** ($h[n] = 0$ for $n < 0$) and **causal input** ($x[n] = 0$ for $n < 0$):
   $$y[n] = \sum_{k=0}^{n} x[k]\,h[n - k], \qquad n \ge 0$$
-
----
-
-### Worked Example 7.1 (CT Analytical Convolution)
-Find $y(t) = x(t) * h(t)$ for $x(t) = e^{-at}u(t)$ and $h(t) = e^{-bt}u(t)$, where $a > 0, b > 0$.
-
-**Solution:**
-Both signals are causal, so for $t < 0$, $y(t) = 0$. For $t \ge 0$:
-$$y(t) = \int_{0}^{t} e^{-a\tau}\,e^{-b(t - \tau)}\,d\tau = e^{-bt} \int_{0}^{t} e^{-(a - b)\tau}\,d\tau$$
-
-- **Case 1 ($a \neq b$):**
-  $$y(t) = e^{-bt} \left[\frac{e^{-(a-b)\tau}}{-(a-b)}\right]_{0}^{t} = \frac{e^{-bt} - e^{-at}}{a - b}\,u(t)$$
-- **Case 2 ($a = b$):** The integrand becomes $e^0 = 1$:
-  $$y(t) = e^{-at} \int_{0}^{t} 1\,d\tau = t\,e^{-at}\,u(t)$$
-
-### Worked Example 7.2 (DT Convolution Sum)
-Compute $y[n] = x[n] * h[n]$ for $x[n] = \{\underset{\uparrow}{1}, 2, 3\}$ and $h[n] = \{\underset{\uparrow}{2}, -1, 1\}$.
-
-**Solution:**
-Here $x[0]=1, x[1]=2, x[2]=3$ and $h[0]=2, h[1]=-1, h[2]=1$. Both start at $n = 0$ (length $3$ each), so $y[n]$ is non-zero for $0 \le n \le 4$ (length $3 + 3 - 1 = 5$):
-- $y[0] = x[0]h[0] = (1)(2) = 2$
-- $y[1] = x[0]h[1] + x[1]h[0] = (1)(-1) + (2)(2) = 3$
-- $y[2] = x[0]h[2] + x[1]h[1] + x[2]h[0] = (1)(1) + (2)(-1) + (3)(2) = 5$
-- $y[3] = x[1]h[2] + x[2]h[1] = (2)(1) + (3)(-1) = -1$
-- $y[4] = x[2]h[2] = (3)(1) = 3$
-
-Thus, $y[n] = \{\underset{\uparrow}{2}, 3, 5, -1, 3\}$.
 
 ---
 
@@ -276,48 +280,15 @@ When $x(t)$ and $h(t)$ are piecewise-defined or finite-duration waveforms, evalu
    - Sketch the product $x(\tau)\,h(t - \tau)$.
    - Integrate the product over the $\tau$-interval where **both** functions are non-zero to obtain $y(t)$ for that region.
 
----
-
-### Complete Worked Example: Convolution of Two Rectangular Pulses
-
-Let us convolve two rectangular pulses:
-$$x(t) = u(t) - u(t - 2) \quad (\text{height } 1,\; \text{width } W_1 = 2 \text{ on } [0, 2])$$
-$$h(t) = u(t) - u(t - 4) \quad (\text{height } 1,\; \text{width } W_2 = 4 \text{ on } [0, 4])$$
-
-By commutativity, let us keep the wider pulse $h(\tau)$ fixed on $[0, 4]$ and fold/shift the narrower pulse $x(\tau)$ (or vice versa — here we fold and shift $x(\tau)$ so $y(t) = \int_{-\infty}^{\infty} h(\tau)\,x(t - \tau)\,d\tau$, which is identical to $x(t)*h(t)$).
-
-- **Step 1 (Re-index):** $h(\tau) = 1$ for $0 \le \tau \le 4$; $x(\tau) = 1$ for $0 \le \tau \le 2$.
-- **Step 2 (Fold):** $x(-\tau) = 1$ for $-2 \le \tau \le 0$.
-- **Step 3 (Shift):** $x(t - \tau) = 1$ for $t - 2 \le \tau \le t$. Notice the **leading (right) edge** is at $\tau = t$ and the **trailing (left) edge** is at $\tau = t - 2$.
-- **Step 4 (Multiply & Integrate across the 5 regions of $t$):**
-
-1. **Region 1: $t < 0$ (No overlap — before entry)**
-   The right edge $\tau = t$ is to the left of $\tau = 0$. Product is $0$:
-   $$y(t) = 0, \qquad t < 0$$
-
-2. **Region 2: $0 \le t < 2$ (Partial overlap — entering)**
-   Here $t - 2 < 0 \le t < 4$. The overlap interval is $[0, t]$:
-   $$y(t) = \int_{0}^{t} (1)(1)\,d\tau = t, \qquad 0 \le t < 2$$
-
-3. **Region 3: $2 \le t < 4$ (Full containment)**
-   The entire pulse $x(t - \tau)$ lies inside $[0, 4]$ because $0 \le t - 2$ and $t < 4$. The overlap interval is $[t - 2, t]$:
-   $$y(t) = \int_{t-2}^{t} (1)(1)\,d\tau = t - (t - 2) = 2, \qquad 2 \le t < 4$$
-
-4. **Region 4: $4 \le t < 6$ (Partial overlap — exiting)**
-   Here $0 < t - 2 < 4 \le t$. The overlap interval is $[t - 2, 4]$:
-   $$y(t) = \int_{t-2}^{4} (1)(1)\,d\tau = 4 - (t - 2) = 6 - t, \qquad 4 \le t < 6$$
-
-5. **Region 5: $t \ge 6$ (No overlap — completely exited)**
-   The left edge $\tau = t - 2 \ge 4$. Product is $0$:
-   $$y(t) = 0, \qquad t \ge 6$$
-
-**Result:** $y(t)$ is a **trapezoidal pulse** rising linearly from $0$ to $2$ on $[0, 2]$, flat at $2$ on $[2, 4]$, and falling linearly from $2$ to $0$ on $[4, 6]$:
-$$y(t) = \begin{cases} t, & 0 \le t < 2 \\ 2, & 2 \le t < 4 \\ 6 - t, & 4 \le t < 6 \\ 0, & \text{otherwise} \end{cases}$$
-
-**Sanity Checks:**
-- **Width Property:** $W = W_1 + W_2 = 2 + 4 = 6$ (matches support $[0, 6]$).
-- **Area Property:** $\text{Area}(x) = 2$, $\text{Area}(h) = 4 \implies \text{Area}(y) = 2 \times 4 = 8$. Area of the trapezoid is $\frac{1}{2}(6 + 2)\times 2 = 8$. Exact match!
-- **Special Case (Equal Widths $W_1 = W_2 = T$):** Region 3 vanishes ($T \le t < T$ is empty), so the flat top collapses to a single peak of height $T$ at $t = T$, producing a **triangular pulse** of total width $2T$.
+```mermaid
+flowchart TD
+    A["1. Re-index Signals: Plot x(tau) and h(tau)"] --> B["Choose Simpler Signal to Fold (Commutativity)"]
+    B --> C["2. Fold: Reflect h(tau) about tau = 0 to get h(-tau)"]
+    C --> D["3. Shift by t: Slide h(t - tau) along tau-axis"]
+    D --> E["4. Identify Critical t Intervals (No Overlap, Entry, Full Overlap, Exit)"]
+    E --> F["Multiply x(tau) and h(t - tau), then Integrate Over Overlap"]
+    F --> G["Verify Result via Width (W1 + W2) and Area (A1 x A2) Properties"]
+```
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 7.4: Graphical convolution of two rectangular pulses x(τ) (width 2) and h(τ) (width 4): (a) fixed h(τ) and folded x(−τ); (b)–(d) shifted x(t − τ) in the entering, full-overlap, and exiting regimes; (e) resulting trapezoidal output y(t) with width 6 and area 8; (f) special case of equal-width pulses (W₁ = W₂ = T) yielding a triangle of width 2T.*
@@ -409,18 +380,6 @@ When we correlate a signal with **itself** ($x_1 = x_2 = x$), we obtain the **au
 
 6. **Loss of Phase Information:**
    As we will prove in Section 7.9, $R(\tau)$ depends only on $|X(\omega)|^2$. Thus, infinitely many distinct waveforms having the same magnitude spectrum but different phase spectra share the exact same autocorrelation function.
-
-#### Worked Example 7.3: Autocorrelation of (a) a Rectangular Pulse and (b) a Sinusoid
-- **(a) Rectangular pulse** $x(t) = A\,\text{rect}(t/T)$ (amplitude $A$ on $[-T/2, T/2]$):
-  For $0 \le \tau \le T$, the overlap of $x(t)$ and $x(t - \tau)$ has width $T - \tau$, so $R(\tau) = A^2(T - \tau)$. By even symmetry $R(\tau) = R(-\tau)$:
-  $$R(\tau) = A^2 T \left(1 - \frac{|\tau|}{T}\right), \quad |\tau| \le T \qquad (\text{and } 0 \text{ for } |\tau| > T)$$
-  Notice $R(0) = A^2 T = E$, $R(\tau)$ is even, and $|R(\tau)| \le R(0)$.
-
-- **(b) Sinusoid** $x(t) = A\cos(\omega_0 t + \theta)$ (periodic with $T_0 = 2\pi/\omega_0$):
-  $$R(\tau) = \frac{1}{T_0}\int_{-T_0/2}^{T_0/2} A\cos(\omega_0 t + \theta)\,A\cos(\omega_0(t - \tau) + \theta)\,dt$$
-  Using $\cos\alpha\cos\beta = \frac{1}{2}[\cos(\alpha - \beta) + \cos(\alpha + \beta)]$:
-  $$R(\tau) = \frac{A^2}{2T_0}\int_{-T_0/2}^{T_0/2} \big[\cos(\omega_0\tau) + \cos(2\omega_0 t - \omega_0\tau + 2\theta)\big]\,dt = \frac{A^2}{2}\cos(\omega_0\tau)$$
-  Notice that $R(0) = \frac{A^2}{2} = P$, $R(\tau)$ is periodic with period $T_0$, and the phase $\theta$ is completely eliminated!
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 7.6: Autocorrelation examples: (a) Rectangular pulse x(t) = A rect(t/T) and its triangular autocorrelation R(τ) = A²T(1 − |τ|/T) peaking at R(0) = E = A²T; (b) Sinusoid x(t) = A cos(ω_0 t + θ) and its periodic autocorrelation R(τ) = (A²/2)cos(ω_0 τ) peaking at R(0) = P = A²/2.*
@@ -572,6 +531,18 @@ When $x_1 = x_2 = x$, this reduces to $X(\omega)X^*(\omega) = |X(\omega)|^2 = \P
 #### Operational Difference & Matched Filter Realization
 - **Graphical difference:** To compute $x_1(\tau) * x_2(\tau)$, we **fold** $x_2$ to $x_2(-\tau)$, shift, multiply, and integrate. To compute $R_{12}(\tau) = x_1(\tau) * x_2(-\tau)$, the two folds cancel out, so we **shift $x_2$ without folding**, multiply, and integrate.
 - **Matched Filter:** An LTI system with impulse response $h(t) = x_2^*(-t)$ (or its causal delayed version $h(t) = x_2^*(T_0 - t)$) produces an output $y(t) = x_1(t) * h(t) = R_{12}(t)$ (or $R_{12}(t - T_0)$). Thus, **a correlator can be physically implemented as an LTI filter**!
+
+```mermaid
+flowchart LR
+    X1["Signals x1(t) and x2(t)"] -->|"Fold x2, Shift, Integrate"| CONV["Convolution: x1(t) * x2(t)"]
+    X1 -->|"Shift x2* without Folding"| CORR["Cross-Correlation: R12(tau) = x1(tau) * x2*(-tau)"]
+    CONV -->|"Fourier Transform"| FCONV["Product: X1(w) X2(w)"]
+    CORR -->|"Fourier Transform"| FCORR["Cross-ESD: X1(w) X2*(w)"]
+    CORR -->|"Set x1 = x2 = x"| ACF["Autocorrelation: R(tau) = x(tau) * x*(-tau)"]
+    ACF -->|"Wiener-Khinchin FT Pair"| PSD["ESD Psi_x(w) = |X(w)|^2 or PSD S_x(w)"]
+    ACF -->|"Evaluate at tau = 0"| EP["Total Energy E or Avg Power P"]
+    CORR -->|"LTI System h(t) = x2*(-t)"| MF["Matched Filter Output y(t) = R12(t)"]
+```
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 7.10: (a) Graphical contrast: convolution folds x_2 before shifting, whereas cross-correlation shifts x_2 without folding. (b) Realizing cross-correlation R_12(t) as an LTI matched filter with impulse response h(t) = x_2*(−t).*

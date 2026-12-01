@@ -4,6 +4,45 @@
 
 ---
 
+```mermaid
+mindmap
+  root((Chapter 1 Signals))
+    Representations
+      Continuous-time and Discrete-time
+      Graphical Stem Plot
+      Functional and Tabular
+      Sequence Notation
+    Elementary Signals
+      Singularity Functions
+        Unit Step
+        Unit Ramp
+        Unit Parabolic
+        Unit Impulse
+      Periodic and Exponential
+        Sinusoidal
+        Real Exponential
+        Complex Exponential
+      Pulse and Special
+        Rectangular and Triangular
+        Signum
+        Sinc and Gaussian
+    Basic Operations
+      Independent Variable
+        Time Shifting
+        Time Reversal
+        Time Scaling
+      Dependent Variable
+        Amplitude Scaling
+        Addition and Multiplication
+        Differentiation and Integration
+    Signal Classification
+      Deterministic vs Random
+      Periodic vs Non-periodic
+      Energy vs Power
+      Causal vs Non-causal
+      Even vs Odd
+```
+
 ## 1.1 Introduction
 
 ### Signal
@@ -87,8 +126,6 @@ Write the values in braces in order. An **up-arrow ($\uparrow$)** marks the samp
 - **Infinite-duration** sequence: $x[n] = \{\ldots, 0, 1, \underset{\uparrow}{4}, 1, 0, \ldots\}$
 - **Finite-duration** sequence: $x[n] = \{1, 4, \underset{\uparrow}{1}\}$
 - If no arrow is shown, the **first sample is taken at $n = 0$**.
-
-**Example:** $x[n] = \{2, 3, \underset{\uparrow}{4}, 5\}$ means $x[-2]=2,\; x[-1]=3,\; x[0]=4,\; x[1]=5$.
 
 > **Tip:** The four representations carry identical information; choose whichever is most convenient for the problem.
 
@@ -330,6 +367,19 @@ $$x(t) = e^{-a t^{2}} \quad(a>0), \qquad \text{or}\quad x(t) = \frac{1}{\sqrt{2\
 | Real exponential | $Ae^{at}$ | $A\alpha^n$ |
 | Complex exponential | $Ae^{st}$ | $Az^n$ |
 
+```mermaid
+flowchart LR
+    P["Unit Parabolic p(t)"] -->|"Differentiate d/dt"| R["Unit Ramp r(t)"]
+    R -->|"Differentiate d/dt"| U["Unit Step u(t)"]
+    U -->|"Differentiate d/dt"| D["Unit Impulse delta(t)"]
+    D -->|"Integrate"| U
+    U -->|"Integrate"| R
+    R -->|"Integrate"| P
+    U -->|"2u(t) - 1"| SGN["Signum sgn(t)"]
+    U -->|"u(t + tau/2) - u(t - tau/2)"| RECT["Rectangular Pulse rect(t/tau)"]
+    RECT -->|"Convolve with self"| TRI["Triangular Pulse tri(t/tau)"]
+```
+
 ---
 
 ## 1.4 Basic Operations on Signals
@@ -342,7 +392,6 @@ $$y(t) = x(t - t_0), \qquad y[n] = x[n - n_0]$$
 - $t_0 > 0$ (or $n_0>0$): **delay** — waveform shifts to the **right** (later).
 - $t_0 < 0$: **advance** — waveform shifts to the **left** (earlier).
 - Shape and area unchanged; only position changes.
-- Example: if $x[n] = \{1, 2, \underset{\uparrow}{3}, 4\}$ then $x[n-2]$ has the "3" at $n = 2$.
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 1.15: A signal x(t), its delayed version x(t − 2) and advanced version x(t + 1).*
@@ -390,8 +439,6 @@ Two equivalent procedures:
 1. Scale: $w(t) = x(at)$
 2. Shift **by $b/a$**: $y(t) = w(t + b/a) = x(at + b)$
 
-**Example:** Sketch $x(-2t + 3)$. Write as $x(-2(t - 1.5))$: scale by 2 (compress), reverse, then delay by $1.5$.
-
 > **[ INSERT FIGURE HERE ]**
 > *Figure 1.18: Step-by-step construction of x(−2t + 3) from x(t).*
 
@@ -414,6 +461,22 @@ $$z(t) = x(t)\,y(t), \qquad z[n] = x[n]\,y[n]$$
 
 ## 1.5 Classification of Signals
 
+```mermaid
+flowchart TD
+    S["Signal x(t) or x[n]"] --> P{"Predictable by formula?"}
+    P -->|"Yes"| DET["Deterministic Signal"]
+    P -->|"No (statistical)"| RND["Random Signal"]
+    DET --> PER{"Repeats every T0 or N0?"}
+    PER -->|"Yes"| PS["Periodic Signal (Power Signal)"]
+    PER -->|"No"| NPS["Non-periodic Signal"]
+    NPS --> EP{"Total Energy E finite?"}
+    EP -->|"0 < E < inf"| ES["Energy Signal (P = 0)"]
+    EP -->|"E = inf, 0 < P < inf"| PWS["Power Signal"]
+    EP -->|"E = inf, P = inf"| NEI["Neither Energy nor Power"]
+    DET --> CAU["Time Support: Causal / Anti-causal / Non-causal"]
+    DET --> SYM["Symmetry: Even / Odd / Decomposed xe + xo"]
+```
+
 ### 1.5.1 Deterministic and Random Signals
 
 | | Deterministic | Random (stochastic) |
@@ -434,11 +497,7 @@ $$z(t) = x(t)\,y(t), \qquad z[n] = x[n]\,y[n]$$
 - Constant $x(t)=c$ is periodic with **undefined (arbitrary) fundamental period**.
 - Periods of common signals: $A\sin(\omega_0t)$: $2\pi/\omega_0$; $|\sin t|$: $\pi$; $\sin^2t$: $\pi$; $\cos(\omega_0 t)\cdot$const: same.
 - **Sum of two periodic signals** $x_1(t)$ (period $T_1$) and $x_2(t)$ (period $T_2$) is periodic **iff** $T_1/T_2$ is a **rational number** $= m/n$. Then $T_0 = \text{LCM}(T_1, T_2)$ $= nT_1 = mT_2$.
-  - Example: $\sin(2t) + \cos(3t)$: $T_1 = \pi$, $T_2 = 2\pi/3$; ratio $=3/2$ → periodic, $T_0 = 2\pi$.
-  - Example: $\sin t + \sin(\pi t)$: ratio irrational → **non-periodic**.
 - For DT: $\cos(\Omega_0n)$ is periodic iff $\Omega_0/2\pi$ is rational.
-  - $\cos(\tfrac{3\pi}{4}n)$: $\Omega_0/2\pi = 3/8$ → $N = 8$.
-  - $\cos(n)$: $1/2\pi$ irrational → non-periodic.
 - Sum of DT periodic signals with periods $N_1, N_2$ is **always** periodic with $N = \text{LCM}(N_1,N_2)$.
 - Product of periodic signals: period $=$ LCM as well (if ratio rational).
 
@@ -470,15 +529,6 @@ $$P = \frac{1}{T_0}\int_{T_0}|x(t)|^{2}dt, \qquad P = \frac{1}{N_0}\sum_{n=0}^{N
 - A signal cannot be both an energy and a power signal.
 - Growing exponentials, ramps, parabolas → neither.
 - RMS value $= \sqrt{P}$.
-
-**Worked results**
-- $x(t) = e^{-at}u(t),\ a>0$: $E = \dfrac{1}{2a}$ → energy signal.
-- $x(t) = A\cos(\omega_0t+\phi)$: $P = \dfrac{A^2}{2}$ → power signal.
-- $x(t) = u(t)$: $E=\infty$, $P=\tfrac12$ → power signal.
-- $x(t) = A\,\text{rect}(t/\tau)$: $E = A^{2}\tau$.
-- $x[n] = (\tfrac12)^{n}u[n]$: $E = \sum (\tfrac14)^n = \dfrac{1}{1-1/4} = \dfrac43$.
-- $x[n] = u[n]$: $E = \infty$, $P = \tfrac12$.
-- $x(t) = t\,u(t)$: $E=\infty$, $P=\infty$ → neither.
 
 **Energy of a sum:** if $x$ and $y$ are orthogonal (Chapter 3), $E_{x+y} = E_x + E_y$.
 
@@ -528,9 +578,6 @@ $$x(t) = x_e(t) + x_o(t), \quad x_e(t) = \frac{x(t) + x(-t)}{2}, \quad x_o(t) = 
 **Integral properties**
 - Even: $\int_{-a}^{a}x(t)dt = 2\int_{0}^{a}x(t)dt$.
 - Odd: $\int_{-a}^{a}x(t)dt = 0$.
-
-**Example:** $x(t) = e^{t}$: $x_e = \cosh t$, $x_o = \sinh t$.  
-**Example:** $x(t)=u(t)$: $x_e = \tfrac12$ (for $t\ne0$), $x_o = \tfrac12\text{sgn}(t)$.
 
 **Conjugate symmetry (complex signals):** conjugate-symmetric $x(t) = x^{*}(-t)$ (real part even, imaginary part odd); conjugate-antisymmetric $x(t) = -x^{*}(-t)$.
 

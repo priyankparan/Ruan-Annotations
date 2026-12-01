@@ -4,6 +4,39 @@
 
 ---
 
+```mermaid
+mindmap
+  root((Chapter 9 Laplace Transforms))
+    Foundations
+      "Complex Frequency s = sigma + j omega"
+      Bilateral vs Unilateral
+      Region of Convergence ROC
+      Existence and Exponential Order
+      Relation to CTFT
+    Standard Transforms
+      "Impulses Steps Ramps"
+      "Real and Complex Exponentials"
+      "Sinusoids and Hyperbolics"
+      Damped Signals
+    Properties and Theorems
+      Linearity and Shifting
+      Time and Frequency Scaling
+      "Time Differentiation and Integration"
+      "s-Domain Differentiation"
+      Time Convolution
+      "Initial and Final Value Theorems"
+      Time Periodicity
+    Inversion Methods
+      Partial Fraction Expansion
+      Bromwich Contour Integral
+      ROC Inspection for Bilateral
+    Applications
+      LCCDE Solution ZIR and ZSR
+      Waveform Synthesis
+      "s-Domain Circuit Analysis"
+      "RL RC and RLC Step Responses"
+```
+
 ## 9.1 Introduction
 
 In Chapter 7, the **Continuous-Time Fourier Transform (CTFT)** allowed us to represent a signal $x(t)$ as a superposition of undamped complex exponentials $e^{j\omega t}$. However, the CTFT has two major limitations:
@@ -519,8 +552,8 @@ Cancelling $-x(0^-)$ from both sides yields:
 $$\lim_{t \to \infty} x(t) = \lim_{s \to 0} s X(s).$$
 
 > **Warning (When FVT Fails!):** Always check the poles of $sX(s)$ **before** applying the FVT!
-> - **Example 1 (Oscillatory):** $x(t) = \cos(\omega_0 t) u(t) \implies sX(s) = \frac{s^2}{s^2 + \omega_0^2}$ has poles at $s = \pm j\omega_0$ on the $j\omega$-axis. Blindly applying FVT gives $\lim_{s\to 0} \frac{s^2}{s^2+\omega_0^2} = 0$, which is **wrong** because $\lim_{t\to\infty}\cos(\omega_0 t)$ does not exist.
-> - **Example 2 (Unbounded):** $x(t) = e^{2t} u(t) \implies sX(s) = \frac{s}{s - 2}$ has a RHP pole at $s = 2$. Blindly applying FVT gives $0$, which is **wrong** because $e^{2t} \to \infty$.
+> - **Oscillatory signals:** $x(t) = \cos(\omega_0 t) u(t) \implies sX(s) = \frac{s^2}{s^2 + \omega_0^2}$ has poles at $s = \pm j\omega_0$ on the $j\omega$-axis. Blindly applying FVT gives $\lim_{s\to 0} \frac{s^2}{s^2+\omega_0^2} = 0$, which is **wrong** because $\lim_{t\to\infty}\cos(\omega_0 t)$ does not exist.
+> - **Unbounded signals:** $x(t) = e^{2t} u(t) \implies sX(s) = \frac{s}{s - 2}$ has a RHP pole at $s = 2$. Blindly applying FVT gives $0$, which is **wrong** because $e^{2t} \to \infty$.
 > - **Note:** A single simple pole of $X(s)$ at $s = 0$ (e.g., $X(s) = \frac{1}{s(s+1)}$) **is allowed**, because the $s$ in $sX(s)$ cancels it, leaving $sX(s) = \frac{1}{s+1}$ whose only pole is at $s = -1 < 0$.
 
 ### 9.7.15 Time Periodicity Property (Laplace Transform of Periodic Functions)
@@ -581,10 +614,6 @@ Inverting term-by-term (since unilateral ROC is $\operatorname{Re}\{s\} > \max_k
 
 $$x(t) = \left(\sum_{k=1}^{n} A_k e^{p_k t}\right) u(t).$$
 
-**Worked Example:** Find $x(t)$ for $X(s) = \dfrac{2s + 5}{(s + 1)(s + 3)}$.
-- $A_1 = \left.\dfrac{2s + 5}{s + 3}\right|_{s=-1} = \dfrac{3}{2}$, $\quad A_2 = \left.\dfrac{2s + 5}{s + 1}\right|_{s=-3} = \dfrac{-1}{-2} = \dfrac{1}{2}$.
-- $x(t) = \left(\dfrac{3}{2} e^{-t} + \dfrac{1}{2} e^{-3t}\right) u(t)$.
-
 ### 9.8.2 Multiple Poles
 
 Suppose $X(s)$ has a pole at $s = p_1$ of multiplicity $r > 1$, along with other distinct poles $p_{r+1}, \dots, p_n$:
@@ -598,13 +627,6 @@ $$A_{1,k} = \frac{1}{(r - k)!} \left.\frac{d^{r-k}}{ds^{r-k}}\left[(s - p_1)^r X
 Using the standard pair $\dfrac{t^{k-1}}{(k-1)!} e^{p_1 t} u(t) \longleftrightarrow \dfrac{1}{(s - p_1)^k}$:
 
 $$x(t) = \left[\sum_{k=1}^{r} A_{1,k} \frac{t^{k-1}}{(k-1)!} e^{p_1 t} + \sum_{j=r+1}^{n} A_j e^{p_j t}\right] u(t).$$
-
-**Worked Example:** Find $x(t)$ for $X(s) = \dfrac{s + 3}{(s + 1)^2 (s + 2)}$.
-- Expansion: $X(s) = \dfrac{A_{1,2}}{(s + 1)^2} + \dfrac{A_{1,1}}{s + 1} + \dfrac{A_2}{s + 2}$.
-- $A_{1,2} = \left.\dfrac{s + 3}{s + 2}\right|_{s=-1} = 2$.
-- $A_{1,1} = \left.\dfrac{d}{ds}\left(\dfrac{s + 3}{s + 2}\right)\right|_{s=-1} = \left.\dfrac{(s+2) - (s+3)}{(s+2)^2}\right|_{s=-1} = -1$.
-- $A_2 = \left.\dfrac{s + 3}{(s + 1)^2}\right|_{s=-2} = \dfrac{1}{1} = 1$.
-- $x(t) = \left(2t e^{-t} - e^{-t} + e^{-2t}\right) u(t)$.
 
 ### 9.8.3 Complex Roots
 
@@ -659,12 +681,6 @@ For rational $X(s)$ with a specified ROC:
    - If $\operatorname{Re}\{p_k\}$ lies **to the left** of the ROC (i.e., the ROC is $\operatorname{Re}\{s\} > \operatorname{Re}\{p_k\}$), invert $\frac{A_k}{s - p_k}$ as a **right-sided** term: $+A_k e^{p_k t} u(t)$.
    - If $\operatorname{Re}\{p_k\}$ lies **to the right** of the ROC (i.e., the ROC is $\operatorname{Re}\{s\} < \operatorname{Re}\{p_k\}$), invert $\frac{A_k}{s - p_k}$ as a **left-sided** term: $-A_k e^{p_k t} u(-t)$.
 
-**Worked Example:** Invert $X(s) = \dfrac{3}{(s + 1)(s - 2)}$ for ROC $-1 < \operatorname{Re}\{s\} < 2$.
-- PFE: $X(s) = \dfrac{-1}{s + 1} + \dfrac{1}{s - 2}$.
-- Pole at $s = -1$ is to the left of the ROC ($\operatorname{Re}\{s\} > -1$) $\implies -e^{-t} u(t)$.
-- Pole at $s = 2$ is to the right of the ROC ($\operatorname{Re}\{s\} < 2$) $\implies -e^{2t} u(-t)$.
-- Thus $x(t) = -e^{-t} u(t) - e^{2t} u(-t)$.
-
 ---
 
 ## 9.10 ROCs for Various Classes of Signals
@@ -697,6 +713,20 @@ A signal $x(t)$ is of **finite duration** if $x(t) = 0$ outside a bounded interv
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 9.7: ROC geometries in the s-plane for the four signal classes: (a) right-sided signal (Re{s} > σ_max), (b) left-sided signal (Re{s} < σ_min), (c) two-sided signal (vertical strip σ_1 < Re{s} < σ_2), and (d) finite-duration signal (entire s-plane).*
+
+```mermaid
+flowchart TD
+    A["Signal x(t) or Impulse Response h(t)"] --> B{"Duration and Support?"}
+    B -->|"Finite Duration (Abs. Integrable)"| C["ROC: Entire s-Plane (No Finite Poles)"]
+    B -->|"Right-Sided (t >= t_1)"| D["ROC: Right Half-Plane Re(s) > sigma_max"]
+    B -->|"Left-Sided (t <= t_2)"| E["ROC: Left Half-Plane Re(s) < sigma_min"]
+    B -->|"Two-Sided"| F{"Does sigma_1 < sigma_2?"}
+    F -->|"Yes"| G["ROC: Vertical Strip sigma_1 < Re(s) < sigma_2"]
+    F -->|"No"| H["ROC: Empty Set (Transform Does Not Exist)"]
+    D --> I{"Causal LTI System: All Poles in Open LHP?"}
+    I -->|"Yes (Re(p_k) < 0)"| J["j omega-Axis in ROC -> BIBO Stable"]
+    I -->|"No (Poles on j omega-Axis or RHP)"| K["j omega-Axis Not in ROC -> Unstable"]
+```
 
 ### 9.10.5 Properties of ROC
 
@@ -735,20 +765,18 @@ with initial conditions $y(0^-), y'(0^-), \dots, y^{(n-1)}(0^-)$ and known input
    - $Y_{\text{ZSR}}(s)$ gives the **Zero-State Response** (due solely to the input $x(t)$).
 4. **Invert $Y(s)$** via partial fractions (Section 9.8) to obtain $y(t)$ for $t \ge 0^-$.
 
-### Worked Example
-
-Solve $y''(t) + 5y'(t) + 6y(t) = 2e^{-t} u(t)$ with $y(0^-) = 1$ and $y'(0^-) = -1$.
-
-1. **Take unilateral Laplace transform:**
-   $$\left[s^2 Y(s) - s y(0^-) - y'(0^-)\right] + 5\left[s Y(s) - y(0^-)\right] + 6 Y(s) = \frac{2}{s + 1}.$$
-2. **Substitute initial conditions** ($y(0^-) = 1$, $y'(0^-) = -1$):
-   $$(s^2 + 5s + 6) Y(s) - (s - 1) - 5(1) = \frac{2}{s + 1} \implies (s + 2)(s + 3) Y(s) = (s + 4) + \frac{2}{s + 1}.$$
-3. **Solve for $Y(s)$:**
-   $$Y(s) = \underbrace{\frac{s + 4}{(s + 2)(s + 3)}}_{Y_{\text{ZIR}}(s)} + \underbrace{\frac{2}{(s + 1)(s + 2)(s + 3)}}_{Y_{\text{ZSR}}(s)} = \frac{s^2 + 5s + 6}{(s + 1)(s + 2)(s + 3)}.$$
-   Notice $(s^2 + 5s + 6) = (s + 2)(s + 3)$! (Or expanding by PFE: $Y_{\text{ZIR}}(s) = \frac{2}{s+2} - \frac{1}{s+3}$ and $Y_{\text{ZSR}}(s) = \frac{1}{s+1} - \frac{2}{s+2} + \frac{1}{s+3}$.)
-4. **Total response:**
-   $$Y(s) = \frac{1}{s + 1} \implies y(t) = e^{-t} u(t), \qquad t \ge 0^-.$$
-   Check: $y(0^-) = 1$, $y'(0^-) = -1$, and $y'' + 5y' + 6y = (1 - 5 + 6)e^{-t} = 2e^{-t}$. Exact!
+```mermaid
+flowchart LR
+    A["Time-Domain LCCDE or Circuit (t >= 0-)"] --> B["Unilateral Laplace Transform"]
+    B --> C["Incorporate Initial Conditions at t = 0-"]
+    C --> D["Algebraic Equation: D(s)Y(s) = N(s)X(s) + I(s)"]
+    D --> E["Zero-Input Response Y_ZIR(s) = I(s)/D(s)"]
+    D --> F["Zero-State Response Y_ZSR(s) = N(s)X(s)/D(s)"]
+    E --> G["Total Response Y(s) = Y_ZIR(s) + Y_ZSR(s)"]
+    F --> G
+    G --> H["Partial Fraction Expansion (PFE)"]
+    H --> I["Inverse Transform -> y(t) for t >= 0-"]
+```
 
 ---
 

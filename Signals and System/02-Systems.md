@@ -4,6 +4,32 @@
 
 ---
 
+```mermaid
+mindmap
+  root((Chapter 2 Systems))
+    System Basics
+      SISO Operator
+      CT and DT Systems
+      Interconnections
+        Series Cascade
+        Parallel
+        Feedback
+    Spatial Modeling
+      Lumped Parameter ODEs
+      Distributed Parameter PDEs
+    Core System Properties
+      Static vs Dynamic
+      Causal vs Non-causal
+      Linear vs Non-linear
+      Time-Invariant vs Time-Varying
+      BIBO Stable vs Unstable
+      Invertible vs Non-invertible
+    LTI and DT Filters
+      Impulse Response
+      FIR Non-recursive
+      IIR Recursive
+```
+
 ## 2.1 Introduction
 
 In Chapter 1 we studied **signals** — functions that carry information. Signals rarely exist in isolation; they are generated, transmitted, filtered, amplified, and interpreted by **systems**.
@@ -60,6 +86,25 @@ To analyse and design systems systematically, we classify them according to key 
 | Recoverability | Invertible vs Non-invertible | Can the input be uniquely recovered from the output? |
 | Impulse response length | FIR vs IIR | Does the impulse response decay to zero in finite steps? |
 
+```mermaid
+flowchart TD
+    S["Given System y = T(x)"] --> Q1{"Parameters concentrated at points?"}
+    Q1 -- "Yes" --> L1["Lumped Parameter (ODE / Difference Eq)"]
+    Q1 -- "No" --> D1["Distributed Parameter (PDE)"]
+    L1 --> Q2{"Depends only on present input?"}
+    Q2 -- "Yes" --> ST["Static (Memoryless) and Causal"]
+    Q2 -- "No" --> DY["Dynamic (Has Memory)"]
+    DY --> Q3{"Depends on future input?"}
+    Q3 -- "Yes" --> NC["Non-causal"]
+    Q3 -- "No" --> CA["Causal"]
+    L1 --> Q4{"Satisfies Superposition?"}
+    Q4 -- "Yes" --> LIN["Linear"]
+    Q4 -- "No" --> NLIN["Non-linear"]
+    LIN --> Q5{"Shift-before equals Shift-after?"}
+    Q5 -- "Yes" --> LTI["LTI System (Characterised by h)"]
+    Q5 -- "No" --> LTV["Linear Time-Varying (LTV)"]
+```
+
 ---
 
 ### 2.2.1 Lumped Parameter and Distributed Parameter Systems
@@ -106,32 +151,6 @@ Physical systems occupy three-dimensional space. When a signal propagates throug
 > **[ INSERT FIGURE HERE ]**
 > *Figure 2.4: (a) Static system: resistive voltage divider $v_{\text{out}}(t) = R_2/(R_1+R_2)\,v_{\text{in}}(t)$; (b) Dynamic CT system: capacitor $v(t) = \frac{1}{C}\int_{-\infty}^{t} i(\tau)\,d\tau$; (c) Dynamic DT system: unit delay $y[n] = x[n-1]$.*
 
-#### Worked Examples (Static vs Dynamic)
-
-1. **$y(t) = 5x(t) + 2x^3(t)$**
-   - At $t = t_0$, $y(t_0) = 5x(t_0) + 2x^3(t_0)$. Only $x(t_0)$ is needed.
-   - **Conclusion:** **Static (memoryless)**.
-
-2. **$y[n] = n\,x[n] + \cos(x[n])$**
-   - At $n = n_0$, $y[n_0] = n_0 x[n_0] + \cos(x[n_0])$. Even though the multiplier $n$ varies with time, the system only looks at $x[n_0]$.
-   - **Conclusion:** **Static (memoryless)**.
-
-3. **$y[n] = x[n] - x[n-1]$** (first-difference system)
-   - At $n = 2$, $y[2] = x[2] - x[1]$, which requires the past sample $x[1]$.
-   - **Conclusion:** **Dynamic (with memory of depth 1)**.
-
-4. **$y(t) = \int_{-\infty}^{t} x(\tau)\,d\tau$** (ideal integrator)
-   - The output at $t$ accumulates all past values of $x(\tau)$ from $-\infty$ up to $t$.
-   - **Conclusion:** **Dynamic (infinite memory)**.
-
-5. **$y(t) = x(2t)$** (time compressor)
-   - Evaluate at $t = 1$: $y(1) = x(2) \ne x(1)$. Since it needs $x(2)$ to compute $y(1)$, it depends on an instant other than $t=1$.
-   - **Conclusion:** **Dynamic**.
-
-6. **$y(t) = \dfrac{dx(t)}{dt}$** (ideal differentiator)
-   - By definition, $\frac{dx(t)}{dt} = \lim_{\Delta t \to 0} \frac{x(t + \Delta t) - x(t)}{\Delta t}$, which depends on values of $x$ in an infinitesimal neighbourhood around $t$, not solely at $t$.
-   - **Conclusion:** **Dynamic**.
-
 ---
 
 ### 2.2.3 Causal and Non-causal Systems
@@ -153,28 +172,6 @@ Physical systems occupy three-dimensional space. When a signal propagates throug
 - **When are non-causal systems useful?** In **offline** processing (recorded audio/ECG) and **spatial** processing (2-D image filtering, where "future" simply means pixels to the right or below).
 - **LTI Impulse Response Condition:** An LTI system with impulse response $h(t)$ (or $h[n]$) is causal if and only if:
   $$h(t) = 0 \;\text{for } t < 0 \quad \text{(CT)}, \qquad h[n] = 0 \;\text{for } n < 0 \quad \text{(DT)}$$
-
-#### Worked Examples (Causality)
-
-1. **$y(t) = x(t - 3) + 2x(t)$**
-   - At any $t_0$, the arguments are $t_0 - 3 < t_0$ (past) and $t_0$ (present).
-   - **Conclusion:** **Causal**.
-
-2. **$y[n] = \dfrac{1}{3}\big(x[n+1] + x[n] + x[n-1]\big)$** (symmetric 3-point moving average)
-   - At $n = 0$, $y[0] = \frac{1}{3}(x[1] + x[0] + x[-1])$. It requires $x[1]$, which is a future sample relative to $n=0$.
-   - **Conclusion:** **Non-causal**.
-
-3. **$y(t) = x(2t)$**
-   - Test at $t = 1$: $y(1) = x(2)$. Since $2 > 1$, the output at $t=1$ depends on the future input at $t=2$. (At $t=-1$, $y(-1) = x(-2)$, which is past, but causality must hold for **all** $t$.)
-   - **Conclusion:** **Non-causal**.
-
-4. **$y(t) = x(-t)$** (time-reversal system)
-   - Test at $t = -2$: $y(-2) = x(2)$. Since $2 > -2$, it depends on a future input.
-   - **Conclusion:** **Non-causal**.
-
-5. **$y[n] = x[n]\,\cos(n + 5)$**
-   - The $+5$ is inside the system's own time-varying coefficient $\cos(n+5)$, **not** inside the input $x[\cdot]$. At $n_0$, $y[n_0] = x[n_0]\cos(n_0+5)$ only uses $x[n_0]$.
-   - **Conclusion:** **Causal** (in fact, static!).
 
 ---
 
@@ -208,40 +205,6 @@ Consider $y(t) = m\,x(t) + c$ with $c \ne 0$.
 - For $x(t) = 0$, $y(t) = c \ne 0$, so it **fails linearity**.
 - Such systems are called **incrementally linear** (or affine): their output is the sum of a linear response $m\,x(t)$ (zero-state response) and a constant offset $c$ (zero-input response).
 
-#### Step-by-Step Worked Examples (Linearity)
-
-**Example 1:** Test $y(t) = t\,x(t) + \dfrac{dx(t)}{dt}$ for linearity.
-- Let $y_1(t) = \mathcal{T}\{x_1(t)\} = t\,x_1(t) + x_1'(t)$ and $y_2(t) = \mathcal{T}\{x_2(t)\} = t\,x_2(t) + x_2'(t)$.
-- Apply combined input $x_3(t) = a_1 x_1(t) + a_2 x_2(t)$:
-  $$\begin{aligned}
-  y_3(t) &= \mathcal{T}\{a_1 x_1(t) + a_2 x_2(t)\} \\
-  &= t\big[a_1 x_1(t) + a_2 x_2(t)\big] + \frac{d}{dt}\big[a_1 x_1(t) + a_2 x_2(t)\big] \\
-  &= a_1\big[t\,x_1(t) + x_1'(t)\big] + a_2\big[t\,x_2(t) + x_2'(t)\big] \\
-  &= a_1 y_1(t) + a_2 y_2(t).
-  \end{aligned}$$
-- **Conclusion:** **Linear** (note that time-varying coefficients like $t$ do not break linearity!).
-
-**Example 2:** Test $y(t) = x^2(t)$ for linearity.
-- Check homogeneity with $x_2(t) = a\,x_1(t)$:
-  $$y_2(t) = \big(a\,x_1(t)\big)^2 = a^2 x_1^2(t) = a^2 y_1(t) \ne a\,y_1(t) \quad (\text{for } a \ne 0, 1).$$
-- Also check additivity: $(x_1 + x_2)^2 = x_1^2 + x_2^2 + 2x_1 x_2 \ne x_1^2 + x_2^2$.
-- **Conclusion:** **Non-linear** (fails both homogeneity and additivity).
-
-**Example 3:** Test $y[n] = 3x[n] + 5$ for linearity.
-- Check zero-input: if $x[n] = 0$, then $y[n] = 5 \ne 0$.
-- **Conclusion:** **Non-linear** (incrementally linear).
-
-**Example 4:** Test $y[n] = \operatorname{Re}\{x[n]\}$ for linearity.
-- Additivity: $\operatorname{Re}\{x_1[n] + x_2[n]\} = \operatorname{Re}\{x_1[n]\} + \operatorname{Re}\{x_2[n]\}$ (holds).
-- Homogeneity over $\mathbb{C}$: let $x[n] = 1$ (so $y[n] = 1$) and $a = j$. Then:
-  $$\mathcal{T}\{j \cdot 1\} = \operatorname{Re}\{j\} = 0 \ne j\,\mathcal{T}\{1\} = j.$$
-- **Conclusion:** **Non-linear** over $\mathbb{C}$ (though linear if restricted to real scalars $a \in \mathbb{R}$).
-
-**Example 5:** Test $y(t) = x(t^2)$ for linearity.
-- Let $x_3(t) = a_1 x_1(t) + a_2 x_2(t)$:
-  $$y_3(t) = x_3(t^2) = a_1 x_1(t^2) + a_2 x_2(t^2) = a_1 y_1(t) + a_2 y_2(t).$$
-- **Conclusion:** **Linear**.
-
 ---
 
 ### 2.2.5 Time-invariant and Time-varying Systems
@@ -264,36 +227,6 @@ To test any system reliably without algebra errors, always compute two quantitie
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 2.7: Shift-before vs shift-after test for time invariance: passing $x(t - t_0)$ through $\mathcal{T}$ must yield the exact same signal as shifting $y(t)$ by $t_0$.*
-
-#### Step-by-Step Worked Examples (Time Invariance)
-
-**Example 1:** Test $y(t) = x^2(t) + 3x(t - 1)$.
-1. **Shift before:** Let $x_1(t) = x(t - t_0)$. Then:
-   $$y_1(t) = x_1^2(t) + 3x_1(t - 1) = x^2(t - t_0) + 3x(t - t_0 - 1).$$
-2. **Shift after:** Replace $t \to t - t_0$ in $y(t)$:
-   $$y(t - t_0) = x^2(t - t_0) + 3x\big((t - t_0) - 1\big) = x^2(t - t_0) + 3x(t - t_0 - 1).$$
-3. **Compare:** $y_1(t) = y(t - t_0)$ for all $t_0$.
-- **Conclusion:** **Time-invariant** (even though it is non-linear!).
-
-**Example 2:** Test $y(t) = t\,x(t)$.
-1. **Shift before:** $x_1(t) = x(t - t_0) \implies y_1(t) = t\,x_1(t) = t\,x(t - t_0)$.
-2. **Shift after:** Replace $t \to t - t_0$ in $y(t) = t\,x(t)$:
-   $$y(t - t_0) = (t - t_0)\,x(t - t_0).$$
-3. **Compare:** $t\,x(t - t_0) \ne (t - t_0)\,x(t - t_0)$ for $t_0 \ne 0$.
-- **Conclusion:** **Time-varying**.
-
-**Example 3:** Test $y(t) = x(2t)$ (time compression).
-1. **Shift before:** $x_1(t) = x(t - t_0) \implies y_1(t) = x_1(2t) = x(2t - t_0)$.
-2. **Shift after:** Replace $t \to t - t_0$ in $y(t) = x(2t)$:
-   $$y(t - t_0) = x\big(2(t - t_0)\big) = x(2t - 2t_0).$$
-3. **Compare:** $x(2t - t_0) \ne x(2t - 2t_0)$ for $t_0 \ne 0$.
-- **Conclusion:** **Time-varying**. *(Rule of thumb: time-scaling $x(at)$ with $a \ne 1$, time-reversal $x(-t)$, and downsampling $x[Mn]$ are always time-varying!)*
-
-**Example 4:** Test $y[n] = x[2n]$ (DT downsampler by 2).
-1. **Shift before:** $x_1[n] = x[n - n_0] \implies y_1[n] = x_1[2n] = x[2n - n_0]$.
-2. **Shift after:** $y[n - n_0] = x[2(n - n_0)] = x[2n - 2n_0]$.
-3. **Compare:** $y_1[n] \ne y[n - n_0]$ (for $n_0 = 1$, $y_1[0] = x[-1]$ whereas $y[-1] = x[-2]$).
-- **Conclusion:** **Time-varying**.
 
 > **Key Fact:** A system that is both **Linear** (2.2.4) and **Time-Invariant** (2.2.5) is called an **LTI system**. LTI systems are completely characterised by their impulse response $h(t)$ (or $h[n]$) via convolution.
 
@@ -332,30 +265,15 @@ $$\int_{-\infty}^{\infty} |h(\tau)|\,d\tau < \infty \quad \text{(CT)}, \qquad \s
 
 *(Note: Other stability definitions exist in control theory — such as **asymptotic / zero-input stability**, where the natural response decays to zero as $t \to \infty$, and **marginal stability**, where poles lie on the imaginary axis / unit circle so $y(t)$ neither decays nor blows up for zero input, e.g., an ideal integrator or oscillator, which is BIBO unstable.)*
 
-#### Step-by-Step Worked Examples (Stability)
-
-1. **Ideal integrator:** $y(t) = \int_{-\infty}^{t} x(\tau)\,d\tau$
-   - Impulse response: $h(t) = u(t)$, and $\int_{-\infty}^{\infty} |u(\tau)|\,d\tau = \int_0^\infty 1\,d\tau = \infty$.
-   - Direct test: apply bounded input $x(t) = u(t)$ ($|x(t)| \le 1$). Then $y(t) = \int_0^t 1\,d\tau = t\,u(t) \to \infty$ as $t \to \infty$.
-   - **Conclusion:** **BIBO Unstable**.
-
-2. **Exponential LTI system:** $h[n] = a^n u[n]$
-   - Check absolute summability:
-     $$\sum_{n=-\infty}^{\infty} |h[n]| = \sum_{n=0}^{\infty} |a|^n = \begin{cases} \dfrac{1}{1 - |a|} < \infty, & |a| < 1 \\ \infty, & |a| \ge 1 \end{cases}$$
-   - **Conclusion:** **BIBO Stable** for $|a| < 1$; **Unstable** for $|a| \ge 1$.
-
-3. **Non-linear system:** $y(t) = e^{x(t)}$
-   - Let $|x(t)| \le M_x < \infty$, meaning $-M_x \le x(t) \le M_x$ (for real $x$).
-   - Since $e^u$ is monotonically increasing, $|y(t)| = e^{x(t)} \le e^{M_x} < \infty$.
-   - **Conclusion:** **BIBO Stable**.
-
-4. **Time-varying system:** $y(t) = t\,x(t)$
-   - Choose bounded input $x(t) = u(t)$ ($|x(t)| \le 1$). Then $y(t) = t\,u(t) \to \infty$ as $t \to \infty$.
-   - **Conclusion:** **BIBO Unstable**.
-
-5. **Reciprocal system:** $y(t) = \dfrac{1}{x(t)}$
-   - Choose bounded input $x(t) = e^{-|t|}$ ($|x(t)| \le 1$). Then $y(t) = e^{|t|} \to \infty$ as $t \to \infty$ (or $x(t) = 0$ immediately gives division by zero).
-   - **Conclusion:** **BIBO Unstable**.
+```mermaid
+flowchart TD
+    LTI["LTI System with Impulse Response h"] --> C1{"Check Causality"}
+    C1 -- "h is 0 for all negative time" --> CAU["Causal LTI System"]
+    C1 -- "h is non-zero for some negative time" --> NCAU["Non-causal LTI System"]
+    LTI --> S1{"Check L1 or l1 Norm of h"}
+    S1 -- "Absolute integral or sum of h is finite" --> BIBO["BIBO Stable"]
+    S1 -- "Absolute integral or sum of h diverges" --> UNST["BIBO Unstable"]
+```
 
 ---
 
@@ -373,33 +291,6 @@ $$\mathcal{T}^{-1}\{\mathcal{T}\{x(t)\}\} = x(t)$$
 
 - **How to prove invertibility:** Solve the input–output equation algebraically for $x(t)$ (or $x[n]$) in terms of $y(t)$ (or $y[n]$).
 - **How to prove non-invertibility:** Find **two distinct inputs** $x_1 \ne x_2$ that produce the **exact same output** $y_1 = y_2$.
-
-#### Step-by-Step Worked Examples (Invertibility)
-
-1. **$y(t) = 2x(t) + 3$**
-   - Solve for $x(t)$: $x(t) = \dfrac{1}{2}\big(y(t) - 3\big)$.
-   - **Conclusion:** **Invertible**, with inverse system $\mathcal{T}^{-1}\{y(t)\} = \frac{1}{2}(y(t) - 3)$.
-
-2. **$y(t) = x^2(t)$**
-   - Consider $x_1(t) = 1$ and $x_2(t) = -1$. Both give $y(t) = 1$. Given $y(t)$, we cannot tell whether the input was $+x(t)$ or $-x(t)$.
-   - **Conclusion:** **Non-invertible**.
-
-3. **Ideal delay:** $y[n] = x[n - n_0]$
-   - Shift $y[n]$ forward by $n_0$: $y[n + n_0] = x[(n + n_0) - n_0] = x[n]$.
-   - **Conclusion:** **Invertible**, with inverse $x[n] = y[n + n_0]$ (an ideal advance). *Note: The inverse of a causal delay is a non-causal advance!*
-
-4. **DT Accumulator:** $y[n] = \sum_{k=-\infty}^{n} x[k]$
-   - Subtract $y[n-1]$ from $y[n]$:
-     $$y[n] - y[n-1] = \sum_{k=-\infty}^{n} x[k] - \sum_{k=-\infty}^{n-1} x[k] = x[n].$$
-   - **Conclusion:** **Invertible**, with inverse system being the **first-difference** $x[n] = y[n] - y[n-1]$.
-
-5. **Ideal differentiator:** $y(t) = \dfrac{dx(t)}{dt}$
-   - Consider $x_1(t) = \sin t$ and $x_2(t) = \sin t + 5$. Both produce $y(t) = \cos t$; the DC constant $5$ is permanently lost.
-   - **Conclusion:** **Non-invertible** (unless initial condition $x(-\infty)$ is known).
-
-6. **DT Downsampler:** $y[n] = x[2n]$
-   - Any two signals that agree at even indices $n = 0, \pm 2, \pm 4, \ldots$ but differ at odd indices produce the exact same $y[n]$ (odd samples are discarded).
-   - **Conclusion:** **Non-invertible**.
 
 ---
 
@@ -423,23 +314,6 @@ This classification applies primarily to **Discrete-Time LTI systems**, which ar
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 2.10: (a) Non-recursive FIR filter structure and its finite-duration impulse response $h[n]$; (b) Recursive IIR filter structure with feedback and its infinite-duration decaying impulse response $h[n]$.*
-
-#### Worked Examples (FIR vs IIR)
-
-**Example 1 (FIR):** $y[n] = \dfrac{1}{3}\big(x[n] + x[n-1] + x[n-2]\big)$
-- Apply $x[n] = \delta[n]$:
-  $$h[n] = \frac{1}{3}\big(\delta[n] + \delta[n-1] + \delta[n-2]\big) = \begin{cases} \frac{1}{3}, & n = 0, 1, 2 \\ 0, & \text{otherwise} \end{cases}$$
-- Duration is finite (3 samples). Check stability: $\sum |h[n]| = \frac{1}{3} + \frac{1}{3} + \frac{1}{3} = 1 < \infty$.
-- **Conclusion:** **FIR** (always BIBO stable).
-
-**Example 2 (IIR):** $y[n] - a\,y[n-1] = x[n]$ (initially at rest: $y[n] = 0$ for $n < 0$)
-- Apply $x[n] = \delta[n]$ and compute sample by sample using $h[n] = a\,h[n-1] + \delta[n]$:
-  - $n = 0$: $h[0] = a\,h[-1] + \delta[0] = 0 + 1 = 1$
-  - $n = 1$: $h[1] = a\,h[0] + \delta[1] = a(1) + 0 = a$
-  - $n = 2$: $h[2] = a\,h[1] + \delta[2] = a(a) + 0 = a^2$
-  - In general: $h[n] = a^n u[n]$.
-- Since $a^n \ne 0$ for all $n \ge 0$ (when $a \ne 0$), $h[n]$ never terminates.
-- **Conclusion:** **IIR** (BIBO stable if and only if $|a| < 1$).
 
 #### Comparison Table: FIR vs IIR Systems
 
