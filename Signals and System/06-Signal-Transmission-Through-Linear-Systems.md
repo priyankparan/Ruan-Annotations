@@ -51,7 +51,7 @@ A **system** is any physical device, circuit, process, or mathematical operator 
 $$y(t) = \mathcal{T}\{x(t)\} \qquad \text{(continuous-time)}$$
 $$y[n] = \mathcal{T}\{x[n]\} \qquad \text{(discrete-time)}$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.1](./assets/Figure-6.1.png)
 > *Figure 6.1: Black-box representation of a continuous-time system $\mathcal{T}$ transforming input $x(t)$ into output $y(t)$, and a discrete-time system transforming $x[n]$ into $y[n]$.*
 
 ### Linearity and Time-Invariance (LTI)
@@ -132,7 +132,7 @@ $$x[n] * h[n] = \sum_{k=-\infty}^{\infty} x[k]\,h[n - k] = \sum_{m=-\infty}^{\in
 
 **System Interpretation:** An LTI system with impulse response $h(t)$ driven by input $x(t)$ produces the exact same output as an LTI system with impulse response $x(t)$ driven by input $h(t)$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.2](./assets/Figure-6.2.png)
 > *Figure 6.2: Commutative property of LTI systems: swapping the input $x(t)$ and impulse response $h(t)$ yields the identical output $y(t)$.*
 
 ---
@@ -154,7 +154,7 @@ x(t) * \big(h_1(t) + h_2(t)\big) &= \int_{-\infty}^{\infty} x(\tau)\,\big[h_1(t 
 **System Interpretation (Parallel Interconnection):** Two LTI systems with impulse responses $h_1(t)$ and $h_2(t)$ connected in **parallel** (receiving the same input $x(t)$ and having their outputs summed) are equivalent to a single LTI system whose impulse response is the sum:
 $$h_{\text{eq}}(t) = h_1(t) + h_2(t)$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.3](./assets/Figure-6.3.png)
 > *Figure 6.3: Distributive property: two LTI systems $h_1(t)$ and $h_2(t)$ in parallel simplify to a single LTI system $h_{\text{eq}}(t) = h_1(t) + h_2(t)$.*
 
 ---
@@ -184,7 +184,7 @@ $$\begin{aligned}
    $$h_1(t) * h_2(t) = h_2(t) * h_1(t)$$
    *(Note: This holds only for LTI systems! Non-linear or time-varying systems generally do **not** commute in cascade.)*
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.4](./assets/Figure-6.4.png)
 > *Figure 6.4: Associative and commutative properties for cascaded LTI systems: $h_1$ followed by $h_2$ is equivalent to $h_2$ followed by $h_1$, and both equal a single system $h_{\text{eq}} = h_1 * h_2$.*
 
 ---
@@ -228,7 +228,7 @@ $$y(t) = \int_{0^-}^{\infty} h(\tau)\,x(t - \tau)\,d\tau = \int_{-\infty}^{t} x(
 
 > **Key Fact:** All **real-time** physical systems operating in time are causal—they cannot respond to an impulse before the impulse arrives! Non-causal systems can still be implemented **offline** on pre-recorded signals (e.g., stored audio, images, or seismic data) where "future" samples are already in memory.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.5](./assets/Figure-6.5.png)
 > *Figure 6.5: Impulse response of a causal LTI system ($h(t) = 0$ for $t < 0$) versus a non-causal LTI system ($h(t) \neq 0$ for $t < 0$).*
 
 ---
@@ -307,7 +307,7 @@ $$h[n] = s[n] - s[n - 1]$$
 **Why is $s(t)$ so useful?**
 In a lab, generating a true Dirac impulse $\delta(t)$ (infinite height, zero width) is impossible, whereas generating a unit step $u(t)$ (flipping a switch from $0\text{ V}$ to $1\text{ V}$) is trivial. Engineers measure $s(t)$ on an oscilloscope and differentiate it to obtain $h(t)$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.6](./assets/Figure-6.6.png)
 > *Figure 6.6: Impulse response $h(t) = 3e^{-2t}u(t)$ and its corresponding unit step response $s(t) = \frac{3}{2}(1 - e^{-2t})u(t)$, illustrating that $s(t)$ is the running integral of $h(t)$.*
 
 ---
@@ -366,7 +366,7 @@ $$H(s) = \frac{Y(s)}{X(s)} = \frac{\sum_{m=0}^{M} b_m s^m}{\sum_{k=0}^{N} a_k s^
 - Roots of $B(s) = 0$ are the **zeros** of the system (frequencies blocked by the system).
 - Roots of $A(s) = 0$ are the **poles** of the system (natural modes; for a causal LTI system to be BIBO stable, all poles must lie strictly in the **open left-half $s$-plane**, $\operatorname{Re}(s) < 0$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.7](./assets/Figure-6.7.png)
 > *Figure 6.7: Block diagram of an LTI system in the time domain ($y(t) = x(t)*h(t)$) versus the frequency domain ($Y(\omega) = H(\omega)X(\omega)$) and $s$-domain ($Y(s) = H(s)X(s)$).*
 
 ---
@@ -423,7 +423,7 @@ Equating magnitude and phase on both sides yields the **two necessary and suffic
 
 The corresponding impulse response is $h(t) = K\,\delta(t - t_d)$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.8](./assets/Figure-6.8.png)
 > *Figure 6.8: Magnitude response $|H(\omega)| = K$ and phase response $\theta(\omega) = -\omega t_d$ of an ideal distortionless transmission system, along with an example input $x(t)$ and delayed, scaled output $y(t) = K x(t - t_d)$.*
 
 ```mermaid
@@ -488,7 +488,7 @@ By convention, **bandwidth $B$ (in Hz) or $W$ (in rad/s)** is measured over **po
    The frequency $B$ containing a specified fraction (e.g., $95\%$ or $99\%$) of the total signal energy $E_x$:
    $$\int_{-B}^{B} |X(f)|^2\,df = 0.99\,E_x = 0.99 \int_{-\infty}^{\infty} |X(f)|^2\,df$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.9](./assets/Figure-6.9.png)
 > *Figure 6.9: Comparison of signal bandwidth definitions on a typical baseband magnitude spectrum $|X(f)|$: $3\text{ dB}$ bandwidth, first-null bandwidth, and 99% energy bandwidth.*
 
 ---
@@ -512,7 +512,7 @@ $$B_{\text{sys}} \ge B_{\text{sig}}$$
 - If $B_{\text{sys}} \ll B_{\text{sig}}$, the system attenuates high-frequency components of the signal, **rounding off sharp edges** and **stretching pulses** in time.
 - If $B_{\text{sys}} \gg B_{\text{sig}}$, the signal passes cleanly, but excessive out-of-band **noise** is also admitted. Optimal receiver design matches $B_{\text{sys}} \approx B_{\text{sig}}$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.10](./assets/Figure-6.10.png)
 > *Figure 6.10: Magnitude response $|H(\omega)|$ of a first-order RC low-pass filter showing the $-3\text{ dB}$ cutoff frequency $\omega_{3\text{dB}} = 1/(RC)$, alongside a band-pass filter showing $B_{\text{sys}} = f_2 - f_1$.*
 
 ---
@@ -571,7 +571,7 @@ $$H_{\text{BSF}}(\omega) = e^{-j\omega t_d} - H_{\text{BPF}}(\omega)$$
 Taking the Inverse Fourier Transform gives:
 $$h_{\text{BSF}}(t) = \delta(t - t_d) - 2B\,\operatorname{sinc}\big(B(t - t_d)\big)\,\cos\big(\omega_0(t - t_d)\big)$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.11](./assets/Figure-6.11.png)
 > *Figure 6.11: Magnitude responses $|H(\omega)|$ and impulse responses $h(t)$ of the four ideal filters: (a) Ideal LPF, (b) Ideal HPF, (c) Ideal BPF, and (d) Ideal BSF.*
 
 ---
@@ -630,7 +630,7 @@ Let us examine what makes the Paley-Wiener integral $\int_{-\infty}^{\infty} \fr
 
 > **Key Fact:** If $|H(\omega)|$ satisfies the Paley-Wiener criterion, we can pair it with a suitable causal phase $\theta(\omega)$ (specifically, a **minimum-phase** response where $\theta(\omega)$ is related to $\ln|H(\omega)|$ via the **Hilbert Transform**) to obtain a causal $h(t)$. However, we *cannot* independently choose $\theta(\omega) = -\omega t_d$ (exact linear phase) together with an arbitrary $|H(\omega)|$ if we also demand causality—exact linear phase is only possible for non-causal or symmetric FIR-like responses!
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.12](./assets/Figure-6.12.png)
 > *Figure 6.12: Paley-Wiener criterion comparison: (a) Ideal LPF ($|H(\omega)|=0$ on a band $\implies$ violates), (b) Gaussian filter ($|H(\omega)|=e^{-a\omega^2}$ decays too fast $\implies$ violates), and (c) Practical RC/Butterworth LPF ($|H(\omega)|$ decays algebraically $\implies$ satisfies).*
 
 ```mermaid
@@ -701,7 +701,7 @@ $$\boxed{t_r \cdot B \approx 0.35}$$
 
 *(Equivalently, in terms of angular bandwidth $\omega_{3\text{dB}} = 2\pi B$: $t_r \cdot \omega_{3\text{dB}} = \ln 9 \approx 2.20$.)*
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 6.13](./assets/Figure-6.13.png)
 > *Figure 6.13: Unit step response $s(t) = (1 - e^{-t/(RC)})u(t)$ of a first-order RC low-pass filter, marking $t_{10\%} \approx 0.105 RC$, $t_{90\%} \approx 2.303 RC$, and the rise time $t_r = t_{90\%} - t_{10\%} \approx 2.2 RC$.*
 
 ---

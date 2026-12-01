@@ -60,7 +60,7 @@ As the period $N \to \infty$:
 - The discrete harmonic frequencies $\omega_k = k\omega_0$ merge into a **continuous frequency variable $\omega$**.
 - The discrete spectrum $N c_k$ becomes a continuous, **$2\pi$-periodic** function of $\omega$, denoted $X(e^{j\omega})$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.1](./assets/Figure-12.1.png)
 > *Figure 12.1: Transition from the DTFS discrete line spectrum (period $N$, spacing $2\pi/N$) to the continuous, $2\pi$-periodic DTFT spectrum $X(e^{j\omega})$ as $N \to \infty$.*
 
 ### Where the DTFT Sits Among Signal Transforms
@@ -154,7 +154,7 @@ $$\angle X(e^{j\omega}) = -\arctan\!\left(\frac{a\sin\omega}{1 - a\cos\omega}\ri
 - When $0 < a < 1$: $|X(e^{j\omega})|$ peaks at $\omega = 0$ with value $\frac{1}{1-a}$ and reaches a minimum at $\omega = \pm\pi$ with value $\frac{1}{1+a}$ (low-pass character).
 - When $-1 < a < 0$: $|X(e^{j\omega})|$ is minimum at $\omega = 0$ and peaks at $\omega = \pm\pi$ (high-pass character, because $(-1)^n |a|^n$ alternates in sign).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.2](./assets/Figure-12.2.png)
 > *Figure 12.2: Magnitude $|X(e^{j\omega})|$ and phase $\angle X(e^{j\omega})$ of $x[n] = a^n u[n]$ over $\omega \in [-2\pi, 2\pi]$ for $a = 0.6$ (low-pass) and $a = -0.6$ (high-pass), illustrating $2\pi$-periodicity.*
 
 ---
@@ -197,7 +197,7 @@ $$X(e^{j\omega}) = e^{j\omega M} \frac{e^{-j\omega(M + 1/2)}\big(e^{j\omega(M + 
 
 At $\omega = 2\pi k$, L'Hôpital's rule (or direct substitution into the sum) gives $X(e^{j 2\pi k}) = 2M + 1$. This function is the **Dirichlet kernel** (or **aliased sinc** function). Unlike the continuous-time $\text{sinc}$ function, it is $2\pi$-periodic.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.3](./assets/Figure-12.3.png)
 > *Figure 12.3: Symmetric rectangular pulse $x[n]$ for $M = 3$ (length $7$) and its DTFT $X(e^{j\omega}) = \frac{\sin(3.5\omega)}{\sin(\omega/2)}$ over $\omega \in [-2\pi, 2\pi]$, showing the main lobe of height $7$ and $2\pi$-periodicity.*
 
 ---
@@ -259,7 +259,7 @@ $$\lim_{N \to \infty} \int_{-\pi}^{\pi} \big|X(e^{j\omega}) - X_N(e^{j\omega})\b
 
 > **Key Fact (Gibbs Phenomenon):** When a signal is square summable but *not* absolutely summable, its DTFT $X(e^{j\omega})$ can have **jump discontinuities** (such as the brick-wall edges at $\pm\omega_c$ of an ideal filter). Near any jump discontinuity, the truncated sum $X_N(e^{j\omega})$ exhibits oscillatory overshoot/undershoot of approximately **9% of the jump height** that does not vanish as $N \to \infty$ (the ripples merely compress toward the discontinuity).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.4](./assets/Figure-12.4.png)
 > *Figure 12.4: Gibbs phenomenon in the DTFT approximation $X_N(e^{j\omega})$ of the ideal low-pass filter ($\omega_c = \pi/2$) for $N = 10, 30, 100$, showing the persistent ~9% overshoot near $\omega = \pm\omega_c$.*
 
 ### 3. Impulse-Based DTFTs (Power and Non-Decaying Signals)
@@ -297,7 +297,7 @@ Thus, the complete DTFT of the unit step is:
 
 $$\mathcal{F}\{u[n]\} = \frac{1}{1 - e^{-j\omega}} + \pi \sum_{k=-\infty}^{\infty} \delta(\omega - 2\pi k)$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.5](./assets/Figure-12.5.png)
 > *Figure 12.5: Impulse-based DTFT spectra over $\omega \in [-2\pi, 2\pi]$ for (a) $x[n] = 1$, (b) $x[n] = e^{j\omega_0 n}$, and (c) $x[n] = \cos(\omega_0 n)$, showing periodic Dirac delta trains with period $2\pi$.*
 
 ---
@@ -353,7 +353,7 @@ flowchart TD
   G -- "No" --> I["DTFT does not exist"]
 ```
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.6](./assets/Figure-12.6.png)
 > *Figure 12.6: Complex $z$-plane showing (a) the unit circle $|z| = 1$ inside the ROC $|z| > |a|$ for $|a| < 1$ (DTFT exists), (b) $|z| = 1$ outside the ROC $|z| > |a|$ for $|a| > 1$ (DTFT does not exist), and (c) pole-zero vectors from poles/zeros to the point $z = e^{j\omega}$ on the unit circle.*
 
 ---
@@ -396,7 +396,7 @@ which completes the derivation:
 
 $$x[n] = \frac{1}{2\pi} \int_{-\pi}^{\pi} X(e^{j\omega})\,e^{j\omega n}\,d\omega \qquad \blacksquare$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.7](./assets/Figure-12.7.png)
 > *Figure 12.7: Ideal low-pass filter frequency response $H(e^{j\omega})$ (periodic brick-wall with cutoff $\omega_c = \pi/3$) and its corresponding sinc impulse response $h[n] = \frac{\sin(\pi n / 3)}{\pi n}$.*
 
 ---
@@ -521,7 +521,7 @@ $$\mathcal{F}\{x_1[n]\,x_2[n]\} = \frac{1}{2\pi} \int_{-\pi}^{\pi} X_1(e^{j\thet
 
 **Engineering Application (Windowing):** When we truncate an infinite signal $x[n]$ to a finite length using a window $w[n]$ (i.e., $x_w[n] = x[n]w[n]$), the spectrum $X_w(e^{j\omega})$ is the periodic convolution of $X(e^{j\omega})$ with the window's spectrum $W(e^{j\omega})$, causing **spectral smearing and sidelobe leakage**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.8](./assets/Figure-12.8.png)
 > *Figure 12.8: Windowing in time ($x_w[n] = x[n]w[n]$) and periodic convolution in frequency, illustrating how multiplying a sinusoid by a rectangular window smears its impulse spectrum into Dirichlet-kernel main lobes and sidelobes.*
 
 ---
@@ -562,7 +562,7 @@ $$\mathcal{F}\{x[n]\cos(\omega_0 n)\} = \frac{1}{2}\mathcal{F}\{e^{j\omega_0 n}x
 
 The proof for $\sin(\omega_0 n) = \frac{1}{2j}(e^{j\omega_0 n} - e^{-j\omega_0 n})$ follows identically.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.9](./assets/Figure-12.9.png)
 > *Figure 12.9: Modulation theorem: baseband spectrum $X(e^{j\omega})$ (bandlimited to $|\omega| \le \omega_m$) and the modulated spectrum $\frac{1}{2}[X(e^{j(\omega-\omega_0)}) + X(e^{j(\omega+\omega_0)})]$ of $x[n]\cos(\omega_0 n)$.*
 
 ---
@@ -712,8 +712,8 @@ $$\angle H(e^{j\omega}) = \angle b_0 + (N - M)\omega + \sum_{k=1}^{M} \angle(e^{
 - Placing a **pole** close to the unit circle at angle $\omega_0$ makes $|e^{j\omega} - p_k|$ small near $\omega_0$, creating a **resonance peak** in $|H(e^{j\omega})|$.
 - Placing a **zero** on the unit circle at angle $\omega_0$ makes $|e^{j\omega} - z_k| = 0$ at $\omega_0$, creating a **notch (null)** in $|H(e^{j\omega})|$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.10](./assets/Figure-12.10.png)
 > *Figure 12.10: Magnitude response $|H(e^{j\omega})|$ and phase response $\angle H(e^{j\omega})$ over $\omega \in [-\pi, \pi]$ for the first-order IIR system $H(e^{j\omega}) = \frac{1}{1 - ae^{-j\omega}}$ with $a = 0.8$ (low-pass) and $a = -0.8$ (high-pass).*
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 12.11](./assets/Figure-12.11.png)
 > *Figure 12.11: Magnitude response $|H(e^{j\omega})| = |\cos(\omega/2)|$ and linear phase response $\angle H(e^{j\omega}) = -\omega/2$ over $\omega \in [-\pi, \pi]$ for the 2-point moving average filter.*

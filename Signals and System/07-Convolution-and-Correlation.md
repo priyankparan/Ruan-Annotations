@@ -76,7 +76,7 @@ Consider an arbitrary continuous-time input signal $x(t)$ applied to an LTI syst
 
 > **Key Fact:** An LTI system is **completely characterized** by its impulse response $h(t)$ (or $h[n]$). Once $h(t)$ is known, the output for *any* input $x(t)$ is uniquely determined by convolution.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.1](./assets/Figure-7.1.png)
 > *Figure 7.1: (a) Block diagram of a continuous-time LTI system with input x(t), impulse response h(t), and output y(t) = x(t) * h(t). (b) Physical intuition: x(t) is decomposed into weighted shifted impulses x(τ)δ(t − τ)dτ, each producing a scaled, shifted impulse response x(τ)h(t − τ)dτ whose superposition forms y(t).*
 
 #### Special Case: Causal Signals and Causal Systems
@@ -139,7 +139,7 @@ $$\int_{-\infty}^{\infty} x_1(\tau)\,[x_2(t - \tau) + x_3(t - \tau)]\,d\tau = \i
 **System Interpretation:** When two LTI systems $h_1(t)$ and $h_2(t)$ are connected in **parallel** (sharing the same input and summing their outputs), the equivalent impulse response is:
 $$h_{\text{eq}}(t) = h_1(t) + h_2(t)$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.2](./assets/Figure-7.2.png)
 > *Figure 7.2: System-level meaning of convolution properties: (a) Cascade connection (associative & commutative) with h_eq(t) = h_1(t) * h_2(t); (b) Parallel connection (distributive) with h_eq(t) = h_1(t) + h_2(t).*
 
 ### 4. Time-Shift Property
@@ -252,7 +252,7 @@ $$Y(\omega) = \frac{1}{2\pi}\int_{-\infty}^{\infty} X_1(\theta)\,X_2(\omega - \t
 - **Windowing:** Truncating a signal in time ($x_w(t) = x(t)w(t)$) convolves $X(\omega)$ with $W(\omega)$ (e.g., a $\text{sinc}$), causing spectral smearing and leakage.
 - **Sampling:** Multiplying $x(t)$ by an impulse train replicates $X(\omega)$ periodically in frequency.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.3](./assets/Figure-7.3.png)
 > *Figure 7.3: Duality of the Convolution Theorems: (a) Time Convolution Theorem — convolution in time corresponds to multiplication in frequency; (b) Frequency Convolution Theorem — multiplication in time corresponds to (1/2π)-scaled convolution in frequency.*
 
 ---
@@ -290,7 +290,7 @@ flowchart TD
     F --> G["Verify Result via Width (W1 + W2) and Area (A1 x A2) Properties"]
 ```
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.4](./assets/Figure-7.4.png)
 > *Figure 7.4: Graphical convolution of two rectangular pulses x(τ) (width 2) and h(τ) (width 4): (a) fixed h(τ) and folded x(−τ); (b)–(d) shifted x(t − τ) in the entering, full-overlap, and exiting regimes; (e) resulting trapezoidal output y(t) with width 6 and area 8; (f) special case of equal-width pulses (W₁ = W₂ = T) yielding a triangle of width 2T.*
 
 ---
@@ -334,7 +334,7 @@ Extending this to continuous-time signals $x_1(t)$ and $x_2(t)$, we also allow o
 3. **Orthogonality / Uncorrelated Signals:**
    If $R_{12}(\tau) = 0$ for all $\tau$, the signals $x_1(t)$ and $x_2(t)$ are said to be **uncorrelated** (or orthogonal at all shifts).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.5](./assets/Figure-7.5.png)
 > *Figure 7.5: Cross-correlation in radar/echo ranging: (a) transmitted pulse x_1(t); (b) delayed, attenuated, and noisy received signal x_2(t) = α x_1(t − t_d) + n(t); (c) cross-correlation R_12(τ) exhibiting a sharp peak at τ = −t_d (or R_21(τ) peaking at τ = +t_d), directly revealing the round-trip delay t_d.*
 
 ---
@@ -381,7 +381,7 @@ When we correlate a signal with **itself** ($x_1 = x_2 = x$), we obtain the **au
 6. **Loss of Phase Information:**
    As we will prove in Section 7.9, $R(\tau)$ depends only on $|X(\omega)|^2$. Thus, infinitely many distinct waveforms having the same magnitude spectrum but different phase spectra share the exact same autocorrelation function.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.6](./assets/Figure-7.6.png)
 > *Figure 7.6: Autocorrelation examples: (a) Rectangular pulse x(t) = A rect(t/T) and its triangular autocorrelation R(τ) = A²T(1 − |τ|/T) peaking at R(0) = E = A²T; (b) Sinusoid x(t) = A cos(ω_0 t + θ) and its periodic autocorrelation R(τ) = (A²/2)cos(ω_0 τ) peaking at R(0) = P = A²/2.*
 
 ---
@@ -407,7 +407,7 @@ $$E_{[\omega_1, \omega_2]} = \frac{1}{\pi}\int_{\omega_1}^{\omega_2} \Psi_x(\ome
 4. **LTI System Input–Output Relation:** Since $Y(\omega) = H(\omega)\,X(\omega)$, taking the squared magnitude gives:
    $$\Psi_y(\omega) = |H(\omega)|^2\,\Psi_x(\omega)$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.7](./assets/Figure-7.7.png)
 > *Figure 7.7: Energy Spectral Density (ESD): (a) Magnitude spectrum |X(ω)| and ESD Ψ_x(ω) = |X(ω)|², showing the shaded energy in a frequency band [ω_1, ω_2]; (b) Filtering through an LTI system |H(ω)|² yielding Ψ_y(ω) = |H(ω)|² Ψ_x(ω).*
 
 ---
@@ -442,7 +442,7 @@ Checking the integral: $\frac{1}{2\pi}\int_{-\infty}^{\infty} S_x(\omega)\,d\ome
    $$S_y(\omega) = |H(\omega)|^2\,S_x(\omega)$$
    *(This is the foundation of noise-power calculations in filters and receivers.)*
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.8](./assets/Figure-7.8.png)
 > *Figure 7.8: Power Spectral Density (PSD): (a) Continuous PSD S_x(ω) of a non-periodic/band-limited random power signal; (b) Discrete impulse (line) PSD S_x(ω) = 2π Σ |c_n|² δ(ω − nω_0) of a periodic power signal.*
 
 ---
@@ -502,7 +502,7 @@ $$R(\tau) = \frac{1}{2\pi}\int_{-\infty}^{\infty} S_x(\omega)\,e^{j\omega\tau}\,
 **Verification for Periodic Signals:**
 For $x(t) = \sum_{n=-\infty}^{\infty} c_n e^{jn\omega_0 t}$, direct integration gives $R(\tau) = \sum_{n=-\infty}^{\infty} |c_n|^2 e^{jn\omega_0 \tau}$. Taking the Fourier Transform term-by-term ($\mathcal{F}\{e^{jn\omega_0\tau}\} = 2\pi\delta(\omega - n\omega_0)$) yields $S_x(\omega) = 2\pi\sum_{n=-\infty}^{\infty} |c_n|^2 \delta(\omega - n\omega_0)$, matching Section 7.8!
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.9](./assets/Figure-7.9.png)
 > *Figure 7.9: The Wiener–Khinchin Theorem: R(τ) and the spectral density (Ψ_x(ω) for energy signals, S_x(ω) for power signals) form a Fourier Transform pair, with τ = 0 yielding total energy E or average power P.*
 
 ---
@@ -544,7 +544,7 @@ flowchart LR
     CORR -->|"LTI System h(t) = x2*(-t)"| MF["Matched Filter Output y(t) = R12(t)"]
 ```
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.10](./assets/Figure-7.10.png)
 > *Figure 7.10: (a) Graphical contrast: convolution folds x_2 before shifting, whereas cross-correlation shifts x_2 without folding. (b) Realizing cross-correlation R_12(t) as an LTI matched filter with impulse response h(t) = x_2*(−t).*
 
 ---
@@ -591,7 +591,7 @@ $$R_{r,s_{\text{ref}}}(\tau) = R_{s,s_{\text{ref}}}(\tau)$$
 - **Higher output SNR** when finite integration time $T$ is used (noise variance is smaller because we correlate noise with a clean signal rather than noise with itself).
 - **Phase / Delay Recovery:** The lag $\tau$ at which $R_{r,s_{\text{ref}}}(\tau)$ peaks directly measures the **arrival time delay** (or phase offset) between $s(t)$ and $s_{\text{ref}}(t)$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.11](./assets/Figure-7.11.png)
 > *Figure 7.11: Detecting a periodic signal in noise: (a) noisy received signal r(t) = s(t) + n(t) where s(t) is buried; (b) autocorrelation R_rr(τ) showing a large noise spike at τ = 0 that decays for |τ| > τ_c, leaving periodic R_ss(τ); (c) cross-correlation R_{r, s_ref}(τ) completely suppressing the noise across all τ, including τ = 0.*
 
 ---
@@ -621,5 +621,5 @@ When $s(t)$ is a known finite-energy pulse of energy $E_s$ in white noise of PSD
 $$h_{\text{opt}}(t) = s^*(T_0 - t) \;\xleftrightarrow{\;\mathcal{F}\;}\; H_{\text{opt}}(\omega) = S^*(\omega)\,e^{-j\omega T_0}$$
 which achieves the maximum possible output SNR of $\text{SNR}_{\max} = \dfrac{2E_s}{N_0}$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 7.12](./assets/Figure-7.12.png)
 > *Figure 7.12: Extraction of a signal from noise by filtering: (a) PSDs S_s(ω) and S_n(ω) with an overlaid extraction filter |H(ω)|² (lowpass/Wiener) passing the signal band and attenuating out-of-band noise; (b) LTI extraction block diagram producing the cleaned waveform ŝ(t) ≈ s(t).*

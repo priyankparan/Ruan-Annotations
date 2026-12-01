@@ -105,7 +105,7 @@ where $\omega$ is the normalized digital angular frequency (in radians/sample). 
 
 Because $e^{j(\Omega + k\Omega_s)T_s} = e^{j(\Omega T_s + 2\pi k)} = e^{j\Omega T_s}$ for any integer $k$, the $s$-to-$z$ mapping is **many-to-one**: every horizontal strip of height $\Omega_s = 2\pi / T_s$ in the $s$-plane maps onto the entire $z$-plane.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 10.1](./assets/Figure-10.1.png)
 > *Figure 10.1: Mapping from the complex s-plane (s = σ + jΩ) to the complex z-plane (z = r e^{jω}) via z = e^{sT_s}. The left-half s-plane (σ < 0) maps inside the unit circle (|z| < 1), the jΩ-axis maps onto the unit circle (|z| = 1), the right-half s-plane (σ > 0) maps outside the unit circle (|z| > 1), and each horizontal strip of width 2π/T_s in the s-plane maps onto the entire z-plane.*
 
 ### Inverse Z-Transform (Preview)
@@ -144,7 +144,7 @@ $$X(z)\Big|_{z = e^{j\omega}} = X(e^{j\omega}) = \sum_{n=-\infty}^{\infty} x[n]\
 - **Example 2:** $x[n] = 2^n u[n]$ has $X(z) = \frac{1}{1 - 2z^{-1}}$ with ROC $|z| > 2$. Since $|z| = 1$ is *outside* the ROC, its DTFT does **not** exist.
 - **Boundary Case ($u[n]$):** $X(z) = \frac{1}{1 - z^{-1}}$ has ROC $|z| > 1$. The pole at $z = 1$ lies right *on* the unit circle, so the unit circle is on the boundary of (not inside) the ROC. Consequently, the DTFT of $u[n]$ does not converge in the ordinary sense and requires Dirac delta impulses ($\frac{1}{1 - e^{-j\omega}} + \pi\delta(\omega)$ for $|\omega| \le \pi$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 10.2](./assets/Figure-10.2.png)
 > *Figure 10.2: The complex z-plane showing the unit circle |z| = 1 (z = e^{jω}) with key frequency points ω = 0 (z = 1), ω = π/2 (z = j), ω = ±π (z = −1), and ω = −π/2 (z = −j), lying inside an annular Region of Convergence r_1 < |z| < r_2 (r_1 < 1 < r_2).*
 
 ---
@@ -267,7 +267,7 @@ $$X(z) = -\frac{a^{-1} z}{1 - a^{-1} z} = -\frac{z}{a - z} = \frac{z}{z - a} = \
 
 $$\boxed{-a^n\, u[-n - 1] \;\stackrel{\mathcal{Z}}{\longleftrightarrow}\; \frac{1}{1 - a z^{-1}} = \frac{z}{z - a}, \qquad \text{ROC: } |z| < |a|}$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 10.3](./assets/Figure-10.3.png)
 > *Figure 10.3: Comparison of pole-zero plots and Regions of Convergence for (a) the causal sequence a^n u[n] (ROC: |z| > |a|, shaded exterior) and (b) the anti-causal sequence −a^n u[−n−1] (ROC: |z| < |a|, shaded interior). Both have the identical pole at z = a and zero at z = 0.*
 
 #### Case C: Exponentially weighted ramp $x[n] = n\, a^n\, u[n]$
@@ -339,7 +339,7 @@ $$\boxed{\cos(\omega_0 n)\, u[n] \;\stackrel{\mathcal{Z}}{\longleftrightarrow}\;
 
 $$r_0^n \cos(\omega_0 n)\, u[n] \;\stackrel{\mathcal{Z}}{\longleftrightarrow}\; \frac{1 - r_0 z^{-1}\cos\omega_0}{1 - 2 r_0 z^{-1}\cos\omega_0 + r_0^2 z^{-2}} = \frac{z(z - r_0\cos\omega_0)}{z^2 - 2 r_0 z\cos\omega_0 + r_0^2}, \qquad \text{ROC: } |z| > r_0$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 10.4](./assets/Figure-10.4.png)
 > *Figure 10.4: Pole-zero plot and ROC for the damped cosinusoidal sequence r_0^n cos(ω_0 n) u[n], showing complex conjugate poles at z = r_0 e^{±jω_0}, zeros at z = 0 and z = r_0 cos(ω_0), and the shaded ROC |z| > r_0.*
 
 ### Summary Table of Common Z-Transform Pairs
@@ -419,7 +419,7 @@ The Region of Convergence of a Z-transform $X(z)$ obeys **eight fundamental prop
 
 8. **The DTFT of $x[n]$ converges (absolutely) if and only if the ROC of $X(z)$ includes the unit circle $|z| = 1$.**
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 10.5](./assets/Figure-10.5.png)
 > *Figure 10.5: The four canonical ROC geometries in the z-plane: (a) Right-sided sequence (ROC: |z| > r_max, exterior to outermost pole); (b) Left-sided sequence (ROC: |z| < r_min, interior to innermost pole); (c) Two-sided sequence (ROC: r_1 < |z| < r_2, annular ring between poles); (d) Empty ROC when r_1 > r_2 (no common convergence region, Z-transform does not exist).*
 
 ---
@@ -783,7 +783,7 @@ where $C$ is a counterclockwise closed contour inside the ROC encircling the ori
 
 > **Tip for $n < 0$:** When $n < 0$, $z^{n-1}$ introduces a pole of order $|n| + 1$ at $z = 0$ inside $C$. Instead of differentiating $|n|$ times at $z = 0$, it is much easier to substitute $z = 1/w$ ($dz = -w^{-2} dw$, reversing contour orientation), which converts the integral into residues at poles *outside* $C$ (now inside $|w|$-contour).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 10.6](./assets/Figure-10.6.png)
 > *Figure 10.6: Counterclockwise integration contour C in the z-plane lying inside an annular ROC r_1 < |z| < r_2, enclosing the origin and all poles with |p_k| ≤ r_1 (while excluding poles with |p_k| ≥ r_2).*
 
 ---
@@ -823,7 +823,7 @@ where $z_k$ are the **zeros**, $p_k$ are the **poles**, and $K$ is the gain cons
 - **Parallel:** $H_{\text{eq}}(z) = H_1(z) + H_2(z)$
 - **Negative Feedback:** $H_{\text{eq}}(z) = \frac{G(z)}{1 + G(z)\, H(z)}$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 10.7](./assets/Figure-10.7.png)
 > *Figure 10.7: LTI system interconnections in the z-domain: (a) Cascade connection H_eq(z) = H_1(z)H_2(z), (b) Parallel connection H_eq(z) = H_1(z) + H_2(z), and (c) Negative feedback connection H_eq(z) = G(z) / [1 + G(z)H(z)].*
 
 ---
@@ -883,7 +883,7 @@ Both hold simultaneously if and only if $r_{\max} < 1$:
 - If a simple pole lies **on** the unit circle ($|p_k| = 1$), the causal system is **marginally stable** (not BIBO stable; e.g., $u[n]$ has a bounded step response to $\delta[n]$ but unbounded response to $u[n]$).
 - A **non-causal** system can still be stable if its annular ROC $r_1 < |z| < r_2$ contains $|z| = 1$ (i.e., $r_1 < 1 < r_2$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 10.8](./assets/Figure-10.8.png)
 > *Figure 10.8: Stability and causality in the z-plane: (a) Causal and BIBO stable system — all poles strictly inside |z| = 1, ROC |z| > r_max contains the unit circle; (b) Causal and unstable system — a pole outside |z| = 1, ROC |z| > r_max excludes the unit circle; (c) Non-causal and BIBO stable system — poles inside and outside |z| = 1, annular ROC r_1 < |z| < r_2 contains the unit circle.*
 
 **Second-Order Stability Triangle (Jury Criterion for $D(z) = 1 + a_1 z^{-1} + a_2 z^{-2}$):**

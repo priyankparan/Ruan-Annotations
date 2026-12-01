@@ -62,7 +62,7 @@ Geometrically, the error vector $\mathbf{e}$ has the **minimum possible length**
 
 $$\mathbf{e} \perp \mathbf{A}_2 \iff \mathbf{e} \cdot \mathbf{A}_2 = 0$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 3.1](./assets/Figure-3.1.png)
 > *Figure 3.1: Geometric projection of vector $\mathbf{A}_1$ onto $\mathbf{A}_2$. The approximation $c_{12}\mathbf{A}_2$ minimizes the length of the error vector $\mathbf{e} = \mathbf{A}_1 - c_{12}\mathbf{A}_2$ when $\mathbf{e}$ is perpendicular to $\mathbf{A}_2$.*
 
 Let us prove this algebraically by minimizing $\|\mathbf{e}\|^2$ with respect to $c_{12}$:
@@ -95,7 +95,7 @@ The **error signal** is:
 
 $$e(t) = f_1(t) - c_{12} f_2(t)$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 3.2](./assets/Figure-3.2.png)
 > *Figure 3.2: Approximating a signal $f_1(t)$ over $[t_1, t_2]$ by $c_{12}f_2(t)$, showing $f_1(t)$, the scaled component $c_{12}f_2(t)$, and the residual error signal $e(t) = f_1(t) - c_{12}f_2(t)$.*
 
 #### Choosing an Error Criterion
@@ -194,7 +194,7 @@ To evaluate $c_{12} = \dfrac{\int_{t_1}^{t_2} f_1(t) f_2(t)\,dt}{\int_{t_1}^{t_2
 4. **Construct the squared waveform $f_2^2(t)$** and compute the denominator $I_{\text{den}} = \int_{t_1}^{t_2} f_2^2(t)\,dt$ as the total area under $f_2^2(t)$ (always positive).
 5. **Divide:** $c_{12} = \dfrac{I_{\text{num}}}{I_{\text{den}}}$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 3.3](./assets/Figure-3.3.png)
 > *Figure 3.3: Graphical evaluation of $c_{12}$ for a triangular/ramp signal $f_1(t)$ projected onto a bipolar rectangular pulse $f_2(t)$ over $[0, 2]$. Shown vertically aligned: $f_1(t)$, $f_2(t)$, the product $f_1(t)f_2(t)$ with shaded positive/negative areas, and $f_2^2(t)$.*
 
 ---
@@ -211,7 +211,7 @@ $$\mathbf{x}_m \cdot \mathbf{x}_n = \begin{cases} 0, & m \ne n \\ \|\mathbf{x}_n
 where $\delta_{mn}$ is the **Kronecker delta** ($\delta_{mn} = 1$ if $m = n$, and $0$ if $m \ne n$).
 - If $K_n = 1$ for all $n$ (every basis vector has unit length), the set is called **orthonormal**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 3.4](./assets/Figure-3.4.png)
 > *Figure 3.4: A 3-D orthogonal vector space with mutually perpendicular basis vectors $\mathbf{x}_1, \mathbf{x}_2, \mathbf{x}_3$, showing an arbitrary vector $\mathbf{A}$ decomposed as $\mathbf{A} = c_1\mathbf{x}_1 + c_2\mathbf{x}_2 + c_3\mathbf{x}_3$.*
 
 ### Expansion of an Arbitrary Vector
@@ -258,7 +258,7 @@ flowchart TD
   G -- "No" --> I["Residual Error Remains and Bessels Inequality is Strict"]
 ```
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 3.5](./assets/Figure-3.5.png)
 > *Figure 3.5: The first four Walsh functions $W_0(t), W_1(t), W_2(t), W_3(t)$ on $[0, 1]$, illustrating a mutually orthogonal (in fact orthonormal) set of piecewise-constant signals taking values $\pm 1$.*
 
 ---
@@ -391,13 +391,13 @@ This is the infinite-dimensional **Pythagorean Theorem**: the squared length (en
 | **Walsh Functions** $\{W_n(t)\}_{n=0}^\infty$ | $[0, 1]$ | $1$ | Digital communications, CDMA, fast Hadamard transform |
 | **Legendre Polynomials** $\{P_n(t)\}_{n=0}^\infty$ | $[-1, 1]$ | $\frac{2}{2n+1}$ | Antenna radiation, spherical harmonics |
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 3.6](./assets/Figure-3.6.png)
 > *Figure 3.6: Sinusoidal approximation of the bipolar square wave $f(t)$ on $[0, 2\pi]$ using 1 term ($\frac{4}{\pi}\sin t$), 2 terms ($\frac{4}{\pi}\sin t + \frac{4}{3\pi}\sin 3t$), and 3 terms ($\frac{4}{\pi}\sin t + \frac{4}{3\pi}\sin 3t + \frac{4}{5\pi}\sin 5t$), along with the corresponding error signals $e_N(t)$.*
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 3.7](./assets/Figure-3.7.png)
 > *Figure 3.7: Mean-square error $\varepsilon_N$ versus number of sinusoidal harmonics $N$ for the square-wave approximation, showing monotonic decay from $0.1894$ ($1$ term) toward $0$ as $N \to \infty$.*
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 3.8](./assets/Figure-3.8.png)
 > *Figure 3.8: Approximation of $f(t) = \sin(\pi t)$ on $[0, 1]$ by Walsh functions $W_0(t)$ and $W_1(t)$, showing the constant/staircase approximation $\frac{2}{\pi}W_0(t)$ and the residual error $e(t)$.*
 
 ---
@@ -475,7 +475,7 @@ For any finite-energy complex signal $f(t)$ approximated by $\sum_{n=1}^N c_n g_
 4. **Completeness and Complex Parseval's Identity** (when $\lim_{N\to\infty}\varepsilon_N = 0$):
    $$f(t) = \sum_{n=1}^{\infty} c_n g_n(t), \qquad \boxed{\int_{t_1}^{t_2} |f(t)|^2\,dt = \sum_{n=1}^{\infty} |c_n|^2 K_n}$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 3.9](./assets/Figure-3.9.png)
 > *Figure 3.9: Complex-plane (Argand) interpretation of $e^{jk\omega_0 t}$ as a phasor rotating on the unit circle. Over one fundamental period $T = 2\pi/\omega_0$, the phasor completes $|k|$ full revolutions ($k = m - n \ne 0$), so its net vector sum (integral) is zero.*
 
 ---

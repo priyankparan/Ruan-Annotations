@@ -87,7 +87,7 @@ Operations such as filtering, amplification, modulation, sampling, noise removal
 | Discrete-time | discrete (integers $n$) | continuous | $x[n]$ |
 | Digital | discrete | discrete (quantised) | $x[n]$ |
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.1](./assets/Figure-1.1.png)
 > *Figure 1.1: A continuous-time signal x(t), the sampled discrete-time signal x[n], and the quantised digital signal.*
 
 ### Sampling relation
@@ -105,7 +105,7 @@ A discrete-time signal is defined **only at integer values of $n$**. It is *not*
 - Drawn as a **stem plot (lollipop plot)**: a vertical line of height $x[n]$ at each integer $n$ with a dot on top.
 - Horizontal axis: $n$ (integer). Vertical axis: amplitude.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.2](./assets/Figure-1.2.png)
 > *Figure 1.2: Graphical (stem) representation of the sequence x[n] = {1, 2, 3, 2, 1}.*
 
 ### 1.2.2 Functional Representation
@@ -145,7 +145,7 @@ $$u(t) = \begin{cases} 1, & t \ge 0 \\ 0, & t < 0 \end{cases}$$
 $$u[n] = \begin{cases} 1, & n \ge 0 \\ 0, & n < 0 \end{cases}$$
 (Here $u[0] = 1$ exactly.)
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.3](./assets/Figure-1.3.png)
 > *Figure 1.3: Unit step functions u(t) and u[n]; delayed step u(t − a) and advanced step u(t + a).*
 
 **Shifted versions**
@@ -173,7 +173,7 @@ $$r[n] = n\,u[n]$$
 - $r[n] = \displaystyle\sum_{k=-\infty}^{n-1} u[k]$ and $u[n] = r[n+1] - r[n]$.
 - Shifted ramp: $r(t - a) = (t - a)\,u(t - a)$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.4](./assets/Figure-1.4.png)
 > *Figure 1.4: Unit ramp function r(t) and r[n]; delayed ramp r(t − a).*
 
 ### 1.3.3 Unit Parabolic Function
@@ -187,7 +187,7 @@ $$p[n] = \frac{n^2}{2}\,u[n]$$
 
 - Successive derivatives: $\dfrac{dp}{dt} = r(t)$, $\dfrac{d^2p}{dt^2} = u(t)$, $\dfrac{d^3p}{dt^3} = \delta(t)$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.5](./assets/Figure-1.5.png)
 > *Figure 1.5: Unit parabolic function p(t).*
 
 ### 1.3.4 Unit Impulse Function
@@ -200,7 +200,7 @@ It is a "generalised function" – a tall, infinitely narrow pulse of unit area.
 **Discrete-time (Kronecker delta / unit sample):**
 $$\delta[n] = \begin{cases} 1, & n = 0 \\ 0, & n \ne 0 \end{cases}$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.6](./assets/Figure-1.6.png)
 > *Figure 1.6: Unit impulse δ(t) shown as an arrow of unit strength; δ[n]; and the limiting rectangular pulse of width Δ and height 1/Δ.*
 
 **Important properties (CT)**
@@ -240,7 +240,7 @@ $$x[n] = A\cos(\Omega_0 n + \phi)$$
 - **Periodic only if** $\dfrac{\Omega_0}{2\pi} = \dfrac{m}{N}$ is a rational number; fundamental period $N = $ smallest integer such that $N\Omega_0 = 2\pi m$ (with $m, N$ co-prime).
 - Frequencies $\Omega_0$ and $\Omega_0 + 2\pi k$ give **identical** sequences (ambiguity/aliasing). Distinct range: $0 \le \Omega_0 < 2\pi$ (or $-\pi \le \Omega_0 < \pi$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.7](./assets/Figure-1.7.png)
 > *Figure 1.7: CT sinusoid with amplitude A, period T0 and phase φ; DT sinusoid cos(πn/6) showing 12-sample period.*
 
 **Euler's identities**
@@ -271,7 +271,7 @@ $$\cos\theta = \frac{e^{j\theta} + e^{-j\theta}}{2}, \qquad \sin\theta = \frac{e
 
 Note: $\alpha^n = e^{n\ln\alpha}$ (for $\alpha>0$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.8](./assets/Figure-1.8.png)
 > *Figure 1.8: Growing and decaying real exponentials in CT; the DT cases α > 1, 0 < α < 1, −1 < α < 0, α < −1.*
 
 ### 1.3.7 Complex Exponential Signal
@@ -290,7 +290,7 @@ $$x(t) = Ae^{\sigma t}e^{j\omega_0 t} = Ae^{\sigma t}\left[\cos\omega_0 t + j\si
 - $e^{j\Omega_0 n}$ is periodic **only if** $\Omega_0/2\pi$ is rational (unlike CT).
 - Harmonically related DT exponentials $e^{j k (2\pi/N) n}$ are distinct only for $k = 0, 1, \ldots, N-1$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.9](./assets/Figure-1.9.png)
 > *Figure 1.9: Real and imaginary parts of a damped complex exponential e^{(−σ + jω0)t}; rotating phasor in the complex plane.*
 
 ### 1.3.8 Rectangular Pulse Function
@@ -302,7 +302,7 @@ $$\text{rect}\!\left(\frac{t}{\tau}\right) = \Pi\!\left(\frac{t}{\tau}\right) = 
 - Also called **gate function**; area $= \tau$; energy $= \tau$.
 - Discrete version: $x[n] = 1$ for $|n| \le M$, else $0$ (length $2M+1$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.10](./assets/Figure-1.10.png)
 > *Figure 1.10: Rectangular (gate) pulse of width τ centred at the origin.*
 
 ### 1.3.9 Triangular Pulse Function
@@ -314,7 +314,7 @@ $$\Lambda\!\left(\frac{t}{\tau}\right) = \text{tri}\!\left(\frac{t}{\tau}\right)
 - Even signal; energy $= \tfrac{2\tau}{3}$ (for base-$2\tau$ definition).
 - A triangle is the **convolution of two equal rectangular pulses**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.11](./assets/Figure-1.11.png)
 > *Figure 1.11: Triangular pulse of unit height.*
 
 ### 1.3.10 Signum Function
@@ -325,7 +325,7 @@ $$\text{sgn}(t) = \begin{cases} 1, & t > 0 \\ 0, & t = 0 \\ -1, & t < 0 \end{cas
 - Derivative: $\dfrac{d}{dt}\text{sgn}(t) = 2\delta(t)$.
 - $\text{sgn}(t)$ is the limit of $\dfrac{2}{\pi}\tan^{-1}(at)$ as $a \to \infty$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.12](./assets/Figure-1.12.png)
 > *Figure 1.12: Signum function sgn(t).*
 
 ### 1.3.11 Sinc Function
@@ -341,7 +341,7 @@ $$\text{Sa}(t) = \frac{\sin t}{t}$$
 - $\int_{-\infty}^{\infty}\text{sinc}(t)\,dt = 1$ ; $\int_{-\infty}^{\infty}\text{sinc}^2(t)\,dt = 1$.
 - Fourier transform of sinc is a rectangular pulse (see Chapter 5); basis for ideal reconstruction (Chapter 8).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.13](./assets/Figure-1.13.png)
 > *Figure 1.13: Sinc function showing main lobe, side lobes and zero crossings.*
 
 ### 1.3.12 Gaussian Function
@@ -353,7 +353,7 @@ $$x(t) = e^{-a t^{2}} \quad(a>0), \qquad \text{or}\quad x(t) = \frac{1}{\sqrt{2\
 - Its Fourier transform is also a Gaussian (self-reciprocal).
 - Used in probability (normal distribution), filter design, pulse shaping.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.14](./assets/Figure-1.14.png)
 > *Figure 1.14: Gaussian pulse.*
 
 ### Summary table of elementary signals
@@ -393,7 +393,7 @@ $$y(t) = x(t - t_0), \qquad y[n] = x[n - n_0]$$
 - $t_0 < 0$: **advance** — waveform shifts to the **left** (earlier).
 - Shape and area unchanged; only position changes.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.15](./assets/Figure-1.15.png)
 > *Figure 1.15: A signal x(t), its delayed version x(t − 2) and advanced version x(t + 1).*
 
 ### 1.4.2 Time Reversal (Folding / Reflection)
@@ -403,7 +403,7 @@ $$y(t) = x(-t), \qquad y[n] = x[-n]$$
 - Causal signal becomes anti-causal and vice-versa.
 - Even signals are unchanged; odd signals change sign.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.16](./assets/Figure-1.16.png)
 > *Figure 1.16: A signal x(t) and its time-reversed version x(−t).*
 
 ### 1.4.3 Amplitude Scaling
@@ -425,7 +425,7 @@ $$y(t) = x(at)$$
 - **Up-sampling (expansion):** $y[n] = x[n/L]$ if $n$ is a multiple of $L$, else $0$.
 - DT scaling by non-integers is not defined directly.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.17](./assets/Figure-1.17.png)
 > *Figure 1.17: A signal x(t) with its compressed version x(2t) and expanded version x(t/2).*
 
 ### Combined operations: $x(at + b)$
@@ -439,7 +439,7 @@ Two equivalent procedures:
 1. Scale: $w(t) = x(at)$
 2. Shift **by $b/a$**: $y(t) = w(t + b/a) = x(at + b)$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.18](./assets/Figure-1.18.png)
 > *Figure 1.18: Step-by-step construction of x(−2t + 3) from x(t).*
 
 ### 1.4.5 Signal Addition
@@ -452,7 +452,7 @@ $$z(t) = x(t)\,y(t), \qquad z[n] = x[n]\,y[n]$$
 - Multiply amplitudes point by point.
 - Used in **modulation** ($m(t)\cos\omega_ct$), **windowing**, and gating ($x(t)\,[u(t)-u(t-T)]$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.19](./assets/Figure-1.19.png)
 > *Figure 1.19: Addition and multiplication of two signals (e.g. sine + ramp, and sine × rectangular pulse).*
 
 *Other related amplitude operations:* differentiation $y(t)=dx/dt$, integration $y(t)=\int_{-\infty}^{t}x(\tau)d\tau$; DT analogues are the **first difference** $y[n]=x[n]-x[n-1]$ and the **accumulator** $y[n]=\sum_{k=-\infty}^{n}x[k]$.
@@ -501,7 +501,7 @@ flowchart TD
 - Sum of DT periodic signals with periods $N_1, N_2$ is **always** periodic with $N = \text{LCM}(N_1,N_2)$.
 - Product of periodic signals: period $=$ LCM as well (if ratio rational).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.20](./assets/Figure-1.20.png)
 > *Figure 1.20: A periodic CT waveform with its fundamental period T0 marked, and a non-periodic signal for comparison.*
 
 ### 1.5.3 Energy and Power Signals
@@ -544,7 +544,7 @@ $$P = \frac{1}{T_0}\int_{T_0}|x(t)|^{2}dt, \qquad P = \frac{1}{N_0}\sum_{n=0}^{N
 - Making a signal causal: multiply by $u(t)$.
 - Strictly, "non-causal" often includes anti-causal.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.21](./assets/Figure-1.21.png)
 > *Figure 1.21: Examples of causal, anti-causal and non-causal signals.*
 
 ### 1.5.5 Even and Odd Signals
@@ -581,7 +581,7 @@ $$x(t) = x_e(t) + x_o(t), \quad x_e(t) = \frac{x(t) + x(-t)}{2}, \quad x_o(t) = 
 
 **Conjugate symmetry (complex signals):** conjugate-symmetric $x(t) = x^{*}(-t)$ (real part even, imaginary part odd); conjugate-antisymmetric $x(t) = -x^{*}(-t)$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 1.22](./assets/Figure-1.22.png)
 > *Figure 1.22: A signal x(t) decomposed into its even part xe(t) and odd part xo(t).*
 
 ---

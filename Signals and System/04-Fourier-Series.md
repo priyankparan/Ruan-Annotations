@@ -58,7 +58,7 @@ $$x(t + T) = x(t) \quad \text{for all } t \in (-\infty, \infty)$$
   - $n = 1$: **Fundamental** (first harmonic), frequency $\omega_0$.
   - $n = 2, 3, \dots$: **Second, third, $\dots$, $n$-th harmonic**, frequency $n\omega_0$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.1](./assets/Figure-4.1.png)
 > *Figure 4.1: A periodic signal x(t) with fundamental period T_0 decomposed into its DC component, fundamental sinusoid (frequency \omega_0), and higher harmonics (2\omega_0, 3\omega_0, ...), whose sum reconstructs x(t).*
 
 ---
@@ -125,7 +125,7 @@ even if pointwise convergence fails at isolated points. Furthermore, in the theo
 - **Violates Condition 3 (infinite extrema):** $x(t) = \sin\!\left(\dfrac{2\pi}{t}\right)$ on $(0, 1]$ extended periodically, which oscillates infinitely many times as $t \to 0^+$.
 - **Violates Condition 4 (infinite discontinuities):** The Dirichlet function ($1$ for rational $t$, $0$ for irrational $t$), which is discontinuous everywhere.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.2](./assets/Figure-4.2.png)
 > *Figure 4.2: (a) A piecewise-continuous periodic signal satisfying Dirichlet conditions, showing convergence to the midpoint (x(t_0^-) + x(t_0^+))/2 at a jump discontinuity t_0. (b) Pathological signals violating Dirichlet conditions: 1/t (infinite area) and sin(2\pi/t) (infinitely many extrema near t = 0).*
 
 ---
@@ -187,7 +187,7 @@ Assume term-by-term integration is valid (guaranteed when the Dirichlet conditio
    Only the $n = m$ term survives, giving $b_m \frac{T_0}{2}$. Replacing $m$ by $n$:
    $$b_n = \frac{2}{T_0} \int_{t_0}^{t_0+T_0} x(t)\sin(n\omega_0 t)\,dt, \qquad n = 1, 2, 3, \dots$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.3](./assets/Figure-4.3.png)
 > *Figure 4.3: Bipolar square wave x(t) of amplitude A and period T_0, together with its fundamental (4A/\pi)sin(\omega_0 t), third harmonic (4A/3\pi)sin(3\omega_0 t), and partial sums S_1(t), S_3(t), S_5(t).*
 
 ---
@@ -220,7 +220,7 @@ $$C_0 = a_0$$
 
 **Alternate $+\phi_n$ convention:** If written as $x(t) = C_0 + \sum_{n=1}^{\infty} C_n \cos(n\omega_0 t + \phi_n)$, then $\phi_n = -\theta_n = \operatorname{atan2}(-b_n, a_n)$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.4](./assets/Figure-4.4.png)
 > *Figure 4.4: Right-triangle / vector representation showing how a_n and b_n combine to form magnitude C_n = \sqrt{a_n^2 + b_n^2} and phase angle \theta_n = atan2(b_n, a_n) in the (a_n, b_n) plane.*
 
 ---
@@ -247,7 +247,7 @@ Recall that $\cos(n\omega_0 t)$ is even and $\sin(n\omega_0 t)$ is odd.
 
 > **Key Fact:** An even periodic signal contains **only DC and cosine terms** ($b_n = 0$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.5](./assets/Figure-4.5.png)
 > *Figure 4.5: Example of an even-symmetric periodic signal (e.g., even square wave or full-wave rectified cosine) showing mirror symmetry about t = 0: x(-t) = x(t).*
 
 ### 4.6.2 Odd or Rotation Symmetry
@@ -267,7 +267,7 @@ Graphically, rotating the right half ($t > 0$) by $180^\circ$ about the origin $
 
 > **Tip (Hidden / DC-Shifted Odd Symmetry):** If a signal $x(t)$ is not odd itself, but $x(t) - A_{\text{DC}}$ is odd (for example, a unipolar square wave oscillating between $0$ and $V$), then $a_0 = A_{\text{DC}}$ while $a_n = 0$ for all $n \ge 1$! Always subtract any obvious DC offset before checking for symmetry.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.6](./assets/Figure-4.6.png)
 > *Figure 4.6: Example of an odd-symmetric periodic signal (e.g., bipolar sawtooth wave) showing 180-degree rotational symmetry about the origin: x(-t) = -x(t).*
 
 ### 4.6.3 Half Wave Symmetry
@@ -295,7 +295,7 @@ In Exponential FS, $c_n = 0$ for all **even** $n$ (including $n = 0$).
 
 > **Key Fact:** A half-wave symmetric signal contains **only odd harmonics** ($n = 1, 3, 5, \dots$); DC and all even harmonics vanish.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.7](./assets/Figure-4.7.png)
 > *Figure 4.7: Example of a half-wave symmetric signal (neither even nor odd) satisfying x(t + T_0/2) = -x(t), showing that the negative half-cycle is an inverted copy of the positive half-cycle.*
 
 ### 4.6.4 Quarter Wave Symmetry
@@ -319,7 +319,7 @@ $$a_n = \begin{cases} \dfrac{8}{T_0}\displaystyle\int_{0}^{T_0/4} x(t)\cos(n\ome
 Since $x(t)$ is odd, $a_0 = 0$ and $a_n = 0$ for all $n$. Using $x(\tfrac{T_0}{2} - t) \stackrel{\text{odd}}{=} -x(t - \tfrac{T_0}{2}) \stackrel{\text{half-wave}}{=} +x(t)$ and $\sin(n\pi - n\omega_0 t) = +\sin(n\omega_0 t)$ for odd $n$:
 $$b_n = \begin{cases} \dfrac{8}{T_0}\displaystyle\int_{0}^{T_0/4} x(t)\sin(n\omega_0 t)\,dt, & n \text{ odd} \\[8pt] 0, & n \text{ even} \end{cases}, \qquad a_0 = 0,\; a_n = 0 \text{ for all } n$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.8](./assets/Figure-4.8.png)
 > *Figure 4.8: (a) Even quarter-wave symmetric triangular wave (only odd cosines). (b) Odd quarter-wave symmetric triangular wave (only odd sines), highlighting the fundamental quarter-period [0, T_0/4].*
 
 ### Summary Table of Wave Symmetries
@@ -384,7 +384,7 @@ $$c_0 = \frac{1}{T_0}\int_{t_0}^{t_0+T_0} x(t)\,dt \quad (\text{the DC/average v
 > Therefore, for any real periodic signal:
 > $$c_{-n} = c_n^* \implies |c_{-n}| = |c_n| \text{ (even magnitude)} \quad \text{and} \quad \angle c_{-n} = -\angle c_n \text{ (odd phase)}$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.9](./assets/Figure-4.9.png)
 > *Figure 4.9: Periodic rectangular pulse train x(t) of amplitude A, pulse duration \tau, and fundamental period T_0, centered at the origin.*
 
 ### 4.7.2 Trigonometric Fourier Series from Exponential Fourier Series
@@ -461,7 +461,7 @@ For a periodic rectangular pulse train ($c_n = \frac{A\tau}{T_0}\operatorname{si
 - Whenever $\operatorname{sinc}$ changes sign (becomes negative), $|c_n|$ bounces upward and $\angle c_n$ jumps by $\pi$ (or $-\pi$ for negative frequencies to preserve odd symmetry).
 - As $T_0$ increases (keeping $\tau$ fixed), the line spacing $\omega_0 = 2\pi/T_0$ shrinks and the lines pack closer together—a key preview of how the **Fourier Transform** emerges in Chapter 5!
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.10](./assets/Figure-4.10.png)
 > *Figure 4.10: Two-sided magnitude spectrum |c_n| and phase spectrum \angle c_n of the periodic rectangular pulse train (for T_0 = 4\tau), showing the sinc envelope, line spacing \omega_0 = 2\pi/T_0, zero crossings at multiples of 2\pi/\tau, and \pi phase reversals.*
 
 ### 2. One-Sided (Single-Sided) Spectrum — from Cosine FS
@@ -469,7 +469,7 @@ Plots $C_n$ and $\phi_n = -\theta_n = \angle c_n$ for **non-negative frequencies
 - At $n = 0$: height is $C_0 = |c_0|$.
 - At $n \ge 1$: height is $C_n = 2|c_n|$ (each positive-frequency line combines the $+n$ and $-n$ exponential components!).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.11](./assets/Figure-4.11.png)
 > *Figure 4.11: Comparison of (a) two-sided spectrum (|c_n|, \angle c_n) and (b) one-sided spectrum (C_n, \phi_n) for a general real periodic signal, illustrating C_0 = |c_0| and C_n = 2|c_n| for n \ge 1.*
 
 ---
@@ -496,7 +496,7 @@ where $C_{n,\text{rms}} = C_n / \sqrt{2}$ is the RMS value of the $n$-th harmoni
 - **Total Harmonic Distortion (THD):** A standard power-engineering metric measuring how much power lies in the harmonics ($n \ge 2$) relative to the fundamental ($n = 1$):
   $$\text{THD} = \frac{\sqrt{\sum_{n=2}^{\infty} C_{n,\text{rms}}^2}}{C_{1,\text{rms}}} = \sqrt{\frac{P - C_0^2 - \frac{1}{2}C_1^2}{\frac{1}{2}C_1^2}}$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.12](./assets/Figure-4.12.png)
 > *Figure 4.12: Discrete power spectrum P_n = |c_n|^2 of the bipolar square wave, showing that 81.06% of the total power resides in the fundamental harmonic (n = \pm 1).*
 
 ---
@@ -528,7 +528,7 @@ $$x_N(t_1) \approx \frac{x(0^+) + x(0^-)}{2} + 0.58949\,\Delta = x(0^+) + \mathb
 3. **Mean-Square vs. Pointwise Error:** Because the spike width shrinks as $1/N$, the area of the squared error—and hence the **mean-square error** $\int_{T_0} |x(t) - x_N(t)|^2\,dt$—**converges to zero** as $N \to \infty$, even though the maximum pointwise ($L^\infty$) error never drops below $\approx 0.0895\,\Delta$.
 4. **Practical Engineering Impact:** Truncating a Fourier series is equivalent to passing $x(t)$ through an **ideal (brick-wall) low-pass filter**. Sharp frequency cutoffs always produce **ringing artifacts** near sharp edges in audio, images, and digital communications. In practice, **windowing** (e.g., Lanczos $\sigma$-factors, Hann, or Hamming windows) is used to taper high-frequency coefficients and suppress Gibbs ringing at the cost of a slightly wider transition.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.13](./assets/Figure-4.13.png)
 > *Figure 4.13: Gibbs phenomenon for the bipolar square wave showing partial sums S_N(t) for N = 5, 15, and 50. As N increases, the ringing frequency increases and the overshoot compresses toward t = 0, but the peak overshoot remains fixed at ~8.95% (~9%) of the jump height \Delta = 2A.*
 
 ---
@@ -666,7 +666,7 @@ $$\begin{aligned}
 \end{aligned}$$
 Setting $y(t) = x(t)$ gives $d_n = c_n$, and therefore $\frac{1}{T_0}\int_{T_0}|x(t)|^2\,dt = \sum_{n=-\infty}^{\infty}|c_n|^2$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 4.14](./assets/Figure-4.14.png)
 > *Figure 4.14: Visual summary of key CTFS properties: (a) time shifting x(t - t_0) preserves |c_n| while tilting the phase \angle c_n linearly, (b) time scaling x(\alpha t) stretches the frequency spacing to \alpha\omega_0 without changing c_n, and (c) differentiation multiplies high-frequency lines by jn\omega_0.*
 
 ### Summary Table of CTFS Properties

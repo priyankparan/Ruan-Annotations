@@ -56,7 +56,7 @@ Any rational, causal continuous-time LTI system can be realized using just **thr
    Computes the running integral of its input signal. Assuming zero initial state at $t = -\infty$ (or $t = 0^-$ for causal systems):
    $$y(t) = \int_{-\infty}^{t} x(\tau)\,d\tau \quad \Longleftrightarrow \quad Y(s) = \frac{1}{s} X(s) = s^{-1} X(s)$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 11.1](./assets/Figure-11.1.png)
 > *Figure 11.1: The three elementary building blocks for continuous-time system realization: (a) Summer/Subtractor, (b) Scalar Multiplier with gain K, and (c) Integrator shown in both time-domain (integral) and s-domain (1/s) notation.*
 
 > **Key Fact — Why Integrators Instead of Differentiators?**
@@ -125,7 +125,7 @@ $$H_1(s) = B(s) = b_N + b_{N-1}s^{-1} + \dots + b_0 s^{-N}, \qquad H_2(s) = \fra
    - Total number of integrators required:
      $$\text{Integrators in Direct Form-I} = N + M \quad (\text{or } 2N \text{ when } M = N)$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 11.2](./assets/Figure-11.2.png)
 > *Figure 11.2: General Direct Form-I realization of an N-th order continuous-time LTI system. The left-hand feed-forward section implements W(s) = H_1(s)X(s) using M (up to N) integrators, and the right-hand feedback section implements Y(s) = H_2(s)W(s) using N integrators, requiring N + M integrators in total.*
 
 > **Key Fact — Non-Canonical Nature of Direct Form-I:**
@@ -170,7 +170,7 @@ flowchart LR
     Merge --> DF2["Direct Form-II: Canonical (N integrators)"]
 ```
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 11.3](./assets/Figure-11.3.png)
 > *Figure 11.3: General Direct Form-II (canonical) realization of an N-th order continuous-time LTI system. A single shared chain of N integrators generates W(s), s^-1 W(s), ..., s^-N W(s); the left-hand feedback paths implement the poles (coefficients -a_k) and the right-hand feed-forward paths implement the zeros (coefficients b_k).*
 
 > **Key Fact — Why Direct Form-II is Called "Canonical":**
@@ -203,7 +203,7 @@ where $K$ is an overall scalar gain, and each $H_k(s)$ has **real coefficients**
 4. **Realize each section $H_k(s)$ in Direct Form-II** (using 1 integrator per first-order section and 2 integrators per second-order section) and connect the sections in series.
 5. **Total integrators:** Because the sum of the orders of the sections equals $N$, the Cascade Form is also **canonical**, requiring **$N$ integrators**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 11.4](./assets/Figure-11.4.png)
 > *Figure 11.4: General Cascade Form realization of H(s) = K H_1(s) H_2(s) ... H_L(s). Each first- or second-order section H_k(s) is realized in Direct Form-II, and the sections are connected in series.*
 
 #### Engineering Advantages of Cascade Form
@@ -232,7 +232,7 @@ $$H(s) = C + \sum_{k=1}^{L} H_k(s) = C + H_1(s) + H_2(s) + \dots + H_L(s)$$
 3. **Realize each $H_k(s)$ in Direct Form-II**, drive all parallel branches (and the constant branch $C$, if present) with the same input $X(s)$, and **sum their outputs** at a single output summer to form $Y(s)$.
 4. **Total integrators:** For distinct poles (real or complex-conjugate), the sum of section orders equals $N$, so the Parallel Form is **canonical**, requiring **$N$ integrators**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 11.5](./assets/Figure-11.5.png)
 > *Figure 11.5: General Parallel Form realization of H(s) = C + H_1(s) + H_2(s) + ... + H_L(s). All branches receive the common input X(s) and their outputs are combined by a single output summer to produce Y(s).*
 
 #### Engineering Advantages of Parallel Form

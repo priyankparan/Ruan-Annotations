@@ -50,7 +50,7 @@ $$s = \sigma + j\omega, \qquad \sigma = \operatorname{Re}\{s\} \in \mathbb{R}, \
 
 The basis functions become **damped or growing complex exponentials** $e^{st} = e^{\sigma t} e^{j\omega t}$. Multiplying $x(t)$ by the real exponential factor $e^{-\sigma t}$ forces the integrand to decay for suitably chosen $\sigma$, making the transform integral converge for a far wider class of signals.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.1](./assets/Figure-9.1.png)
 > *Figure 9.1: The complex s-plane (s = σ + jω) showing the real axis σ, imaginary axis jω, and the time-domain behaviour of e^{st}: exponentially decaying oscillations in the left half-plane (σ < 0), sustained oscillations on the jω-axis (σ = 0), and exponentially growing oscillations in the right half-plane (σ > 0).*
 
 ### Bilateral (Two-Sided) Laplace Transform
@@ -104,7 +104,7 @@ Consider two completely different signals:
 
 Both signals yield the **exact same algebraic expression** $\frac{1}{s+a}$, yet $x_1(t) \neq x_2(t)$! They are distinguished **only by their ROCs**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.2](./assets/Figure-9.2.png)
 > *Figure 9.2: Comparison of ROCs in the s-plane for two signals sharing the algebraic transform X(s) = 1/(s+a): (a) right-sided signal e^{-at}u(t) with pole at s = -a and shaded ROC Re{s} > -a; (b) left-sided signal -e^{-at}u(-t) with pole at s = -a and shaded ROC Re{s} < -a.*
 
 > **Key Fact:** For the **bilateral** Laplace transform, a signal $x(t)$ is uniquely determined **only by the pair $\{X(s), \text{ROC}\}$**. For the **unilateral** Laplace transform, all signals are implicitly restricted to $t \ge 0^-$, so the ROC is always a right half-plane $\operatorname{Re}\{s\} > \sigma_0$ and the algebraic expression $X(s)$ alone uniquely specifies $x(t)$ for $t \ge 0^-$.
@@ -171,7 +171,7 @@ $$X(s)\big|_{s = j\omega} = \int_{-\infty}^{\infty} x(t) e^{-j\omega t}\,dt = X(
 > - **If the $j\omega$-axis lies on the boundary of the ROC** (for example, $x(t) = u(t)$ has $X(s) = 1/s$ with ROC $\operatorname{Re}\{s\} > 0$), you **cannot** simply substitute $s = j\omega$! For $u(t)$, substituting $s = j\omega$ gives $\frac{1}{j\omega}$, which misses the $\pi \delta(\omega)$ term in $U(j\omega) = \pi\delta(\omega) + \frac{1}{j\omega}$.
 > - **If the $j\omega$-axis is outside the ROC** (e.g., $x(t) = e^{2t}u(t)$, ROC $\operatorname{Re}\{s\} > 2$), the CTFT does **not** exist.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.3](./assets/Figure-9.3.png)
 > *Figure 9.3: Relation between the Laplace transform and Fourier transform in the s-plane: when the jω-axis lies inside the shaded ROC, evaluating X(s) along s = jω yields the CTFT X(jω).*
 
 ---
@@ -315,7 +315,7 @@ Convergence requires $\operatorname{Re}\{s + \alpha\} > |a|$, i.e., $\operatorna
   $$e^{-\alpha t}\cosh(at) u(t) \longleftrightarrow \frac{s + \alpha}{(s + \alpha)^2 - a^2}, \qquad e^{-\alpha t}\sinh(at) u(t) \longleftrightarrow \frac{a}{(s + \alpha)^2 - a^2}$$
 - **ROC:** $\operatorname{Re}\{s\} > -\alpha + |a|$ (poles at $s = -\alpha \pm a$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.4](./assets/Figure-9.4.png)
 > *Figure 9.4: Pole-zero and ROC plots in the s-plane for standard unilateral signals: (a) u(t), (b) t u(t), (c) e^{-at}u(t), and (d) e^{-αt}cos(ω_0 t)u(t), showing poles (×), zeros (○), and shaded right half-plane ROCs.*
 
 ### Summary Table of Standard Unilateral Laplace Transforms
@@ -583,7 +583,7 @@ $$X(s) = \frac{X_1(s)}{1 - e^{-sT}}.$$
 **Alternative proof (splitting the integral):**
 $$X(s) = \int_0^T x(t) e^{-st}\,dt + \int_T^\infty x(t) e^{-st}\,dt = X_1(s) + \int_0^\infty x(\tau + T) e^{-s(\tau + T)}\,d\tau = X_1(s) + e^{-sT} X(s) \implies X(s)(1 - e^{-sT}) = X_1(s).$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.5](./assets/Figure-9.5.png)
 > *Figure 9.5: Graphical illustration of the Time Periodicity Property: decomposing a causal periodic signal x(t) of period T into shifted copies x_1(t - nT) of the first-period pulse x_1(t).*
 
 ---
@@ -670,7 +670,7 @@ Substituting $s = \sigma + j\omega$, so $ds = j\,d\omega$ ($d\omega = ds/j$), an
 - **For $t < 0$:** Close the contour to the **right** with a large semicircle $C_R$ (clockwise, introducing a minus sign, where $\operatorname{Re}\{s\} > \sigma$ so $e^{\operatorname{Re}\{s\}t} \to 0$ for $t < 0$):
   $$x(t) = -\sum_{\text{poles } p_k \text{ to the right of } \operatorname{Re}\{s\}=\sigma} \operatorname{Res}_{s = p_k}\left[X(s) e^{st}\right], \quad t < 0.$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.6](./assets/Figure-9.6.png)
 > *Figure 9.6: The Bromwich contour in the s-plane: vertical integration line Re{s} = σ inside the ROC, closed by a large left-hand semicircle C_L for t > 0 (enclosing poles to the left of the ROC) and a right-hand semicircle C_R for t < 0 (enclosing poles to the right of the ROC).*
 
 ### 2. Bilateral Inversion by Partial Fractions + ROC Inspection
@@ -711,7 +711,7 @@ A signal $x(t)$ is of **finite duration** if $x(t) = 0$ outside a bounded interv
   $$\int_{t_1}^{t_2} |x(t)| e^{-\sigma t}\,dt \le \max\left(e^{-\sigma t_1}, e^{-\sigma t_2}\right) \int_{t_1}^{t_2} |x(t)|\,dt < \infty.$$
 - **ROC:** The **entire $s$-plane** ($\forall s \in \mathbb{C}$). (No finite poles can exist in $X(s)$!)
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.7](./assets/Figure-9.7.png)
 > *Figure 9.7: ROC geometries in the s-plane for the four signal classes: (a) right-sided signal (Re{s} > σ_max), (b) left-sided signal (Re{s} < σ_min), (c) two-sided signal (vertical strip σ_1 < Re{s} < σ_2), and (d) finite-duration signal (entire s-plane).*
 
 ```mermaid
@@ -805,7 +805,7 @@ flowchart LR
    $$x(t) = g_1(t)\left[u(t - t_1) - u(t - t_2)\right] + g_2(t)\left[u(t - t_2) - u(t - t_3)\right].$$
    To apply the time-shift property, rewrite $g_k(t)$ in terms of $(t - t_k)$ before transforming.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.8](./assets/Figure-9.8.png)
 > *Figure 9.8: Waveform synthesis by superposition of elementary shifted functions: (a) rectangular pulse A[u(t - t_1) - u(t - t_2)], and (b) triangular pulse constructed from three shifted ramp functions.*
 
 ---
@@ -820,7 +820,7 @@ To analyse linear lumped circuits in the $s$-domain, we transform each element's
 | **Inductor ($L$)** | $v(t) = L\dfrac{di(t)}{dt}$ | $V(s) = sL I(s) - L i_L(0^-)$ | Impedance $sL$ in series with voltage source $L i_L(0^-)$ (opposing current), **or** parallel current source $\dfrac{i_L(0^-)}{s}$ |
 | **Capacitor ($C$)** | $i(t) = C\dfrac{dv(t)}{dt}$ | $I(s) = sC V(s) - C v_C(0^-)$ | Impedance $\dfrac{1}{sC}$ in series with voltage source $\dfrac{v_C(0^-)}{s}$, **or** parallel current source $C v_C(0^-)$ |
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.9](./assets/Figure-9.9.png)
 > *Figure 9.9: s-domain equivalent models of passive circuit elements with initial conditions: (a) resistor R; (b) inductor L with initial current i_L(0^-) as series voltage source or parallel current source; (c) capacitor C with initial voltage v_C(0^-) as series voltage source or parallel current source.*
 
 Once the circuit is redrawn in the $s$-domain, standard KVL, KCL, nodal analysis, mesh analysis, and Thévenin/Norton equivalents apply algebraically!
@@ -845,7 +845,7 @@ Let the time constant be $\tau = \frac{L}{R}$ (so $\frac{R}{L} = \frac{1}{\tau}$
    $$H_I(s) = \frac{I(s)}{V_i(s)} = \frac{1/L}{s + \frac{R}{L}} \implies h_I(t) = \frac{1}{L} e^{-(R/L)t} u(t).$$
    Check: $h_I(t) = \frac{d}{dt}\left[\frac{1}{R}(1 - e^{-(R/L)t})u(t)\right] = \frac{1}{L}e^{-(R/L)t}u(t)$, as expected for an LTI system.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.10](./assets/Figure-9.10.png)
 > *Figure 9.10: Series R-L circuit in the time domain and s-domain, along with its unit-step current response i(t) = (1/R)(1 - e^{-t/τ})u(t) and unit-impulse current response h(t) = (1/L)e^{-t/τ}u(t) (τ = L/R).*
 
 ### 9.13.2 Step and Impulse Responses of Series $R$-$C$ Circuit
@@ -873,7 +873,7 @@ Let the time constant be $\tau = RC$.
      $$h_I(t) = \frac{1}{R}\delta(t) - \frac{1}{R^2 C} e^{-t/(RC)} u(t).$$
      (The impulse $\frac{1}{R}\delta(t)$ occurs because the capacitor acts as a short circuit to an instantaneous voltage impulse.)
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.11](./assets/Figure-9.11.png)
 > *Figure 9.11: Series R-C circuit in the time domain and s-domain, along with its step responses v_C(t) = V_0(1 - e^{-t/τ})u(t) and i(t) = (V_0/R)e^{-t/τ}u(t) (τ = RC).*
 
 ### 9.13.3 Step Response of Series $R$-$L$-$C$ Circuit
@@ -931,7 +931,7 @@ where $\omega_d$ is the **damped natural frequency**.
   $$v_C(t) = V_0\left[1 - e^{-\alpha t}\left(\cos(\omega_d t) + \frac{\alpha}{\omega_d}\sin(\omega_d t)\right)\right] u(t) = V_0\left[1 - \frac{e^{-\zeta\omega_n t}}{\sqrt{1 - \zeta^2}}\sin(\omega_d t + \theta)\right] u(t),$$
   where $\theta = \arccos(\zeta) = \arctan\left(\frac{\sqrt{1-\zeta^2}}{\zeta}\right)$. The response exhibits damped oscillations (overshoot and ringing) decaying at rate $e^{-\alpha t}$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 9.12](./assets/Figure-9.12.png)
 > *Figure 9.12: Series R-L-C circuit in the time domain and s-domain, together with pole locations in the s-plane and normalized step responses v_C(t)/V_0 for overdamped (ζ > 1), critically damped (ζ = 1), and underdamped (0 < ζ < 1) regimes.*
 
 ### Summary Comparison of Series $R$-$L$-$C$ Step Responses

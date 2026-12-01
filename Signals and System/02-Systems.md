@@ -44,7 +44,7 @@ Mathematically, a single-input single-output (SISO) system is represented as an 
 - **Discrete-time (DT) system:**
   $$y[n] = \mathcal{T}\{x[n]\}, \qquad n \in \mathbb{Z}$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.1](./assets/Figure-2.1.png)
 > *Figure 2.1: Block diagram representation of a continuous-time system $y(t) = \mathcal{T}\{x(t)\}$ and a discrete-time system $y[n] = \mathcal{T}\{x[n]\}$.*
 
 **Physical and mathematical examples of systems:**
@@ -66,7 +66,7 @@ Complex systems are built by combining simpler subsystems in three fundamental w
 3. **Feedback Interconnection:** The output $y(t)$ is routed back through a feedback system $\mathcal{T}_2$ and subtracted from (negative feedback) or added to (positive feedback) the input $x(t)$.
    $$e(t) = x(t) \mp \mathcal{T}_2\{y(t)\}, \qquad y(t) = \mathcal{T}_1\{e(t)\}$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.2](./assets/Figure-2.2.png)
 > *Figure 2.2: Basic system interconnections: (a) series (cascade), (b) parallel, and (c) negative feedback.*
 
 ---
@@ -130,7 +130,7 @@ Physical systems occupy three-dimensional space. When a signal propagates throug
    - **Examples:** Transmission lines (coaxial cables, waveguides), antennas, vibrating strings, heat conduction in a metal rod.
      $$\frac{\partial^2 v(z, t)}{\partial z^2} = LC\frac{\partial^2 v(z, t)}{\partial t^2} \qquad \text{(lossless transmission line wave equation)}$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.3](./assets/Figure-2.3.png)
 > *Figure 2.3: Comparison between a lumped-parameter $RLC$ circuit (governed by an ODE) and a distributed-parameter transmission line of incremental sections $\Delta z$ (governed by a PDE).*
 
 > **Key Fact:** In this course, unless stated otherwise, we work exclusively with **lumped-parameter** systems described by ODEs (CT) and difference equations (DT).
@@ -148,7 +148,7 @@ Physical systems occupy three-dimensional space. When a signal propagates throug
   - Memory arises physically from energy-storage elements (capacitors, inductors, masses, springs) in CT, or delay registers ($z^{-1}$) in DT.
   - Dynamic systems are governed by **differential equations, integrals, difference equations, or time shifts**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.4](./assets/Figure-2.4.png)
 > *Figure 2.4: (a) Static system: resistive voltage divider $v_{\text{out}}(t) = R_2/(R_1+R_2)\,v_{\text{in}}(t)$; (b) Dynamic CT system: capacitor $v(t) = \frac{1}{C}\int_{-\infty}^{t} i(\tau)\,d\tau$; (c) Dynamic DT system: unit delay $y[n] = x[n-1]$.*
 
 ---
@@ -163,7 +163,7 @@ Physical systems occupy three-dimensional space. When a signal propagates throug
 - **Non-causal (Anticipative) System:** The output at some instant $t_0$ (or $n_0$) depends on **future** values of the input ($t > t_0$ or $n > n_0$).
 - **Anti-causal System:** A special case of non-causal systems where the output depends *exclusively* on future inputs ($t > t_0$ or $n > n_0$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.5](./assets/Figure-2.5.png)
 > *Figure 2.5: Time-axis dependence for causal vs non-causal systems: a causal system at $t_0$ only uses $x(t)$ for $t \le t_0$, whereas a non-causal system also accesses $t > t_0$.*
 
 #### Key Facts on Causality
@@ -191,7 +191,7 @@ Combining both into a single **Superposition Test**:
 $$\mathcal{T}\{a_1 x_1(t) + a_2 x_2(t)\} = a_1 \mathcal{T}\{x_1(t)\} + a_2 \mathcal{T}\{x_2(t)\}$$
 for **all** inputs $x_1, x_2$ and **all** scalars $a_1, a_2$ (and analogously for DT signals $x_1[n], x_2[n]$). Any system that violates either condition is **non-linear**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.6](./assets/Figure-2.6.png)
 > *Figure 2.6: Block diagram of the superposition test: the output from the weighted sum of inputs (top path) must equal the weighted sum of individual outputs (bottom path).*
 
 #### Crucial Corollary: Zero-Input $\implies$ Zero-Output
@@ -225,7 +225,7 @@ To test any system reliably without algebra errors, always compute two quantitie
    $$y_2(t) = y(t - t_0)$$
 3. **Compare:** If $y_1(t) = y_2(t)$ for all $x(t)$ and all $t_0$, the system is **time-invariant**. Otherwise, it is **time-varying**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.7](./assets/Figure-2.7.png)
 > *Figure 2.7: Shift-before vs shift-after test for time invariance: passing $x(t - t_0)$ through $\mathcal{T}$ must yield the exact same signal as shifting $y(t)$ by $t_0$.*
 
 > **Key Fact:** A system that is both **Linear** (2.2.4) and **Time-Invariant** (2.2.5) is called an **LTI system**. LTI systems are completely characterised by their impulse response $h(t)$ (or $h[n]$) via convolution.
@@ -242,7 +242,7 @@ A system is **BIBO stable** (**B**ounded-**I**nput **B**ounded-**O**utput stable
 $$|x(t)| \le M_x < \infty \implies |y(t)| \le M_y < \infty \quad \forall\, t$$
 (and similarly for DT). If **even one** bounded input produces an unbounded output ($|y(t)| \to \infty$), the system is **BIBO unstable**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.8](./assets/Figure-2.8.png)
 > *Figure 2.8: Response to a bounded unit step input $x(t) = u(t)$: (a) BIBO stable system output remains bounded ($|y(t)| \le M_y$); (b) BIBO unstable system output grows without bound.*
 
 #### Necessary and Sufficient Condition for LTI Systems
@@ -286,7 +286,7 @@ $$x_1(t) \ne x_2(t) \implies \mathcal{T}\{x_1(t)\} \ne \mathcal{T}\{x_2(t)\}$$
 Equivalently, there exists an **inverse system** $\mathcal{T}^{-1}$ such that cascading $\mathcal{T}$ followed by $\mathcal{T}^{-1}$ recovers the exact original input:
 $$\mathcal{T}^{-1}\{\mathcal{T}\{x(t)\}\} = x(t)$$
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.9](./assets/Figure-2.9.png)
 > *Figure 2.9: Invertibility: cascading a system $\mathcal{T}$ with its inverse $\mathcal{T}^{-1}$ yields the identity system, recovering $x(t)$ from $y(t)$.*
 
 - **How to prove invertibility:** Solve the input–output equation algebraically for $x(t)$ (or $x[n]$) in terms of $y(t)$ (or $y[n]$).
@@ -312,7 +312,7 @@ This classification applies primarily to **Discrete-Time LTI systems**, which ar
   $$y[n] + \sum_{k=1}^{N} a_k\,y[n - k] = \sum_{k=0}^{M} b_k\,x[n - k]$$
   where at least one feedback coefficient $a_k \ne 0$ (and there is no pole–zero cancellation making $h[n]$ finite). Because past outputs are fed back indefinitely, a single impulse $\delta[n]$ at $n=0$ keeps recirculating forever.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 2.10](./assets/Figure-2.10.png)
 > *Figure 2.10: (a) Non-recursive FIR filter structure and its finite-duration impulse response $h[n]$; (b) Recursive IIR filter structure with feedback and its infinite-duration decaying impulse response $h[n]$.*
 
 #### Comparison Table: FIR vs IIR Systems

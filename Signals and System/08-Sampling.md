@@ -47,7 +47,7 @@ Converting a continuous-time signal into a digital representation requires three
 
 Together, these three steps form an **Analog-to-Digital Converter (ADC)**. After digital processing, a **Digital-to-Analog Converter (DAC)** reconstructs a continuous-time signal from the processed samples.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.1](./assets/Figure-8.1.png)
 > *Figure 8.1: End-to-end digital signal processing chain: continuous-time input $x(t)$, anti-aliasing filter, sampler, quantiser/encoder (ADC), digital signal processor (DSP), DAC / reconstruction filter, and reconstructed output $\hat{x}(t)$.*
 
 ```mermaid
@@ -79,7 +79,7 @@ $$x[n] = x(t)\big|_{t = nT_s} = x(nT_s), \quad n \in \mathbb{Z}$$
 | **Sampling frequency (rate)** | $f_s$ | $f_s = \dfrac{1}{T_s}$ | $\text{Hz}$ (or samples/s) |
 | **Angular sampling frequency** | $\omega_s$ | $\omega_s = 2\pi f_s = \dfrac{2\pi}{T_s}$ | $\text{rad/s}$ |
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.2](./assets/Figure-8.2.png)
 > *Figure 8.2: Uniform sampling of a continuous-time signal $x(t)$ at intervals $T_s$ to produce the discrete-time sequence $x[n] = x(nT_s)$.*
 
 ### Remarks
@@ -175,7 +175,7 @@ $$f_s \ge 2f_m \qquad \text{and} \qquad T_s \le \frac{1}{2f_m}$$
 
 When this condition holds, the $n = 0$ copy $\frac{1}{T_s}X(\omega)$ sits cleanly separated from all other copies, and passing $x_s(t)$ through an ideal low-pass filter of gain $T_s$ and cutoff $\omega_c \in (\omega_m, \omega_s - \omega_m)$ recovers $X(\omega)$—and hence $x(t)$—with zero error.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.3](./assets/Figure-8.3.png)
 > *Figure 8.3: Spectrum $X(\omega)$ of a signal band-limited to $|\omega| \le \omega_m$, and the replicated spectrum $X_s(\omega) = \frac{1}{T_s}\sum_{n=-\infty}^{\infty} X(\omega - n\omega_s)$ when $\omega_s > 2\omega_m$, showing the ideal low-pass reconstruction filter passband.*
 
 > **Key Fact (Boundary Case $f_s = 2f_m$):**
@@ -206,7 +206,7 @@ For a real low-pass signal band-limited to a maximum frequency $f_m$ Hz ($\omega
 | **Critical (Nyquist) sampling** | $f_s = 2f_m$ | Adjacent replicas touch at $\pm f_m$ (zero guard band) | Requires an unrealisable brick-wall LPF; fails for sinusoids at $f_m$ sampled at zero crossings |
 | **Under-sampling** | $f_s < 2f_m$ | Adjacent replicas overlap and add | **Aliasing** occurs; $x(t)$ cannot be recovered |
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.4](./assets/Figure-8.4.png)
 > *Figure 8.4: Sampled spectrum $X_s(\omega)$ in the three regimes: (a) over-sampling ($\omega_s > 2\omega_m$) with guard band, (b) critical sampling ($\omega_s = 2\omega_m$) with touching replicas, and (c) under-sampling ($\omega_s < 2\omega_m$) with overlapping replicas (aliasing).*
 
 ---
@@ -247,7 +247,7 @@ The mapping from any true input frequency $f_0 \ge 0$ to its apparent frequency 
 - For $f_s \le f_0 \le \frac{3f_s}{2}$: $f_a = f_0 - f_s$.
 - For $\frac{3f_s}{2} \le f_0 \le 2f_s$: $f_a = 2f_s - f_0$, and so on.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.5](./assets/Figure-8.5.png)
 > *Figure 8.5: (a) Frequency folding diagram plotting apparent (aliased) frequency $f_a \in [0, f_s/2]$ versus input frequency $f_0$, showing folding at odd multiples of $f_s/2$. (b) Spectral overlap in $X_s(\omega)$ when $\omega_s < 2\omega_m$, showing high-frequency tails folding into $[-\omega_s/2, \omega_s/2]$.*
 
 > **Key Facts about Aliasing:**
@@ -271,7 +271,7 @@ An ideal brick-wall LPF with cutoff $f_s/2$ is physically unrealisable (non-caus
 - **Transition band:** $f_p < f < f_{\text{stop}}$ (finite roll-off).
 - **Stopband:** $f \ge f_{\text{stop}}$ (attenuation exceeds the required dynamic range, e.g., $> 60\text{ dB}$).
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.6](./assets/Figure-8.6.png)
 > *Figure 8.6: Practical anti-aliasing filter magnitude response $|H_{aa}(f)|$ showing passband $f_p$, transition band $[f_p, f_{\text{stop}}]$, and stopband $f \ge f_{\text{stop}}$, along with the condition $f_s - f_{\text{stop}} \ge f_p$ that keeps aliased stopband energy out of the useful passband $[0, f_p]$.*
 
 Although components in the transition band $[f_p, f_{\text{stop}}]$ may still exceed $f_s/2$, we only need to ensure that they do **not** fold back into the useful passband $[0, f_p]$ (any aliasing into $[f_p, f_s/2]$ can later be removed by a sharp digital LPF). The lowest frequency in the stopband is $f_{\text{stop}}$, which folds to $f_s - f_{\text{stop}}$. Requiring $f_s - f_{\text{stop}} \ge f_p$ gives:
@@ -301,7 +301,7 @@ $$X_s(\omega) = \frac{1}{T_s} \sum_{n=-\infty}^{\infty} X(\omega - n\omega_s)$$
 - **Key property:** Every spectral replica $X(\omega - n\omega_s)$ has the **exact same constant scaling factor** $\frac{1}{T_s}$ and zero frequency distortion.
 - **Limitation:** Physically unrealisable because ideal impulses have zero duration ($\tau \to 0$) and infinite amplitude. It serves as the theoretical benchmark for all other sampling schemes.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.7](./assets/Figure-8.7.png)
 > *Figure 8.7: Ideal (impulse) sampling: (a) continuous-time signal $x(t)$, (b) impulse train $\delta_{T_s}(t)$, (c) sampled signal $x_s(t)$, and (d) spectrum $X_s(\omega)$ with uniform replica heights $\frac{1}{T_s}$.*
 
 ---
@@ -344,7 +344,7 @@ $$X_{\text{nat}}(\omega) = \sum_{n=-\infty}^{\infty} c_n\, X(\omega - n\omega_s)
 > **Key Observation:**
 > Each $n$-th spectral replica $X(\omega - n\omega_s)$ is scaled by a **constant** weight $c_n = \frac{A\tau}{T_s}\text{sinc}\left(\frac{n\tau}{T_s}\right)$. For the $n = 0$ baseband replica, $\text{sinc}(0) = 1$, so the baseband term is simply $\frac{A\tau}{T_s} X(\omega)$. Thus, **natural sampling introduces zero amplitude distortion** in the baseband, and $x(t)$ can be recovered exactly by an ideal LPF of gain $\frac{T_s}{A\tau}$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.8](./assets/Figure-8.8.png)
 > *Figure 8.8: Natural sampling: (a) $x(t)$ and rectangular pulse train $p(t)$, (b) naturally sampled signal $x_{\text{nat}}(t)$ whose pulse tops follow $x(t)$, and (c) spectrum $X_{\text{nat}}(\omega)$ showing replicas weighted by the discrete $\text{sinc}(n\tau/T_s)$ envelope.*
 
 ---
@@ -393,7 +393,7 @@ $$H_{\text{eq}}(f) = \frac{1}{\text{sinc}(f\tau)} = \frac{\pi f \tau}{\sin(\pi f
 
 *(If the pulse width is very small, $\tau \ll T_s$, then $f_m \tau \ll 1$ and $\text{sinc}(f\tau) \approx 1$, making the aperture effect negligible.)*
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.9](./assets/Figure-8.9.png)
 > *Figure 8.9: Flat-top sampling: (a) flat-top sampled waveform $x_{\text{flat}}(t)$ with pulse width $\tau$, (b) spectrum $X_{\text{flat}}(f)$ multiplied by the continuous $\text{sinc}(f\tau)$ envelope showing passband droop (aperture effect), and (c) equaliser magnitude response $H_{\text{eq}}(f) = 1/\text{sinc}(f\tau)$ over $|f| \le f_m$.*
 
 ### Comparison of Sampling Techniques
@@ -457,7 +457,7 @@ $$x(t) = x_s(t) * h_r(t) = \sum_{n=-\infty}^{\infty} x(nT_s)\, h_r(t - nT_s) = \
 - **Zero inter-sample interference at $t = kT_s$:** Since $\text{sinc}(k - n) = 1$ for $k = n$ and $0$ for all $k \ne n$, at every sampling instant $t = kT_s$ only the $n = k$ term is non-zero, yielding $x(kT_s)$ exactly. Between samples, all $\text{sinc}$ tails add constructively to form the smooth continuous-time waveform $x(t)$.
 - **Non-causality and unrealisability:** Because $h_r(t) = \text{sinc}(t/T_s)$ is non-zero for $t < 0$ and extends over $(-\infty, \infty)$, computing $x(t)$ at any instant requires infinitely many past *and future* samples. Hence, ideal reconstruction is physically unrealisable in real time.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.10](./assets/Figure-8.10.png)
 > *Figure 8.10: Ideal reconstruction: (a) ideal LPF frequency response $H_r(\omega)$, (b) its non-causal impulse response $h_r(t) = \text{sinc}(t/T_s)$, and (c) Whittaker–Shannon interpolation showing individual weighted $\text{sinc}$ pulses summing to reconstruct $x(t)$.*
 
 ---
@@ -476,7 +476,7 @@ $$h_{\text{ZOH}}(t) = u(t) - u(t - T_s) = \text{rect}\left(\frac{t - T_s/2}{T_s}
 
 Indeed, $x_s(t) * h_{\text{ZOH}}(t) = \sum_{n=-\infty}^{\infty} x(nT_s)\, h_{\text{ZOH}}(t - nT_s) = \hat{x}_{\text{ZOH}}(t)$. Because $h_{\text{ZOH}}(t) = 0$ for $t < 0$, the ZOH is **causal and physically realisable**.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.11](./assets/Figure-8.11.png)
 > *Figure 8.11: Zero-Order Hold: (a) causal impulse response $h_{\text{ZOH}}(t) = u(t) - u(t - T_s)$, and (b) staircase output $\hat{x}_{\text{ZOH}}(t)$ superimposed on the original continuous-time signal $x(t)$.*
 
 ---
@@ -525,7 +525,7 @@ $$H_{\text{ZOH}}(\omega) = T_s\,\text{sinc}\left(\frac{\omega T_s}{2\pi}\right) 
 
 > **Practical DAC Architecture:** Because a ZOH leaves $-13.3\text{ dB}$ sidelobe images and introduces a $\text{sinc}(fT_s)$ droop, a practical DAC is followed by an **analog smoothing (reconstruction) LPF** to remove the staircase corners (high-frequency images), and—when flat passband response is critical—a digital $\text{sinc}^{-1}$ pre-equaliser before the DAC.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.12](./assets/Figure-8.12.png)
 > *Figure 8.12: Frequency response of the Zero-Order Hold: (a) magnitude $|H_{\text{ZOH}}(\omega)|$ compared with the ideal reconstruction filter $|H_r(\omega)|$, showing zeros at $n\omega_s$, $-3.92\text{ dB}$ droop at $\omega_s/2$, and sidelobes; (b) linear phase $\angle H_{\text{ZOH}}(\omega)$ with slope $-T_s/2$ (plus $\pm\pi$ phase jumps at spectral zeros).*
 
 ---
@@ -593,5 +593,5 @@ $$f_{s,\min} = \frac{2f_H}{k} = \frac{2f_H}{\lfloor f_H / B \rfloor}$$
    - When $k$ is **odd**, the replica falling in $[0, f_s/2]$ comes from a negative-frequency shift (**spectrally inverted**, which is easily un-flipped in DSP if needed).
 4. **Reconstruction:** Unlike low-pass signals (which are reconstructed with an LPF), a bandpass signal is reconstructed from its samples using an **ideal bandpass filter** centered on $[f_L, f_H]$ with passband gain $T_s$.
 
-> **[ INSERT FIGURE HERE ]**
+![Figure 8.13](./assets/Figure-8.13.png)
 > *Figure 8.13: Bandpass sampling: (a) bandpass spectrum on $[-f_H, -f_L] \cup [f_L, f_H]$, (b) interleaved spectral replicas for $f_s = 2f_H/k$ showing the $(k-1)$-th and $k$-th negative-frequency replicas straddling $[f_L, f_H]$ without overlap, and (c) normalised allowable sampling rate $f_s/B$ versus $f_H/B$ (the classic bandpass sampling wedge diagram).*
