@@ -4,6 +4,33 @@
 
 ---
 
+```mermaid
+mindmap
+  root(("Chapter 6 - Signal Transmission"))
+    "LTI Systems"
+      "Linearity and Time-Invariance"
+      "Impulse Response h(t) and h[n]"
+      "Convolution Integral and Sum"
+      "Unit Step Response s(t)"
+    "System Properties"
+      "Commutative, Distributive, Associative"
+      "Memoryless vs Memory"
+      "Causality - h(t) = 0 for t less than 0"
+      "BIBO Stability - Absolutely Integrable"
+      "Invertibility"
+    "Frequency Domain"
+      "Eigenfunctions and H(s), H(w)"
+      "Magnitude and Phase Response"
+      "Poles and Zeros"
+    "Transmission and Filtering"
+      "Distortionless Transmission"
+      "Phase Delay and Group Delay"
+      "Signal vs System Bandwidth"
+      "Ideal Filters - Non-Causal"
+      "Paley-Wiener Criterion"
+      "Rise Time and Bandwidth Trade-off"
+```
+
 ## 6.1 Introduction
 
 In the preceding chapters we focused on representing and analysing **signals** in the time domain (via elementary functions) and in the frequency domain (via Fourier series and the Fourier transform). In real engineering applications—such as audio amplifiers, wireless communication channels, biomedical instrumentation, and control loops—signals do not exist in isolation; they are **transmitted through physical systems**.
@@ -280,14 +307,6 @@ $$h[n] = s[n] - s[n - 1]$$
 **Why is $s(t)$ so useful?**
 In a lab, generating a true Dirac impulse $\delta(t)$ (infinite height, zero width) is impossible, whereas generating a unit step $u(t)$ (flipping a switch from $0\text{ V}$ to $1\text{ V}$) is trivial. Engineers measure $s(t)$ on an oscilloscope and differentiate it to obtain $h(t)$.
 
-**Worked Example:**
-An LTI system has impulse response $h(t) = 3e^{-2t}u(t)$. Find its unit step response $s(t)$.
-- For $t < 0$: $h(\tau) = 0$ for all $\tau \le t < 0$, so $s(t) = 0$.
-- For $t \ge 0$:
-  $$s(t) = \int_{-\infty}^{t} 3e^{-2\tau}u(\tau)\,d\tau = \int_{0}^{t} 3e^{-2\tau}\,d\tau = 3\left[\frac{e^{-2\tau}}{-2}\right]_{0}^{t} = \frac{3}{2}\left(1 - e^{-2t}\right)$$
-- Combining both regions: $s(t) = \frac{3}{2}\left(1 - e^{-2t}\right)u(t)$.
-- *Check:* $\frac{ds(t)}{dt} = \frac{3}{2}(2e^{-2t})u(t) + \frac{3}{2}(1 - e^0)\delta(t) = 3e^{-2t}u(t) = h(t)$. $\checkmark$
-
 > **[ INSERT FIGURE HERE ]**
 > *Figure 6.6: Impulse response $h(t) = 3e^{-2t}u(t)$ and its corresponding unit step response $s(t) = \frac{3}{2}(1 - e^{-2t})u(t)$, illustrating that $s(t)$ is the running integral of $h(t)$.*
 
@@ -407,6 +426,19 @@ The corresponding impulse response is $h(t) = K\,\delta(t - t_d)$.
 > **[ INSERT FIGURE HERE ]**
 > *Figure 6.8: Magnitude response $|H(\omega)| = K$ and phase response $\theta(\omega) = -\omega t_d$ of an ideal distortionless transmission system, along with an example input $x(t)$ and delayed, scaled output $y(t) = K x(t - t_d)$.*
 
+```mermaid
+flowchart LR
+  X["Input Signal x(t) or X(w)"] -->|"Time Domain: y(t) = x(t) * h(t)"| TD["Impulse Response h(t)"]
+  X -->|"Frequency Domain: Y(w) = H(w) X(w)"| FD["Transfer Function H(w)"]
+  TD --> Y["Output Signal y(t) or Y(w)"]
+  FD --> Y
+  FD --> D{"Distortionless Conditions?"}
+  D -->|"1. Constant Gain"| M["Magnitude |H(w)| = K"]
+  D -->|"2. Linear Phase"| P["Phase theta(w) = -w td"]
+  M --> DT["Exact Scaled and Delayed Replica: y(t) = K x(t - td)"]
+  P --> DT
+```
+
 ---
 
 ### Phase Delay and Group Delay
@@ -473,17 +505,6 @@ $$20\log_{10}\left(\frac{|H(\omega_{3\text{dB}})|}{|H(\omega)|_{\max}}\right) = 
 At this frequency, the output power/energy spectral density $|Y(\omega)|^2 = |H(\omega)|^2 |X(\omega)|^2$ is **halved** relative to the passband.
 - For a **low-pass** system: $B_{\text{sys}} = f_{3\text{dB}}$ (in Hz) or $W_{\text{sys}} = \omega_{3\text{dB}}$ (in rad/s).
 - For a **band-pass** system: $B_{\text{sys}} = f_2 - f_1$, where $f_1$ and $f_2$ are the lower and upper $-3\text{ dB}$ frequencies around the center frequency $f_0$.
-
-### Worked Example: First-Order RC Low-Pass Filter
-Consider a series RC circuit with input $v_{\text{in}}(t) = x(t)$ and output across the capacitor $v_{\text{out}}(t) = y(t)$.
-By voltage division in the frequency domain ($Z_C = \frac{1}{j\omega C}$):
-$$H(\omega) = \frac{1/(j\omega C)}{R + 1/(j\omega C)} = \frac{1}{1 + j\omega RC}$$
-Its magnitude and phase responses are:
-$$|H(\omega)| = \frac{1}{\sqrt{1 + (\omega RC)^2}}, \qquad \theta(\omega) = -\arctan(\omega RC)$$
-The maximum magnitude is $|H(0)| = 1$. Setting $|H(\omega_{3\text{dB}})| = \frac{1}{\sqrt{2}}$:
-$$\frac{1}{\sqrt{1 + (\omega_{3\text{dB}} RC)^2}} = \frac{1}{\sqrt{2}} \implies (\omega_{3\text{dB}} RC)^2 = 1 \implies \omega_{3\text{dB}} = \frac{1}{RC}\text{ rad/s}$$
-In Hertz, the $3\text{ dB}$ system bandwidth is:
-$$B = f_{3\text{dB}} = \frac{\omega_{3\text{dB}}}{2\pi} = \frac{1}{2\pi RC}\text{ Hz}$$
 
 ### Signal Bandwidth vs. System Bandwidth
 For faithful (low-distortion) transmission of a signal through a system:
@@ -612,6 +633,16 @@ Let us examine what makes the Paley-Wiener integral $\int_{-\infty}^{\infty} \fr
 > **[ INSERT FIGURE HERE ]**
 > *Figure 6.12: Paley-Wiener criterion comparison: (a) Ideal LPF ($|H(\omega)|=0$ on a band $\implies$ violates), (b) Gaussian filter ($|H(\omega)|=e^{-a\omega^2}$ decays too fast $\implies$ violates), and (c) Practical RC/Butterworth LPF ($|H(\omega)|$ decays algebraically $\implies$ satisfies).*
 
+```mermaid
+flowchart TD
+  H["Desired Magnitude Response |H(w)|"] --> PW{"Satisfies Paley-Wiener Integral?"}
+  PW -->|"No: Zero on finite band (Ideal LPF/HPF/BPF)"| NC1["Non-Causal: sinc(t) extends to t less than 0"]
+  PW -->|"No: Decays too fast (Gaussian Filter)"| NC2["Non-Causal: Gaussian tail for t less than 0"]
+  PW -->|"Yes: Non-zero almost everywhere and algebraic decay"| CA["Physically Realizable Causal Filter"]
+  CA --> MP["Pair with Causal Phase (Butterworth, Chebyshev, Bessel)"]
+  CA --> RT["Finite Bandwidth Implies Rise Time Trade-off (tr * B approx 0.35)"]
+```
+
 ---
 
 ## 6.11 Relationship between Bandwidth and Rise Time
@@ -681,10 +712,3 @@ $$\boxed{t_r \cdot B \approx 0.35}$$
    - **Narrower bandwidth ($B \downarrow$):** High frequencies are heavily attenuated $\implies$ **longer (slower) rise time ($t_r \uparrow$)**.
 2. **Higher-Order Systems:**
    For higher-order low-pass filters with small overshoot (e.g., Gaussian or multi-stage RC/Butterworth filters), the product $t_r \cdot B$ remains on the same order of magnitude, typically in the range **$0.35 \le t_r \cdot B \le 0.45$** (for an ideal brick-wall LPF, the $10\%\text{--}90\%$ rise time satisfies $t_r \cdot B \approx 0.44$, and the $0\%\text{--}100\%$ tangent rise time satisfies $t_r \cdot B = 0.5$).
-
-### Worked Numerical Example
-**Problem:** An oscilloscope vertical amplifier behaves like a first-order low-pass system with a $3\text{ dB}$ bandwidth of $B = 100\text{ MHz}$.
-1. What is its $10\%\text{--}90\%$ rise time $t_r$?
-   $$t_r \approx \frac{0.35}{B} = \frac{0.35}{100 \times 10^6\text{ Hz}} = 3.5 \times 10^{-9}\text{ s} = 3.5\text{ ns}$$
-2. If you want to measure a digital clock edge whose true rise time is $1\text{ ns}$ with minimal distortion, is a $100\text{ MHz}$ oscilloscope fast enough?
-   **No!** Because the scope's own rise time ($3.5\text{ ns}$) is much slower than the signal's rise time ($1\text{ ns}$), the displayed edge will be dominated by the oscilloscope ($t_{r,\text{measured}} \approx \sqrt{t_{r,\text{sig}}^2 + t_{r,\text{scope}}^2} \approx \sqrt{1^2 + 3.5^2} \approx 3.64\text{ ns}$). To measure a $1\text{ ns}$ edge accurately, you need $t_{r,\text{scope}} \le 0.3\text{ ns}$, i.e., $B \ge \frac{0.35}{0.3\text{ ns}} \approx 1.17\text{ GHz}$.

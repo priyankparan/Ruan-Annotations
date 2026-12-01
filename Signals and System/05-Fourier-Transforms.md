@@ -4,6 +4,34 @@
 
 ---
 
+```mermaid
+mindmap
+  root((Fourier Transforms))
+    CTFS to CTFT
+      Aperiodic signals as T0 to infinity
+      Continuous spectrum X of omega
+      Spectral density units V per Hz
+    Magnitude and Phase
+      Cartesian vs Polar form
+      Conjugate symmetry for real signals
+      Even magnitude and odd phase
+    Existence Conditions
+      Dirichlet L1 conditions
+      Finite energy L2 signals
+      Distributional impulses for power signals
+    Standard Pairs and Properties
+      12 fundamental transform pairs
+      17 CTFT properties and proofs
+      Duality and Parseval energy theorem
+    Periodic Signals and LTI Systems
+      Impulse train at harmonics
+      Frequency response H of omega
+      Differential equations to algebra
+    Hilbert Transform
+      All-pass quadrature phase shifter
+      Analytic signal one-sided spectrum
+```
+
 ## 5.1 Introduction
 
 In Chapter 4, we saw that any **periodic** continuous-time signal $x_p(t)$ with period $T_0$ can be decomposed into a discrete sum of harmonically related complex exponentials $e^{jn\omega_0 t}$ (where $\omega_0 = \frac{2\pi}{T_0}$) using the **Continuous-Time Fourier Series (CTFS)**. Its spectrum is a **line spectrum**: energy exists only at discrete frequencies $\omega = n\omega_0$ ($n = 0, \pm 1, \pm 2, \ldots$).
@@ -85,6 +113,15 @@ We denote a Fourier transform pair compactly by:
 $$x(t) \stackrel{\mathcal{F}}{\longleftrightarrow} X(\omega)$$
 
 > **Key Fact (Units & Physical Meaning):** Notice that $c_n$ has the same units as $x(t)$ (e.g., Volts), whereas $X(\omega) = T_0 c_n$ has units of $\text{V}\cdot\text{s} = \text{V/Hz}$. Thus $X(\omega)$ is a **spectral density** (amplitude per unit frequency), not an amplitude at a single frequency. The contribution to $x(t)$ from an infinitesimal band $d\omega$ around $\omega$ is $\frac{1}{2\pi} X(\omega) d\omega$.
+
+```mermaid
+flowchart LR
+  A["Periodic Extension x_T0(t)"] --> B["CTFS Coefficients c_n"]
+  B --> C["Envelope Relation T0 * c_n = X(n * omega_0)"]
+  C --> D["Limit as T0 -> inf and omega_0 -> d_omega"]
+  D --> E["Forward CTFT Integral X(omega)"]
+  E --> F["Inverse CTFT Integral x(t)"]
+```
 
 ---
 
@@ -832,15 +869,6 @@ Solving for the frequency response $H(\omega) = \frac{Y(\omega)}{X(\omega)}$:
 
 $$H(\omega) = \frac{\sum_{m=0}^{M} b_m (j\omega)^m}{\sum_{k=0}^{N} a_k (j\omega)^k}$$
 
-#### Worked Example: First-Order RC Low-Pass Filter
-An RC low-pass filter has differential equation $RC \frac{dy(t)}{dt} + y(t) = x(t)$. Taking the FT:
-
-$$(j\omega RC + 1) Y(\omega) = X(\omega) \quad \Longrightarrow \quad H(\omega) = \frac{1}{1 + j\omega RC} = \frac{1/RC}{(1/RC) + j\omega}$$
-
-- **Impulse response** (via Section 5.5.2 with $a = \frac{1}{RC}$): $h(t) = \frac{1}{RC} e^{-t/RC} u(t)$.
-- **Step response** ($x(t) = u(t)$): $Y(\omega) = \frac{1}{1 + j\omega RC}\left(\pi\delta(\omega) + \frac{1}{j\omega}\right) = \pi\delta(\omega) + \frac{1}{j\omega} - \frac{1}{(1/RC) + j\omega}$, whose inverse FT is:
-  $$y(t) = \big(1 - e^{-t/RC}\big) u(t)$$
-
 ---
 
 ## 5.9 Introduction to Hilbert Transform
@@ -908,3 +936,14 @@ $$Z(\omega) = X(\omega) + j\big[-j\,\text{sgn}(\omega) X(\omega)\big] = \big[1 +
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 5.19: Spectrum of a real signal X(\omega) (two-sided) vs. the spectrum of its analytic signal Z(\omega) = 2u(\omega)X(\omega) (one-sided, negative frequencies suppressed).*
+
+```mermaid
+flowchart TD
+  A["Signum Pair: sgn(t) <-> 2 / (j * omega)"] -->|"Apply Duality Property"| B["Hilbert Kernel: 1 / (pi * t) <-> -j * sgn(omega)"]
+  C["Real Signal x(t) with Spectrum X(omega)"] --> D["Hilbert Transform: x_hat(t) = x(t) * 1/(pi*t)"]
+  B --> D
+  D --> E["Frequency Domain: X_hat(omega) = -j * sgn(omega) * X(omega)"]
+  C --> F["Analytic Signal: z(t) = x(t) + j * x_hat(t)"]
+  D --> F
+  F --> G["One-Sided Spectrum: Z(omega) = 2 * u(omega) * X(omega)"]
+```

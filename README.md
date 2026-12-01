@@ -5,6 +5,7 @@ Personal study notes and concept indices.
 ## Signals and Systems
 
 - [EC-Concepts.md](./Signals%20and%20System/EC-Concepts.md) — Full syllabus and concept index
+- [FIGURES-CHECKLIST.md](./Signals%20and%20System/FIGURES-CHECKLIST.md) — Checklist of all 148 figure placeholders across Chapters 1–12
 1. [01-Signals.md](./Signals%20and%20System/01-Signals.md) — Chapter 1: Signals
 2. [02-Systems.md](./Signals%20and%20System/02-Systems.md) — Chapter 2: Systems
 3. [03-Signal-Analysis.md](./Signals%20and%20System/03-Signal-Analysis.md) — Chapter 3: Signal Analysis

@@ -4,6 +4,29 @@
 
 ---
 
+```mermaid
+mindmap
+  root((Chapter 3 Signal Analysis))
+    Motivation
+      Linearity and Superposition
+      Energy and Power Accounting
+      Optimal MMSE Approximation
+    Vector-to-Signal Analogy
+      Inner Product and Norm
+      Optimal Projection Constant
+      Orthogonality Principle
+      Graphical Area Evaluation
+    Orthogonal Signal Space
+      Mutually Orthogonal Basis
+      Independent Coefficients
+      Bessels Inequality
+      Completeness and Parsevals Identity
+    Complex Signal Space
+      Conjugate Inner Product
+      Non-negative Energy
+      Complex Parsevals Identity
+```
+
 ## 3.1 Introduction
 
 In Chapter 1 and Chapter 2, we classified signals and studied how systems process them in the time domain. However, analyzing complex signals (such as speech, ECG, radar echoes, or communication waveforms) directly in the time domain is often difficult because arbitrary waveforms do not reveal their frequency content, bandwidth, or energy distribution at a glance.
@@ -126,6 +149,24 @@ $$\int_{t_1}^{t_2} f_1(t) f_2(t)\,dt = 0$$
 
 Two real signals $f_1(t)$ and $f_2(t)$ satisfying this condition are said to be **mutually orthogonal over the interval $[t_1, t_2]$**.
 
+```mermaid
+flowchart LR
+  subgraph V["Euclidean Vector Space"]
+    V1["Vectors A1 and A2"] --> V2["Dot Product A1 . A2"]
+    V2 --> V3["Projection c12 = Dot / NormSq"]
+    V3 --> V4["Error e orthogonal to A2"]
+  end
+  subgraph S["Signal Space on t1 to t2"]
+    S1["Signals f1 and f2"] --> S2["Integral of f1 times f2"]
+    S2 --> S3["Projection c12 = Integral / Energy"]
+    S3 --> S4["Error e orthogonal to f2"]
+  end
+  V1 -. "Analogy" .-> S1
+  V2 -. "Analogy" .-> S2
+  V3 -. "Analogy" .-> S3
+  V4 -. "Analogy" .-> S4
+```
+
 | Concept | Vector Space ($\mathbb{R}^N$) | Signal Space on $[t_1, t_2]$ |
 |---|---|---|
 | **Object** | Vector $\mathbf{A}$ | Function $f(t)$ |
@@ -155,39 +196,6 @@ To evaluate $c_{12} = \dfrac{\int_{t_1}^{t_2} f_1(t) f_2(t)\,dt}{\int_{t_1}^{t_2
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 3.3: Graphical evaluation of $c_{12}$ for a triangular/ramp signal $f_1(t)$ projected onto a bipolar rectangular pulse $f_2(t)$ over $[0, 2]$. Shown vertically aligned: $f_1(t)$, $f_2(t)$, the product $f_1(t)f_2(t)$ with shaded positive/negative areas, and $f_2^2(t)$.*
-
-### Worked Example 3.1 (Graphical Evaluation)
-Let $f_1(t) = t$ for $0 \le t \le 2$, and let $f_2(t)$ be the bipolar rectangular pulse:
-
-$$f_2(t) = \begin{cases} +1, & 0 \le t < 1 \\ -1, & 1 \le t \le 2 \end{cases}$$
-
-Find the component $c_{12}$ of $f_2(t)$ contained in $f_1(t)$ over $[0, 2]$, and compute the resulting minimum mean-square error.
-
-**Solution:**
-1. **Product $p(t) = f_1(t) f_2(t)$:**
-   - On $[0, 1)$: $p(t) = t \cdot (+1) = t$ (a right triangle of base $1$ and height $1$).
-     $$\text{Area}_1 = +\frac{1}{2}(1)(1) = +0.5$$
-   - On $[1, 2]$: $p(t) = t \cdot (-1) = -t$ (a trapezoid below the axis with parallel vertical sides of heights $-1$ and $-2$, and width $1$).
-     $$\text{Area}_2 = -\frac{1 + 2}{2}(1) = -1.5$$
-   - Total numerator integral:
-     $$\int_0^2 f_1(t) f_2(t)\,dt = 0.5 - 1.5 = -1.0$$
-
-2. **Squared waveform $f_2^2(t)$:**
-   - Since $f_2(t) = \pm 1$ everywhere on $[0, 2]$, $f_2^2(t) = 1$ on $[0, 2]$ (a rectangle of width $2$ and height $1$).
-   - Denominator integral:
-     $$\int_0^2 f_2^2(t)\,dt = (2)(1) = 2.0$$
-
-3. **Projection constant $c_{12}$:**
-   $$c_{12} = \frac{-1.0}{2.0} = -0.5$$
-   So the best approximation of $f_1(t) = t$ by $f_2(t)$ on $[0, 2]$ is $\hat{f}_1(t) = -0.5 f_2(t)$.
-
-4. **Minimum Mean-Square Error:**
-   Using $\varepsilon_{\min} = \frac{1}{2}\left[\int_0^2 f_1^2(t)\,dt - c_{12}^2 \int_0^2 f_2^2(t)\,dt\right]$:
-   - $\int_0^2 t^2\,dt = \left[\frac{t^3}{3}\right]_0^2 = \frac{8}{3}$
-   - $c_{12}^2 \int_0^2 f_2^2(t)\,dt = (-0.5)^2 (2) = 0.5$
-   - $\varepsilon_{\min} = \frac{1}{2}\left(\frac{8}{3} - \frac{1}{2}\right) = \frac{1}{2}\left(\frac{13}{6}\right) = \frac{13}{12} \approx 1.0833$.
-
-*(Notice how fast and error-free the area method is for piecewise signals!)*
 
 ---
 
@@ -237,6 +245,18 @@ $$\int_{t_1}^{t_2} g_m(t) g_n(t)\,dt = \begin{cases} 0, & m \ne n \\ K_n, & m = 
 
 where $K_n = \int_{t_1}^{t_2} g_n^2(t)\,dt > 0$ is the energy of the $n$-th basis signal $g_n(t)$ over $[t_1, t_2]$.
 - If $K_n = 1$ for all $n$, the set $\{g_n(t)\}$ is **orthonormal** on $[t_1, t_2]$.
+
+```mermaid
+flowchart TD
+  A["Given Signal f and Interval t1 to t2"] --> B["Select Orthogonal Basis g1 to gN"]
+  B --> C["Compute Basis Energies Kn"]
+  C --> D["Compute Independent Coefficients cn"]
+  D --> E["Form N-Term Approximation fN"]
+  E --> F["Evaluate Minimum MSE and Bessels Inequality"]
+  F --> G{"Is Basis Complete as N approaches infinity?"}
+  G -- "Yes" --> H["MSE approaches 0 and Parsevals Identity Holds"]
+  G -- "No" --> I["Residual Error Remains and Bessels Inequality is Strict"]
+```
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 3.5: The first four Walsh functions $W_0(t), W_1(t), W_2(t), W_3(t)$ on $[0, 1]$, illustrating a mutually orthogonal (in fact orthonormal) set of piecewise-constant signals taking values $\pm 1$.*
@@ -371,84 +391,11 @@ This is the infinite-dimensional **Pythagorean Theorem**: the squared length (en
 | **Walsh Functions** $\{W_n(t)\}_{n=0}^\infty$ | $[0, 1]$ | $1$ | Digital communications, CDMA, fast Hadamard transform |
 | **Legendre Polynomials** $\{P_n(t)\}_{n=0}^\infty$ | $[-1, 1]$ | $\frac{2}{2n+1}$ | Antenna radiation, spherical harmonics |
 
----
-
-### Worked Example 3.2 (Approximating a Square Wave with Sinusoids)
-
-Consider the odd bipolar square wave $f(t)$ over $[0, 2\pi]$:
-
-$$f(t) = \begin{cases} +1, & 0 < t < \pi \\ -1, & \pi < t < 2\pi \end{cases}$$
-
-Approximate $f(t)$ using the mutually orthogonal set of sine functions $\{\sin t, \sin 2t, \sin 3t, \ldots\}$ over $[0, 2\pi]$, compute the first three non-zero terms, and track the mean-square error $\varepsilon_N$.
-
-**Solution:**
-
-1. **Verify orthogonality and find $K_n$ on $[0, 2\pi]$:**
-   For integers $m, n \ge 1$:
-   $$\int_0^{2\pi} \sin(mt)\sin(nt)\,dt = \frac{1}{2}\int_0^{2\pi} \big[\cos((m-n)t) - \cos((m+n)t)\big]\,dt = \begin{cases} 0, & m \ne n \\ \pi, & m = n \end{cases}$$
-   So $K_n = \pi$ for every $n \ge 1$.
-
-2. **Compute the coefficients $c_n$:**
-   $$c_n = \frac{1}{K_n} \int_0^{2\pi} f(t) \sin(nt)\,dt = \frac{1}{\pi} \left[ \int_0^\pi (+1)\sin(nt)\,dt + \int_\pi^{2\pi} (-1)\sin(nt)\,dt \right]$$
-   Evaluate each integral:
-   $$\int_0^\pi \sin(nt)\,dt = \left[-\frac{\cos(nt)}{n}\right]_0^\pi = \frac{1 - \cos(n\pi)}{n} = \frac{1 - (-1)^n}{n}$$
-   $$\int_\pi^{2\pi} -\sin(nt)\,dt = \left[\frac{\cos(nt)}{n}\right]_\pi^{2\pi} = \frac{\cos(2n\pi) - \cos(n\pi)}{n} = \frac{1 - (-1)^n}{n}$$
-   Adding both parts:
-   $$c_n = \frac{2[1 - (-1)^n]}{n\pi} = \begin{cases} \dfrac{4}{n\pi}, & n \text{ odd } (1, 3, 5, \ldots) \\ 0, & n \text{ even } (2, 4, 6, \ldots) \end{cases}$$
-   Specifically:
-   $$c_1 = \frac{4}{\pi} \approx 1.2732, \qquad c_3 = \frac{4}{3\pi} \approx 0.4244, \qquad c_5 = \frac{4}{5\pi} \approx 0.2546$$
-
-3. **Approximations:**
-   - 1-term: $f_1(t) = \frac{4}{\pi}\sin t$
-   - 2-term: $f_3(t) = \frac{4}{\pi}\sin t + \frac{4}{3\pi}\sin 3t$
-   - 3-term: $f_5(t) = \frac{4}{\pi}\sin t + \frac{4}{3\pi}\sin 3t + \frac{4}{5\pi}\sin 5t$
-
 > **[ INSERT FIGURE HERE ]**
 > *Figure 3.6: Sinusoidal approximation of the bipolar square wave $f(t)$ on $[0, 2\pi]$ using 1 term ($\frac{4}{\pi}\sin t$), 2 terms ($\frac{4}{\pi}\sin t + \frac{4}{3\pi}\sin 3t$), and 3 terms ($\frac{4}{\pi}\sin t + \frac{4}{3\pi}\sin 3t + \frac{4}{5\pi}\sin 5t$), along with the corresponding error signals $e_N(t)$.*
 
-4. **Track the Mean-Square Error $\varepsilon_N$:**
-   Total energy of $f(t)$ on $[0, 2\pi]$:
-   $$E_f = \int_0^{2\pi} f^2(t)\,dt = \int_0^{2\pi} 1\,dt = 2\pi$$
-   Total average power: $\frac{E_f}{2\pi} = 1$.
-
-   Using $\varepsilon_N = \frac{1}{2\pi}\left[2\pi - \sum_{n=1}^{N} c_n^2 \pi\right] = 1 - \frac{1}{2}\sum_{n=1}^{N} c_n^2$:
-
-   - **1-term ($n=1$):**
-     $$\varepsilon_1 = 1 - \frac{1}{2}\left(\frac{4}{\pi}\right)^2 = 1 - \frac{8}{\pi^2} \approx 1 - 0.8106 = 0.1894$$
-     *(Just the fundamental sine wave already captures $81.06\%$ of the square wave's energy!)*
-   - **2-term ($n=1, 3$):**
-     $$\varepsilon_3 = 1 - \frac{8}{\pi^2}\left(1 + \frac{1}{9}\right) = 1 - \frac{80}{9\pi^2} \approx 1 - 0.9006 = 0.0994$$
-   - **3-term ($n=1, 3, 5$):**
-     $$\varepsilon_5 = 1 - \frac{8}{\pi^2}\left(1 + \frac{1}{9} + \frac{1}{25}\right) \approx 1 - 0.9330 = 0.0670$$
-
-   Notice that as $N \to \infty$, Parseval's identity gives:
-   $$1 - \frac{8}{\pi^2}\sum_{k=0}^\infty \frac{1}{(2k+1)^2} = 0 \implies \sum_{k=0}^\infty \frac{1}{(2k+1)^2} = 1 + \frac{1}{9} + \frac{1}{25} + \cdots = \frac{\pi^2}{8}$$
-   a famous mathematical identity derived effortlessly from signal energy!
-
 > **[ INSERT FIGURE HERE ]**
 > *Figure 3.7: Mean-square error $\varepsilon_N$ versus number of sinusoidal harmonics $N$ for the square-wave approximation, showing monotonic decay from $0.1894$ ($1$ term) toward $0$ as $N \to \infty$.*
-
----
-
-### Worked Example 3.3 (Approximating a Sinusoid with Walsh Functions)
-
-Approximate $f(t) = \sin(\pi t)$ over $[0, 1]$ using the first two Walsh functions:
-- $W_0(t) = 1$ for $0 \le t \le 1$
-- $W_1(t) = \begin{cases} +1, & 0 \le t < 0.5 \\ -1, & 0.5 \le t \le 1 \end{cases}$
-
-**Solution:**
-1. **Check orthogonality and energy:**
-   - $\int_0^1 W_0(t) W_1(t)\,dt = \int_0^{0.5} (1)\,dt + \int_{0.5}^1 (-1)\,dt = 0.5 - 0.5 = 0$ (orthogonal!).
-   - $K_0 = \int_0^1 W_0^2(t)\,dt = 1$, and $K_1 = \int_0^1 W_1^2(t)\,dt = 1$ (orthonormal!).
-
-2. **Compute coefficients:**
-   - $c_0 = \int_0^1 \sin(\pi t) \cdot 1\,dt = \left[-\frac{\cos(\pi t)}{\pi}\right]_0^1 = \frac{1 - (-1)}{\pi} = \frac{2}{\pi} \approx 0.6366$
-   - $c_1 = \int_0^{0.5} \sin(\pi t)\,dt - \int_{0.5}^1 \sin(\pi t)\,dt = \frac{1}{\pi} - \frac{1}{\pi} = 0$ (expected, since $\sin(\pi t)$ is even-symmetric about $t = 0.5$ while $W_1(t)$ is odd-symmetric about $t = 0.5$).
-
-3. **Approximation and MSE:**
-   - $\hat{f}(t) = \frac{2}{\pi} W_0(t) = 0.6366$ on $[0, 1]$.
-   - Total energy: $\int_0^1 \sin^2(\pi t)\,dt = \frac{1}{2} = 0.5$.
-   - $\varepsilon = \frac{1}{1}\left[0.5 - \left(\frac{2}{\pi}\right)^2\right] = 0.5 - \frac{4}{\pi^2} \approx 0.5 - 0.4053 = 0.0947$.
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 3.8: Approximation of $f(t) = \sin(\pi t)$ on $[0, 1]$ by Walsh functions $W_0(t)$ and $W_1(t)$, showing the constant/staircase approximation $\frac{2}{\pi}W_0(t)$ and the residual error $e(t)$.*
@@ -527,31 +474,6 @@ For any finite-energy complex signal $f(t)$ approximated by $\sum_{n=1}^N c_n g_
    $$\sum_{n=1}^{N} |c_n|^2 K_n \le \int_{t_1}^{t_2} |f(t)|^2\,dt$$
 4. **Completeness and Complex Parseval's Identity** (when $\lim_{N\to\infty}\varepsilon_N = 0$):
    $$f(t) = \sum_{n=1}^{\infty} c_n g_n(t), \qquad \boxed{\int_{t_1}^{t_2} |f(t)|^2\,dt = \sum_{n=1}^{\infty} |c_n|^2 K_n}$$
-
----
-
-### Worked Example 3.4 (Orthogonality of Complex Exponentials)
-
-Show that the set of complex exponential functions $\{g_n(t) = e^{jn\omega_0 t}\}_{n=-\infty}^{\infty}$ is mutually orthogonal over any interval $[t_0, t_0 + T]$ of length $T = \frac{2\pi}{\omega_0}$, and find $K_n$.
-
-**Solution:**
-Take two functions $g_m(t) = e^{jm\omega_0 t}$ and $g_n(t) = e^{jn\omega_0 t}$ from the set. Using the complex inner product:
-
-$$\int_{t_0}^{t_0 + T} g_m(t) g_n^*(t)\,dt = \int_{t_0}^{t_0 + T} e^{jm\omega_0 t} \big(e^{jn\omega_0 t}\big)^*\,dt = \int_{t_0}^{t_0 + T} e^{jm\omega_0 t} e^{-jn\omega_0 t}\,dt = \int_{t_0}^{t_0 + T} e^{j(m-n)\omega_0 t}\,dt$$
-
-Evaluate the two cases:
-- **Case 1 ($m = n$):**
-  $$\int_{t_0}^{t_0 + T} e^{j(0)\omega_0 t}\,dt = \int_{t_0}^{t_0 + T} 1\,dt = T$$
-- **Case 2 ($m \ne n$):** Let $k = m - n \ne 0$ (an integer). Then:
-  $$\int_{t_0}^{t_0 + T} e^{jk\omega_0 t}\,dt = \left[ \frac{e^{jk\omega_0 t}}{jk\omega_0} \right]_{t_0}^{t_0 + T} = \frac{e^{jk\omega_0 t_0} \left(e^{jk\omega_0 T} - 1\right)}{jk\omega_0}$$
-  Since $\omega_0 T = 2\pi$, we have $e^{jk\omega_0 T} = e^{j 2\pi k} = \cos(2\pi k) + j\sin(2\pi k) = 1$.
-  Therefore, $e^{jk\omega_0 T} - 1 = 0$, and the integral vanishes!
-
-Combining both cases:
-
-$$\int_{t_0}^{t_0 + T} e^{jm\omega_0 t} \big(e^{jn\omega_0 t}\big)^*\,dt = T \delta_{mn}$$
-
-Thus, $\{e^{jn\omega_0 t}\}_{n=-\infty}^{\infty}$ is a **mutually orthogonal set** on $[t_0, t_0 + T]$ with $K_n = T$ for all $n$. This result is the direct foundation of the **Exponential Fourier Series** in Chapter 4.
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 3.9: Complex-plane (Argand) interpretation of $e^{jk\omega_0 t}$ as a phasor rotating on the unit circle. Over one fundamental period $T = 2\pi/\omega_0$, the phasor completes $|k|$ full revolutions ($k = m - n \ne 0$), so its net vector sum (integral) is zero.*

@@ -4,6 +4,41 @@
 
 ---
 
+```mermaid
+mindmap
+  root(("Chapter 12 - DTFT"))
+    "12.1 Introduction"
+      "Aperiodic discrete-time signals"
+      "DTFS limit as N to infinity"
+      "Continuous 2pi-periodic spectrum"
+    "12.2 Definition and Pairs"
+      "Analysis equation X(ejw)"
+      "Magnitude and phase spectra"
+      "Standard pairs and Dirichlet kernel"
+    "12.3 Existence Conditions"
+      "Absolute summability - uniform"
+      "Square summability - L2 and Gibbs"
+      "Impulse-based - power signals"
+    "12.4 Z-Transform Link"
+      "Unit circle z = ejw"
+      "ROC must include unit circle"
+    "12.5 Inverse DTFT"
+      "Synthesis integral over 2pi"
+      "Orthogonality proof"
+    "12.6 Properties"
+      "Linearity and periodicity"
+      "Time and frequency shifting"
+      "Convolution and modulation"
+      "Correlation and Parseval"
+      "Conjugate symmetry"
+    "12.7 - 12.8 LTI Systems"
+      "Transfer function H(ejw)"
+      "Eigenfunction ejwn"
+      "Group delay and pole-zero geometry"
+```
+
+---
+
 ## 12.1 Introduction
 
 In the study of discrete-time signals and LTI systems, we have two primary transform-domain tools:
@@ -306,6 +341,18 @@ Let us examine the three possible cases for the unit circle relative to the ROC:
    - *Example:* $x[n] = u[n] \implies X(z) = \frac{1}{1 - z^{-1}}$, ROC: $|z| > 1$.
    - The unit circle is on the boundary of the ROC. Simply substituting $z = e^{j\omega}$ gives $\frac{1}{1 - e^{-j\omega}}$, which **misses the Dirac delta term** $\pi \sum_k \delta(\omega - 2\pi k)$ at the pole $z = 1$ ($\omega = 0$).
 
+```mermaid
+flowchart TD
+  A["Discrete-Time Sequence x[n]"] --> B["Compute Z-Transform X(z) and ROC"]
+  B --> C{"Does ROC strictly include |z| = 1?"}
+  C -- "Yes" --> D["DTFT exists uniformly: X(ejw) = X(z) at z = ejw"]
+  C -- "No" --> E{"Are poles ON |z| = 1?"}
+  E -- "Yes (e.g., u[n], cos(w0 n))" --> F["Impulse-based DTFT (Dirac deltas at poles)"]
+  E -- "No (|z| = 1 outside ROC)" --> G{"Is x[n] square summable?"}
+  G -- "Yes" --> H["DTFT exists in L2 sense (Gibbs near jumps)"]
+  G -- "No" --> I["DTFT does not exist"]
+```
+
 > **[ INSERT FIGURE HERE ]**
 > *Figure 12.6: Complex $z$-plane showing (a) the unit circle $|z| = 1$ inside the ROC $|z| > |a|$ for $|a| < 1$ (DTFT exists), (b) $|z| = 1$ outside the ROC $|z| > |a|$ for $|a| > 1$ (DTFT does not exist), and (c) pole-zero vectors from poles/zeros to the point $z = e^{j\omega}$ on the unit circle.*
 
@@ -349,43 +396,8 @@ which completes the derivation:
 
 $$x[n] = \frac{1}{2\pi} \int_{-\pi}^{\pi} X(e^{j\omega})\,e^{j\omega n}\,d\omega \qquad \blacksquare$$
 
----
-
-### Worked Examples of IDTFT
-
-#### Example 12.1: Ideal Low-Pass Filter (Sinc Sequence)
-
-Find the impulse response $h[n]$ of an ideal low-pass filter with cutoff frequency $\omega_c$ ($0 < \omega_c < \pi$), whose frequency response over $[-\pi, \pi]$ is:
-
-$$H(e^{j\omega}) = \begin{cases} 1, & |\omega| \le \omega_c \\ 0, & \omega_c < |\omega| \le \pi \end{cases}$$
-
-**Solution:** Apply the IDTFT synthesis equation:
-
-$$h[n] = \frac{1}{2\pi} \int_{-\pi}^{\pi} H(e^{j\omega})\,e^{j\omega n}\,d\omega = \frac{1}{2\pi} \int_{-\omega_c}^{\omega_c} 1 \cdot e^{j\omega n}\,d\omega$$
-
-- For $n = 0$:
-  $$h[0] = \frac{1}{2\pi} \int_{-\omega_c}^{\omega_c} 1\,d\omega = \frac{2\omega_c}{2\pi} = \frac{\omega_c}{\pi}$$
-- For $n \neq 0$:
-  $$h[n] = \frac{1}{2\pi} \left[\frac{e^{j\omega n}}{jn}\right]_{-\omega_c}^{\omega_c} = \frac{e^{j\omega_c n} - e^{-j\omega_c n}}{2\pi j n} = \frac{\sin(\omega_c n)}{\pi n}$$
-
-Combining both cases:
-
-$$h[n] = \frac{\sin(\omega_c n)}{\pi n} = \frac{\omega_c}{\pi}\,\operatorname{sinc}\!\left(\frac{\omega_c n}{\pi}\right), \qquad -\infty < n < \infty$$
-
-Notice two critical physical facts about this ideal filter:
-1. $h[n]$ is **non-causal** ($h[n] \neq 0$ for $n < 0$) and **infinite in duration**, so an ideal brick-wall filter is physically unrealizable in real time.
-2. Zero crossings occur at $n = \pm \frac{\pi k}{\omega_c}$ ($k = 1, 2, \dots$).
-
 > **[ INSERT FIGURE HERE ]**
 > *Figure 12.7: Ideal low-pass filter frequency response $H(e^{j\omega})$ (periodic brick-wall with cutoff $\omega_c = \pi/3$) and its corresponding sinc impulse response $h[n] = \frac{\sin(\pi n / 3)}{\pi n}$.*
-
-#### Example 12.2: Ideal High-Pass Filter via Complement
-
-Find the impulse response $h_{\text{HP}}[n]$ of an ideal high-pass filter with cutoff $\omega_c$, defined over $[-\pi, \pi]$ as $H_{\text{HP}}(e^{j\omega}) = 1$ for $\omega_c < |\omega| \le \pi$ and $0$ for $|\omega| \le \omega_c$.
-
-**Solution:** Notice that $H_{\text{HP}}(e^{j\omega}) = 1 - H_{\text{LP}}(e^{j\omega})$. By linearity of the IDTFT:
-
-$$h_{\text{HP}}[n] = \delta[n] - \frac{\sin(\omega_c n)}{\pi n}$$
 
 ---
 
@@ -472,13 +484,6 @@ $$\frac{dX(e^{j\omega})}{d\omega} = \frac{d}{d\omega}\sum_{n=-\infty}^{\infty} x
 Multiply both sides by $j$ (noting $j(-j) = 1$):
 
 $$j\,\frac{dX(e^{j\omega})}{d\omega} = \sum_{n=-\infty}^{\infty} \big(n\,x[n]\big)\,e^{-j\omega n} = \mathcal{F}\{n\,x[n]\} \quad \blacksquare$$
-
-**Worked Example:** Find the DTFT of $y[n] = (n+1)a^n u[n]$ ($|a| < 1$).
-- We know $a^n u[n] \longleftrightarrow \frac{1}{1 - a e^{-j\omega}}$.
-- By frequency differentiation:
-  $$\mathcal{F}\{n\,a^n u[n]\} = j\,\frac{d}{d\omega}\left(1 - a e^{-j\omega}\right)^{-1} = j\left[-(1 - a e^{-j\omega})^{-2}\cdot (j a e^{-j\omega})\right] = \frac{a e^{-j\omega}}{(1 - a e^{-j\omega})^2}$$
-- Adding $\mathcal{F}\{a^n u[n]\}$ by linearity:
-  $$\mathcal{F}\{(n+1)a^n u[n]\} = \frac{a e^{-j\omega}}{(1 - a e^{-j\omega})^2} + \frac{1 - a e^{-j\omega}}{(1 - a e^{-j\omega})^2} = \frac{1}{(1 - a e^{-j\omega})^2}$$
 
 ---
 
@@ -577,11 +582,6 @@ $$\sum_{n=-\infty}^{\infty} x_1[n]\,x_2^*[n] = \frac{1}{2\pi} \int_{-\pi}^{\pi} 
 $$\sum_{n=-\infty}^{\infty} x_1[n]\,x_2^*[n] = \sum_{n=-\infty}^{\infty} x_1[n]\left[\frac{1}{2\pi}\int_{-\pi}^{\pi} X_2(e^{j\omega})\,e^{j\omega n}\,d\omega\right]^* = \frac{1}{2\pi}\int_{-\pi}^{\pi} X_2^*(e^{j\omega})\left[\sum_{n=-\infty}^{\infty} x_1[n]\,e^{-j\omega n}\right] d\omega = \frac{1}{2\pi}\int_{-\pi}^{\pi} X_1(e^{j\omega})\,X_2^*(e^{j\omega})\,d\omega$$
 
 Setting $x_1[n] = x_2[n] = x[n]$ yields $\sum_{n=-\infty}^{\infty} |x[n]|^2 = \frac{1}{2\pi}\int_{-\pi}^{\pi} |X(e^{j\omega})|^2\,d\omega$. $\blacksquare$
-
-**Worked Example:** Evaluate $S = \sum_{n=-\infty}^{\infty} \left(\frac{\sin(\omega_c n)}{\pi n}\right)^2$.
-- Let $x[n] = \frac{\sin(\omega_c n)}{\pi n}$, whose DTFT is $X(e^{j\omega}) = 1$ for $|\omega| \le \omega_c$ and $0$ for $\omega_c < |\omega| \le \pi$.
-- By Parseval's theorem:
-  $$S = \sum_{n=-\infty}^{\infty} |x[n]|^2 = \frac{1}{2\pi} \int_{-\omega_c}^{\omega_c} 1^2\,d\omega = \frac{2\omega_c}{2\pi} = \frac{\omega_c}{\pi}$$
 
 ---
 
@@ -690,6 +690,17 @@ The system **scales the amplitude** by $|H(e^{j\omega_0})|$ and **shifts the pha
   $$\tau_g(\omega) = -\frac{d}{d\omega}\angle H(e^{j\omega})$$
   A **linear-phase** filter ($\angle H(e^{j\omega}) = -\alpha \omega$) has constant group delay $\tau_g(\omega) = \alpha$, meaning all frequency components are delayed equally without phase distortion.
 
+```mermaid
+flowchart LR
+  A["LCCDE or Impulse Response h[n]"] --> B["DTFT or Z-Transform on |z| = 1"]
+  B --> C["Frequency Response H(ejw) = B(ejw) / A(ejw)"]
+  C --> D["Magnitude Response |H(ejw)|"]
+  C --> E["Phase Response angle H(ejw)"]
+  E --> F["Group Delay -d/dw angle H(ejw)"]
+  D --> G["Sinusoidal Output Amplitude A |H(ejw0)|"]
+  E --> H["Sinusoidal Output Phase phi + angle H(ejw0)"]
+```
+
 ### Geometric Evaluation from Pole-Zero Plot
 
 If $H(z) = b_0 \frac{\prod_{k=1}^{M} (1 - z_k z^{-1})}{\prod_{k=1}^{N} (1 - p_k z^{-1})} = b_0 z^{N-M} \frac{\prod_{k=1}^{M} (z - z_k)}{\prod_{k=1}^{N} (z - p_k)}$, then at $z = e^{j\omega}$:
@@ -701,49 +712,8 @@ $$\angle H(e^{j\omega}) = \angle b_0 + (N - M)\omega + \sum_{k=1}^{M} \angle(e^{
 - Placing a **pole** close to the unit circle at angle $\omega_0$ makes $|e^{j\omega} - p_k|$ small near $\omega_0$, creating a **resonance peak** in $|H(e^{j\omega})|$.
 - Placing a **zero** on the unit circle at angle $\omega_0$ makes $|e^{j\omega} - z_k| = 0$ at $\omega_0$, creating a **notch (null)** in $|H(e^{j\omega})|$.
 
----
-
-### Worked Examples
-
-#### Example 12.3: First-Order IIR Filter
-
-Consider the causal LTI system governed by:
-
-$$y[n] - a\,y[n - 1] = x[n], \qquad |a| < 1$$
-
-1. **Transfer Function:** Taking the DTFT of both sides:
-   $$(1 - a e^{-j\omega})Y(e^{j\omega}) = X(e^{j\omega}) \implies H(e^{j\omega}) = \frac{1}{1 - a e^{-j\omega}}$$
-2. **Magnitude and Phase Response:**
-   $$|H(e^{j\omega})| = \frac{1}{\sqrt{1 - 2a\cos\omega + a^2}}, \qquad \angle H(e^{j\omega}) = -\arctan\!\left(\frac{a\sin\omega}{1 - a\cos\omega}\right)$$
-   - For $a = 0.8$: $|H(e^{j0})| = \frac{1}{0.2} = 5$ and $|H(e^{j\pi})| = \frac{1}{1.8} \approx 0.556$ (**low-pass filter**).
-   - For $a = -0.8$: $|H(e^{j0})| = \frac{1}{1.8} \approx 0.556$ and $|H(e^{j\pi})| = \frac{1}{0.2} = 5$ (**high-pass filter**).
-3. **Steady-State Output:** Let $a = 0.8$ and $x[n] = 4 + 3\cos\!\left(\frac{\pi}{2}n\right)$.
-   - At $\omega = 0$ (DC): $H(e^{j0}) = \frac{1}{1 - 0.8} = 5$, so $|H(e^{j0})| = 5$, $\angle H(e^{j0}) = 0$.
-   - At $\omega = \frac{\pi}{2}$: $H(e^{j\pi/2}) = \frac{1}{1 - 0.8(-j)} = \frac{1}{1 + j0.8}$.
-     $$|H(e^{j\pi/2})| = \frac{1}{\sqrt{1 + 0.64}} = \frac{1}{\sqrt{1.64}} \approx 0.781, \qquad \angle H(e^{j\pi/2}) = -\arctan(0.8) \approx -0.675\text{ rad } (-38.66^\circ)$$
-   - By linearity:
-     $$y[n] = 4(5) + 3(0.781)\cos\!\left(\frac{\pi}{2}n - 0.675\right) = 20 + 2.343\cos\!\left(\frac{\pi}{2}n - 0.675\right)$$
-
 > **[ INSERT FIGURE HERE ]**
 > *Figure 12.10: Magnitude response $|H(e^{j\omega})|$ and phase response $\angle H(e^{j\omega})$ over $\omega \in [-\pi, \pi]$ for the first-order IIR system $H(e^{j\omega}) = \frac{1}{1 - ae^{-j\omega}}$ with $a = 0.8$ (low-pass) and $a = -0.8$ (high-pass).*
-
----
-
-#### Example 12.4: Two-Point Moving Average FIR Filter
-
-Consider the causal FIR system:
-
-$$y[n] = \frac{1}{2}\big(x[n] + x[n - 1]\big)$$
-
-1. **Transfer Function:**
-   $$H(e^{j\omega}) = \frac{1}{2}\big(1 + e^{-j\omega}\big)$$
-2. **Factor out the half-angle** $e^{-j\omega/2}$:
-   $$H(e^{j\omega}) = e^{-j\omega/2}\left(\frac{e^{j\omega/2} + e^{-j\omega/2}}{2}\right) = e^{-j\omega/2}\cos\!\left(\frac{\omega}{2}\right)$$
-3. **Magnitude and Phase Response** (for $\omega \in [-\pi, \pi]$, where $\cos(\omega/2) \ge 0$):
-   $$|H(e^{j\omega})| = \left|\cos\!\left(\frac{\omega}{2}\right)\right|, \qquad \angle H(e^{j\omega}) = -\frac{\omega}{2}$$
-   - At $\omega = 0$: $|H(e^{j0})| = 1$ (DC passes unattenuated).
-   - At $\omega = \pm\pi$: $|H(e^{\pm j\pi})| = 0$ (the highest discrete-time frequency $(-1)^n$ is completely blocked, because averaging two consecutive samples of $(-1)^n$ gives $0$).
-   - The phase is strictly linear, giving a constant group delay $\tau_g(\omega) = -\frac{d}{d\omega}(-\omega/2) = 0.5$ samples.
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 12.11: Magnitude response $|H(e^{j\omega})| = |\cos(\omega/2)|$ and linear phase response $\angle H(e^{j\omega}) = -\omega/2$ over $\omega \in [-\pi, \pi]$ for the 2-point moving average filter.*

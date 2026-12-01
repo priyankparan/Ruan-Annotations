@@ -4,6 +4,35 @@
 
 ---
 
+```mermaid
+mindmap
+  root((Chapter 4 Fourier Series))
+    Existence and Convergence
+      Dirichlet Conditions
+      Midpoint at Jump Discontinuities
+      L2 Mean-Square Convergence
+      Gibbs Phenomenon 9 Percent Overshoot
+    Three Equivalent Forms
+      "Trigonometric Form (a0, an, bn)"
+      "Cosine Compact Form (C0, Cn, theta_n)"
+      "Exponential Form (cn)"
+    Wave Symmetries
+      "Even (bn = 0)"
+      "Odd (a0 = 0, an = 0)"
+      "Half-Wave (even harmonics = 0)"
+      "Quarter-Wave (integrate over T0/4)"
+    Spectra and Power
+      Two-Sided Line Spectrum
+      One-Sided Amplitude and Phase
+      Parseval Power Theorem
+      Total Harmonic Distortion
+    CTFS Properties
+      Linearity and Time Shifting
+      Time Reversal and Scaling
+      Differentiation and Integration
+      Periodic Convolution and Multiplication
+```
+
 ## 4.1 Introduction
 
 In Chapter 3, we saw that any well-behaved signal can be approximated—and in the limit, exactly represented—as a linear combination of **mutually orthogonal basis functions**. In this chapter, we specialize that general framework to one of the most important classes of signals in science and engineering: **periodic continuous-time signals**, using **harmonically related sinusoids and complex exponentials** as our orthogonal basis.
@@ -158,22 +187,6 @@ Assume term-by-term integration is valid (guaranteed when the Dirichlet conditio
    Only the $n = m$ term survives, giving $b_m \frac{T_0}{2}$. Replacing $m$ by $n$:
    $$b_n = \frac{2}{T_0} \int_{t_0}^{t_0+T_0} x(t)\sin(n\omega_0 t)\,dt, \qquad n = 1, 2, 3, \dots$$
 
-#### Worked Example: Bipolar Square Wave
-Consider the periodic square wave of period $T_0$ defined over $[-T_0/2, T_0/2]$ by:
-$$x(t) = \begin{cases} +A, & 0 < t < T_0/2 \\ -A, & -T_0/2 < t < 0 \end{cases}$$
-Let us compute $a_0$, $a_n$, and $b_n$:
-- **DC component $a_0$:**
-  $$a_0 = \frac{1}{T_0}\left[\int_{-T_0/2}^{0} (-A)\,dt + \int_{0}^{T_0/2} (+A)\,dt\right] = \frac{1}{T_0}\left[-A\frac{T_0}{2} + A\frac{T_0}{2}\right] = 0$$
-- **Cosine coefficients $a_n$:**
-  $$a_n = \frac{2}{T_0}\left[\int_{-T_0/2}^{0} (-A)\cos(n\omega_0 t)\,dt + \int_{0}^{T_0/2} (+A)\cos(n\omega_0 t)\,dt\right]$$
-  Substituting $u = -t$ in the first integral gives $-\int_{0}^{T_0/2} A\cos(n\omega_0 u)\,du$, which cancels the second integral exactly! Thus $a_n = 0$ for all $n \ge 1$.
-- **Sine coefficients $b_n$:**
-  $$b_n = \frac{2}{T_0}\left[\int_{-T_0/2}^{0} (-A)\sin(n\omega_0 t)\,dt + \int_{0}^{T_0/2} (+A)\sin(n\omega_0 t)\,dt\right] = \frac{4A}{T_0}\int_{0}^{T_0/2} \sin(n\omega_0 t)\,dt$$
-  Evaluating the integral (using $\omega_0 T_0 / 2 = \pi$):
-  $$b_n = \frac{4A}{T_0}\left[-\frac{\cos(n\omega_0 t)}{n\omega_0}\right]_{0}^{T_0/2} = \frac{4A}{n\omega_0 T_0}\big[1 - \cos(n\pi)\big] = \frac{2A}{n\pi}\big[1 - (-1)^n\big] = \begin{cases} \dfrac{4A}{n\pi}, & n \text{ odd} \\[6pt] 0, & n \text{ even} \end{cases}$$
-Hence, the trigonometric Fourier series is:
-$$x(t) = \frac{4A}{\pi}\left(\sin(\omega_0 t) + \frac{1}{3}\sin(3\omega_0 t) + \frac{1}{5}\sin(5\omega_0 t) + \cdots\right)$$
-
 > **[ INSERT FIGURE HERE ]**
 > *Figure 4.3: Bipolar square wave x(t) of amplitude A and period T_0, together with its fundamental (4A/\pi)sin(\omega_0 t), third harmonic (4A/3\pi)sin(3\omega_0 t), and partial sums S_1(t), S_3(t), S_5(t).*
 
@@ -319,6 +332,21 @@ $$b_n = \begin{cases} \dfrac{8}{T_0}\displaystyle\int_{0}^{T_0/4} x(t)\sin(n\ome
 | **Even Quarter-Wave** | Even + Half-Wave | $a_0 = 0$, $b_n = 0$ ($\forall n$), $a_n = 0$ ($n$ even) | $a_n$ ($n$ odd only) | $[0, T_0/4]$ ($\times 4$) |
 | **Odd Quarter-Wave** | Odd + Half-Wave | $a_0 = 0$, $a_n = 0$ ($\forall n$), $b_n = 0$ ($n$ even) | $b_n$ ($n$ odd only) | $[0, T_0/4]$ ($\times 4$) |
 
+```mermaid
+flowchart TD
+    A["Periodic Signal x(t)"] --> B{"Check DC Offset: Subtract a0 if needed"}
+    B --> C{"Even? x(-t) = x(t)"}
+    B --> D{"Odd? x(-t) = -x(t)"}
+    B --> E{"Half-Wave? x(t + T0/2) = -x(t)"}
+    C -- "Yes" --> C1["bn = 0 for all n; Integrate 0 to T0/2"]
+    D -- "Yes" --> D1["a0 = 0, an = 0 for all n; Integrate 0 to T0/2"]
+    E -- "Yes" --> E1["a0 = 0, even harmonics = 0; Integrate 0 to T0/2"]
+    C1 --> F{"Also Half-Wave?"}
+    D1 --> G{"Also Half-Wave?"}
+    F -- "Yes" --> F1["Even Quarter-Wave: Only odd an survive; Integrate 0 to T0/4"]
+    G -- "Yes" --> G1["Odd Quarter-Wave: Only odd bn survive; Integrate 0 to T0/4"]
+```
+
 ---
 
 ## 4.7 Exponential Fourier Series
@@ -356,21 +384,8 @@ $$c_0 = \frac{1}{T_0}\int_{t_0}^{t_0+T_0} x(t)\,dt \quad (\text{the DC/average v
 > Therefore, for any real periodic signal:
 > $$c_{-n} = c_n^* \implies |c_{-n}| = |c_n| \text{ (even magnitude)} \quad \text{and} \quad \angle c_{-n} = -\angle c_n \text{ (odd phase)}$$
 
-#### Worked Example: Periodic Rectangular Pulse Train
-Consider a periodic train of rectangular pulses of amplitude $A$, pulse width $\tau$ ($\tau < T_0$), centered at $t = 0$:
-$$x(t) = \begin{cases} A, & |t| < \tau/2 \\ 0, & \tau/2 < |t| < T_0/2 \end{cases}$$
-
 > **[ INSERT FIGURE HERE ]**
 > *Figure 4.9: Periodic rectangular pulse train x(t) of amplitude A, pulse duration \tau, and fundamental period T_0, centered at the origin.*
-
-Compute $c_n$ over $[-T_0/2, T_0/2]$:
-- For $n = 0$:
-  $$c_0 = \frac{1}{T_0}\int_{-\tau/2}^{\tau/2} A\,dt = \frac{A\tau}{T_0}$$
-- For $n \ne 0$:
-  $$c_n = \frac{1}{T_0}\int_{-\tau/2}^{\tau/2} A e^{-jn\omega_0 t}\,dt = \frac{A}{T_0}\left[\frac{e^{-jn\omega_0 t}}{-jn\omega_0}\right]_{-\tau/2}^{\tau/2} = \frac{A}{n\omega_0 T_0}\left(\frac{e^{jn\omega_0 \tau/2} - e^{-jn\omega_0 \tau/2}}{j}\right) = \frac{2A}{n\omega_0 T_0}\sin\!\left(\frac{n\omega_0 \tau}{2}\right)$$
-  Since $\omega_0 T_0 = 2\pi$, we can rewrite this using the **normalized sinc function** $\operatorname{sinc}(u) \triangleq \dfrac{\sin(\pi u)}{\pi u}$ (with $\operatorname{sinc}(0) = 1$):
-  $$c_n = \frac{A\tau}{T_0}\frac{\sin(n\pi\tau/T_0)}{n\pi\tau/T_0} = \frac{A\tau}{T_0}\,\operatorname{sinc}\!\left(\frac{n\tau}{T_0}\right), \qquad \forall n \in \mathbb{Z}$$
-Notice that $c_n$ is purely real because $x(t)$ is real and even!
 
 ### 4.7.2 Trigonometric Fourier Series from Exponential Fourier Series
 
@@ -416,6 +431,19 @@ $$C_0 = c_0, \qquad C_n = 2|c_n|, \qquad \theta_n = -\angle c_n \quad (n \ge 1)$
 | **Cosine** | $C_0 = a_0$, $C_n = \sqrt{a_n^2+b_n^2}$, $\theta_n = \operatorname{atan2}(b_n, a_n)$ | — | $C_0 = c_0$, $C_n = 2|c_n|$, $\theta_n = -\angle c_n$ |
 | **Exponential** | $c_0 = a_0$, $c_{\pm n} = \dfrac{a_n \mp jb_n}{2}$ | $c_0 = C_0$, $c_{\pm n} = \dfrac{C_n}{2}e^{\mp j\theta_n}$ | — |
 
+```mermaid
+flowchart LR
+    T["Trigonometric FS (a0, an, bn)"]
+    C["Cosine Compact FS (C0, Cn, theta_n)"]
+    E["Exponential FS (cn)"]
+    T -- "Cn = sqrt(an^2 + bn^2), theta_n = atan2(bn, an)" --> C
+    C -- "an = Cn cos(theta_n), bn = Cn sin(theta_n)" --> T
+    T -- "c0 = a0, c_n = (an - j bn)/2" --> E
+    E -- "a0 = c0, an = 2 Re(cn), bn = -2 Im(cn)" --> T
+    E -- "C0 = c0, Cn = 2|cn|, theta_n = -angle(cn)" --> C
+    C -- "c0 = C0, c_n = (Cn/2) exp(-j theta_n)" --> E
+```
+
 ---
 
 ## 4.8 Fourier Spectrum
@@ -427,7 +455,7 @@ Plots $c_n$ for both positive and negative frequencies ($n \in \mathbb{Z}$) usin
 - **Magnitude spectrum:** $|c_n|$ versus $\omega = n\omega_0$. For real $x(t)$, $|c_{-n}| = |c_n|$ (even symmetry).
 - **Phase spectrum:** $\angle c_n$ versus $\omega = n\omega_0$. For real $x(t)$, $\angle c_{-n} = -\angle c_n$ (odd symmetry).
 
-For our rectangular pulse train example ($c_n = \frac{A\tau}{T_0}\operatorname{sinc}\!\left(\frac{n\tau}{T_0}\right)$):
+For a periodic rectangular pulse train ($c_n = \frac{A\tau}{T_0}\operatorname{sinc}\!\left(\frac{n\tau}{T_0}\right)$):
 - The spectral lines are spaced by $\Delta\omega = \omega_0 = \frac{2\pi}{T_0}$.
 - The envelope is $\frac{A\tau}{T_0}\left|\operatorname{sinc}\!\left(\frac{\omega\tau}{2\pi}\right)\right|$, which has zero crossings at $\omega = \pm \frac{2\pi k}{\tau}$ ($k = 1, 2, \dots$).
 - Whenever $\operatorname{sinc}$ changes sign (becomes negative), $|c_n|$ bounces upward and $\angle c_n$ jumps by $\pi$ (or $-\pi$ for negative frequencies to preserve odd symmetry).
@@ -467,14 +495,6 @@ where $C_{n,\text{rms}} = C_n / \sqrt{2}$ is the RMS value of the $n$-th harmoni
 - **Power Spectral Density (PSD):** $S_x(\omega) = 2\pi \sum_{n=-\infty}^{\infty} |c_n|^2 \delta(\omega - n\omega_0)$.
 - **Total Harmonic Distortion (THD):** A standard power-engineering metric measuring how much power lies in the harmonics ($n \ge 2$) relative to the fundamental ($n = 1$):
   $$\text{THD} = \frac{\sqrt{\sum_{n=2}^{\infty} C_{n,\text{rms}}^2}}{C_{1,\text{rms}}} = \sqrt{\frac{P - C_0^2 - \frac{1}{2}C_1^2}{\frac{1}{2}C_1^2}}$$
-
-#### Worked Example: Harmonic Power of a Bipolar Square Wave
-For the bipolar square wave of amplitude $A$ (Section 4.4.1), $x(t) = \pm A$, so the time-domain average power is:
-$$P = \frac{1}{T_0}\int_0^{T_0} A^2\,dt = A^2$$
-From the Fourier series, $a_0 = 0$, $a_n = 0$, and $b_n = \frac{4A}{n\pi}$ for odd $n$. By Parseval's theorem:
-$$P = \frac{1}{2}\sum_{k=0}^{\infty} \left(\frac{4A}{(2k+1)\pi}\right)^2 = \frac{8A^2}{\pi^2}\sum_{k=0}^{\infty}\frac{1}{(2k+1)^2} = \frac{8A^2}{\pi^2}\cdot\frac{\pi^2}{8} = A^2$$
-- Power in the fundamental ($n=1$): $P_1 = \frac{8A^2}{\pi^2} \approx 0.8106\,A^2$ (**81.06%** of total power!).
-- Power in $n=1, 3$: $P_{1,3} = \frac{8A^2}{\pi^2}\left(1 + \frac{1}{9}\right) \approx 0.9006\,A^2$ (**90.06%** of total power!).
 
 > **[ INSERT FIGURE HERE ]**
 > *Figure 4.12: Discrete power spectrum P_n = |c_n|^2 of the bipolar square wave, showing that 81.06% of the total power resides in the fundamental harmonic (n = \pm 1).*
