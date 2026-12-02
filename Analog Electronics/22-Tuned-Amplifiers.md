@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 22
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[21-Sinusoidal-Oscillators|← Previous]] | [[23-Operational-Amplifier-Fundamentals-and-Linear-IC-Applications|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 22. Tuned Amplifiers
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -72,7 +83,8 @@ Setting $\vert{}Z(j\omega)\vert{} = \frac{R_{\text{eq}}}{\sqrt{2}}$ ($-3\text{ d
 
 $$\text{BW} = f_2 - f_1 = \frac{f_0}{Q_L} = \frac{1}{2\pi R_{\text{eq}} C}$$
 
-**Key Fact:** Higher $Q_L$ produces a narrower bandwidth $\text{BW}$ and sharper frequency selectivity.
+> [!important] Key Fact
+> Higher $Q_L$ produces a narrower bandwidth $\text{BW}$ and sharper frequency selectivity.
 
 ---
 
@@ -215,3 +227,7 @@ $$\text{BW}_n = \text{BW}_1 \sqrt{2^{1/n} - 1}$$
 | **Synchronously Tuned ($n$ stages)** | All tanks tuned to $f_0$ | Sharp single peak; steep skirts | $\text{BW}_1 \sqrt{2^{1/n} - 1}$ (shrinks with $n$) | Simple tuning; suffers severe bandwidth narrowing |
 | **Double-Tuned ($k \ge k_c$)** | Primary & secondary at $f_0$ | Flat-topped ($k=k_c$) or double-humped ($k>k_c$) | Up to $\sqrt{2}$ to $2 \times \text{BW}_1$ | High gain-bandwidth product and steep skirt selectivity |
 | **Stagger-Tuned ($n = 2$)** | Offset to $f_0 \pm \frac{\text{BW}}{2\sqrt{2}}$ | Maximally flat (Butterworth) | $\sqrt{2} \times \text{BW}_{\text{stage}}$ | Flat passband and wide bandwidth without coupled coils |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[21-Sinusoidal-Oscillators|← Previous]] | [[23-Operational-Amplifier-Fundamentals-and-Linear-IC-Applications|Next →]] | [[CHEATSHEET|Cheat Sheet]]

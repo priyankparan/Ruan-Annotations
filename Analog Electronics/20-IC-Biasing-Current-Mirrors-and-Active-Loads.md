@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 20
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[19-Differential-Amplifiers|← Previous]] | [[21-Sinusoidal-Oscillators|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 20. IC Biasing, Current Mirrors, and Active Loads
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -233,3 +244,7 @@ A complete analog IC (such as an operational amplifier) contains dozens of diffe
 | **Wilson BJT Mirror** | $\frac{1}{1 + 2/\beta^2}$ (high accuracy) | $\approx \frac{\beta r_o}{2}$ | $V_{BE} + V_{CE,\text{sat}}$ ($\approx 0.9\text{ V}$) | Precision high-$R_{\text{out}}$ BJT mirrors |
 | **Basic MOSFET Mirror** | $\frac{(W/L)_2}{(W/L)_1}$ (zero gate current) | $r_o$ | $V_{OV}$ ($\approx 0.15\text{–}0.3\text{ V}$) | General CMOS current steering |
 | **Cascode MOSFET Mirror** | $\frac{(W/L)_2}{(W/L)_1}$ (Early-error free) | $\approx g_m r_o^2$ | $2 V_{OV}$ (wide-swing) | High-gain CMOS active loads & op-amps |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[19-Differential-Amplifiers|← Previous]] | [[21-Sinusoidal-Oscillators|Next →]] | [[CHEATSHEET|Cheat Sheet]]

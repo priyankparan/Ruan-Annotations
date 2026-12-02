@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 11
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[10-Z-Transforms|← Previous]] | [[12-Discrete-Time-Fourier-Transform|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 11: System Realization
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -265,3 +276,7 @@ flowchart TD
     Q3 -->|"Yes"| Par["Parallel Form (Sum via Partial Fractions, N Integrators)"]
     Q3 -->|"No, Need Independent Pole-Zero Tuning"| Cas["Cascade Form (Product of 1st/2nd-Order Biquads, N Integrators)"]
 ```
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[10-Z-Transforms|← Previous]] | [[12-Discrete-Time-Fourier-Transform|Next →]] | [[CHEATSHEET|Cheat Sheet]]

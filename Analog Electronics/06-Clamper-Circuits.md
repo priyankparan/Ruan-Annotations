@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 6
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[05-Clipper-Circuits|← Previous]] | [[07-Zener-Diode-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 6. Clamper Circuits
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -230,3 +241,7 @@ To sketch the steady-state output waveform $v_{\text{out}}(t)$ of any clamper ci
 | **Peak-to-Peak Amplitude ($V_{\text{pp}}$)** | **Reduced** ($V_{\text{out,pp}} < V_{\text{in,pp}}$) | **Unchanged** ($V_{\text{out,pp}} = V_{\text{in,pp}}$) |
 | **Time Constant Requirement** | None (instantaneous response) | Must satisfy $RC \gg T$ (typically $RC \ge 5T$) |
 | **Typical Applications** | Overvoltage protection, noise slicing, sine-to-square conversion | TV/video DC restoration, voltage multipliers, baseline stabilization |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[05-Clipper-Circuits|← Previous]] | [[07-Zener-Diode-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]

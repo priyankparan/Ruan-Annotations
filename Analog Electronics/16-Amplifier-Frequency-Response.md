@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 16
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|← Previous]] | [[17-Feedback-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 16. Amplifier Frequency Response
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -271,7 +282,8 @@ Substituting $g_m = \mu_n C_{\text{ox}} \frac{W}{L} V_{OV}$ and $C_{gs} \approx 
 
 $$f_T \approx \frac{3 \mu_n V_{OV}}{4\pi L^2}$$
 
-**Key Fact:** Reducing channel length $L$ increases MOSFET transition frequency $f_T$ quadratically ($\propto 1/L^2$), explaining why modern deep-submicron CMOS transistors achieve $f_T > 300\text{ GHz}$.
+> [!important] Key Fact
+> Reducing channel length $L$ increases MOSFET transition frequency $f_T$ quadratically ($\propto 1/L^2$), explaining why modern deep-submicron CMOS transistors achieve $f_T > 300\text{ GHz}$.
 
 ---
 
@@ -303,3 +315,7 @@ When $n$ identical, non-interacting single-pole amplifier stages are cascaded in
 | $2$ | $0.6436$ | $0.644\,f_H$ ($35.6\%$ reduction) | $1.554\,f_L$ |
 | $3$ | $0.5098$ | $0.510\,f_H$ ($49.0\%$ reduction) | $1.961\,f_L$ |
 | $4$ | $0.4350$ | $0.435\,f_H$ ($56.5\%$ reduction) | $2.299\,f_L$ |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|← Previous]] | [[17-Feedback-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

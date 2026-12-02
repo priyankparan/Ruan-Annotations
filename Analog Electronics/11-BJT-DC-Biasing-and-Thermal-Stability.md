@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 11
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|← Previous]] | [[12-MOSFET-and-JFET-DC-Biasing|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 11. BJT DC Biasing and Thermal Stability
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -110,7 +121,8 @@ Looking into the base terminal of the transistor, the DC input resistance is $R_
   3. $I_{CQ} \approx I_{EQ} = \frac{V_E}{R_E} = \frac{V_B - V_{BE}}{R_E}$
   4. $V_{CEQ} = V_{CC} - I_{CQ} (R_C + R_E)$
 
-**Key Fact:** Notice that $\beta$ disappears completely from the approximate equations—making $I_{CQ}$ and $V_{CEQ}$ virtually immune to transistor $\beta$ variations.
+> [!important] Key Fact
+> Notice that $\beta$ disappears completely from the approximate equations—making $I_{CQ}$ and $V_{CEQ}$ virtually immune to transistor $\beta$ variations.
 
 ---
 
@@ -277,7 +289,8 @@ Since $I_{CQ}$ always increases with temperature ($\frac{dI_{CQ}}{dT_J} > 0$) an
 
 $$V_{CEQ} \le \frac{V_{CC}}{2}$$
 
-**Key Fact:** Biasing a BJT at or below the midpoint of the DC load line ($V_{CEQ} \le \frac{1}{2}V_{CC}$) guarantees unconditional protection against thermal runaway, because any temperature-induced rise in $I_{CQ}$ reduces $V_{CEQ}$ rapidly enough that net power dissipation $P_D = V_{CEQ} I_{CQ}$ actually decreases!
+> [!important] Key Fact
+> Biasing a BJT at or below the midpoint of the DC load line ($V_{CEQ} \le \frac{1}{2}V_{CC}$) guarantees unconditional protection against thermal runaway, because any temperature-induced rise in $I_{CQ}$ reduces $V_{CEQ}$ rapidly enough that net power dissipation $P_D = V_{CEQ} I_{CQ}$ actually decreases!
 
 ---
 
@@ -309,3 +322,7 @@ When extreme temperature variations occur (e.g., $-55^\circ\text{C}$ to $+125^\c
 | **Voltage-Divider (Self-Bias)** | $\dfrac{\beta + 1}{1 + \frac{\beta R_E}{R_{\text{Th}} + R_E}} \to 1$ (Best) | Very Low (for $\beta R_E \ge 10 R_2$) | $4$ resistors | Standard discrete linear amplifiers |
 | **Collector-to-Base Feedback** | $\dfrac{\beta + 1}{1 + \frac{\beta R_C}{R_B + R_C}}$ (Good) | Low-to-Moderate | $2$ resistors | Simple self-stabilizing stages; never saturates |
 | **Collector-Emitter Feedback** | $\dfrac{\beta + 1}{1 + \frac{\beta (R_C + R_E)}{R_B + R_C + R_E}}$ (Very Good) | Low | $3$ resistors | High-stability compact discrete amplifiers |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|← Previous]] | [[12-MOSFET-and-JFET-DC-Biasing|Next →]] | [[CHEATSHEET|Cheat Sheet]]

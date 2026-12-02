@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 14
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[13-BJT-Single-Stage-Amplifiers|← Previous]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 14. MOSFET Single-Stage Amplifiers
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -55,7 +66,8 @@ Let $R_G = R_1 \parallel R_2$ denote the equivalent parallel gate-biasing resist
    Accounting for input voltage division between $R_{\text{sig}}$ and $R_{\text{in}} = R_G$:
    $$G_v = \frac{v_{\text{out}}}{v_s} = \left( \frac{R_G}{R_G + R_{\text{sig}}} \right) \left[ -g_m (r_o \parallel R_D \parallel R_L) \right]$$
 
-**Key Fact:** The Common Source amplifier provides **high inverting voltage gain** ($180^\circ$ phase shift) and **very high input resistance**, making it the MOSFET counterpart of the BJT Common Emitter amplifier.
+> [!important] Key Fact
+> The Common Source amplifier provides **high inverting voltage gain** ($180^\circ$ phase shift) and **very high input resistance**, making it the MOSFET counterpart of the BJT Common Emitter amplifier.
 
 ---
 
@@ -123,7 +135,8 @@ Let $R'_S = R_S \parallel R_L \parallel r_o$ denote the total effective AC resis
    - Thus, the resistance looking into the source terminal itself is $R_{os} = \frac{1}{g_m}$ (or $\frac{1}{g_m + g_{mb}}$ with body effect), and the total output resistance is:
      $$R_{\text{out}} = R_S \parallel r_o \parallel \frac{1}{g_m} \approx \frac{1}{g_m} \quad (\text{typically } 50\text{ }\Omega \text{ to } 500\text{ }\Omega)$$
 
-**Key Fact:** Just like the BJT emitter follower, the MOSFET source follower has **near-infinite input resistance**, **low output resistance**, and **near-unity non-inverting gain**, making it the standard **output buffer** and **DC level shifter** ($V_S = V_G - V_{GSQ}$) in MOS analog circuits.
+> [!important] Key Fact
+> Just like the BJT emitter follower, the MOSFET source follower has **near-infinite input resistance**, **low output resistance**, and **near-unity non-inverting gain**, making it the standard **output buffer** and **DC level shifter** ($V_S = V_G - V_{GSQ}$) in MOS analog circuits.
 
 ---
 
@@ -225,3 +238,7 @@ When $R'_L \ll r_o$ and $g_m r_o \gg 1$, these reduce to the familiar approximat
 | **Emitter / Source Resistance Reflection** | Reflected to base multiplied by $(\beta + 1)$ | Gate remains open circuit ($R_{ig} = \infty$) | Source degeneration reduces $A_v$ without changing $R_{\text{in}}$ |
 | **Output Resistance of Follower (CC vs. CD)** | $r_e + \frac{R'_{\text{sig}}}{\beta + 1}$ (depends on source resistance $R_{\text{sig}}$) | $\frac{1}{g_m}$ (independent of source resistance $R_{\text{sig}}$) | MOSFET source follower output impedance is completely isolated from source impedance |
 | **IC Fabrication & Scaling** | Larger area; requires isolation wells | Compact self-aligned CMOS; scales with Moore's law | MOSFETs dominate mixed-signal SoCs, switched-capacitor filters, and VLSI |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[13-BJT-Single-Stage-Amplifiers|← Previous]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|Next →]] | [[CHEATSHEET|Cheat Sheet]]

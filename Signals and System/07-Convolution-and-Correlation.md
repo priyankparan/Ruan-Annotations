@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 7
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[06-Signal-Transmission-Through-Linear-Systems|← Previous]] | [[08-Sampling|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 7: Convolution and Correlation of Signals
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -74,7 +85,8 @@ Consider an arbitrary continuous-time input signal $x(t)$ applied to an LTI syst
 5. **The Convolution Integral:** Substituting this back yields the fundamental input–output relation for any CT LTI system:
    $$y(t) = x(t) * h(t) = \int_{-\infty}^{\infty} x(\tau)\,h(t - \tau)\,d\tau$$
 
-> **Key Fact:** An LTI system is **completely characterized** by its impulse response $h(t)$ (or $h[n]$). Once $h(t)$ is known, the output for *any* input $x(t)$ is uniquely determined by convolution.
+> [!important] Key Fact
+> An LTI system is **completely characterized** by its impulse response $h(t)$ (or $h[n]$). Once $h(t)$ is known, the output for *any* input $x(t)$ is uniquely determined by convolution.
 
 ![Figure 7.1](./assets/Figure-7.1.png)
 > *Figure 7.1: (a) Block diagram of a continuous-time LTI system with input x(t), impulse response h(t), and output y(t) = x(t) * h(t). (b) Physical intuition: x(t) is decomposed into weighted shifted impulses x(τ)δ(t − τ)dτ, each producing a scaled, shifted impulse response x(τ)h(t − τ)dτ whose superposition forms y(t).*
@@ -623,3 +635,7 @@ which achieves the maximum possible output SNR of $\text{SNR}_{\max} = \dfrac{2E
 
 ![Figure 7.12](./assets/Figure-7.12.png)
 > *Figure 7.12: Extraction of a signal from noise by filtering: (a) PSDs S_s(ω) and S_n(ω) with an overlaid extraction filter |H(ω)|² (lowpass/Wiener) passing the signal band and attenuating out-of-band noise; (b) LTI extraction block diagram producing the cleaned waveform ŝ(t) ≈ s(t).*
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[06-Signal-Transmission-Through-Linear-Systems|← Previous]] | [[08-Sampling|Next →]] | [[CHEATSHEET|Cheat Sheet]]

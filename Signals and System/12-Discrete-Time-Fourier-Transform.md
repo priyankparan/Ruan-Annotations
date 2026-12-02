@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 12
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[11-System-Realization|← Previous]] | End → | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 12: Discrete-Time Fourier Transform
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -72,7 +83,8 @@ As the period $N \to \infty$:
 | **DTFT** | Discrete, aperiodic $x[n]$ | $\omega \in [-\pi, \pi]$ (or $[0, 2\pi]$) | **Continuous, $2\pi$-periodic** $X(e^{j\omega})$ |
 | **Z-Transform** | Discrete, general $x[n]$ | $z = r e^{j\omega} \in \mathbb{C}$ | Complex function $X(z)$ with ROC |
 
-> **Key Fact:** Discretizing time ($t \to nT_s$) always causes **periodicity in frequency** (period $2\pi$ in normalized radian frequency $\omega$). Making a signal aperiodic in time makes its spectrum **continuous** in frequency.
+> [!important] Key Fact
+> Discretizing time ($t \to nT_s$) always causes **periodicity in frequency** (period $2\pi$ in normalized radian frequency $\omega$). Making a signal aperiodic in time makes its spectrum **continuous** in frequency.
 
 ---
 
@@ -325,7 +337,8 @@ Does the DTFT always equal $X(z)\big|_{z = e^{j\omega}}$? **No!**
 
 The Z-transform series converges absolutely for $r = 1$ if and only if $\sum_{n=-\infty}^{\infty} |x[n]|\,(1)^{-n} = \sum_{n=-\infty}^{\infty} |x[n]| < \infty$. Therefore:
 
-> **Key Fact:** The DTFT $X(e^{j\omega})$ exists and equals $X(z)\big|_{z = e^{j\omega}}$ **if and only if the Region of Convergence (ROC) of $X(z)$ includes the unit circle $|z| = 1$.**
+> [!important] Key Fact
+> The DTFT $X(e^{j\omega})$ exists and equals $X(z)\big|_{z = e^{j\omega}}$ **if and only if the Region of Convergence (ROC) of $X(z)$ includes the unit circle $|z| = 1$.**
 
 Let us examine the three possible cases for the unit circle relative to the ROC:
 
@@ -717,3 +730,7 @@ $$\angle H(e^{j\omega}) = \angle b_0 + (N - M)\omega + \sum_{k=1}^{M} \angle(e^{
 
 ![Figure 12.11](./assets/Figure-12.11.png)
 > *Figure 12.11: Magnitude response $|H(e^{j\omega})| = |\cos(\omega/2)|$ and linear phase response $\angle H(e^{j\omega}) = -\omega/2$ over $\omega \in [-\pi, \pi]$ for the 2-point moving average filter.*
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[11-System-Realization|← Previous]] | End → | [[CHEATSHEET|Cheat Sheet]]

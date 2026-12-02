@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 3
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[02-Special-Purpose-Diodes|← Previous]] | [[04-Rectifier-Filters|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 3. Rectifiers
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -268,7 +279,8 @@ When accounting for the constant forward cut-in voltage drop $V_\gamma$ ($\appro
    - Approximate average DC output voltage (for $V_m \gg 2 V_\gamma$):
      $$V_{\text{dc,Bridge}} \approx \frac{2 V_m}{\pi} - 2 V_\gamma$$
 
-**Key Fact:** For low-voltage AC sources (e.g., $V_m < 5\text{ V}$), the $2V_\gamma \approx 1.4\text{ V}$ drop in a Silicon bridge rectifier causes severe voltage loss and waveform dead-band distortion, motivating the use of **Schottky diodes** ($2V_\gamma \approx 0.4\text{–}0.6\text{ V}$) or **op-amp precision rectifiers**.
+> [!important] Key Fact
+> For low-voltage AC sources (e.g., $V_m < 5\text{ V}$), the $2V_\gamma \approx 1.4\text{ V}$ drop in a Silicon bridge rectifier causes severe voltage loss and waveform dead-band distortion, motivating the use of **Schottky diodes** ($2V_\gamma \approx 0.4\text{–}0.6\text{ V}$) or **op-amp precision rectifiers**.
 
 ---
 
@@ -354,3 +366,7 @@ In a full-wave rectifier with large inductance, continuous conduction occurs thr
 | **Fundamental Ripple Frequency** | $f_{\text{in}}$ | $2 f_{\text{in}}$ | $2 f_{\text{in}}$ |
 | **Diode Forward Voltage Drop Loss** | $V_\gamma$ ($1$ diode) | $V_\gamma$ ($1$ diode) | $2 V_\gamma$ ($2$ diodes in series) |
 | **Transformer Core Saturation** | Yes (DC component in secondary) | No (opposing half-cycle fluxes) | No (bidirectional secondary current) |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[02-Special-Purpose-Diodes|← Previous]] | [[04-Rectifier-Filters|Next →]] | [[CHEATSHEET|Cheat Sheet]]

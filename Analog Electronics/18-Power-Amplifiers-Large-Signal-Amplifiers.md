@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 18
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[17-Feedback-Amplifiers|← Previous]] | [[19-Differential-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 18. Power Amplifiers (Large-Signal Amplifiers)
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -189,7 +200,8 @@ To find the peak output amplitude $V_p$ that produces **maximum worst-case trans
 $$\frac{dP_{Q,\text{total}}}{dV_p} = \frac{2 V_{CC}}{\pi R_L} - \frac{V_p}{R_L} = 0 \implies V_p = \frac{2}{\pi} V_{CC} \approx 0.6366\,V_{CC}$$
 Substituting $V_p = \frac{2}{\pi} V_{CC}$ back into $P_{Q,\text{total}}$ yields the **maximum total dissipation** and **maximum dissipation per transistor** ($P_{Q1,\max} = \frac{1}{2} P_{Q,\text{total,max}}$):
 $$P_{Q,\text{total,max}} = \frac{2 V_{CC}^2}{\pi^2 R_L} = \frac{4}{\pi^2} P_{\text{ac},\max} \approx 0.405\,P_{\text{ac},\max}, \qquad P_{Q1,\max} = \frac{V_{CC}^2}{\pi^2 R_L} \approx 0.203\,P_{\text{ac},\max}$$
-**Key Fact:** Unlike Class A (which heats most at zero signal), a Class B/AB amplifier heats most at **$63.7\%$ of full output voltage swing** (roughly $40.5\%$ of maximum output power), where each transistor must handle approximately one-fifth of the maximum rated load power!
+> [!important] Key Fact
+> Unlike Class A (which heats most at zero signal), a Class B/AB amplifier heats most at **$63.7\%$ of full output voltage swing** (roughly $40.5\%$ of maximum output power), where each transistor must handle approximately one-fifth of the maximum rated load power!
 
 ---
 
@@ -271,3 +283,7 @@ Datasheets specify the maximum continuous power dissipation $P_{D,\max}(T_{C0})$
 $$P_{D,\max}(25^\circ\text{C}) = \frac{T_{J,\max} - 25^\circ\text{C}}{\theta_{JC}}$$
 For any elevated case temperature $T_C > 25^\circ\text{C}$, the allowable power rating decreases linearly with slope $-\frac{1}{\theta_{JC}}$ (the **derating factor** in $\text{W}/^\circ\text{C}$):
 $$P_{D,\max}(T_C) = P_{D,\max}(25^\circ\text{C}) - \frac{T_C - 25^\circ\text{C}}{\theta_{JC}} = \frac{T_{J,\max} - T_C}{\theta_{JC}}$$
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[17-Feedback-Amplifiers|← Previous]] | [[19-Differential-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

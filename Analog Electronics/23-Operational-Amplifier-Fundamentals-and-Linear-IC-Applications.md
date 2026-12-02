@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 23
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[22-Tuned-Amplifiers|← Previous]] | [[24-Nonlinear-Op-Amp-Circuits-Comparators-and-Waveform-Generators|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 23. Operational Amplifier Fundamentals and Linear IC Applications
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -249,3 +260,7 @@ $$A_{OL}(jf) = \frac{A_0}{1 + j\left(\frac{f}{f_b}\right)}$$
 * **Full-Power Bandwidth ($f_{\text{FP}}$):** For a large sinusoidal output $v_o(t) = V_p \sin(2\pi f t)$, the maximum slope occurs at the zero crossings and equals $\left.\frac{dv_o}{dt}\right\vert_{\max} = 2\pi f V_p$. To avoid **slew-rate distortion** (triangular clipping of the sine wave), this maximum slope must not exceed $\text{SR}$:
   $$2\pi f V_p \le \text{SR} \implies f_{\text{FP}} = \frac{\text{SR}}{2\pi V_p}$$
   **Key Fact:** Even if a signal frequency is well below the small-signal bandwidth $f_{Hf}$, exceeding $f_{\text{FP}}$ at large output amplitude $V_p$ causes severe nonlinear slew-rate distortion.
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[22-Tuned-Amplifiers|← Previous]] | [[24-Nonlinear-Op-Amp-Circuits-Comparators-and-Waveform-Generators|Next →]] | [[CHEATSHEET|Cheat Sheet]]

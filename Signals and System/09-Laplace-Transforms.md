@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 9
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[08-Sampling|← Previous]] | [[10-Z-Transforms|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 9: Laplace Transforms
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -107,7 +118,8 @@ Both signals yield the **exact same algebraic expression** $\frac{1}{s+a}$, yet 
 ![Figure 9.2](./assets/Figure-9.2.png)
 > *Figure 9.2: Comparison of ROCs in the s-plane for two signals sharing the algebraic transform X(s) = 1/(s+a): (a) right-sided signal e^{-at}u(t) with pole at s = -a and shaded ROC Re{s} > -a; (b) left-sided signal -e^{-at}u(-t) with pole at s = -a and shaded ROC Re{s} < -a.*
 
-> **Key Fact:** For the **bilateral** Laplace transform, a signal $x(t)$ is uniquely determined **only by the pair $\{X(s), \text{ROC}\}$**. For the **unilateral** Laplace transform, all signals are implicitly restricted to $t \ge 0^-$, so the ROC is always a right half-plane $\operatorname{Re}\{s\} > \sigma_0$ and the algebraic expression $X(s)$ alone uniquely specifies $x(t)$ for $t \ge 0^-$.
+> [!important] Key Fact
+> For the **bilateral** Laplace transform, a signal $x(t)$ is uniquely determined **only by the pair $\{X(s), \text{ROC}\}$**. For the **unilateral** Laplace transform, all signals are implicitly restricted to $t \ge 0^-$, so the ROC is always a right half-plane $\operatorname{Re}\{s\} > \sigma_0$ and the algebraic expression $X(s)$ alone uniquely specifies $x(t)$ for $t \ge 0^-$.
 
 ---
 
@@ -166,8 +178,8 @@ Setting $\sigma = 0$ (i.e., $s = j\omega$):
 
 $$X(s)\big|_{s = j\omega} = \int_{-\infty}^{\infty} x(t) e^{-j\omega t}\,dt = X(j\omega) = \mathcal{F}\{x(t)\}.$$
 
-> **Key Fact:**
-> - **If the $j\omega$-axis ($\operatorname{Re}\{s\} = 0$) lies strictly inside the ROC of $X(s)$**, then the CTFT $X(j\omega)$ converges and equals $X(s)\big|_{s=j\omega}$.
+> [!important] Key Fact
+> > - **If the $j\omega$-axis ($\operatorname{Re}\{s\} = 0$) lies strictly inside the ROC of $X(s)$**, then the CTFT $X(j\omega)$ converges and equals $X(s)\big|_{s=j\omega}$.
 > - **If the $j\omega$-axis lies on the boundary of the ROC** (for example, $x(t) = u(t)$ has $X(s) = 1/s$ with ROC $\operatorname{Re}\{s\} > 0$), you **cannot** simply substitute $s = j\omega$! For $u(t)$, substituting $s = j\omega$ gives $\frac{1}{j\omega}$, which misses the $\pi \delta(\omega)$ term in $U(j\omega) = \pi\delta(\omega) + \frac{1}{j\omega}$.
 > - **If the $j\omega$-axis is outside the ROC** (e.g., $x(t) = e^{2t}u(t)$, ROC $\operatorname{Re}\{s\} > 2$), the CTFT does **not** exist.
 
@@ -493,7 +505,8 @@ $$X(s^*) = X^*(s) \quad \text{(Conjugate Symmetry)}.$$
 $$\mathcal{L}\{x^*(t)\} = \int_{-\infty}^{\infty} x^*(t) e^{-st}\,dt = \left[\int_{-\infty}^{\infty} x(t) e^{-s^* t}\,dt\right]^* = X^*(s^*).$$
 For real $x(t)$, $x^*(t) = x(t) \implies X^*(s^*) = X(s) \implies X(s^*) = X^*(s)$.
 
-> **Key Fact:** Conjugate symmetry implies that for any real signal or real LTI system, if $s_0$ is a pole (or zero) of $X(s)$, then $s_0^*$ is also a pole (or zero) of $X(s)$ of the same multiplicity. Complex poles and zeros of real systems always occur in **complex-conjugate pairs**.
+> [!important] Key Fact
+> Conjugate symmetry implies that for any real signal or real LTI system, if $s_0$ is a pole (or zero) of $X(s)$, then $s_0^*$ is also a pole (or zero) of $X(s)$ of the same multiplicity. Complex poles and zeros of real systems always occur in **complex-conjugate pairs**.
 
 ### 9.7.12 Parseval's Relation or Theorem or Property
 
@@ -942,3 +955,7 @@ where $\omega_d$ is the **damped natural frequency**.
 | **Critically Damped** | $\zeta = 1$ | Double real pole at $-\alpha = -\omega_n$ | $V_0\left[1 - (1 + \alpha t)e^{-\alpha t}\right]$ | Fastest non-oscillatory |
 | **Underdamped** | $0 < \zeta < 1$ | Complex conjugates $-\alpha \pm j\omega_d$ | $V_0\left[1 - e^{-\alpha t}\left(\cos\omega_d t + \dfrac{\alpha}{\omega_d}\sin\omega_d t\right)\right]$ | Overshoot + damped ringing |
 | **Undamped** | $\zeta = 0$ ($R = 0$) | Imaginary poles $\pm j\omega_n$ | $V_0\left[1 - \cos(\omega_n t)\right]$ | Sustained oscillation |
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[08-Sampling|← Previous]] | [[10-Z-Transforms|Next →]] | [[CHEATSHEET|Cheat Sheet]]

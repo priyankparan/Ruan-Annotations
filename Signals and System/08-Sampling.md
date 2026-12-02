@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 8
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[07-Convolution-and-Correlation|← Previous]] | [[09-Laplace-Transforms|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 8: Sampling
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -595,3 +606,7 @@ $$f_{s,\min} = \frac{2f_H}{k} = \frac{2f_H}{\lfloor f_H / B \rfloor}$$
 
 ![Figure 8.13](./assets/Figure-8.13.png)
 > *Figure 8.13: Bandpass sampling: (a) bandpass spectrum on $[-f_H, -f_L] \cup [f_L, f_H]$, (b) interleaved spectral replicas for $f_s = 2f_H/k$ showing the $(k-1)$-th and $k$-th negative-frequency replicas straddling $[f_L, f_H]$ without overlap, and (c) normalised allowable sampling rate $f_s/B$ versus $f_H/B$ (the classic bandpass sampling wedge diagram).*
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[07-Convolution-and-Correlation|← Previous]] | [[09-Laplace-Transforms|Next →]] | [[CHEATSHEET|Cheat Sheet]]

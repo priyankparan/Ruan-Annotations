@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 9
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[08-Diode-Switching-Behavior-and-Applications|← Previous]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 9. BJT Device Operation and Models
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -40,7 +51,8 @@ A **Bipolar Junction Transistor (BJT)** is a three-terminal, current-controlled 
 - **NPN Transistor:** Electrons are injected from the $n^+$-emitter into the $p$-base and swept into the $n$-collector. Conventional current enters the collector ($I_C$) and base ($I_B$) and exits the emitter ($I_E$). The emitter arrow points **outward** (*Not Pointing iN*).
 - **PNP Transistor:** Holes are injected from the $p^+$-emitter into the $n$-base and swept into the $p$-collector. Conventional current enters the emitter ($I_E$) and exits the base ($I_B$) and collector ($I_C$). The emitter arrow points **inward** (*Pointing iN*).
 
-**Key Fact:** Because the emitter is heavily doped ($n^+$) while the collector is moderately doped ($n$), a BJT is **structurally asymmetric**. Swapping the emitter and collector leads yields very poor current gain ($\beta_R \ll \beta_F$) and a low emitter-base breakdown voltage ($BV_{EBO} \approx 5\text{–}8\text{ V}$).
+> [!important] Key Fact
+> Because the emitter is heavily doped ($n^+$) while the collector is moderately doped ($n$), a BJT is **structurally asymmetric**. Swapping the emitter and collector leads yields very poor current gain ($\beta_R \ll \beta_F$) and a low emitter-base breakdown voltage ($BV_{EBO} \approx 5\text{–}8\text{ V}$).
 
 ---
 
@@ -245,3 +257,7 @@ $$i_c = h_{fe} i_b + h_{oe} v_{ce}$$
 | **$h_{oe}$** | $\left.\frac{i_c}{v_{ce}}\right\|_{i_b=0}$ | Open-circuit output conductance | $\frac{1}{r_o} = \frac{I_{CQ}}{V_A}$ |
 
 *(For Common-Base and Common-Collector configurations, the second subscript changes to $b$ or $c$: $h_{ib}, h_{rb}, h_{fb}, h_{ob}$ and $h_{ic}, h_{rc}, h_{fc}, h_{oc}$.)*
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[08-Diode-Switching-Behavior-and-Applications|← Previous]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]

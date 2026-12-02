@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 12
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|← Previous]] | [[13-BJT-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 12. MOSFET and JFET DC Biasing
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -227,3 +238,7 @@ Complementary $p$-type devices (**PMOS**, **$p$-channel JFET**, and **PNP BJT**)
   1. $V_{\text{Th}} = V_{CC} \left(\frac{R_2}{R_1 + R_2}\right)$, $R_{\text{Th}} = R_1 \parallel R_2$
   2. Emitter-base loop: $V_{CC} - I_E R_E - V_{EB} - I_B R_{\text{Th}} - V_{\text{Th}} = 0 \implies I_{BQ} = \frac{V_{CC} - V_{\text{Th}} - V_{EB}}{R_{\text{Th}} + (\beta + 1)R_E}$
   3. Output loop: $V_{ECQ} = V_{CC} - I_{CQ} R_C - I_{EQ} R_E \approx V_{CC} - I_{CQ}(R_C + R_E)$
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|← Previous]] | [[13-BJT-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

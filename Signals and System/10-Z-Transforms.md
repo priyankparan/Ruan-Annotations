@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 10
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[09-Laplace-Transforms|← Previous]] | [[11-System-Realization|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 10: Z-Transforms
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -60,7 +71,8 @@ $$\text{ROC} = \left\{ z \in \mathbb{C} \;\middle|\; \sum_{n=-\infty}^{\infty} |
 
 is called the **Region of Convergence (ROC)**.
 
-> **Key Fact:** A Z-transform specification is **incomplete without its ROC**. Two completely different time-domain sequences can produce the exact same algebraic expression for $X(z)$ and are distinguished *only* by their ROCs.
+> [!important] Key Fact
+> A Z-transform specification is **incomplete without its ROC**. Two completely different time-domain sequences can produce the exact same algebraic expression for $X(z)$ and are distinguished *only* by their ROCs.
 
 ### Unilateral (One-Sided) Z-Transform
 The **unilateral (one-sided) Z-transform** is defined solely over non-negative time indices $n \ge 0$:
@@ -138,7 +150,8 @@ $$X(z)\Big|_{z = e^{j\omega}} = X(e^{j\omega}) = \sum_{n=-\infty}^{\infty} x[n]\
 - This immediately explains why the DTFT $X(e^{j\omega})$ is **always periodic with period $2\pi$**: adding $2\pi$ to $\omega$ returns to the exact same point on the unit circle.
 
 ### Condition for Existence of the DTFT
-> **Key Fact:** The DTFT of $x[n]$ exists (in the absolute summability sense) **if and only if the unit circle $|z| = 1$ lies inside the ROC** of $X(z)$.
+> [!important] Key Fact
+> The DTFT of $x[n]$ exists (in the absolute summability sense) **if and only if the unit circle $|z| = 1$ lies inside the ROC** of $X(z)$.
 
 - **Example 1:** $x[n] = (0.5)^n u[n]$ has $X(z) = \frac{1}{1 - 0.5z^{-1}}$ with ROC $|z| > 0.5$. Since $|z| = 1$ is inside $|z| > 0.5$, its DTFT exists and equals $X(e^{j\omega}) = \frac{1}{1 - 0.5e^{-j\omega}}$.
 - **Example 2:** $x[n] = 2^n u[n]$ has $X(z) = \frac{1}{1 - 2z^{-1}}$ with ROC $|z| > 2$. Since $|z| = 1$ is *outside* the ROC, its DTFT does **not** exist.
@@ -923,3 +936,7 @@ $$\mathcal{Z}_u\{y[n - k]\} = z^{-k} Y^+(z) + \sum_{m=1}^{k} y[-m]\, z^{-(k - m)
    - **$Y_{\text{zs}}^+(z)$** depends *only* on the input $x[n]$ (with zero initial conditions, so $Y_{\text{zs}}^+(z) = H(z) X^+(z)$).
 3. **Perform partial fraction expansion** on $Y^+(z)$ and take the inverse Z-transform to obtain $y[n]$ for $n \ge 0$.
 4. Optionally classify terms into **transient response** (decays to $0$ as $n \to \infty$, from poles with $|p_k| < 1$) and **steady-state response** (persists as $n \to \infty$, from poles of $X^+(z)$).
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[09-Laplace-Transforms|← Previous]] | [[11-System-Realization|Next →]] | [[CHEATSHEET|Cheat Sheet]]

@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 7
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[06-Clamper-Circuits|← Previous]] | [[08-Diode-Switching-Behavior-and-Applications|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 7. Zener Diode Circuits
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -119,7 +130,8 @@ Replacing the Zener diode with its incremental model ($V_{Z0} + I_Z r_z$) and ta
 * **Percentage Line Regulation (per volt of input change):**
   $$\%\,\text{Line Regulation} = \frac{\Delta V_L / V_{L,\text{nom}}}{\Delta V_{\text{in}}} \times 100\%$$
 
-**Key Fact:** Smaller dynamic Zener resistance $r_z$ and larger series resistance $R_S$ yield tighter (smaller) line regulation.
+> [!important] Key Fact
+> Smaller dynamic Zener resistance $r_z$ and larger series resistance $R_S$ yield tighter (smaller) line regulation.
 
 ---
 
@@ -271,3 +283,7 @@ Beyond DC voltage regulation, Zener diodes are extensively used for **waveform s
    Placing a series current-limiting resistor $R_{\text{in}}$ followed by a shunt Zener (or back-to-back Zeners) at the input pin of a microcontroller, ADC, or operational amplifier prevents high-voltage spikes or electrostatic discharge (ESD) from exceeding the IC's absolute maximum supply rails.
 3. **Transient Voltage Suppression (TVS):**
    Specialized large-area avalanche Zener diodes known as **TVS diodes** are placed across power supply rails and inductive switching nodes to absorb high-energy surge pulses (kilowatt peak pulse ratings for microseconds) and clamp voltage transients before downstream electronics are damaged.
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[06-Clamper-Circuits|← Previous]] | [[08-Diode-Switching-Behavior-and-Applications|Next →]] | [[CHEATSHEET|Cheat Sheet]]

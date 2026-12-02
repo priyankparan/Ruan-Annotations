@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 5
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[04-Rectifier-Filters|← Previous]] | [[06-Clamper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 5. Clipper Circuits
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -228,3 +239,7 @@ A triangular wave varies linearly with time between $-V_m$ and $+V_m$:
 * Whenever $\vert{}v_{\text{in}}(t)\vert{}$ exceeds the clipping threshold(s), the sharp triangular peaks are sliced flat, transforming the triangular wave into a **symmetrical or asymmetrical trapezoidal waveform**.
 * Because the rising and falling edges inside the linear transmission window have constant slope $\frac{dv_{\text{in}}}{dt} = \pm \frac{4 V_m}{T}$, the clipping transition instants are solved linearly (without inverse trigonometric functions) as:
   $$t_{\text{clip}} = \left( \frac{V_{\text{thresh}}}{V_m} \right) \frac{T}{4}$$
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[04-Rectifier-Filters|← Previous]] | [[06-Clamper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]

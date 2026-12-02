@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 13
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[12-MOSFET-and-JFET-DC-Biasing|← Previous]] | [[14-MOSFET-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 13. BJT Single-Stage Amplifiers
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -247,7 +258,8 @@ Representing the amplifier core by its unilateral two-port Thévenin equivalent�
    Multiplying the input divider, open-circuit gain, and output divider gives:
    $$G_v = \frac{v_{\text{out}}}{v_s} = \left( \frac{R_{\text{in}}}{R_{\text{in}} + R_{\text{sig}}} \right) A_{vo} \left( \frac{R_L}{R_L + R_{\text{out}}} \right)$$
 
-**Key Fact:** To maximize overall voltage transfer $G_v$, a voltage amplifier should have $R_{\text{in}} \gg R_{\text{sig}}$ and $R_{\text{out}} \ll R_L$—explaining why a CC emitter follower (high $R_{\text{in}}$, low $R_{\text{out}}$) is frequently cascaded after a high-gain CE stage!
+> [!important] Key Fact
+> To maximize overall voltage transfer $G_v$, a voltage amplifier should have $R_{\text{in}} \gg R_{\text{sig}}$ and $R_{\text{out}} \ll R_L$—explaining why a CC emitter follower (high $R_{\text{in}}$, low $R_{\text{out}}$) is frequently cascaded after a high-gain CE stage!
 
 ---
 
@@ -303,3 +315,7 @@ $$v_{CE} - V_{CEQ} = -(i_C - I_{CQ}) R_{\text{ac}} \implies i_C = -\frac{1}{R_{\
 | **Output Resistance ($R_{\text{out}}$)** | **High** ($R_C \parallel r_o \approx R_C$) | **Very Low** ($R_E \parallel \left[r_e + \frac{R_{\text{sig}} \parallel R_B}{\beta + 1}\right]$, $5\text{–}50\text{ }\Omega$) | **High** ($R_C \parallel r_o \approx R_C$) |
 | **High-Frequency Bandwidth** | Moderate (limited by Miller effect on $C_{bc}$) | High | **Highest** (no Miller capacitance multiplication) |
 | **Primary Application** | General-purpose voltage & power amplification | Impedance buffer, output driver, level shifter | High-frequency/RF amplifier, current buffer, cascode upper stage |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[12-MOSFET-and-JFET-DC-Biasing|← Previous]] | [[14-MOSFET-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

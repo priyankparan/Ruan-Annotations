@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 17
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[16-Amplifier-Frequency-Response|← Previous]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 17. Feedback Amplifiers
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -93,7 +104,8 @@ Dividing by $A_f = \frac{A}{1 + A\beta}$ gives the **fractional (percentage) sen
 
 $$\frac{dA_f}{A_f} = \frac{1}{1 + A\beta} \left( \frac{dA}{A} \right)$$
 
-**Key Fact:** Any percentage drift in open-loop transistor gain $A$ (caused by temperature, aging, or $\beta$ spread) is reduced ("desensitized") by the factor $(1 + A\beta)$.
+> [!important] Key Fact
+> Any percentage drift in open-loop transistor gain $A$ (caused by temperature, aging, or $\beta$ spread) is reduced ("desensitized") by the factor $(1 + A\beta)$.
 
 ---
 
@@ -278,3 +290,7 @@ To quantify how far a stable feedback amplifier sits from the instability thresh
 ### Design for Stability: Dominant-Pole Frequency Compensation
 
 If an uncompensated multi-stage amplifier has too many high-frequency poles below $\omega_{gc}$ (resulting in $\text{PM} < 45^\circ$ or instability), **dominant-pole compensation** adds a compensation capacitor $C_C$ (often via **Miller compensation** across an intermediate gain stage) to create a new low-frequency dominant pole $f_{p1}$ that forces $\vert{}T(j\omega)\vert{}$ to roll off at $-20\text{ dB/decade}$ and cross $0\text{ dB}$ **before** the second pole $f_{p2}$ contributes significant phase shift ($\omega_{gc} \le \omega_{p2} \implies \text{PM} \ge 45^\circ$).
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[16-Amplifier-Frequency-Response|← Previous]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

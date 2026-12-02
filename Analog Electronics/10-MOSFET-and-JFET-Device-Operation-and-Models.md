@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 10
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[09-BJT-Device-Operation-and-Models|← Previous]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 10. MOSFET and JFET Device Operation and Models
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -130,7 +141,8 @@ $$V_A = \frac{1}{\lambda}$$
 Differentiating $I_D$ with respect to $V_{DS}$ at the quiescent point $Q(I_{DQ}, V_{DSQ})$ gives the **small-signal output resistance** $r_o$:
 $$r_o = \left( \left. \frac{\partial I_D}{\partial V_{DS}} \right|_Q \right)^{-1} = \frac{1 + \lambda V_{DSQ}}{\lambda I_{DQ}} \approx \frac{1}{\lambda I_{DQ}} = \frac{V_A}{I_{DQ}}$$
 
-**Key Fact:** Short-channel MOSFETs have larger $\lambda$ (smaller $V_A$) and therefore lower intrinsic output resistance $r_o$ than long-channel devices.
+> [!important] Key Fact
+> Short-channel MOSFETs have larger $\lambda$ (smaller $V_A$) and therefore lower intrinsic output resistance $r_o$ than long-channel devices.
 
 ---
 
@@ -222,3 +234,7 @@ A **Junction Field-Effect Transistor (JFET)** is a three-terminal, **normally-ON
 | **Thermal Coefficient** | Negative $V_{BE}$ TC ($\approx -2\text{ mV}/^\circ\text{C}$); prone to thermal runaway | Negative mobility TC at high $I_D$; self-limiting (no thermal runaway) | Negative mobility TC; self-limiting |
 | **Noise Performance** | Low $1/f$ flicker noise | Higher $1/f$ surface-state noise | Lowest noise (bulk channel conduction) |
 | **IC Integration Density** | Moderate | Highest (CMOS VLSI & analog ICs) | Low (discrete low-noise front ends) |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[09-BJT-Device-Operation-and-Models|← Previous]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|Next →]] | [[CHEATSHEET|Cheat Sheet]]

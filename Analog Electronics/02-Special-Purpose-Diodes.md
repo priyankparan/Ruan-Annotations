@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 2
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[01-Diode-Fundamentals-for-Circuit-Analysis|← Previous]] | [[03-Rectifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 2. Special-Purpose Diodes
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -79,7 +90,8 @@ The minimum required power rating of the resistor is:
 
 $$P_{R_S} = I_F^2 R_S = (V_{CC} - V_F) I_F$$
 
-**Key Fact:** LEDs have very low reverse breakdown voltages—typically $V_{BR} \approx 3\text{ V}\text{ to }5\text{ V}$—due to heavy doping. When driven by an AC or bipolar source, an anti-parallel protection diode (such as a 1N4148) must be placed across the LED to clamp the reverse voltage to $-0.7\text{ V}$.
+> [!important] Key Fact
+> LEDs have very low reverse breakdown voltages—typically $V_{BR} \approx 3\text{ V}\text{ to }5\text{ V}$—due to heavy doping. When driven by an AC or bipolar source, an anti-parallel protection diode (such as a 1N4148) must be placed across the LED to clamp the reverse voltage to $-0.7\text{ V}$.
 
 ---
 
@@ -250,3 +262,7 @@ flowchart TD
 4. **Voltage Reference and Overvoltage Shunt Regulation:** Choose a **Zener diode** matched to the required breakdown voltage $V_Z$ and maximum worst-case power dissipation $P_{Z,\max} = V_Z I_{Z,\max}$.
 5. **Electronic Frequency Tuning (VCO / PLL):** Choose a **varactor diode** whose capacitance range $(C_{\min}, C_{\max})$ and quality factor ($Q$) match the target resonant frequency band and available tuning voltage span.
 6. **RF / Microwave Switching and Attenuation:** Choose a **PIN diode** for low distortion, minimal off-state capacitance, and linear current-controlled attenuation across MHz-to-GHz bands.
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[01-Diode-Fundamentals-for-Circuit-Analysis|← Previous]] | [[03-Rectifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

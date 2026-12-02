@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 5
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[04-Fourier-Series|← Previous]] | [[06-Signal-Transmission-Through-Linear-Systems|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 5: Fourier Transforms
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -43,8 +54,8 @@ The **Continuous-Time Fourier Transform (CTFT)** answers this question by treati
 - The discrete harmonic frequencies $n\omega_0$ merge into a **continuous frequency variable $\omega$**.
 - The discrete Fourier series sum turns into a **Fourier integral**, and the discrete line spectrum becomes a **continuous spectrum** $X(\omega)$.
 
-> **Key Fact:**
-> - **CTFS** maps a **periodic** time-domain signal $\longleftrightarrow$ **discrete** frequency-domain spectrum (line spectrum).
+> [!important] Key Fact
+> > - **CTFS** maps a **periodic** time-domain signal $\longleftrightarrow$ **discrete** frequency-domain spectrum (line spectrum).
 > - **CTFT** maps an **aperiodic** time-domain signal $\longleftrightarrow$ **continuous** frequency-domain spectrum (spectral density).
 
 ---
@@ -187,7 +198,8 @@ Yet we can assign them well-defined Fourier transforms by:
 - Allowing **Dirac delta (impulse) functions** $\delta(\omega - \omega_0)$ and generalized functions (tempered distributions) in $X(\omega)$, and/or
 - Multiplying $x(t)$ by a convergence factor $e^{-a|t|}$ (or $e^{-at}u(t)$) with $a > 0$, computing the ordinary FT, and taking the limit $a \to 0^+$ in the sense of distributions.
 
-> **Key Fact:** If $x(t)$ is absolutely integrable, $X(\omega)$ is a smooth, bounded, ordinary function. If $x(t)$ is a power signal or periodic signal, $X(\omega)$ contains **impulses** $\delta(\omega - \omega_0)$ (or $\frac{1}{j\omega}$ singularities).
+> [!important] Key Fact
+> If $x(t)$ is absolutely integrable, $X(\omega)$ is a smooth, bounded, ordinary function. If $x(t)$ is a power signal or periodic signal, $X(\omega)$ contains **impulses** $\delta(\omega - \omega_0)$ (or $\frac{1}{j\omega}$ singularities).
 
 ---
 
@@ -620,7 +632,8 @@ $$Y(\omega) = X(\omega)\, U(\omega) = X(\omega)\left(\pi\delta(\omega) + \frac{1
 
 where we used the sampling property $X(\omega)\delta(\omega) = X(0)\delta(\omega)$.
 
-> **Key Fact:** The $\pi X(0)\delta(\omega)$ term accounts for the DC (average) value of $x(t)$: if $X(0) = \int_{-\infty}^\infty x(t)dt \ne 0$, then $\int_{-\infty}^t x(\tau)d\tau$ approaches a non-zero constant $X(0)$ as $t \to \infty$, producing an impulse at $\omega = 0$. If $X(0) = 0$, the formula simplifies to $\frac{X(\omega)}{j\omega}$.
+> [!important] Key Fact
+> The $\pi X(0)\delta(\omega)$ term accounts for the DC (average) value of $x(t)$: if $X(0) = \int_{-\infty}^\infty x(t)dt \ne 0$, then $\int_{-\infty}^t x(\tau)d\tau$ approaches a non-zero constant $X(0)$ as $t \to \infty$, producing an impulse at $\omega = 0$. If $X(0) = 0$, the formula simplifies to $\frac{X(\omega)}{j\omega}$.
 
 ---
 
@@ -947,3 +960,7 @@ flowchart TD
   D --> F
   F --> G["One-Sided Spectrum: Z(omega) = 2 * u(omega) * X(omega)"]
 ```
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[04-Fourier-Series|← Previous]] | [[06-Signal-Transmission-Through-Linear-Systems|Next →]] | [[CHEATSHEET|Cheat Sheet]]

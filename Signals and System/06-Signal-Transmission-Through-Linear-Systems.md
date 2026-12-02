@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 6
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[05-Fourier-Transforms|← Previous]] | [[07-Convolution-and-Correlation|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 6: Signal Transmission through Linear Systems
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -107,7 +118,8 @@ $$y(t) = \mathcal{T}\{x(t)\} = \mathcal{T}\left\{\int_{-\infty}^{\infty} x(\tau)
 
 This is the **continuous-time convolution integral**.
 
-> **Key Fact:** Knowing *only* $h(t)$ (or $h[n]$) allows us to compute the output $y(t)$ (or $y[n]$) for **any** input $x(t)$ (or $x[n]$) without ever needing to look inside the system's internal differential equations or circuit schematic.
+> [!important] Key Fact
+> Knowing *only* $h(t)$ (or $h[n]$) allows us to compute the output $y(t)$ (or $y[n]$) for **any** input $x(t)$ (or $x[n]$) without ever needing to look inside the system's internal differential equations or circuit schematic.
 
 ---
 
@@ -226,7 +238,8 @@ $$h(\tau) = 0 \quad \text{for all } \tau < 0$$
 When this holds, the convolution integral simplifies to:
 $$y(t) = \int_{0^-}^{\infty} h(\tau)\,x(t - \tau)\,d\tau = \int_{-\infty}^{t} x(\tau)\,h(t - \tau)\,d\tau$$
 
-> **Key Fact:** All **real-time** physical systems operating in time are causal—they cannot respond to an impulse before the impulse arrives! Non-causal systems can still be implemented **offline** on pre-recorded signals (e.g., stored audio, images, or seismic data) where "future" samples are already in memory.
+> [!important] Key Fact
+> All **real-time** physical systems operating in time are causal—they cannot respond to an impulse before the impulse arrives! Non-causal systems can still be implemented **offline** on pre-recorded signals (e.g., stored audio, images, or seismic data) where "future" samples are already in memory.
 
 ![Figure 6.5](./assets/Figure-6.5.png)
 > *Figure 6.5: Impulse response of a causal LTI system ($h(t) = 0$ for $t < 0$) versus a non-causal LTI system ($h(t) \neq 0$ for $t < 0$).*
@@ -272,7 +285,8 @@ $$h(t) * h_{\text{inv}}(t) = \delta(t) \qquad \text{or in DT:} \qquad h[n] * h_{
 In the frequency domain (using the convolution property of the Fourier/Laplace transform):
 $$H(\omega)\,H_{\text{inv}}(\omega) = 1 \implies H_{\text{inv}}(\omega) = \frac{1}{H(\omega)}$$
 
-> **Key Fact:** If $H(\omega) = 0$ at any frequency $\omega_0$ (for example, an ideal low-pass filter that completely zeros out high frequencies), then $H_{\text{inv}}(\omega_0)$ would require division by zero—so **frequency-selective filters that completely eliminate a band are non-invertible** (information in the stopband is permanently lost).
+> [!important] Key Fact
+> If $H(\omega) = 0$ at any frequency $\omega_0$ (for example, an ideal low-pass filter that completely zeros out high frequencies), then $H_{\text{inv}}(\omega_0)$ would require division by zero—so **frequency-selective filters that completely eliminate a band are non-invertible** (information in the stopband is permanently lost).
 
 **Examples:**
 - **Time delay:** $y(t) = x(t - t_0)$, $h(t) = \delta(t - t_0)$. Inverse is time advance $h_{\text{inv}}(t) = \delta(t + t_0)$, since $\delta(t - t_0) * \delta(t + t_0) = \delta(t)$.
@@ -455,7 +469,8 @@ To analyze phase distortion quantitatively for general systems where $\theta(\om
 For an ideal distortionless system where $\theta(\omega) = -\omega t_d$:
 $$\tau_p(\omega) = -\frac{-\omega t_d}{\omega} = t_d \quad (\text{constant}), \qquad \tau_g(\omega) = -\frac{d(-\omega t_d)}{d\omega} = t_d \quad (\text{constant})$$
 
-> **Key Fact:** Notice what happens if $\theta(\omega) = \theta_0 - \omega t_d$ with a non-zero intercept $\theta_0 \neq 0, \pm n\pi$:
+> [!important] Key Fact
+> Notice what happens if $\theta(\omega) = \theta_0 - \omega t_d$ with a non-zero intercept $\theta_0 \neq 0, \pm n\pi$:
 > - Group delay is still constant ($\tau_g = t_d$), so the **envelope** of a modulated bandpass signal is undistorted.
 > - However, phase delay $\tau_p(\omega) = t_d - \theta_0/\omega$ varies with $\omega$, so a **baseband** signal's shape is distorted (e.g., $\theta_0 = -\pi/2$ turns $\cos\omega t$ into $\sin\omega t$, which is a Hilbert transform!).
 > - Thus, baseband distortionless transmission requires $\tau_p(\omega) = \tau_g(\omega) = t_d$ (constant), whereas bandpass envelope transmission only requires constant $\tau_g(\omega)$ across the passband.
@@ -628,7 +643,8 @@ Let us examine what makes the Paley-Wiener integral $\int_{-\infty}^{\infty} \fr
 4. **Practical Causal Filters Satisfy the Criterion:**
    For the 1st-order RC LPF, $|H(\omega)| = \frac{1}{\sqrt{1 + (\omega RC)^2}}$. As $\omega \to \infty$, $|\ln|H(\omega)|| \sim \ln(\omega RC)$, which grows much slower than $\omega$. Since $\int_{-\infty}^{\infty} \frac{\ln(1+\omega^2R^2C^2)}{1+\omega^2}\,d\omega < \infty$, it satisfies Paley-Wiener and is physically realizable.
 
-> **Key Fact:** If $|H(\omega)|$ satisfies the Paley-Wiener criterion, we can pair it with a suitable causal phase $\theta(\omega)$ (specifically, a **minimum-phase** response where $\theta(\omega)$ is related to $\ln|H(\omega)|$ via the **Hilbert Transform**) to obtain a causal $h(t)$. However, we *cannot* independently choose $\theta(\omega) = -\omega t_d$ (exact linear phase) together with an arbitrary $|H(\omega)|$ if we also demand causality—exact linear phase is only possible for non-causal or symmetric FIR-like responses!
+> [!important] Key Fact
+> If $|H(\omega)|$ satisfies the Paley-Wiener criterion, we can pair it with a suitable causal phase $\theta(\omega)$ (specifically, a **minimum-phase** response where $\theta(\omega)$ is related to $\ln|H(\omega)|$ via the **Hilbert Transform**) to obtain a causal $h(t)$. However, we *cannot* independently choose $\theta(\omega) = -\omega t_d$ (exact linear phase) together with an arbitrary $|H(\omega)|$ if we also demand causality—exact linear phase is only possible for non-causal or symmetric FIR-like responses!
 
 ![Figure 6.12](./assets/Figure-6.12.png)
 > *Figure 6.12: Paley-Wiener criterion comparison: (a) Ideal LPF ($|H(\omega)|=0$ on a band $\implies$ violates), (b) Gaussian filter ($|H(\omega)|=e^{-a\omega^2}$ decays too fast $\implies$ violates), and (c) Practical RC/Butterworth LPF ($|H(\omega)|$ decays algebraically $\implies$ satisfies).*
@@ -712,3 +728,7 @@ $$\boxed{t_r \cdot B \approx 0.35}$$
    - **Narrower bandwidth ($B \downarrow$):** High frequencies are heavily attenuated $\implies$ **longer (slower) rise time ($t_r \uparrow$)**.
 2. **Higher-Order Systems:**
    For higher-order low-pass filters with small overshoot (e.g., Gaussian or multi-stage RC/Butterworth filters), the product $t_r \cdot B$ remains on the same order of magnitude, typically in the range **$0.35 \le t_r \cdot B \le 0.45$** (for an ideal brick-wall LPF, the $10\%\text{--}90\%$ rise time satisfies $t_r \cdot B \approx 0.44$, and the $0\%\text{--}100\%$ tangent rise time satisfies $t_r \cdot B = 0.5$).
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[05-Fourier-Transforms|← Previous]] | [[07-Convolution-and-Correlation|Next →]] | [[CHEATSHEET|Cheat Sheet]]

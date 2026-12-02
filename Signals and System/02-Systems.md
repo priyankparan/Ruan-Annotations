@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 2
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[01-Signals|← Previous]] | [[03-Signal-Analysis|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 2: Systems
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -133,7 +144,8 @@ Physical systems occupy three-dimensional space. When a signal propagates throug
 ![Figure 2.3](./assets/Figure-2.3.png)
 > *Figure 2.3: Comparison between a lumped-parameter $RLC$ circuit (governed by an ODE) and a distributed-parameter transmission line of incremental sections $\Delta z$ (governed by a PDE).*
 
-> **Key Fact:** In this course, unless stated otherwise, we work exclusively with **lumped-parameter** systems described by ODEs (CT) and difference equations (DT).
+> [!important] Key Fact
+> In this course, unless stated otherwise, we work exclusively with **lumped-parameter** systems described by ODEs (CT) and difference equations (DT).
 
 ---
 
@@ -228,7 +240,8 @@ To test any system reliably without algebra errors, always compute two quantitie
 ![Figure 2.7](./assets/Figure-2.7.png)
 > *Figure 2.7: Shift-before vs shift-after test for time invariance: passing $x(t - t_0)$ through $\mathcal{T}$ must yield the exact same signal as shifting $y(t)$ by $t_0$.*
 
-> **Key Fact:** A system that is both **Linear** (2.2.4) and **Time-Invariant** (2.2.5) is called an **LTI system**. LTI systems are completely characterised by their impulse response $h(t)$ (or $h[n]$) via convolution.
+> [!important] Key Fact
+> A system that is both **Linear** (2.2.4) and **Time-Invariant** (2.2.5) is called an **LTI system**. LTI systems are completely characterised by their impulse response $h(t)$ (or $h[n]$) via convolution.
 
 ---
 
@@ -351,3 +364,7 @@ This classification applies primarily to **Discrete-Time LTI systems**, which ar
 - [ ] State and prove the $L^1 / \ell^1$ BIBO stability condition for LTI systems
 - [ ] Determine invertibility and derive inverse systems (delay $\leftrightarrow$ advance, accumulator $\leftrightarrow$ first-difference)
 - [ ] Distinguish FIR (non-recursive) vs IIR (recursive) from difference equations and $h[n]$
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[01-Signals|← Previous]] | [[03-Signal-Analysis|Next →]] | [[CHEATSHEET|Cheat Sheet]]

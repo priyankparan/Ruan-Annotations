@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 1
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | ← Start | [[02-Systems|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 1: Signals
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -127,7 +138,8 @@ Write the values in braces in order. An **up-arrow ($\uparrow$)** marks the samp
 - **Finite-duration** sequence: $x[n] = \{1, 4, \underset{\uparrow}{1}\}$
 - If no arrow is shown, the **first sample is taken at $n = 0$**.
 
-> **Tip:** The four representations carry identical information; choose whichever is most convenient for the problem.
+> [!tip] Tip
+> The four representations carry identical information; choose whichever is most convenient for the problem.
 
 ---
 
@@ -593,3 +605,7 @@ $$x(t) = x_e(t) + x_o(t), \quad x_e(t) = \frac{x(t) + x(-t)}{2}, \quad x_o(t) = 
 - [ ] Test for periodicity and LCM rule
 - [ ] Energy vs power classification and formulas
 - [ ] Even–odd decomposition
+
+---
+
+[[EC-Concepts|← Syllabus]] | ← Start | [[02-Systems|Next →]] | [[CHEATSHEET|Cheat Sheet]]

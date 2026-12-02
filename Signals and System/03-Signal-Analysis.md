@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 3
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[02-Systems|← Previous]] | [[04-Fourier-Series|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 3: Signal Analysis
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -177,7 +188,8 @@ flowchart LR
 | **Projection Constant** | $c_{12} = \dfrac{\mathbf{A}_1 \cdot \mathbf{A}_2}{\mathbf{A}_2 \cdot \mathbf{A}_2}$ | $c_{12} = \dfrac{\int_{t_1}^{t_2} f_1(t) f_2(t)\,dt}{\int_{t_1}^{t_2} f_2^2(t)\,dt}$ |
 | **Orthogonality Condition** | $\mathbf{A}_1 \cdot \mathbf{A}_2 = 0$ | $\displaystyle\int_{t_1}^{t_2} f_1(t) f_2(t)\,dt = 0$ |
 
-> **Key Fact:** Orthogonality of two signals is always defined **with respect to a specific interval $[t_1, t_2]$**. Two signals that are orthogonal on $[0, 2\pi]$ (e.g., $\sin t$ and $\cos t$) may *not* be orthogonal on $[0, \pi/2]$: $\int_0^{\pi/2} \sin t \cos t\,dt = \tfrac{1}{2} \ne 0$.
+> [!important] Key Fact
+> Orthogonality of two signals is always defined **with respect to a specific interval $[t_1, t_2]$**. Two signals that are orthogonal on $[0, 2\pi]$ (e.g., $\sin t$ and $\cos t$) may *not* be orthogonal on $[0, \pi/2]$: $\int_0^{\pi/2} \sin t \cos t\,dt = \tfrac{1}{2} \ne 0$.
 
 ---
 
@@ -487,3 +499,7 @@ For any finite-energy complex signal $f(t)$ approximated by $\sum_{n=1}^N c_n g_
 3. **Orthogonal Expansion:** For a mutually orthogonal set $\{g_n(t)\}$ with $\int_{t_1}^{t_2} g_m(t)g_n(t)\,dt = K_n \delta_{mn}$, each optimal coefficient is independent: $c_n = \frac{1}{K_n}\int_{t_1}^{t_2} f(t)g_n(t)\,dt$.
 4. **Bessel vs. Parseval:** For any finite $N$, $\sum_{n=1}^N c_n^2 K_n \le \int_{t_1}^{t_2} f^2(t)\,dt$ (**Bessel's inequality**). If the set is complete, equality holds as $N \to \infty$: $\sum_{n=1}^\infty c_n^2 K_n = \int_{t_1}^{t_2} f^2(t)\,dt$ (**Parseval's identity**).
 5. **Complex Signals:** Always conjugate the second factor in the inner product: $\int_{t_1}^{t_2} f_1(t) f_2^*(t)\,dt$, and use $|c_n|^2$ in Bessel's inequality and Parseval's identity.
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[02-Systems|← Previous]] | [[04-Fourier-Series|Next →]] | [[CHEATSHEET|Cheat Sheet]]

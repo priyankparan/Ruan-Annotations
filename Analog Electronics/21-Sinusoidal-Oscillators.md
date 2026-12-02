@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 21
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|← Previous]] | [[22-Tuned-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 21. Sinusoidal Oscillators
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -55,7 +66,8 @@ This complex identity splits into two real conditions known as the **Barkhausen 
 2. **Phase Condition:** The total phase shift accumulated around the closed loop at $\omega_0$ must equal zero or an integer multiple of $360^\circ$ ($2\pi\text{ rad}$):
    $$\angle A(j\omega_0) + \angle \beta(j\omega_0) = 0^\circ \text{ or } 360^\circ n \quad (n = 0, 1, 2, \dots)$$
 
-**Key Fact:** The Barkhausen criterion is a *necessary* condition for sustained steady-state sinusoidal oscillation at a single frequency $\omega_0$, though in linear $s$-plane theory it corresponds to placing a pair of conjugate poles strictly on the imaginary axis ($s = \pm j\omega_0$).
+> [!important] Key Fact
+> The Barkhausen criterion is a *necessary* condition for sustained steady-state sinusoidal oscillation at a single frequency $\omega_0$, though in linear $s$-plane theory it corresponds to placing a pair of conjugate poles strictly on the imaginary axis ($s = \pm j\omega_0$).
 
 ---
 
@@ -283,3 +295,7 @@ This steep phase-versus-frequency slope ($\frac{d\phi}{d\omega} \propto Q$) forc
 | **Frequency Stability** | Poor-to-Moderate ($10^{-3}\text{ to }10^{-4}$) | Good ($10^{-4}\text{ to }10^{-5}$) | **Exceptional** ($10^{-6}\text{ to }10^{-8}$, i.e., $\text{ppm}$) |
 | **Tunability** | Easily tuned over wide decades (ganged $R$ or $C$) | Tuned over moderate bands (variable $C$ or varactor) | **Fixed frequency** (only pulled by $\pm 100\text{ ppm}$) |
 | **Size, Weight & Cost** | Compact, lightweight, low cost; IC-integrable | Bulky coils at low frequencies; discrete RF | Compact crystal package; higher precision cost |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|← Previous]] | [[22-Tuned-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

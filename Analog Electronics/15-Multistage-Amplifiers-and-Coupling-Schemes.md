@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 15
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[14-MOSFET-Single-Stage-Amplifiers|← Previous]] | [[16-Amplifier-Frequency-Response|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 15. Multistage Amplifiers and Coupling Schemes
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -65,7 +76,8 @@ For the final stage ($k = N$) connected to external load $R_L$:
 
 $$A_{v,N} = \frac{v_{\text{out}}}{v_{\text{in},N}} = A_{vo,N} \left( \frac{R_L}{R_{\text{out},N} + R_L} \right)$$
 
-**Key Fact:** Inter-stage loading can drastically degrade gain if a stage with high $R_{\text{out}}$ (such as a CE collector at $5\text{ k}\Omega$) directly drives a low-$R_{\text{in}}$ stage (such as a bypassed CE base with $r_\pi = 1\text{ k}\Omega$), losing over $83\%$ of the open-circuit gain! Inserting a high-$R_{\text{in}}$ buffer (CC/CD) or using FET stages ($R_{\text{in}} \to \infty$) eliminates inter-stage loading.
+> [!important] Key Fact
+> Inter-stage loading can drastically degrade gain if a stage with high $R_{\text{out}}$ (such as a CE collector at $5\text{ k}\Omega$) directly drives a low-$R_{\text{in}}$ stage (such as a bypassed CE base with $r_\pi = 1\text{ k}\Omega$), losing over $83\%$ of the open-circuit gain! Inserting a high-$R_{\text{in}}$ buffer (CC/CD) or using FET stages ($R_{\text{in}} \to \infty$) eliminates inter-stage loading.
 
 ---
 
@@ -243,3 +255,7 @@ The **Sziklai pair** (also called the **complementary Darlington** or **compound
 | **RC Coupling** | Poor below $f_L$ (blocked by $C_C$) | Poor (no turns-ratio transformation) | **Complete** (blocks DC completely) | Compact, low cost; **not** suitable for monolithic ICs | Discrete audio & general-purpose AC voltage amplifiers |
 | **Transformer Coupling** | Poor at DC and very low frequencies | **Excellent** ($R'_L = (N_1/N_2)^2 R_L$) | **Complete** (galvanic isolation) | Bulky, heavy, expensive; impossible in ICs | RF tuned amplifiers, impedance matching, vintage power stages |
 | **Direct Coupling** | **Down to DC ($0\text{ Hz}$)** | Moderate (uses emitter/source followers) | **None** (stages share DC levels; prone to DC drift) | **Ideal for ICs** (no capacitors or inductors required) | Operational amplifiers, differential stages, all analog ICs |
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[14-MOSFET-Single-Stage-Amplifiers|← Previous]] | [[16-Amplifier-Frequency-Response|Next →]] | [[CHEATSHEET|Cheat Sheet]]

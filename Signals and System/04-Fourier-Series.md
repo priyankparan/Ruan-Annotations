@@ -1,3 +1,14 @@
+---
+subject: "Signals and Systems"
+topic: 4
+status: figures-pending
+tags:
+  - ec
+  - signals-and-systems
+---
+
+[[EC-Concepts|← Syllabus]] | [[03-Signal-Analysis|← Previous]] | [[05-Fourier-Transforms|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # Chapter 4: Fourier Series Representation of Periodic Signals
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see a block like **[ INSERT FIGURE HERE ]** followed by an italic caption. Insert the image at that spot.
@@ -245,7 +256,8 @@ Recall that $\cos(n\omega_0 t)$ is even and $\sin(n\omega_0 t)$ is odd.
    $$a_0 = \frac{2}{T_0}\int_{0}^{T_0/2} x(t)\,dt, \qquad a_n = \frac{4}{T_0}\int_{0}^{T_0/2} x(t)\cos(n\omega_0 t)\,dt \quad (n \ge 1)$$
 3. **In Exponential FS:** $c_n = \frac{a_n - j b_n}{2} = \frac{a_n}{2}$ is **purely real** and **even** ($c_{-n} = c_n$).
 
-> **Key Fact:** An even periodic signal contains **only DC and cosine terms** ($b_n = 0$).
+> [!important] Key Fact
+> An even periodic signal contains **only DC and cosine terms** ($b_n = 0$).
 
 ![Figure 4.5](./assets/Figure-4.5.png)
 > *Figure 4.5: Example of an even-symmetric periodic signal (e.g., even square wave or full-wave rectified cosine) showing mirror symmetry about t = 0: x(-t) = x(t).*
@@ -293,7 +305,8 @@ By the exact same steps using $\sin(n\omega_0 u - n\pi) = (-1)^n\sin(n\omega_0 u
 $$b_n = \frac{2}{T_0}\int_{0}^{T_0/2} \big[1 - (-1)^n\big]\,x(t)\sin(n\omega_0 t)\,dt = \begin{cases} 0, & n \text{ even} \\[6pt] \dfrac{4}{T_0}\displaystyle\int_{0}^{T_0/2} x(t)\sin(n\omega_0 t)\,dt, & n \text{ odd} \end{cases}$$
 In Exponential FS, $c_n = 0$ for all **even** $n$ (including $n = 0$).
 
-> **Key Fact:** A half-wave symmetric signal contains **only odd harmonics** ($n = 1, 3, 5, \dots$); DC and all even harmonics vanish.
+> [!important] Key Fact
+> A half-wave symmetric signal contains **only odd harmonics** ($n = 1, 3, 5, \dots$); DC and all even harmonics vanish.
 
 ![Figure 4.7](./assets/Figure-4.7.png)
 > *Figure 4.7: Example of a half-wave symmetric signal (neither even nor odd) satisfying x(t + T_0/2) = -x(t), showing that the negative half-cycle is an inverted copy of the positive half-cycle.*
@@ -561,7 +574,8 @@ $$e_n = \frac{1}{T_0}\int_{t_1}^{t_1+T_0} x(t - t_0)e^{-jn\omega_0 t}\,dt$$
 Substitute $\tau = t - t_0$ ($t = \tau + t_0$, $dt = d\tau$). Since the integrand is periodic with period $T_0$, the shifted interval $[t_1 - t_0, t_1 - t_0 + T_0]$ yields the same integral as any period $T_0$:
 $$e_n = \frac{1}{T_0}\int_{T_0} x(\tau)e^{-jn\omega_0(\tau + t_0)}\,d\tau = e^{-jn\omega_0 t_0}\left(\frac{1}{T_0}\int_{T_0} x(\tau)e^{-jn\omega_0 \tau}\,d\tau\right) = e^{-jn\omega_0 t_0}\,c_n \quad \blacksquare$$
 
-> **Key Fact:** Time shifting **does not change the magnitude spectrum** ($|e_n| = |e^{-jn\omega_0 t_0}|\,|c_n| = |c_n|$); it only adds a **linear phase shift** $\Delta\phi_n = -n\omega_0 t_0$.
+> [!important] Key Fact
+> Time shifting **does not change the magnitude spectrum** ($|e_n| = |e^{-jn\omega_0 t_0}|\,|c_n| = |c_n|$); it only adds a **linear phase shift** $\Delta\phi_n = -n\omega_0 t_0$.
 
 ### 4.11.3 Time Reversal Property
 **Statement:** Reflecting $x(t)$ about $t = 0$ reverses the index of the Fourier coefficients:
@@ -683,3 +697,7 @@ Setting $y(t) = x(t)$ gives $d_n = c_n$, and therefore $\frac{1}{T_0}\int_{T_0}|
 | **Multiplication (Modulation)** | $x(t)\,y(t)$ | $\displaystyle\sum_{k=-\infty}^{\infty} c_k\,d_{n-k}$ |
 | **Conjugation** | $x^*(t)$ | $c_{-n}^*$ |
 | **Parseval's Relation** | $\dfrac{1}{T_0}\displaystyle\int_{T_0} |x(t)|^2\,dt$ | $\displaystyle\sum_{n=-\infty}^{\infty} |c_n|^2$ |
+
+---
+
+[[EC-Concepts|← Syllabus]] | [[03-Signal-Analysis|← Previous]] | [[05-Fourier-Transforms|Next →]] | [[CHEATSHEET|Cheat Sheet]]

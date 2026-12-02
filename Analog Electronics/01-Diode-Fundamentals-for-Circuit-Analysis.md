@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 1
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | ← Start | [[02-Special-Purpose-Diodes|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 1. Diode Fundamentals for Circuit Analysis
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -100,7 +111,8 @@ The Shockley equation simplifies cleanly in the two primary operating regimes:
    Since $e^{V_D / (\eta V_T)} \ll 1$, the exponential term vanishes compared to $1$, yielding:
    $$I_D \approx I_S (0 - 1) = -I_S$$
 
-**Key Fact:** In a practical diode, the actual reverse current $I_R = -I_D$ exceeds the theoretical diffusion saturation current $I_S$ because of **surface leakage current** (proportional to $V_R$) and **depletion-region carrier generation current** (proportional to $\sqrt{V_R}$). Thus, practical reverse current increases slightly with increasing reverse voltage $|V_D|$ rather than remaining strictly flat.
+> [!important] Key Fact
+> In a practical diode, the actual reverse current $I_R = -I_D$ exceeds the theoretical diffusion saturation current $I_S$ because of **surface leakage current** (proportional to $V_R$) and **depletion-region carrier generation current** (proportional to $\sqrt{V_R}$). Thus, practical reverse current increases slightly with increasing reverse voltage $|V_D|$ rather than remaining strictly flat.
 
 ---
 
@@ -174,7 +186,8 @@ $$\frac{dV_D}{dT} \approx \frac{0.70 - 1.21 - 0.078}{300} \approx -1.96\text{ mV
 ![Figure 1.2](./assets/Figure-1.2.png)
 > *Figure 1.2: Effect of temperature on the PN junction $I\text{-}V$ characteristic for $T_2 > T_1$: in forward bias, the curve shifts leftward by approximately $-2\text{ mV}/^\circ\text{C}$ at constant current; in reverse bias, the saturation current increases downward as $I_S$ doubles roughly every $10^\circ\text{C}$.*
 
-**Key Fact:** Because $\frac{dV_D}{dT} \approx -2\text{ mV}/^\circ\text{C}$ is negative, a diode driven by a constant current source exhibits a linear decrease in forward voltage as temperature rises—the physical principle behind diode temperature sensors. Conversely, if a diode is driven by a *constant voltage source* without series current limiting, a rise in temperature increases $I_D$, which causes further self-heating and can trigger **thermal runaway**.
+> [!important] Key Fact
+> Because $\frac{dV_D}{dT} \approx -2\text{ mV}/^\circ\text{C}$ is negative, a diode driven by a constant current source exhibits a linear decrease in forward voltage as temperature rises—the physical principle behind diode temperature sensors. Conversely, if a diode is driven by a *constant voltage source* without series current limiting, a rise in temperature increases $I_D$, which causes further self-heating and can trigger **thermal runaway**.
 
 ---
 
@@ -210,7 +223,8 @@ At $T = 300\text{ K}$ ($V_T \approx 26\text{ mV}$):
 - For $\eta = 1$: $r_d \approx \frac{26\text{ mV}}{I_{DQ}}$
 - For $\eta = 2$: $r_d \approx \frac{52\text{ mV}}{I_{DQ}}$
 
-**Key Fact:** In forward bias, $r_d$ is always significantly smaller than $R_D$ because the exponential curve is concave upward ($r_d \ll R_D$). In practical diodes at high currents, bulk semiconductor and contact resistance $r_B$ adds in series, making the total incremental resistance $r_d' = \frac{\eta V_T}{I_{DQ}} + r_B$.
+> [!important] Key Fact
+> In forward bias, $r_d$ is always significantly smaller than $R_D$ because the exponential curve is concave upward ($r_d \ll R_D$). In practical diodes at high currents, bulk semiconductor and contact resistance $r_B$ adds in series, making the total incremental resistance $r_d' = \frac{\eta V_T}{I_{DQ}} + r_B$.
 
 ---
 
@@ -237,7 +251,8 @@ The **constant-voltage-drop (CVD) model** (also called the **practical diode mod
 - **ON State ($I_D > 0$):** Equivalent to a **closed switch in series with a DC battery $V_\gamma$** opposing forward current ($V_D = V_\gamma$, typically $0.7\text{ V}$ for Si and $0.3\text{ V}$ for Ge).
 - **OFF State ($V_D < V_\gamma$):** Equivalent to an **open switch** ($I_D = 0\text{ A}$).
 
-**Key Fact:** The CVD model is the industry-standard workhorse for hand DC analysis of analog circuits because the diode forward voltage varies by only $\pm 60\text{ mV}$ per decade of current around $0.7\text{ V}$, giving accuracy within a few percent with minimal algebraic effort.
+> [!important] Key Fact
+> The CVD model is the industry-standard workhorse for hand DC analysis of analog circuits because the diode forward voltage varies by only $\pm 60\text{ mV}$ per decade of current around $0.7\text{ V}$, giving accuracy within a few percent with minimal algebraic effort.
 
 ---
 
@@ -303,7 +318,8 @@ flowchart TD
    $$V_D < V_\gamma$$
    *(For the ideal diode model, set $V_\gamma = 0\text{ V}$, requiring $I_D > 0$ for ON diodes and $V_D < 0$ for OFF diodes.)*
 
-**Key Fact:** Because passive resistive networks with monotonic piecewise-linear elements have a **unique solution**, the moment any assumed combination satisfies all $N$ inequality checks simultaneously, no further combinations need to be tested.
+> [!important] Key Fact
+> Because passive resistive networks with monotonic piecewise-linear elements have a **unique solution**, the moment any assumed combination satisfies all $N$ inequality checks simultaneously, no further combinations need to be tested.
 
 ---
 
@@ -445,3 +461,7 @@ $$C_d = \frac{dQ_d}{dV_D} = \tau_T \frac{dI_D}{dV_D} = \frac{\tau_T}{r_d} = \fra
 **Dominance:**
 - In **reverse bias** ($I_D = -I_S \approx 0$), $C_d$ is virtually zero.
 - In **forward bias** ($I_{DQ}$ in $\text{mA}$), $C_d$ increases **linearly with forward current $I_{DQ}$** (typically tens to hundreds of $\text{pF}$) and completely dominates over $C_j$.
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | ← Start | [[02-Special-Purpose-Diodes|Next →]] | [[CHEATSHEET|Cheat Sheet]]

@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 19
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|← Previous]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 19. Differential Amplifiers
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -231,3 +242,7 @@ In practical differential amplifiers, tiny lithographic mismatches in transistor
 * **Definition:** The magnitude of the difference between the two DC input bias currents caused by $\beta_1 \ne \beta_2$ mismatch:
   $$I_{OS} = \vert{}I_{B1} - I_{B2}\vert{} \approx I_B \left( \frac{\Delta \beta}{\beta} \right)$$
   *(Typically $10\%$ to $20\%$ of $I_B$ in BJT input stages.)*
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|← Previous]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|Next →]] | [[CHEATSHEET|Cheat Sheet]]

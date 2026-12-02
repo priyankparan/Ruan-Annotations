@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 8
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[07-Zener-Diode-Circuits|← Previous]] | [[09-BJT-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 8. Diode Switching Behavior and Applications
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -226,3 +237,7 @@ $$\alpha_T = \frac{dV_D}{dT} \approx -2.0\text{ mV}/^\circ\text{C} \quad (\text{
 - **Ratiometric ($\Delta V_{BE}$) PTAT Sensing in ICs:** Integrated-circuit temperature sensors (such as the LM35 or on-die CPU thermal diodes) eliminate individual device $I_S$ calibration errors by measuring the voltage difference $\Delta V_D$ between two identical diodes operating at a fixed current ratio $N = \frac{I_{F2}}{I_{F1}}$ (e.g., $N = 10$):
   $$\Delta V_D = V_{D2} - V_{D1} = \left(\frac{k \ln N}{q}\right) T$$
   which produces an exact **Proportional-To-Absolute-Temperature (PTAT)** voltage independent of $I_S$ and process variations.
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[07-Zener-Diode-Circuits|← Previous]] | [[09-BJT-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]

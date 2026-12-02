@@ -1,3 +1,14 @@
+---
+subject: "Analog Electronics"
+topic: 4
+status: complete
+tags:
+  - ec
+  - analog-electronics
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[03-Rectifiers|← Previous]] | [[05-Clipper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+
 # 4. Rectifier Filters
 
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
@@ -104,7 +115,8 @@ Solving for the **conduction angle** $\Delta\theta$ (in radians) and conduction 
 
 $$\Delta\theta \approx \sqrt{\frac{2 V_{r(\text{pp})}}{V_p}}, \qquad \Delta t_c = \frac{\Delta\theta}{\omega} = \frac{1}{2\pi f} \sqrt{\frac{2 V_{r(\text{pp})}}{V_p}}$$
 
-**Key Fact:** Decreasing the ripple $V_{r(\text{pp})}$ (by making $C$ larger) makes the conduction angle $\Delta\theta$ **even narrower**.
+> [!important] Key Fact
+> Decreasing the ripple $V_{r(\text{pp})}$ (by making $C$ larger) makes the conduction angle $\Delta\theta$ **even narrower**.
 
 ---
 
@@ -193,7 +205,8 @@ $$v_{\text{in}}(t) = \frac{2 V_m}{\pi} - \frac{4 V_m}{3\pi} \cos(2\omega t) - \f
    For a large choke where $2\omega L \gg R_L$:
    $$\gamma_L \approx \frac{\sqrt{2}}{3} \left( \frac{R_L}{2\omega L} \right) = \frac{R_L}{3\sqrt{2}\,\omega L} \approx \frac{0.236\,R_L}{\omega L}$$
 
-**Key Fact:** Unlike a capacitor filter (where ripple *increases* as $R_L$ decreases / load current increases), an inductor filter's ripple factor **decreases as load current increases** ($R_L \downarrow$). Hence, inductor filters excel in **high-current, low-resistance loads**.
+> [!important] Key Fact
+> Unlike a capacitor filter (where ripple *increases* as $R_L$ decreases / load current increases), an inductor filter's ripple factor **decreases as load current increases** ($R_L \downarrow$). Hence, inductor filters excel in **high-current, low-resistance loads**.
 
 ---
 
@@ -212,7 +225,8 @@ At the fundamental full-wave ripple frequency $2\omega$, the reactance of the fi
 2. Dividing by $V_{\text{dc}} = \frac{2 V_m}{\pi}$ yields the **LC filter ripple factor**:
    $$\gamma_{LC} = \frac{\sqrt{2}}{12\,\omega^2 L C} = \frac{1}{6\sqrt{2}\,\omega^2 L C} \approx \frac{0.118}{\omega^2 L C}$$
 
-**Key Fact:** Notice that $\gamma_{LC}$ is **independent of load resistance $R_L$** (provided continuous inductor current is maintained, which requires $L \ge L_{\text{crit}} = \frac{R_L}{3\omega}$).
+> [!important] Key Fact
+> Notice that $\gamma_{LC}$ is **independent of load resistance $R_L$** (provided continuous inductor current is maintained, which requires $L \ge L_{\text{crit}} = \frac{R_L}{3\omega}$).
 
 ---
 
@@ -285,3 +299,7 @@ Extending the half-wave Greinacher doubler into a multi-stage **Cockcroft–Walt
 ### Practical Limitations of Multi-Stage Multipliers
 - **Component Ratings:** Every diode in the ladder has $\text{PIV} = 2V_m$. Capacitor $C_1$ requires a $V_m$ rating, whereas all subsequent capacitors ($C_2, C_3, \dots, C_N$) require a $2V_m$ rating.
 - **Load Regulation & Output Impedance:** Under load current $I_{\text{dc}}$, charge must transfer sequentially down the series capacitor chain, causing the output voltage droop $\Delta V_{\text{dc}}$ to grow rapidly with the number of stages $N$ ($\Delta V_{\text{dc}} \propto \frac{I_{\text{dc}}}{f C} \cdot \frac{N^3}{12}$). Consequently, voltage multipliers are used strictly for **high-voltage, low-current** applications (such as CRT anodes, photomultiplier tubes, laser power supplies, and electrostatic precipitators).
+
+---
+
+[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[03-Rectifiers|← Previous]] | [[05-Clipper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
