@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 13
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
