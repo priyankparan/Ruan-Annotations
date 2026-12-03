@@ -200,10 +200,10 @@ External crystal frequencies ($10\text{--}50\text{ MHz}$) are much lower than in
 
 ```mermaid
 flowchart LR
-    A["Reference Clock $$f_{\text{ref}}$$"] --> B["Phase-Frequency Detector PFD"]
+    A["Reference Clock f_ref"] --> B["Phase-Frequency Detector PFD"]
     B --> C["Charge Pump and Loop Filter"]
     C --> D["Voltage-Controlled Oscillator VCO"]
-    D --> E["Output Clock $$f_{\text{out}} = N f_{\text{ref}}$$"]
+    D --> E["Output Clock f_out = N f_ref"]
     D --> F["Frequency Divider div N"]
     F --> B
 ```

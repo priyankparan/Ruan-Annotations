@@ -21,7 +21,7 @@ mindmap
     MOS Structure
       Gate Oxide Semiconductor Stack
       Metal and Semiconductor Work Functions
-      "Work Function Difference $$\Phi_{ms}$$"
+      Work Function Difference Phi_ms
       Ideal MOS Flat-Band Diagram
     Ideal MOS Operating Regimes
       Accumulation
@@ -29,23 +29,23 @@ mindmap
       Inversion
       Surface Potential and Band Bending
       Strong Inversion Threshold Condition
-      "Maximum Depletion Width $$W_{d,\max}$$"
+      Maximum Depletion Width W_dmax
       Semiconductor Charge and Electrostatics
     Capacitance-Voltage Characteristics
-      "Oxide Capacitance $$C_{\text{ox}}$$"
-      "Depletion Capacitance $$C_d$$"
+      Oxide Capacitance C_ox
+      Depletion Capacitance C_d
       Low-Frequency Quasi-Static C-V
       High-Frequency C-V
       Deep Depletion
       p-Type vs n-Type C-V Curves
     Real MOS Capacitor
-      "Flat-Band Voltage $$V_{FB}$$"
-      "Four Oxide Charges $$Q_f, Q_{it}, Q_m, Q_{ot}$$"
+      Flat-Band Voltage V_FB
+      Four Oxide Charges Q_f Q_it Q_m Q_ot
       C-V Shifts and Stretch-Out
       Polysilicon Gate Depletion
       Quantum Inversion Layer Effects
     Threshold Voltage
-      "Ideal and Real $$V_T$$ Equations"
+      Ideal and Real V_T Equations
       Substrate Body Effect
       Threshold Adjustment Implants
       Enhancement vs Depletion Devices

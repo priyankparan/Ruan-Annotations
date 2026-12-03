@@ -28,7 +28,7 @@ mindmap
       Collector-to-Base Feedback Bias
       Collector-Emitter Feedback Bias
     Bias Stability Analysis
-      "Stability Factors $$S_{I_{CO}},\; S_{V_{BE}},\; S_\beta$$"
+      Stability Factors S_I_CO S_V_BE S_beta
       Derivations Across Topologies
     Thermal Effects and Compensation
       Thermal Runaway Mechanism
@@ -260,12 +260,12 @@ $$S(I_{CO}) = \frac{\beta + 1}{1 - \beta \left( \dfrac{\partial I_B}{\partial I_
 
 ```mermaid
 flowchart LR
-    A["Junction Temperature $$T_J$$ Increases"] --> B["$$I_{CO}$$ Doubles Every $$10^\circ\text{C}$$
-and $$V_{BE}$$ Drops by $$-2\text{ mV}/^\circ\text{C}$$"]
-    B --> C["Collector Current $$I_C$$ Increases"]
+    A["Junction Temperature T_J Increases"] --> B["I_CO Doubles Every 10^ deg C
+and V_BE Drops by -2 mV/^ deg C"]
+    B --> C["Collector Current I_C Increases"]
     C --> D["Collector Power Dissipation
-$$P_D = V_{CE} I_C$$ Increases"]
-    D --> E["Further Heat Generation Raises $$T_J$$"]
+P_D = V_CE I_C Increases"]
+    D --> E["Further Heat Generation Raises T_J"]
     E --> A
 ```
 

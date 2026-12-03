@@ -25,9 +25,9 @@ mindmap
       Double-Ended Two-Level Clippers
       Zener and Multi-Diode Clippers
     Practical Effects
-      "Diode Forward Drop $$V_\gamma$$"
+      Diode Forward Drop V_gamma
     Analysis Methods
-      "Transfer Characteristic $$V_{\text{out}}$$ vs $$V_{\text{in}}$$"
+      Transfer Characteristic V_out vs V_in
       Output Waveform Sketching
     Non-Sinusoidal Inputs
       Square Wave Inputs

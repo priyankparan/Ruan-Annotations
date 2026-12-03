@@ -28,9 +28,9 @@ mindmap
     Shunt Voltage Regulator
       Line Regulation
       Load Regulation
-      "Current Limits $$I_{ZK}$$ and $$I_{ZM}$$"
+      Current Limits I_ZK and I_ZM
       Worst-Case Design Extremes
-      "Power Dissipation $$P_Z$$"
+      Power Dissipation P_Z
     Other Applications
       Precision Voltage Reference
       Clipping and Surge Protection
@@ -184,21 +184,21 @@ Suppose the unregulated input supply fluctuates within $V_{\text{in}} \in [V_{\t
 
 ```mermaid
 flowchart TD
-    A["Given: $$V_{\text{in}} \in [V_{\text{in},\min},\, V_{\text{in},\max}]$$
-$$I_L \in [I_{L,\min},\, I_{L,\max}]$$, $$V_Z,\; I_{ZK},\; P_{Z,\max}$$"] --> B["Corner 1: Minimum Zener Current
-Occurs at $$V_{\text{in},\min}$$ and $$I_{L,\max}$$"]
+    A["Given: V_in in [V_in,min, V_in,max]
+I_L in [I_L,min, I_L,max], V_Z, I_ZK, P_Z,max"] --> B["Corner 1: Minimum Zener Current
+Occurs at V_in,min and I_L,max"]
     A --> C["Corner 2: Maximum Zener Current
-Occurs at $$V_{\text{in},\max}$$ and $$I_{L,\min}$$"]
+Occurs at V_in,max and I_L,min"]
     B --> D["Compute Upper Bound on R_S:
-$$R_{S,\max} = \frac{V_{\text{in},\min} - V_Z}{I_{ZK} + I_{L,\max}}$$"]
+R_S,max = \fracV_in,min - V_ZI_ZK + I_L,max"]
     C --> E["Compute Lower Bound on R_S:
-$$R_{S,\min} = \frac{V_{\text{in},\max} - V_Z}{I_{ZM} + I_{L,\min}}$$"]
+R_S,min = \fracV_in,max - V_ZI_ZM + I_L,min"]
     D --> F{"Feasibility Check:
-Is $$R_{S,\min} \le R_{S,\max}$$?"}
+Is R_S,min <= R_S,max?"
     E --> F
-    F -- "Yes" --> G["Select Standard Resistor $$R_S \in [R_{S,\min},\, R_{S,\max}]$$
-Compute $$P_{R_S,\max} = \frac{(V_{\text{in},\max} - V_Z)^2}{R_S}$$"]
-    F -- "No" --> H["Increase Zener Power Rating $$P_{Z,\max}$$
+    F -- "Yes" --> G["Select Standard Resistor R_S in [R_S,min, R_S,max]
+Compute P_R_S,max = \frac(V_in,max - V_Z)^2R_S"]
+    F -- "No" --> H["Increase Zener Power Rating P_Z,max
 or Reduce Input/Load Variation Span"]
 ```
 

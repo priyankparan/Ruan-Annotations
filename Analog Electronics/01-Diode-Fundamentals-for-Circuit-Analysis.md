@@ -322,11 +322,11 @@ In circuits containing $N$ ideal or constant-voltage-drop diodes, each diode can
 ```mermaid
 flowchart TD
     A["Start: Circuit with N Diodes"] --> B["Assume a State (ON or OFF) for Each Diode"]
-    B --> C["Replace ON Diodes with $$V_\gamma$$ Battery and OFF Diodes with Open Circuits"]
-    C --> D["Solve Linear Circuit for $$I_D$$ (ON Diodes) and $$V_D$$ (OFF Diodes)"]
+    B --> C["Replace ON Diodes with V_gamma Battery and OFF Diodes with Open Circuits"]
+    C --> D["Solve Linear Circuit for I_D (ON Diodes) and V_D (OFF Diodes)"]
     D --> E{"Check Consistency:
-1. Every ON diode has $$I_D > 0$$?
-2. Every OFF diode has $$V_D < V_\gamma$$?"}
+1. Every ON diode has I_D > 0?
+2. Every OFF diode has V_D < V_gamma?"
     E -- "Yes (All Valid)" --> F["Solution Found and Verified"]
     E -- "No (Contradiction)" --> G["Flip State of Violating Diode(s) and Repeat"]
 ```

@@ -21,8 +21,8 @@ mindmap
       AC Equivalent Circuit Construction
       Coupling and Bypass Capacitors
     Amplifier Topologies
-      "Common Emitter Unbypassed $$R_E$$"
-      "Common Emitter Bypassed $$R_E$$"
+      Common Emitter Unbypassed R_E
+      Common Emitter Bypassed R_E
       Common Collector Emitter Follower
       Common Base Amplifier
     Small-Signal Derivations
@@ -44,14 +44,14 @@ flowchart LR
 (DC Sources + AC Source + Capacitors)"] --> B["Step 1: DC Bias Analysis
 Open All Capacitors, Zero AC Sources"]
     B --> C["Find Quiescent Point Q
-$$(I_{CQ},\, I_{EQ},\, V_{CEQ})$$"]
+(I_CQ, I_EQ, V_CEQ)"]
     C --> D["Compute Small-Signal Parameters
-$$g_m = \frac{I_{CQ}}{V_T},\; r_\pi = \frac{\beta}{g_m},\; r_o = \frac{V_A}{I_{CQ}}$$"]
+g_m = \fracI_CQV_T, r_pi = (beta)/(g_m), r_o = (V_A)/(I_CQ)"]
     D --> E["Step 2: Midband AC Equivalent
 Short DC Supplies, Short Capacitors,
-Substitute Hybrid-$$\pi$$ or T Model"]
+Substitute Hybrid-pi or T Model"]
     E --> F["Solve Linear Network for
-$$R_{\text{in}},\, R_{\text{out}},\, A_v,\, A_i$$"]
+R_in, R_out, A_v, A_i"]
 ```
 
 ### Step-by-Step Procedure to Construct the Midband AC Equivalent Circuit

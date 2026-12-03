@@ -27,7 +27,7 @@ mindmap
       Stagger-Tuned Amplifier
       Synchronously Tuned Cascaded Stages
     High-Frequency Stability
-      "Reverse Feedback Instability $$C_{bc},\; C_{gd}$$"
+      Reverse Feedback Instability C_bc C_gd
       Hazeltine and Rice Neutralization
 ```
 

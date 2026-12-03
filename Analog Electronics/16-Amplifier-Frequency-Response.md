@@ -20,18 +20,18 @@ mindmap
   root((Amplifier Frequency Response))
     Response Fundamentals
       General Bode Magnitude and Phase Plots
-      "Cutoff Frequencies $$f_L$$ and $$f_H$$"
+      Cutoff Frequencies f_L and f_H
       Bandwidth and Gain-Bandwidth Product
       Decibel Scale dB
     Low-Frequency Analysis
-      "Coupling Capacitors $$C_{C1},\; C_{C2}$$"
-      "Bypass Capacitor $$C_E$$ and $$C_S$$"
+      Coupling Capacitors C_C1 C_C2
+      Bypass Capacitor C_E and C_S
       Dominant Low-Frequency Pole
     High-Frequency Analysis
       Internal Parasitic Capacitances
       Miller Theorem and Capacitance Multiplication
-      "High-Frequency Hybrid-$$\pi$$ Model"
-      "Transition Frequency $$f_T$$"
+      High-Frequency Hybrid-pi Model
+      Transition Frequency f_T
     Multistage Dynamics
       Bandwidth Shrinkage in Cascaded Stages
 ```

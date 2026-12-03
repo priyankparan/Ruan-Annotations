@@ -21,16 +21,16 @@ mindmap
     Fundamentals
       Common-Mode Noise Rejection
       Basic BJT Differential Pair
-      "Input Decomposition $$v_{id}$$ and $$v_{icm}$$"
+      Input Decomposition v_id and v_icm
     Small-Signal Mode Analysis
-      "Differential-Mode Gain $$A_d$$"
-      "Common-Mode Gain $$A_{cm}$$"
+      Differential-Mode Gain A_d
+      Common-Mode Gain A_cm
       Common-Mode Rejection Ratio CMRR
       Tail Current Source Improvement
       Differential and Common-Mode R_in
     MOSFET Differential Pair
       Large-Signal DC Transfer Curves
-      "MOSFET $$A_d,\; A_{cm}$$ and CMRR"
+      MOSFET A_d A_cm and CMRR
     IC Active Loads and Non-Idealities
       Current-Mirror Active Load
       DC Offset Voltage and Bias Currents

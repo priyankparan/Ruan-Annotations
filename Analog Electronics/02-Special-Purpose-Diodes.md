@@ -255,7 +255,7 @@ flowchart TD
     G -- "GHz Negative-R Oscillator" --> J["Tunnel Diode"]
     G -- "Power, Clamping, or Logic" --> K{"Voltage Reference or Clamping?"}
     K -- "Stable Voltage Regulation" --> L["Zener Diode"]
-    K -- "Low $$V_F$$ or High-Freq Switching" --> M["Schottky Diode ($$V_R < 200\text{ V}$$)"]
+    K -- "Low V_F or High-Freq Switching" --> M["Schottky Diode (V_R < 200 V)"]
     K -- "High-Voltage Mains Rectifier" --> N["Standard / Fast-Recovery Si PN Diode"]
 ```
 

@@ -26,7 +26,7 @@ mindmap
       RC Time Constant Requirement
       Charging and Discharging Phases
     Practical and Special Variants
-      "Diode Forward Drop $$V_\gamma$$"
+      Diode Forward Drop V_gamma
       Zener Diode Clampers
       Non-Sinusoidal Inputs Square and Triangular
     Analysis and Comparison

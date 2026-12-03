@@ -26,7 +26,7 @@ mindmap
       Channel-Length Modulation
       Body Effect
     MOSFET Small-Signal Models
-      "Hybrid-$$\pi$$ Model"
+      Hybrid-pi Model
       T Model
     JFET Device Physics
       JFET Structure and Pinch-Off

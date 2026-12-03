@@ -26,7 +26,7 @@ mindmap
       Wilson Current Mirror
       BJT Cascode Current Mirror
     MOSFET Current Mirrors
-      "Basic MOSFET Mirror and $$W/L$$ Scaling"
+      Basic MOSFET Mirror and W/L Scaling
       MOSFET Cascode and Wilson Mirrors
     Active Loads and Steering
       Enhancement Depletion Current-Source Loads

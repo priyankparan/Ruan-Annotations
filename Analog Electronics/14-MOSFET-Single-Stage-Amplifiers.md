@@ -25,8 +25,8 @@ mindmap
       Common Gate CG Amplifier
     Small-Signal Derivations
       Input and Output Resistance
-      "Voltage Gain $$A_v$$"
-      "Effect of Channel-Length Modulation $$r_o$$"
+      Voltage Gain A_v
+      Effect of Channel-Length Modulation r_o
     Comparative Synthesis
       CS vs CD vs CG Table
       BJT vs MOSFET Amplifier Comparison

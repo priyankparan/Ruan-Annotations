@@ -29,7 +29,7 @@ mindmap
       Common-Collector CC Characteristics
     Equivalent Circuit Models
       Large-Signal Ebers-Moll and DC Models
-      "Small-Signal Hybrid-$$\pi$$ Model"
+      Small-Signal Hybrid-pi Model
       Small-Signal T Model
       Two-Port h-Parameter Model
 ```
