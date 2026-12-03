@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[03-Rectifiers|← Previous]] | [[05-Clipper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[03-Rectifiers|← Previous]] | [[05-Clipper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 4. Rectifier Filters
 
@@ -314,4 +314,4 @@ Extending the half-wave Greinacher doubler into a multi-stage **Cockcroft–Walt
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[03-Rectifiers|← Previous]] | [[05-Clipper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[03-Rectifiers|← Previous]] | [[05-Clipper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]

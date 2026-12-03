@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[16-High-Frequency-and-High-Power-Devices|← Previous]] | [[18-Device-Modeling-and-Characterization|Next →]]
+[[INDEX|← Syllabus]] | [[16-High-Frequency-and-High-Power-Devices|← Previous]] | [[18-Device-Modeling-and-Characterization|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 17. Integrated Circuit Fabrication Technology
 

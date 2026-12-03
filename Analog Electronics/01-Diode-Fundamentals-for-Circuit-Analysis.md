@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | ← Start | [[02-Special-Purpose-Diodes|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | ← Start | [[02-Special-Purpose-Diodes|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 1. Diode Fundamentals for Circuit Analysis
 
@@ -484,4 +484,4 @@ $$C_d = \frac{dQ_d}{dV_D} = \tau_T \frac{dI_D}{dV_D} = \frac{\tau_T}{r_d} = \fra
 > *Figure 1.12: Multi-diode network solved by the method of assumed states, showing ON/OFF diode replacements and node-voltage verification.*
 
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | ← Start | [[02-Special-Purpose-Diodes|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | ← Start | [[02-Special-Purpose-Diodes|Next →]] | [[CHEATSHEET|Cheat Sheet]]

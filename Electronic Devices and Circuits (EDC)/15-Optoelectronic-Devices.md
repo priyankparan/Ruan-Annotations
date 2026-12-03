@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[14-Memory-and-Nonvolatile-Devices|← Previous]] | [[16-High-Frequency-and-High-Power-Devices|Next →]]
+[[INDEX|← Syllabus]] | [[14-Memory-and-Nonvolatile-Devices|← Previous]] | [[16-High-Frequency-and-High-Power-Devices|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 15. Optoelectronic Devices
 

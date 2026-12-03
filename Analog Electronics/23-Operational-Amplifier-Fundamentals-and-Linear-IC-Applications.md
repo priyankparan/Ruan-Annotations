@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[22-Tuned-Amplifiers|← Previous]] | [[24-Nonlinear-Op-Amp-Circuits-Comparators-and-Waveform-Generators|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[22-Tuned-Amplifiers|← Previous]] | [[24-Nonlinear-Op-Amp-Circuits-Comparators-and-Waveform-Generators|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 23. Operational Amplifier Fundamentals and Linear IC Applications
 
@@ -279,4 +279,4 @@ $$A_{OL}(jf) = \frac{A_0}{1 + j\left(\frac{f}{f_b}\right)}$$
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[22-Tuned-Amplifiers|← Previous]] | [[24-Nonlinear-Op-Amp-Circuits-Comparators-and-Waveform-Generators|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[22-Tuned-Amplifiers|← Previous]] | [[24-Nonlinear-Op-Amp-Circuits-Comparators-and-Waveform-Generators|Next →]] | [[CHEATSHEET|Cheat Sheet]]

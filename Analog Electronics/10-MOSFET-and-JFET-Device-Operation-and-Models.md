@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[09-BJT-Device-Operation-and-Models|← Previous]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[09-BJT-Device-Operation-and-Models|← Previous]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 10. MOSFET and JFET Device Operation and Models
 
@@ -241,4 +241,4 @@ A **Junction Field-Effect Transistor (JFET)** is a three-terminal, **normally-ON
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[09-BJT-Device-Operation-and-Models|← Previous]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[09-BJT-Device-Operation-and-Models|← Previous]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|Next →]] | [[CHEATSHEET|Cheat Sheet]]

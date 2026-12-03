@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[07-Zener-Diode-Circuits|← Previous]] | [[09-BJT-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[07-Zener-Diode-Circuits|← Previous]] | [[09-BJT-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 8. Diode Switching Behavior and Applications
 
@@ -260,4 +260,4 @@ $$\alpha_T = \frac{dV_D}{dT} \approx -2.0\text{ mV}/^\circ\text{C} \quad (\text{
 > *Figure 8.8: Linear temperature dependence of forward diode voltage ($dV_D/dT \\approx -2\\text{ mV}/^\\circ\\text{C}$) at constant bias current for temperature sensing.*
 
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[07-Zener-Diode-Circuits|← Previous]] | [[09-BJT-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[07-Zener-Diode-Circuits|← Previous]] | [[09-BJT-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]

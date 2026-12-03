@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[15-Optoelectronic-Devices|← Previous]] | [[17-Integrated-Circuit-Fabrication-Technology|Next →]]
+[[INDEX|← Syllabus]] | [[15-Optoelectronic-Devices|← Previous]] | [[17-Integrated-Circuit-Fabrication-Technology|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 16. High-Frequency and High-Power Devices
 

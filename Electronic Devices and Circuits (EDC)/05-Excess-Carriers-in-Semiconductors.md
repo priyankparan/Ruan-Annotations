@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[04-Carrier-Transport|← Previous]] | [[06-PN-Junctions|Next →]]
+[[INDEX|← Syllabus]] | [[04-Carrier-Transport|← Previous]] | [[06-PN-Junctions|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 5. Excess Carriers in Semiconductors
 

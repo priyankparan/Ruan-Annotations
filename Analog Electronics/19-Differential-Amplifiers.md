@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|← Previous]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|← Previous]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 19. Differential Amplifiers
 
@@ -257,4 +257,4 @@ In practical differential amplifiers, tiny lithographic mismatches in transistor
 > *Figure 19.7: Non-ideal differential amplifier model showing input offset voltage $V_{OS}$, input bias currents $I_{B1}, I_{B2}$, and input offset current $I_{OS}$.*
 
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|← Previous]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|← Previous]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|Next →]] | [[CHEATSHEET|Cheat Sheet]]

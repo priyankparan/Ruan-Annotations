@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[04-Rectifier-Filters|← Previous]] | [[06-Clamper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[04-Rectifier-Filters|← Previous]] | [[06-Clamper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 5. Clipper Circuits
 
@@ -250,4 +250,4 @@ A triangular wave varies linearly with time between $-V_m$ and $+V_m$:
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[04-Rectifier-Filters|← Previous]] | [[06-Clamper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[04-Rectifier-Filters|← Previous]] | [[06-Clamper-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]

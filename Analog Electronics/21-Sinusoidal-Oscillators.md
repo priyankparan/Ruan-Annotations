@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|← Previous]] | [[22-Tuned-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|← Previous]] | [[22-Tuned-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 21. Sinusoidal Oscillators
 
@@ -310,4 +310,4 @@ This steep phase-versus-frequency slope ($\frac{d\phi}{d\omega} \propto Q$) forc
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|← Previous]] | [[22-Tuned-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|← Previous]] | [[22-Tuned-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

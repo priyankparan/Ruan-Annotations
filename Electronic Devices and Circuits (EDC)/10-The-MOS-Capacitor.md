@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[09-Bipolar-Junction-Transistors|← Previous]] | [[11-Field-Effect-Transistors-MOSFET|Next →]]
+[[INDEX|← Syllabus]] | [[09-Bipolar-Junction-Transistors|← Previous]] | [[11-Field-Effect-Transistors-MOSFET|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 10. The MOS Capacitor
 

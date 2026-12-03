@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|← Previous]] | [[13-BJT-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|← Previous]] | [[13-BJT-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 12. MOSFET and JFET DC Biasing
 
@@ -253,4 +253,4 @@ Complementary $p$-type devices (**PMOS**, **$p$-channel JFET**, and **PNP BJT**)
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|← Previous]] | [[13-BJT-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[11-BJT-DC-Biasing-and-Thermal-Stability|← Previous]] | [[13-BJT-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

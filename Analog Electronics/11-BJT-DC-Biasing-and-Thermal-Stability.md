@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|← Previous]] | [[12-MOSFET-and-JFET-DC-Biasing|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|← Previous]] | [[12-MOSFET-and-JFET-DC-Biasing|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 11. BJT DC Biasing and Thermal Stability
 
@@ -341,4 +341,4 @@ When extreme temperature variations occur (e.g., $-55^\circ\text{C}$ to $+125^\c
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|← Previous]] | [[12-MOSFET-and-JFET-DC-Biasing|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|← Previous]] | [[12-MOSFET-and-JFET-DC-Biasing|Next →]] | [[CHEATSHEET|Cheat Sheet]]

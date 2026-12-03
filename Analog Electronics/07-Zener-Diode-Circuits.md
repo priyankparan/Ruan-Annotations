@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[06-Clamper-Circuits|← Previous]] | [[08-Diode-Switching-Behavior-and-Applications|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[06-Clamper-Circuits|← Previous]] | [[08-Diode-Switching-Behavior-and-Applications|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 7. Zener Diode Circuits
 
@@ -294,4 +294,4 @@ Beyond DC voltage regulation, Zener diodes are extensively used for **waveform s
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[06-Clamper-Circuits|← Previous]] | [[08-Diode-Switching-Behavior-and-Applications|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[06-Clamper-Circuits|← Previous]] | [[08-Diode-Switching-Behavior-and-Applications|Next →]] | [[CHEATSHEET|Cheat Sheet]]

@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[05-Clipper-Circuits|← Previous]] | [[07-Zener-Diode-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[05-Clipper-Circuits|← Previous]] | [[07-Zener-Diode-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 6. Clamper Circuits
 
@@ -248,4 +248,4 @@ To sketch the steady-state output waveform $v_{\text{out}}(t)$ of any clamper ci
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[05-Clipper-Circuits|← Previous]] | [[07-Zener-Diode-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[05-Clipper-Circuits|← Previous]] | [[07-Zener-Diode-Circuits|Next →]] | [[CHEATSHEET|Cheat Sheet]]

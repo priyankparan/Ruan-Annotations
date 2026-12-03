@@ -7,10 +7,9 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[12-MOSFET-and-JFET-DC-Biasing|← Previous]] | [[14-MOSFET-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[12-MOSFET-and-JFET-DC-Biasing|← Previous]] | [[14-MOSFET-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 13. BJT Single-Stage Amplifiers
-[[01-Number-Systems-And-Codes]]
 > **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
 
 ---
@@ -326,4 +325,4 @@ $$v_{CE} - V_{CEQ} = -(i_C - I_{CQ}) R_{\text{ac}} \implies i_C = -\frac{1}{R_{\
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[12-MOSFET-and-JFET-DC-Biasing|← Previous]] | [[14-MOSFET-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[12-MOSFET-and-JFET-DC-Biasing|← Previous]] | [[14-MOSFET-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

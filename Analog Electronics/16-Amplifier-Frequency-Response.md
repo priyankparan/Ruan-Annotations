@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|← Previous]] | [[17-Feedback-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|← Previous]] | [[17-Feedback-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 16. Amplifier Frequency Response
 
@@ -330,4 +330,4 @@ When $n$ identical, non-interacting single-pole amplifier stages are cascaded in
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|← Previous]] | [[17-Feedback-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|← Previous]] | [[17-Feedback-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

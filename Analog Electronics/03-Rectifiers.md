@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[02-Special-Purpose-Diodes|← Previous]] | [[04-Rectifier-Filters|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[02-Special-Purpose-Diodes|← Previous]] | [[04-Rectifier-Filters|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 3. Rectifiers
 
@@ -377,4 +377,4 @@ In a full-wave rectifier with large inductance, continuous conduction occurs thr
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[02-Special-Purpose-Diodes|← Previous]] | [[04-Rectifier-Filters|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[02-Special-Purpose-Diodes|← Previous]] | [[04-Rectifier-Filters|Next →]] | [[CHEATSHEET|Cheat Sheet]]

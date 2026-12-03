@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[08-Special-Semiconductor-Diodes|← Previous]] | [[10-The-MOS-Capacitor|Next →]]
+[[INDEX|← Syllabus]] | [[08-Special-Semiconductor-Diodes|← Previous]] | [[10-The-MOS-Capacitor|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 9. Bipolar Junction Transistors
 

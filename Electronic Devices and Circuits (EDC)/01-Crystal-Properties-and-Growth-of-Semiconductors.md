@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[INDEX|← Previous]] | [[02-Atoms-Electrons-and-Quantum-Mechanics|Next →]]
+[[INDEX|← Syllabus]] | [[INDEX|← Previous]] | [[02-Atoms-Electrons-and-Quantum-Mechanics|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 1. Crystal Properties and Growth of Semiconductors
 

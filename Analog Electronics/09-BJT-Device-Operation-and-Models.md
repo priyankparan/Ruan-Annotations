@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[08-Diode-Switching-Behavior-and-Applications|← Previous]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[08-Diode-Switching-Behavior-and-Applications|← Previous]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 9. BJT Device Operation and Models
 
@@ -264,4 +264,4 @@ $$i_c = h_{fe} i_b + h_{oe} v_{ce}$$
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[08-Diode-Switching-Behavior-and-Applications|← Previous]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[08-Diode-Switching-Behavior-and-Applications|← Previous]] | [[10-MOSFET-and-JFET-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]

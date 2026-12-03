@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[16-Amplifier-Frequency-Response|← Previous]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[16-Amplifier-Frequency-Response|← Previous]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 17. Feedback Amplifiers
 
@@ -301,4 +301,4 @@ If an uncompensated multi-stage amplifier has too many high-frequency poles belo
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[16-Amplifier-Frequency-Response|← Previous]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[16-Amplifier-Frequency-Response|← Previous]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

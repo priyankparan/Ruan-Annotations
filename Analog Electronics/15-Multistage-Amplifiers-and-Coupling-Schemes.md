@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[14-MOSFET-Single-Stage-Amplifiers|← Previous]] | [[16-Amplifier-Frequency-Response|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[14-MOSFET-Single-Stage-Amplifiers|← Previous]] | [[16-Amplifier-Frequency-Response|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 15. Multistage Amplifiers and Coupling Schemes
 
@@ -266,4 +266,4 @@ The **Sziklai pair** (also called the **complementary Darlington** or **compound
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[14-MOSFET-Single-Stage-Amplifiers|← Previous]] | [[16-Amplifier-Frequency-Response|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[14-MOSFET-Single-Stage-Amplifiers|← Previous]] | [[16-Amplifier-Frequency-Response|Next →]] | [[CHEATSHEET|Cheat Sheet]]

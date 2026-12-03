@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[07-Metal-Semiconductor-Junctions-and-Heterojunctions|← Previous]] | [[09-Bipolar-Junction-Transistors|Next →]]
+[[INDEX|← Syllabus]] | [[07-Metal-Semiconductor-Junctions-and-Heterojunctions|← Previous]] | [[09-Bipolar-Junction-Transistors|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 8. Special Semiconductor Diodes
 

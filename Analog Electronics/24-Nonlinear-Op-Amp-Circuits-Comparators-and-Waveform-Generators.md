@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[23-Operational-Amplifier-Fundamentals-and-Linear-IC-Applications|← Previous]] | End → | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[23-Operational-Amplifier-Fundamentals-and-Linear-IC-Applications|← Previous]] | End → | [[CHEATSHEET|Cheat Sheet]]
 
 # 24. Nonlinear Op-Amp Circuits, Comparators, and Waveform Generators
 
@@ -460,4 +460,4 @@ The **555 Timer IC** is a mixed-signal monolithic precision timing circuit capab
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[23-Operational-Amplifier-Fundamentals-and-Linear-IC-Applications|← Previous]] | End → | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[23-Operational-Amplifier-Fundamentals-and-Linear-IC-Applications|← Previous]] | End → | [[CHEATSHEET|Cheat Sheet]]

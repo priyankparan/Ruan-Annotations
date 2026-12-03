@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[01-Diode-Fundamentals-for-Circuit-Analysis|← Previous]] | [[03-Rectifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[01-Diode-Fundamentals-for-Circuit-Analysis|← Previous]] | [[03-Rectifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 2. Special-Purpose Diodes
 
@@ -269,4 +269,4 @@ flowchart TD
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[01-Diode-Fundamentals-for-Circuit-Analysis|← Previous]] | [[03-Rectifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[01-Diode-Fundamentals-for-Circuit-Analysis|← Previous]] | [[03-Rectifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[11-Field-Effect-Transistors-MOSFET|← Previous]] | [[13-Junction-FET-MESFET-and-HEMT|Next →]]
+[[INDEX|← Syllabus]] | [[11-Field-Effect-Transistors-MOSFET|← Previous]] | [[13-Junction-FET-MESFET-and-HEMT|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 12. Advanced and Nanoscale Devices
 

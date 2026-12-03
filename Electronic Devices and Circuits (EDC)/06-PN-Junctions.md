@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[05-Excess-Carriers-in-Semiconductors|← Previous]] | [[07-Metal-Semiconductor-Junctions-and-Heterojunctions|Next →]]
+[[INDEX|← Syllabus]] | [[05-Excess-Carriers-in-Semiconductors|← Previous]] | [[07-Metal-Semiconductor-Junctions-and-Heterojunctions|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 6. PN Junctions
 

@@ -7,7 +7,7 @@ tags:
   - cheatsheet
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Back to Syllabus]]
+[[INDEX|← Back to Syllabus]]
 
 # Analog Electronics — Master Formula Cheat Sheet
 

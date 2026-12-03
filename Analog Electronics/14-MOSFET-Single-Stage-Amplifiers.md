@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[13-BJT-Single-Stage-Amplifiers|← Previous]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[13-BJT-Single-Stage-Amplifiers|← Previous]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 14. MOSFET Single-Stage Amplifiers
 
@@ -245,4 +245,4 @@ When $R'_L \ll r_o$ and $g_m r_o \gg 1$, these reduce to the familiar approximat
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[13-BJT-Single-Stage-Amplifiers|← Previous]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[13-BJT-Single-Stage-Amplifiers|← Previous]] | [[15-Multistage-Amplifiers-and-Coupling-Schemes|Next →]] | [[CHEATSHEET|Cheat Sheet]]

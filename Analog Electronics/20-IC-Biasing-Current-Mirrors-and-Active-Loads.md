@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[19-Differential-Amplifiers|← Previous]] | [[21-Sinusoidal-Oscillators|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[19-Differential-Amplifiers|← Previous]] | [[21-Sinusoidal-Oscillators|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 20. IC Biasing, Current Mirrors, and Active Loads
 
@@ -263,4 +263,4 @@ A complete analog IC (such as an operational amplifier) contains dozens of diffe
 
 ---
 
-[[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[19-Differential-Amplifiers|← Previous]] | [[21-Sinusoidal-Oscillators|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[19-Differential-Amplifiers|← Previous]] | [[21-Sinusoidal-Oscillators|Next →]] | [[CHEATSHEET|Cheat Sheet]]

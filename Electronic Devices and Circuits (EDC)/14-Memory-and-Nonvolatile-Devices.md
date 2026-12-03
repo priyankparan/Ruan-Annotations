@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[13-Junction-FET-MESFET-and-HEMT|← Previous]] | [[15-Optoelectronic-Devices|Next →]]
+[[INDEX|← Syllabus]] | [[13-Junction-FET-MESFET-and-HEMT|← Previous]] | [[15-Optoelectronic-Devices|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 14. Memory and Nonvolatile Devices
 

@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[12-Advanced-and-Nanoscale-Devices|← Previous]] | [[14-Memory-and-Nonvolatile-Devices|Next →]]
+[[INDEX|← Syllabus]] | [[12-Advanced-and-Nanoscale-Devices|← Previous]] | [[14-Memory-and-Nonvolatile-Devices|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 13. Junction FET, MESFET, and HEMT
 

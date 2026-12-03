@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[06-PN-Junctions|← Previous]] | [[08-Special-Semiconductor-Diodes|Next →]]
+[[INDEX|← Syllabus]] | [[06-PN-Junctions|← Previous]] | [[08-Special-Semiconductor-Diodes|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 7. Metal-Semiconductor Junctions and Heterojunctions
 

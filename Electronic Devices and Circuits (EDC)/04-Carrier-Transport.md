@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[03-Energy-Bands-and-Charge-Carriers-in-Semiconductors|← Previous]] | [[05-Excess-Carriers-in-Semiconductors|Next →]]
+[[INDEX|← Syllabus]] | [[03-Energy-Bands-and-Charge-Carriers-in-Semiconductors|← Previous]] | [[05-Excess-Carriers-in-Semiconductors|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 4. Carrier Transport
 

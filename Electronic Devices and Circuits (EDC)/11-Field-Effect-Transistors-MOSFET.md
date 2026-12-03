@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[10-The-MOS-Capacitor|← Previous]] | [[12-Advanced-and-Nanoscale-Devices|Next →]]
+[[INDEX|← Syllabus]] | [[10-The-MOS-Capacitor|← Previous]] | [[12-Advanced-and-Nanoscale-Devices|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 11. Field-Effect Transistors: MOSFET
 

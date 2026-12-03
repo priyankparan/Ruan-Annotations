@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[02-Atoms-Electrons-and-Quantum-Mechanics|← Previous]] | [[04-Carrier-Transport|Next →]]
+[[INDEX|← Syllabus]] | [[02-Atoms-Electrons-and-Quantum-Mechanics|← Previous]] | [[04-Carrier-Transport|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 3. Energy Bands and Charge Carriers in Semiconductors
 

@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[17-Integrated-Circuit-Fabrication-Technology|← Previous]] | [[INDEX|Next →]]
+[[INDEX|← Syllabus]] | [[17-Integrated-Circuit-Fabrication-Technology|← Previous]] | [[INDEX|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 18. Device Modeling and Characterization
 

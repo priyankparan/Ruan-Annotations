@@ -7,7 +7,7 @@ tags:
   - solid-state-electronic-devices
 ---
 
-[[INDEX|← Syllabus]] | [[01-Crystal-Properties-and-Growth-of-Semiconductors|← Previous]] | [[03-Energy-Bands-and-Charge-Carriers-in-Semiconductors|Next →]]
+[[INDEX|← Syllabus]] | [[01-Crystal-Properties-and-Growth-of-Semiconductors|← Previous]] | [[03-Energy-Bands-and-Charge-Carriers-in-Semiconductors|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 2. Atoms, Electrons, and Quantum Mechanics
 
