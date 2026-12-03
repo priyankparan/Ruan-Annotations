@@ -190,14 +190,14 @@ Occurs at V_in,min and I_L,max"]
     A --> C["Corner 2: Maximum Zener Current
 Occurs at V_in,max and I_L,min"]
     B --> D["Compute Upper Bound on R_S:
-R_S,max = \fracV_in,min - V_ZI_ZK + I_L,max"]
+R_S,max = (V_in,min - V_Z) / (I_ZK + I_L,max)"]
     C --> E["Compute Lower Bound on R_S:
-R_S,min = \fracV_in,max - V_ZI_ZM + I_L,min"]
+R_S,min = (V_in,max - V_Z) / (I_ZM + I_L,min)"]
     D --> F{"Feasibility Check:
-Is R_S,min <= R_S,max?"
+Is R_S,min <= R_S,max?"}
     E --> F
     F -- "Yes" --> G["Select Standard Resistor R_S in [R_S,min, R_S,max]
-Compute P_R_S,max = \frac(V_in,max - V_Z)^2R_S"]
+Compute P_RS,max = (V_in,max - V_Z)^2 / R_S"]
     F -- "No" --> H["Increase Zener Power Rating P_Z,max
 or Reduce Input/Load Variation Span"]
 ```

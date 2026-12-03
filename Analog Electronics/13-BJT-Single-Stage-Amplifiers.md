@@ -46,7 +46,7 @@ Open All Capacitors, Zero AC Sources"]
     B --> C["Find Quiescent Point Q
 (I_CQ, I_EQ, V_CEQ)"]
     C --> D["Compute Small-Signal Parameters
-g_m = \fracI_CQV_T, r_pi = (beta)/(g_m), r_o = (V_A)/(I_CQ)"]
+g_m = I_CQ / V_T, r_pi = beta / g_m, r_o = V_A / I_CQ"]
     D --> E["Step 2: Midband AC Equivalent
 Short DC Supplies, Short Capacitors,
 Substitute Hybrid-pi or T Model"]
