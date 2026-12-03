@@ -1,0 +1,17 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\draw (0,1.0) node[ocirc, label=left:$v_{\text{in}}$]{} -- (0.8,1.0) to[R, l=$R_{\text{in}}$] (0.8,0) node[ground]{};
+\draw (2.2,0) node[ground]{} to[cI, l=$g_m v_\pi$] (2.2,1.6) to[R, l=$R_C$] (3.6,1.6) node[ocirc, label=right:$v_o$]{};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) CE ($180^\circ$ Inv.)};
+\begin{scope}[local bounding box=subB]
+\draw (5.4,1.6) node[ocirc, label=left:$v_{\text{in}}$]{} -- (6.2,1.6) to[R, l=$r_\pi$] (6.2,0.8) to[R, l=$R_E$] (6.2,0) node[ground]{};
+\draw (6.2,0.8) -- (7.6,0.8) node[ocirc, label=right:$v_o$]{};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) CC (Follower)};
+\end{circuitikz}
+\end{document}

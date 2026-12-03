@@ -1,0 +1,750 @@
+# EC Concepts
+
+## Digital Electronics
+
+### [[01-Number-Systems-And-Codes|1. Number Systems and Codes]]
+
+- 1.1 Digital vs. Analog
+  - 1.1.1 Signals and noise margin
+  - 1.1.2 Logic levels
+  - 1.1.3 Block view of a digital system
+  - 1.1.4 Why binary
+  - 1.1.5 Levels of abstraction in computing systems
+  - 1.1.6 Binary storage: bit, nibble, byte, word
+- 1.2 Positional Number Systems
+  - 1.2.1 General radix-r form
+  - 1.2.2 Common bases
+  - 1.2.3 Powers of two
+  - 1.2.4 Fractions in other bases
+- 1.3 Base Conversion
+  - 1.3.1 Decimal to binary (integer)
+  - 1.3.2 Decimal to binary (fraction)
+  - 1.3.3 Binary <-> octal/hex
+  - 1.3.4 Arbitrary base
+  - 1.3.5 Non-terminating fractions
+- 1.4 Binary Arithmetic
+  - 1.4.1 Addition
+  - 1.4.2 Subtraction
+  - 1.4.3 Multiplication
+  - 1.4.4 Division
+  - 1.4.5 Overflow vs. carry
+- 1.5 Signed Number Representation
+  - 1.5.1 Sign-magnitude
+  - 1.5.2 1's complement
+  - 1.5.3 2's complement
+  - 1.5.4 General complements
+  - 1.5.5 Subtraction via complement
+  - 1.5.6 Signed overflow rule
+  - 1.5.7 Sign extension
+  - 1.5.8 Biased (excess-K) representation
+  - 1.5.9 9's complement (decimal)
+  - 1.5.10 10's complement (decimal)
+  - 1.5.11 Decimal subtraction using 9's and 10's complements
+  - 1.5.12 9's complement in BCD and excess-3 (self-complementing codes)
+- 1.6 Binary Codes
+  - 1.6.1 BCD (8421)
+  - 1.6.2 Other weighted/unweighted codes
+  - 1.6.3 Gray code
+  - 1.6.4 Character codes
+  - 1.6.5 Parity
+  - 1.6.6 Hamming codes
+  - 1.6.7 Hamming distance
+  - 1.6.8 CRC and checksums
+  - 1.6.9 State encodings
+- 1.7 Fixed-Point and Floating-Point Preview
+  - 1.7.1 Fixed point
+  - 1.7.2 IEEE 754 layout
+  - 1.7.3 Value formula
+  - 1.7.4 Special values
+  - 1.7.5 Fixed-point arithmetic operations
+  - 1.7.6 Fixed-point to floating-point conversion
+
+### [[02-Boolean-Algebra-And-Logic-Gates|2. Boolean Algebra and Logic Gates]]
+
+- 2.1 Axiomatic Foundations
+  - 2.1.1 Huntington postulates
+  - 2.1.2 Two-valued Boolean algebra (switching algebra)
+  - 2.1.3 Duality
+  - 2.1.4 Precedence
+- 2.2 Basic Operations and Gates
+  - 2.2.1 Buffer and tri-state buffer
+  - 2.2.2 Open-drain/open-collector
+  - 2.2.3 Symbols
+  - 2.2.4 Multi-input gates
+  - 2.2.5 Fan-in and fan-out
+- 2.3 Theorems and Identities [Key]
+  - 2.3.1 De Morgan generalization
+  - 2.3.2 Bubble pushing
+  - 2.3.3 Shannon expansion
+  - 2.3.4 Proof techniques
+- 2.4 Boolean Functions
+  - 2.4.1 Truth tables
+  - 2.4.2 Terms
+  - 2.4.3 Minterm/maxterm numbering
+  - 2.4.4 Canonical SOP and POS
+  - 2.4.5 Conversions
+  - 2.4.6 Counting functions
+  - 2.4.7 Complementing a function
+  - 2.4.8 Don't-cares
+  - 2.4.9 Logic synthesis from a truth table
+  - 2.4.10 Majority and threshold functions
+- 2.5 Functional Completeness and Universal Gates
+  - 2.5.1 NAND and NOR are universal
+  - 2.5.2 Two-level NAND-NAND
+  - 2.5.3 Mixed-logic design
+  - 2.5.4 Complete operator sets
+- 2.6 Other Operations
+  - 2.6.1 XOR/XNOR identities
+  - 2.6.2 Applications
+  - 2.6.3 Implication and inhibition
+  - 2.6.4 Boolean difference
+- 2.7 Integrated Circuits and Logic Notation
+  - 2.7.1 SSI, MSI, LSI, VLSI classification
+  - 2.7.2 7400/5400 series numbering
+  - 2.7.3 Gate-level HDL primitives
+  - 2.7.4 Timing diagrams of gates
+  - 2.7.5 Gate propagation delay (introduction)
+
+### [[03-Simplification-And-Minimization|3. Simplification and Minimization]]
+
+- 3.1 Cost Criteria
+  - 3.1.1 Metrics
+  - 3.1.2 Two-level vs. multi-level
+  - 3.1.3 Design objectives
+- 3.2 Karnaugh Maps
+  - 3.2.1 Structure
+  - 3.2.2 Grouping rules
+  - 3.2.3 Implicant terminology
+  - 3.2.4 Procedure
+  - 3.2.5 POS from K-map
+  - 3.2.6 Don't-cares
+  - 3.2.7 5- and 6-variable maps
+  - 3.2.8 Map-entered variables (MEV)
+- 3.3 Quine-McCluskey Method
+  - 3.3.1 Why it exists
+  - 3.3.2 Step 1: group minterms
+  - 3.3.3 Step 2: combine terms
+  - 3.3.4 Step 3: prime implicant chart
+  - 3.3.5 Step 4: cover the rest
+  - 3.3.6 Don't-cares
+- 3.4 Multi-Output and Multi-Level Optimization
+  - 3.4.1 Multi-output minimization
+  - 3.4.2 Factoring
+  - 3.4.3 Decomposition and kernel extraction
+  - 3.4.4 Espresso
+  - 3.4.5 Binary Decision Diagrams
+  - 3.4.6 Technology mapping
+- 3.5 Hazards in Combinational Circuits
+  - 3.5.1 Origin
+  - 3.5.2 Types
+  - 3.5.3 Detection on K-map
+  - 3.5.4 Fix
+  - 3.5.5 When hazards matter
+- 3.6 Multi-Level and Alternative Gate Implementations
+  - 3.6.1 NAND/NOR multi-level implementation
+  - 3.6.2 AND-OR-INVERT (AOI) and OR-AND-INVERT (OAI) forms
+  - 3.6.3 Exclusive-OR functions on K-maps
+  - 3.6.4 Parity function simplification
+
+### [[04-Electrical-Implementation-And-Logic-Families|4. Electrical Implementation and Logic Families]]
+
+- 4.1 Semiconductor Basics
+  - 4.1.1 Diode as a switch
+  - 4.1.2 BJT as a switch
+  - 4.1.3 MOSFET as a switch
+- 4.2 CMOS Logic
+  - 4.2.1 Inverter
+  - 4.2.2 Voltage transfer characteristic (VTC)
+  - 4.2.3 NAND/NOR
+  - 4.2.4 Complex gates (AOI/OAI)
+  - 4.2.5 Transmission gates and pass-transistor logic
+  - 4.2.6 Dynamic and domino logic
+  - 4.2.7 Power
+  - 4.2.8 Scaling
+- 4.3 Legacy and Alternative Families
+  - 4.3.1 RTL, DTL
+  - 4.3.2 TTL (7400 series)
+  - 4.3.3 Open-collector TTL
+  - 4.3.4 ECL
+  - 4.3.5 CMOS families
+- 4.4 Electrical Parameters [Key]
+  - 4.4.1 Voltage levels
+  - 4.4.2 Noise margins
+  - 4.4.3 Fan-out
+  - 4.4.4 Propagation delay
+  - 4.4.5 Power-delay product
+  - 4.4.6 Reading datasheets
+- 4.5 Practical Interfacing
+  - 4.5.1 Level shifting
+  - 4.5.2 Open-drain and wired logic
+  - 4.5.3 Tri-state buses
+  - 4.5.4 Unused inputs
+  - 4.5.5 Decoupling and ground bounce
+  - 4.5.6 Schmitt triggers and debouncing
+  - 4.5.7 Driving LEDs and loads
+- 4.6 Transmission Lines and Signal Integrity (Introduction)
+  - 4.6.1 Wire delay and RC effects
+  - 4.6.2 Reflections and termination
+  - 4.6.3 Crosstalk
+  - 4.6.4 ESD protection
+
+### [[05-Combinational-Circuit-Design|5. Combinational Circuit Design]]
+
+- 5.1 Design and Analysis Procedure
+  - 5.1.1 Design flow
+  - 5.1.2 Analysis
+  - 5.1.3 Code converters
+  - 5.1.4 Don't-cares in practice
+- 5.2 Adders and Subtractors
+  - 5.2.1 Half adder
+  - 5.2.2 Full adder
+  - 5.2.3 Ripple-carry adder (RCA)
+  - 5.2.4 Subtractors
+  - 5.2.5 Adder/subtractor
+  - 5.2.6 Overflow flag
+  - 5.2.7 BCD adder
+- 5.3 Magnitude Comparators
+  - 5.3.1 1-bit comparator
+  - 5.3.2 n-bit comparator
+  - 5.3.3 Cascading (7485 style)
+- 5.4 Decoders and Encoders
+  - 5.4.1 Binary decoders
+  - 5.4.2 Decoder trees
+  - 5.4.3 Decoder as minterm generator
+  - 5.4.4 Address decoding
+  - 5.4.5 BCD-to-7-segment
+  - 5.4.6 Encoders
+  - 5.4.7 Priority encoders (74148)
+- 5.5 Multiplexers and Demultiplexers
+  - 5.5.1 MUX
+  - 5.5.2 Building large MUXes
+  - 5.5.3 Function generator
+  - 5.5.4 DEMUX
+  - 5.5.5 Bus MUXes
+- 5.6 Parity and Error-Checking Circuits
+  - 5.6.1 Parity generator/checker
+  - 5.6.2 Hamming encoder/decoder
+- 5.7 Shifters
+  - 5.7.1 Shift types
+  - 5.7.2 Barrel shifter
+  - 5.7.3 Funnel shifter
+- 5.8 Timing of Combinational Blocks
+  - 5.8.1 Delay definitions
+  - 5.8.2 Critical path
+  - 5.8.3 Reducing delay
+- 5.9 Hierarchical and Modular Design
+  - 5.9.1 Hierarchical design and reuse
+  - 5.9.2 Bit-slice design
+  - 5.9.3 Fixed-priority arbiters
+  - 5.9.4 Combinational logic in HDL (dataflow, behavioral)
+  - 5.9.5 Tri-state and bus-oriented design
+
+### [[06-Arithmetic-Circuits-And-The-ALU|6. Arithmetic Circuits and the ALU]]
+
+- 6.1 Fast Addition
+  - 6.1.1 Generate and propagate
+  - 6.1.2 Carry-lookahead adder (CLA)
+  - 6.1.3 Hierarchical CLA
+  - 6.1.4 Carry-skip adder
+  - 6.1.5 Carry-select adder
+  - 6.1.6 Conditional-sum adder
+  - 6.1.7 Parallel-prefix adders
+  - 6.1.8 Carry-save adder (CSA)
+  - 6.1.9 Comparison
+- 6.2 Multiplication
+  - 6.2.1 Sequential shift-and-add
+  - 6.2.2 Array multiplier
+  - 6.2.3 Signed multiplication
+  - 6.2.4 Booth's algorithm
+  - 6.2.5 Radix-4 (modified) Booth
+  - 6.2.6 Wallace and Dadda trees
+  - 6.2.7 MAC unit
+- 6.3 Division
+  - 6.3.1 Restoring division
+  - 6.3.2 Non-restoring division
+  - 6.3.3 SRT division
+  - 6.3.4 Iterative methods
+- 6.4 Floating-Point Hardware
+  - 6.4.1 Addition
+  - 6.4.2 Multiplication
+  - 6.4.3 Rounding
+  - 6.4.4 Fused multiply-add (FMA)
+  - 6.4.5 Exceptions
+- 6.5 The Arithmetic Logic Unit
+  - 6.5.1 1-bit ALU slice
+  - 6.5.2 n-bit ALU
+  - 6.5.3 Typical operations
+  - 6.5.4 SLT implementation
+  - 6.5.5 Status flags
+  - 6.5.6 ALU control encoding
+  - 6.5.7 74181 ALU and 74182 lookahead carry unit
+  - 6.5.8 Carry vs. borrow conventions for unsigned compare
+  - 6.5.9 BCD and excess-3 subtraction
+- 6.6 Other Datapath Elements
+  - 6.6.1 Incrementers/decrementers
+  - 6.6.2 Extenders
+  - 6.6.3 Saturating arithmetic
+  - 6.6.4 CORDIC
+
+### [[07-Latches-And-Flip-Flops|7. Latches and Flip-Flops]]
+
+- 7.1 The Sequential Concept
+  - 7.1.1 Combinational vs. sequential
+  - 7.1.2 Feedback creates memory
+  - 7.1.3 Synchronous vs. asynchronous
+  - 7.1.4 Clock terms
+- 7.2 Latches
+  - 7.2.1 SR latch (NOR)
+  - 7.2.2 SR latch (NAND)
+  - 7.2.3 Gated SR latch
+  - 7.2.4 D latch
+  - 7.2.5 Level-sensitive hazards
+- 7.3 Flip-Flops
+  - 7.3.1 Master-slave construction
+  - 7.3.2 D flip-flop
+  - 7.3.3 JK flip-flop
+  - 7.3.4 T flip-flop
+  - 7.3.5 Asynchronous controls
+  - 7.3.6 Characteristic equations
+  - 7.3.7 Excitation tables
+  - 7.3.8 Conversions
+  - 7.3.9 Edge types
+  - 7.3.10 Enables
+- 7.4 Timing Parameters [Key]
+  - 7.4.1 Setup time (tsu)
+  - 7.4.2 Hold time (th)
+  - 7.4.3 Clock-to-Q (tcq)
+  - 7.4.4 Minimum pulse width
+  - 7.4.5 Violations
+- 7.5 Multivibrators and Timers
+  - 7.5.1 Astable, monostable, bistable multivibrators
+  - 7.5.2 555 timer
+  - 7.5.3 One-shot ICs (74121/74123)
+  - 7.5.4 Schmitt-trigger oscillator
+  - 7.5.5 Latch-based and two-phase clocking
+
+### [[08-Registers-Counters-And-Finite-State-Machines|8. Registers, Counters, and Finite State Machines]]
+
+- 8.1 Registers
+  - 8.1.1 Parallel-load registers
+  - 8.1.2 Shift registers
+  - 8.1.3 Universal shift register (74194)
+  - 8.1.4 Serial adder
+  - 8.1.5 Ring and Johnson counters
+  - 8.1.6 LFSR
+- 8.2 Counters
+  - 8.2.1 Asynchronous (ripple) counters
+  - 8.2.2 Modulo-N counters
+  - 8.2.3 Synchronous counters
+  - 8.2.4 Up/down counters
+  - 8.2.5 Loadable and cascaded counters
+  - 8.2.6 Arbitrary-sequence counters
+  - 8.2.7 Self-starting
+  - 8.2.8 Applications
+- 8.3 Finite State Machines
+  - 8.3.1 Models
+  - 8.3.2 Representations
+  - 8.3.3 Analysis procedure
+  - 8.3.4 State reduction
+  - 8.3.5 State assignment
+  - 8.3.6 Design procedure
+  - 8.3.7 Sequence detectors
+  - 8.3.8 ASM charts
+  - 8.3.9 Classic examples
+  - 8.3.10 Safe FSMs
+- 8.4 Asynchronous Sequential Circuits
+  - 8.4.1 Fundamental-mode model
+  - 8.4.2 Flow tables
+  - 8.4.3 Race conditions
+  - 8.4.4 Hazards and essential hazards
+  - 8.4.5 Pulse-mode and handshake circuits
+- 8.5 Counter and Register Applications
+  - 8.5.1 Design with MSI counters
+  - 8.5.2 Frequency counters and divider chains
+  - 8.5.3 Time-multiplexed displays and keypad scanning
+  - 8.5.4 Serial/parallel conversion
+  - 8.5.5 Sequential PLDs and registered outputs
+  - 8.5.6 Decomposing state machines
+  - 8.5.7 State-machine synthesis using transition lists
+  - 8.5.8 Feedback (latch-based) sequential-circuit analysis
+
+### [[09-Timing-Synchronization-And-Clocking|9. Timing, Synchronization, and Clocking]]
+
+- 9.1 Synchronous Timing Analysis
+  - 9.1.1 Setup constraint
+  - 9.1.2 Hold constraint
+  - 9.1.3 Maximum frequency
+  - 9.1.4 Skew and jitter
+  - 9.1.5 Fixing violations
+- 9.2 Metastability and Synchronizers
+  - 9.2.1 Metastability
+  - 9.2.2 MTBF
+  - 9.2.3 Two-flop synchronizer
+  - 9.2.4 Multi-bit clock domain crossing
+  - 9.2.5 Pulse synchronizers and toggle synchronizers
+  - 9.2.6 Asynchronous inputs and buttons
+- 9.3 Clock and Reset Distribution
+  - 9.3.1 Clock sources
+  - 9.3.2 PLL and DLL
+  - 9.3.3 Clock trees
+  - 9.3.4 Clock gating
+  - 9.3.5 Reset strategy
+- 9.4 Techniques for Throughput
+  - 9.4.1 Pipelining
+  - 9.4.2 Retiming
+  - 9.4.3 Parallelism and unrolling
+  - 9.4.4 Latency vs. throughput vs. area
+- 9.5 Design Methodology and Documentation
+  - 9.5.1 Synchronous design rules
+  - 9.5.2 Sequential-circuit documentation standards
+  - 9.5.3 Gated clocks: cautions
+  - 9.5.4 Latch-based vs. flip-flop-based clocking
+
+### [[10-Memory-Systems|10. Memory Systems]]
+
+- 10.1 Memory Fundamentals
+  - 10.1.1 Hierarchy
+  - 10.1.2 Organization
+  - 10.1.3 Timing
+  - 10.1.4 Volatile vs. non-volatile
+- 10.2 Semiconductor Memory Types
+  - 10.2.1 ROM family
+  - 10.2.2 SRAM
+  - 10.2.3 DRAM
+  - 10.2.4 DRAM organization
+  - 10.2.5 SDRAM, DDR1-DDR5, LPDDR, GDDR, HBM
+  - 10.2.6 Register files
+  - 10.2.7 CAM
+- 10.3 Interfacing Memory
+  - 10.3.1 Address decoding
+  - 10.3.2 Expansion
+  - 10.3.3 Memory map
+  - 10.3.4 Endianness and alignment
+  - 10.3.5 Handshaking and wait states
+  - 10.3.6 Hardware FIFOs and stacks
+- 10.4 Cache Memory
+  - 10.4.1 Locality
+  - 10.4.2 Placement
+  - 10.4.3 Address breakdown
+  - 10.4.4 Replacement
+  - 10.4.5 Write policies
+  - 10.4.6 Performance
+  - 10.4.7 Miss types
+  - 10.4.8 Coherence
+- 10.5 Virtual Memory
+  - 10.5.1 Pages and page tables
+  - 10.5.2 TLB
+  - 10.5.3 Protection
+  - 10.5.4 Page faults
+- 10.6 Reliability and Auxiliary Storage
+  - 10.6.1 ECC memory (SECDED)
+  - 10.6.2 DRAM refresh and memory controllers
+  - 10.6.3 Flash/SSD controllers: wear leveling, ECC
+  - 10.6.4 Magnetic disk and optical storage
+  - 10.6.5 Memory interleaving
+  - 10.6.6 Memory timing diagrams
+
+### [[11-Programmable-Logic-Devices|11. Programmable Logic Devices]]
+
+- 11.1 Fixed-Architecture Devices
+  - 11.1.1 ROM as logic
+  - 11.1.2 PLA
+  - 11.1.3 PAL/GAL
+  - 11.1.4 SPLD/CPLD
+  - 11.1.5 PLA table format
+- 11.2 FPGAs
+  - 11.2.1 LUTs
+  - 11.2.2 Logic cells
+  - 11.2.3 Routing
+  - 11.2.4 Hard blocks
+  - 11.2.5 Configuration
+  - 11.2.6 FPGA vs. ASIC vs. MCU
+- 11.3 FPGA Design Flow
+  - 11.3.1 Steps
+  - 11.3.2 Constraints
+  - 11.3.3 Reports
+  - 11.3.4 Inference
+- 11.4 Sequential PLDs and ASIC Styles
+  - 11.4.1 Registered PLDs (PAL16R8, GAL macrocell modes)
+  - 11.4.2 State machines in PLDs
+  - 11.4.3 ROM vs. LUT function implementation
+  - 11.4.4 Gate arrays, standard cells, full-custom ASIC styles
+
+### [[12-Hardware-Description-Languages|12. Hardware Description Languages]]
+
+- 12.1 HDL Foundations
+  - 12.1.1 Hardware is concurrent
+  - 12.1.2 Simulation vs. synthesis
+  - 12.1.3 Abstraction levels
+- 12.2 Verilog / SystemVerilog
+  - 12.2.1 Modules and ports
+  - 12.2.2 Data types
+  - 12.2.3 Combinational description
+  - 12.2.4 Sequential description
+  - 12.2.5 Blocking vs. non-blocking
+  - 12.2.6 Control structures
+  - 12.2.7 Structural constructs
+  - 12.2.8 Functions and tasks
+  - 12.2.9 FSM coding styles
+  - 12.2.10 Avoiding unintended latches
+  - 12.2.11 Memories in HDL
+- 12.3 VHDL (Brief)
+  - 12.3.1 Entity/architecture
+  - 12.3.2 Types
+  - 12.3.3 Processes
+  - 12.3.4 Generics and generate statements
+- 12.4 Modeling Examples
+  - 12.4.1 Combinational
+  - 12.4.2 Sequential
+  - 12.4.3 Memories
+  - 12.4.4 FSMs
+  - 12.4.5 Interfaces
+- 12.5 Verification Basics
+  - 12.5.1 Testbench anatomy
+  - 12.5.2 Self-checking
+  - 12.5.3 Tasks for stimulus
+  - 12.5.4 Waveform debugging
+  - 12.5.5 SystemVerilog Assertions (SVA)
+  - 12.5.6 Coverage and randomization
+- 12.6 Advanced HDL Features
+  - 12.6.1 SystemVerilog types: enum, struct, packed arrays
+  - 12.6.2 Packages and interfaces
+  - 12.6.3 Tri-state and bidirectional ports
+  - 12.6.4 User-defined primitives
+  - 12.6.5 Delays, delta cycles, event scheduling
+  - 12.6.6 File I/O and $readmem in testbenches
+  - 12.6.7 Synthesis coding rules for FPGA/ASIC
+
+### [[13-Register-Transfer-Level-Design|13. Register Transfer Level Design]]
+
+- 13.1 Register Transfer Notation
+  - 13.1.1 Micro-operations
+  - 13.1.2 Conditional transfers
+  - 13.1.3 Bus transfers
+  - 13.1.4 Memory transfers
+  - 13.1.5 Shift and rotate micro-operations
+- 13.2 Datapath and Control Partition [Key]
+  - 13.2.1 Datapath
+  - 13.2.2 Control unit
+  - 13.2.3 Design method
+  - 13.2.4 ASMD charts
+  - 13.2.5 Control styles
+- 13.3 Worked RTL Designs
+  - 13.3.1 Sequential multiplier
+  - 13.3.2 Sequential divider
+  - 13.3.3 GCD processor
+  - 13.3.4 Accumulator machine
+  - 13.3.5 Handshaking
+- 13.4 The Basic Computer (Mano Model)
+  - 13.4.1 Registers
+  - 13.4.2 Common bus
+  - 13.4.3 Instruction format
+  - 13.4.4 Instruction cycle
+  - 13.4.5 Instruction set
+  - 13.4.6 Control logic
+  - 13.4.7 Interrupt cycle
+- 13.5 Arithmetic Control and Processor Registers
+  - 13.5.1 Hardware algorithms: add/subtract (signed-magnitude, 2's complement)
+  - 13.5.2 Hardware multiplication and division control
+  - 13.5.3 Floating-point arithmetic hardware algorithms
+  - 13.5.4 Arithmetic logic shift unit (ALSU)
+  - 13.5.5 Status register and flag operations
+  - 13.5.6 Stack organization in hardware
+
+### [[14-Instruction-Set-Architecture|14. Instruction Set Architecture]]
+
+- 14.1 ISA Concepts
+  - 14.1.1 What an ISA defines
+  - 14.1.2 ISA vs. microarchitecture
+  - 14.1.3 CPU organizations
+  - 14.1.4 RISC vs. CISC
+- 14.2 Instruction Formats
+  - 14.2.1 Address count
+  - 14.2.2 Field layout
+  - 14.2.3 Length
+  - 14.2.4 Expanding opcode
+- 14.3 Addressing Modes
+  - 14.3.1 Table
+  - 14.3.2 Trade-offs
+- 14.4 Instruction Types
+  - 14.4.1 Data transfer
+  - 14.4.2 Arithmetic/logic
+  - 14.4.3 Shifts and rotates
+  - 14.4.4 Control flow
+  - 14.4.5 System
+  - 14.4.6 Atomics
+- 14.5 ISAs to Study
+  - 14.5.1 MIPS
+  - 14.5.2 RISC-V
+  - 14.5.3 ARM
+  - 14.5.4 x86
+  - 14.5.5 Historical
+- 14.6 Assembly and the Software Interface
+  - 14.6.1 Assembly language
+  - 14.6.2 Toolchain
+  - 14.6.3 Calling convention
+  - 14.6.4 Exceptions and interrupts
+  - 14.6.5 Translating C to assembly
+- 14.7 Stack, Subroutines, and Program Control
+  - 14.7.1 Stack organization
+  - 14.7.2 Reverse Polish notation
+  - 14.7.3 Subroutine call and return
+  - 14.7.4 Program interrupts
+  - 14.7.5 Program control instructions
+  - 14.7.6 Data manipulation instructions
+  - 14.7.7 RISC characteristics, delayed load and branch
+
+### [[15-Designing-A-CPU|15. Designing a CPU]]
+
+- 15.1 Building Blocks Review
+  - 15.1.1 State elements
+  - 15.1.2 Combinational elements
+  - 15.1.3 Clocking methodology
+- 15.2 Single-Cycle Processor
+  - 15.2.1 Fetch
+  - 15.2.2 Datapaths per instruction type
+  - 15.2.3 Control signals
+  - 15.2.4 Main decoder truth table
+  - 15.2.5 ALU decoder
+  - 15.2.6 Critical path
+  - 15.2.7 Limitations
+- 15.3 Multi-Cycle Processor
+  - 15.3.1 Idea
+  - 15.3.2 Shared resources
+  - 15.3.3 Control FSM
+  - 15.3.4 CPI analysis
+- 15.4 Microprogrammed Control
+  - 15.4.1 Concept
+  - 15.4.2 Microinstruction formats
+  - 15.4.3 Sequencing
+  - 15.4.4 Nanoprogramming and writable control store
+  - 15.4.5 Hardwired vs. microprogrammed
+- 15.5 Pipelined Processor
+  - 15.5.1 Five stages
+  - 15.5.2 Ideal speedup
+  - 15.5.3 Structural hazards
+  - 15.5.4 Data hazards
+  - 15.5.5 Control hazards
+  - 15.5.6 Exceptions
+  - 15.5.7 Pipeline performance
+  - 15.5.8 Pipeline diagrams
+- 15.6 Performance Analysis
+  - 15.6.1 Iron law
+  - 15.6.2 Amdahl's law
+  - 15.6.3 Benchmarks
+  - 15.6.4 Power and energy
+- 15.7 Exceptions and Control Extensions
+  - 15.7.1 Exception handling in single-cycle/multi-cycle designs
+  - 15.7.2 Microprogram examples for a basic computer
+  - 15.7.3 Control memory design
+
+### [[16-Integrating-Memory-Peripherals-And-Software|16. Integrating Memory, Peripherals, and Software]]
+
+- 16.1 System-on-Chip Assembly
+  - 16.1.1 Components
+  - 16.1.2 I/O addressing
+  - 16.1.3 Bus protocols
+  - 16.1.4 Address decoder and interconnect
+- 16.2 Peripherals
+  - 16.2.1 GPIO
+  - 16.2.2 Timers/counters and PWM
+  - 16.2.3 UART
+  - 16.2.4 SPI and I2C
+  - 16.2.5 Interrupt controller
+  - 16.2.6 DMA
+- 16.3 Booting and Running Software
+  - 16.3.1 Boot ROM and startup code
+  - 16.3.2 Toolchain
+  - 16.3.3 Memory initialization
+  - 16.3.4 Debugging
+
+### [[17-Advanced-Microarchitecture|17. Advanced Microarchitecture]]
+
+- 17.1 Instruction-Level Parallelism (ILP)
+  - 17.1.1 Limits of simple pipelines
+  - 17.1.2 Superscalar issue
+  - 17.1.3 Static scheduling
+  - 17.1.4 Dynamic scheduling
+  - 17.1.5 Register renaming
+  - 17.1.6 Reorder buffer (ROB)
+  - 17.1.7 Load/store queues
+- 17.2 Branch Prediction
+  - 17.2.1 Static
+  - 17.2.2 Dynamic
+  - 17.2.3 Correlating (two-level) predictors
+  - 17.2.4 Target prediction
+  - 17.2.5 Misprediction penalty
+- 17.3 Beyond a Single Thread
+  - 17.3.1 VLIW/EPIC
+  - 17.3.2 SIMD and vector processing
+  - 17.3.3 Multithreading
+  - 17.3.4 Multicore
+  - 17.3.5 GPUs and accelerators
+- 17.4 Speculation and Security
+  - 17.4.1 Speculative execution
+  - 17.4.2 Side channels
+- 17.5 Pipeline, Vector, and Multiprocessor Systems
+  - 17.5.1 Arithmetic pipelines
+  - 17.5.2 Instruction pipelines
+  - 17.5.3 Vector processing and array processors
+  - 17.5.4 Interconnection structures (bus, crossbar, multistage, hypercube)
+  - 17.5.5 Interprocessor arbitration, communication, synchronization
+
+### [[18-Input-Output-And-Interconnect|18. Input/Output and Interconnect]]
+
+- 18.1 I/O Organization
+  - 18.1.1 Programmed I/O
+  - 18.1.2 Interrupt-driven I/O
+  - 18.1.3 Priority schemes
+  - 18.1.4 DMA
+  - 18.1.5 I/O processors/channels
+  - 18.1.6 Handshaking
+- 18.2 Serial and Parallel Interfaces
+  - 18.2.1 Asynchronous serial (UART/RS-232)
+  - 18.2.2 Synchronous serial
+  - 18.2.3 Differential and high-speed
+  - 18.2.4 Parallel buses
+- 18.3 Analog Interfaces
+  - 18.3.1 DAC
+  - 18.3.2 ADC
+  - 18.3.3 Signal conditioning
+- 18.4 I/O Interface and Transfer Modes
+  - 18.4.1 I/O interface units and peripheral interface chips
+  - 18.4.2 Asynchronous data transfer (strobe, handshaking)
+  - 18.4.3 Modes of transfer
+  - 18.4.4 Bus arbitration schemes
+
+### [[19-Implementation-Verification-And-Test|19. Implementation, Verification, and Test]]
+
+- 19.1 ASIC / VLSI Flow
+  - 19.1.1 Steps
+  - 19.1.2 Standard-cell libraries and PDKs
+  - 19.1.3 Static timing analysis
+  - 19.1.4 Power analysis and low-power design
+  - 19.1.5 Open-source flows
+- 19.2 Verification
+  - 19.2.1 Simulation-based
+  - 19.2.2 Formal
+  - 19.2.3 UVM
+  - 19.2.4 ISA compliance
+  - 19.2.5 FPGA prototyping and emulation
+  - 19.2.6 Coverage closure
+- 19.3 Design for Test
+  - 19.3.1 Fault models
+  - 19.3.2 Scan design
+  - 19.3.3 ATPG
+  - 19.3.4 BIST
+  - 19.3.5 Boundary scan (JTAG)
+- 19.4 Tools
+  - 19.4.1 Logic learning tools
+  - 19.4.2 Simulators
+  - 19.4.3 Synthesis/implementation
+  - 19.4.4 Software/ISS
+  - 19.4.5 Version control and CI
+- 19.5 Logic Synthesis and CAD
+  - 19.5.1 Technology-independent optimization
+  - 19.5.2 Technology mapping
+  - 19.5.3 Placement and routing basics
+  - 19.5.4 Timing closure
+  - 19.5.5 Gate-level netlist simulation
+  - 19.5.6 Design for manufacturability

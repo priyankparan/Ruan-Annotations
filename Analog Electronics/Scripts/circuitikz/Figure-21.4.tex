@@ -1,0 +1,14 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[op amp] (OA1) at (4.8,3.2) {};
+\draw (OA1.-) -- (3.2,3.7) -- (3.2,4.7) to[R, l=$R_f$] (6.4,4.7) -- (6.4,3.2) -- (OA1.out);
+\draw (3.2,3.7) to[R, l_=$R_1$] (3.2,2.0) node[ground]{};
+\draw (OA1.out) to[short, *-o] (7.4,3.2) node[right]{$v_o$};
+\draw (6.4,3.2) -- (6.4,1.0) to[R, l_=$R$] (4.4,1.0) to[C, l_=$C$] (2.4,1.0) -- (1.4,1.0) -- (1.4,2.7) -- (OA1.+);
+\draw (1.4,1.0) to[C, *-, l=$C$] (1.4,2.2) -- (0.2,2.2) to[R, l_=$R$] (0.2,1.0) -- (1.4,1.0) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Op-Amp Wien Bridge Oscillator};
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,14 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[npn] (Q1) at (3.8,2.4) {$Q_1$};
+\draw (3.8,5.0) node[vcc]{$+V_{CC}$} to[R, l=$R_C$] (Q1.C);
+\draw (2.0,5.0) -- (3.8,5.0) node[circ]{};
+\draw (2.0,5.0) to[R, l_=$R_B$] (2.0,2.4) -- (Q1.B);
+\draw (0.4,2.4) node[ocirc, label=left:$v_{\text{in}}$]{} to[C, l=$C$] (2.0,2.4);
+\draw (Q1.E) -- (3.8,0.5) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Series-Fed Class A Amplifier};
+\end{circuitikz}
+\end{document}

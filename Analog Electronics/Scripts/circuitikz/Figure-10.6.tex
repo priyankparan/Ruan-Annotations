@@ -1,0 +1,14 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[npn] (Q1) at (3.4,2.2) {$Q_1$};
+\draw (0.5,2.2) node[ocirc, label=left:$v_{\text{in}}$]{} -- (Q1.B);
+\draw (1.8,2.2) to[R, *-*, l=$R_1\parallel R_2$] (1.8,0.4) node[ground]{};
+\draw (Q1.C) to[R, l=$R_C$] (3.4,4.0) node[ground]{};
+\draw (Q1.C) to[short, *-o] (4.8,2.8) node[right]{$v_o$};
+\draw (Q1.E) -- (3.4,0.4) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {AC Equivalent Circuit Extraction (DC $\to 0$, Coupling Caps $\to$ Short)};
+\end{circuitikz}
+\end{document}

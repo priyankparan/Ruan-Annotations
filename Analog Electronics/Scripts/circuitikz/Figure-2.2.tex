@@ -1,0 +1,16 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\draw (0,2.2) node[left]{$A$} to[leD*, o-o] (3,2.2) node[right]{$K$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) LED Symbol};
+\begin{scope}[local bounding box=subB]
+\draw (5.2,0.5) node[ground]{} to[V, l=$V_{CC}$] (5.2,3.0) to[R, l=$R_{\text{limit}}$] (8.5,3.0)
+      to[leD*, l=$D_{\text{LED}}$] (8.5,0.5) -- (5.2,0.5);
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) DC Drive Circuit};
+\end{circuitikz}
+\end{document}

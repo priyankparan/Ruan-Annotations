@@ -1,0 +1,14 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[op amp] (OA1) at (3.6,2.8) {};
+\draw (OA1.-) -- (2.0,3.3) -- (2.0,4.4) to[R, *-, l=$R$] (5.0,4.4) -- (5.0,2.8) -- (OA1.out);
+\draw (2.0,3.3) to[C, *-, l_=$C$] (2.0,1.4) node[ground]{};
+\draw (OA1.+) -- (2.6,2.3) to[R, *-, l_=$R_1$] (2.6,0.6) node[ground]{};
+\draw (2.6,2.3) -- (2.6,1.2) to[R, l_=$R_2$] (5.0,1.2) -- (5.0,2.8);
+\draw (OA1.out) to[short, *-o] (5.8,2.8) node[right]{$v_o$};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Op-Amp Astable Multivibrator};
+\end{circuitikz}
+\end{document}

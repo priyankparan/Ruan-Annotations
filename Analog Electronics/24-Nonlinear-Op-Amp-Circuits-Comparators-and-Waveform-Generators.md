@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 24
-status: figures-pending
+status: complete
 tags:
   - ec
   - analog-electronics
@@ -37,6 +37,7 @@ mindmap
 
 When an operational amplifier is operated **without negative feedback** (open-loop configuration), its enormous open-loop differential voltage gain ($A_{OL} \sim 10^5$) drives the output almost instantaneously into positive saturation ($+V_{\text{sat}} \approx +V_{CC} - 1\text{ V}$) or negative saturation ($-V_{\text{sat}} \approx -V_{EE} + 1\text{ V}$) whenever the differential input voltage $v_d = v_+ - v_-$ differs from zero by more than a few tens of microvolts ($\vert{}v_d\vert{} > \frac{V_{\text{sat}}}{A_{OL}} \approx 100\text{ }\mu\text{V}$).
 
+![Figure 24.1](./assets/Figure-24.1.png)
 > *Figure 24.1: Open-loop op-amp comparators: (a) non-inverting zero-crossing detector and voltage comparator with reference* $V_{\text{ref}}$*, (b) ideal step-like voltage transfer characteristic (*$v_o$ *vs.* $v_{\text{in}}$*), and (c) noise-induced multiple false transitions around* $V_{\text{ref}}$ *in a zero-hysteresis comparator.*
 
 ### 1. Non-Inverting Zero-Crossing Detector and Voltage Comparator
@@ -65,6 +66,7 @@ If the input signal $v_{\text{in}}(t)$ changes slowly near $V_{\text{ref}}$ and 
 
 A **Schmitt trigger** eliminates noise chattering by applying **positive (regenerative) feedback** from the output $v_o$ to the **non-inverting (**$+$**) input**. Positive feedback splits the single switching threshold into **two distinct threshold levels**—an **Upper Threshold Point (**$V_{\text{UTP}}$**)** for rising inputs and a **Lower Threshold Point (**$V_{\text{LTP}}$**)** for falling inputs—creating a clean **hysteresis loop**.
 
+![Figure 24.2](./assets/Figure-24.2.png)
 > *Figure 24.2: Regenerative Schmitt trigger circuits and hysteresis transfer characteristics (*$v_o$ *vs.* $v_{\text{in}}$*): (a) inverting Schmitt trigger with grounded reference showing clockwise hysteresis loop, and (b) non-inverting Schmitt trigger showing counter-clockwise hysteresis loop.*
 
 ### 1. Inverting Schmitt Trigger (Figure 24.2a)
@@ -173,6 +175,7 @@ A **window detector (window comparator)** indicates whether an input voltage $v_
 
 An **astable multivibrator** (free-running relaxation oscillator) has **no stable states**—it alternates continuously between $+V_{\text{sat}}$ and $-V_{\text{sat}}$, generating a periodic **square wave** at the output and an exponential **quasi-triangular wave** across its timing capacitor without requiring any external trigger pulse.
 
+![Figure 24.3](./assets/Figure-24.3.png)
 > *Figure 24.3: Op-amp astable multivibrator (square-wave generator): (a) circuit combining a positive-feedback Schmitt trigger (*$R_1, R_2$*) with a negative-feedback* $RC$ *timing network (*$R, C$*), and (b) steady-state capacitor voltage* $v_C(t)$ *oscillating between* $-\beta V_{\text{sat}}$ *and* $+\beta V_{\text{sat}}$ *alongside output square wave* $v_o(t)$*.*
 
 ### Circuit Operation and Period Derivation
@@ -242,6 +245,7 @@ A **monostable multivibrator (one-shot)** has **one stable state** ($v_o = +V_{\
 
 Whereas the single-op-amp astable produces an *exponential* capacitor waveform, cascading a **non-inverting Schmitt trigger** ($A_1$) and an **inverting Miller integrator** ($A_2$) in a closed loop generates a **precision linear triangular wave** ($v_{\text{tri}}$) alongside a **square wave** ($v_{\text{sq}}$).
 
+![Figure 24.4](./assets/Figure-24.4.png)
 > *Figure 24.4: Two-op-amp linear triangular- and square-wave generator: (a) closed loop combining a non-inverting Schmitt trigger (*$A_1$*) and an inverting Miller integrator (*$A_2$*), and (b) synchronized square-wave output* $v_{\text{sq}}(t)$ *and linear triangular output* $v_{\text{tri}}(t)$*.*
 
 #### Derivation of Peak Amplitude and Frequency
@@ -286,6 +290,7 @@ Replacing the single integrator resistor $R$ with two parallel branches containi
 
 Standard PN junction diodes cannot rectify weak signals smaller than $V_\gamma \approx 0.7\text{ V}$ (such as millivolt sensor outputs) and introduce a $0.7\text{ V}$ threshold offset on larger signals. Placing a diode **inside the negative-feedback loop** of an op-amp divides the effective diode threshold drop by the open-loop gain $A_{OL}$ ($\frac{0.7\text{ V}}{10^5} = 7\text{ }\mu\text{V}$), creating an **ideal "super-diode"** capable of rectifying microvolt signals with zero offset!
 
+![Figure 24.5](./assets/Figure-24.5.png)
 > *Figure 24.5: Op-amp precision rectifiers ("super-diodes"): (a) non-inverting precision half-wave rectifier with* $0\text{ V}$ *threshold, (b) non-saturating inverting precision half-wave rectifier using two steering diodes (*$D_1, D_2$*), and (c) precision full-wave rectifier (absolute-value circuit).*
 
 ### 1. Non-Inverting Precision Half-Wave Rectifier (Figure 24.5a)
@@ -337,6 +342,7 @@ $$
 
 By exploiting the exact exponential $I\text{-}V$ law of a Silicon PN junction or diode-connected BJT ($I_C = I_S e^{V_{BE}/V_T}$, valid over $6\text{ to }8$ decades of current in a BJT), op-amp circuits perform real-time **logarithmic compression** and **exponential expansion** (used in analog multipliers, RMS-to-DC converters, and dynamic range compressors).
 
+![Figure 24.6](./assets/Figure-24.6.png)
 > *Figure 24.6: Nonlinear analog function circuits using matched BJTs: (a) logarithmic amplifier with BJT in the feedback path, and (b) antilogarithmic (exponential) amplifier with BJT in the input path.*
 
 ### 1. Logarithmic Amplifier (Figure 24.6a)
@@ -366,6 +372,7 @@ By exploiting the exact exponential $I\text{-}V$ law of a Silicon PN junction or
 
 The **555 Timer IC** is a mixed-signal monolithic precision timing circuit capable of generating accurate time delays (monostable mode) and free-running square-wave oscillations (astable mode) from microseconds to hours, independent of supply voltage variations ($V_{CC} \in [4.5\text{ V}, 16\text{ V}]$).
 
+![Figure 24.7](./assets/Figure-24.7.png)
 > *Figure 24.7: 555 Timer IC: (a) internal functional block diagram showing the three* $5\text{ k}\Omega$ *voltage-divider resistors, upper and lower comparators, SR flip-flop, discharge transistor* $Q_d$*, and high-current output buffer; (b) monostable (one-shot) connection; and (c) astable (free-running oscillator) connection and capacitor waveforms.*
 
 ### 1. Internal Architecture (Figure 24.7a)

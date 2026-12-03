@@ -1,0 +1,21 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\node[npn] (Q1) at (2.0,2.0) {};
+\draw (Q1.B) -- ++(-0.8,0) node[left]{$B$};
+\draw (Q1.C) -- ++(0,0.6) node[above]{$C$};
+\draw (Q1.E) -- ++(0,-0.6) node[below]{$E$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) NPN BJT};
+\begin{scope}[local bounding box=subB]
+\node[pnp] (Q2) at (6.5,2.0) {};
+\draw (Q2.B) -- ++(-0.8,0) node[left]{$B$};
+\draw (Q2.E) -- ++(0,0.6) node[above]{$E$};
+\draw (Q2.C) -- ++(0,-0.6) node[below]{$C$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) PNP BJT};
+\end{circuitikz}
+\end{document}

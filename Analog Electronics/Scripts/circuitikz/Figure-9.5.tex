@@ -1,0 +1,12 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[npn] (Q1) at (3.2,2.6) {$Q_1$};
+\draw (3.2,4.8) node[vcc]{$+V_{CC}$} to[R, l=$R_C$] (Q1.C);
+\draw (Q1.B) to[R, l_=$R_B$] (1.0,2.6) -- (1.0,1.8) node[ground]{};
+\draw (Q1.E) to[R, l=$R_E$] (3.2,0.4) node[vee]{$-V_{EE}$};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Dual-Supply Emitter Bias ($+V_{CC}, -V_{EE}$)};
+\end{circuitikz}
+\end{document}

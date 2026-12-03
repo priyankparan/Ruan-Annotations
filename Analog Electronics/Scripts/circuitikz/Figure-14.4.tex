@@ -1,0 +1,17 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[nmos] (M1) at (4.8,3.0) {$M_1$};
+\draw (4.8,5.2) node[vcc]{$+V_{DD}$} to[R, l=$R_D$] (M1.D);
+\draw (2.0,5.2) -- (4.8,5.2) node[circ]{};
+\draw (2.0,5.2) to[R, l_=$R_1$] (2.0,3.0) to[R, l_=$R_2$] (2.0,0.5) node[ground]{};
+\draw (2.0,3.0) to[short, *-] (M1.G);
+\draw (3.2,3.0) to[C, *-, l_=$C_G$] (3.2,1.3) node[ground]{};
+\draw (M1.S) to[R, l=$R_S$] (4.8,0.5) node[ground]{};
+\draw (3.4,2.2) node[ocirc, label=left:$v_{\text{in}}$]{} to[C, -*, l_=$C_{C1}$] (M1.S);
+\draw (M1.D) to[C, *-o, l=$C_{C2}$] (6.8,3.8) node[right]{$v_o$};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Common-Gate (CG) Amplifier};
+\end{circuitikz}
+\end{document}

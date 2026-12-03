@@ -1,0 +1,28 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[nmos] (M1) at (1.2,1.6) {$M_1$};
+\node[nmos] (M2) at (3.2,1.6) {$M_2$};
+\node[nmos] (M3) at (5.2,1.6) {$M_3$};
+\node[pmos] (M4) at (5.2,4.2) {$M_4$};
+\node[pmos] (M5) at (7.4,4.2) {$M_5$};
+\node[pmos] (M6) at (9.6,4.2) {$M_6$};
+\draw (1.2,5.6) node[ocirc, label=above:$I_{\text{REF}}$]{} -- (M1.D);
+\draw (M1.G) -- (M3.G);
+\draw (1.2,2.8) node[circ]{} -- (2.2,2.8) -- (2.2,1.6) node[circ]{};
+\draw (M1.S) -- (1.2,0.4) node[ground]{};
+\draw (M2.S) -- (3.2,0.4) node[ground]{};
+\draw (M3.S) -- (5.2,0.4) node[ground]{};
+\draw (M2.D) -- (3.2,3.2) node[ocirc, label=above:$I_1$]{};
+\draw (M3.D) -- (M4.D);
+\draw (5.2,5.4) -- (9.6,5.4) node[vcc]{$+V_{DD}$};
+\draw (M4.S) -- (5.2,5.4) (M5.S) -- (7.4,5.4) (M6.S) -- (9.6,5.4);
+\draw (M4.G) -- (M6.G);
+\draw (5.2,3.1) node[circ]{} -- (6.3,3.1) -- (6.3,4.2) node[circ]{};
+\draw (M5.D) -- (7.4,2.0) node[ocirc, label=below:$I_3$]{};
+\draw (M6.D) -- (9.6,2.0) node[ocirc, label=below:$I_4$]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Multi-Output CMOS Current-Steering Network};
+\end{circuitikz}
+\end{document}

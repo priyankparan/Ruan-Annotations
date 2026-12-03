@@ -1,0 +1,29 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+% (a) High-Frequency Small-Signal Diode Model
+\draw (0,1.8) node[ocirc]{} -- (0.8,1.8) -- (0.8,2.8) to[R, l=$r_d$] (4.2,2.8) -- (4.2,1.8) -- (5.0,1.8) node[ocirc]{};
+\draw (0.8,1.8) to[C, *-*, l=$C_j$] (4.2,1.8);
+\draw (0.8,1.8) -- (0.8,0.8) to[C, l_=$C_d$] (4.2,0.8) -- (4.2,1.8);
+% (b) Cj and Cd vs VD
+\begin{scope}[shift={(6.8,0)}]
+\begin{axis}[
+  width=6.2cm, height=4.4cm,
+  axis lines=middle, xlabel={$V_D$ (V)}, ylabel={$C$ (pF)},
+  xmin=-5, xmax=1.0, ymin=0, ymax=10,
+  title={\textbf{(b) $C_j$ and $C_d$ vs. $V_D$}},
+  legend pos=north west, grid=major, grid style={dashed, gray!30}
+]
+\addplot[blue, very thick, domain=-4.8:0.5, samples=40] {2.0/sqrt(1-x/0.7)};
+\addlegendentry{$C_j$}
+\addplot[red, very thick, domain=0:0.85, samples=40] {0.1*exp(5.2*x)};
+\addlegendentry{$C_d$}
+\end{axis}
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {(a) HF Small-Signal Model};
+\end{circuitikz}
+\end{document}

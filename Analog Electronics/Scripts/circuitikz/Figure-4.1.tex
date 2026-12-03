@@ -1,0 +1,15 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\draw (0,0.8) to[sV, l=$v_s(t)$] (0,3.6) -- (2.2,3.6) node[circ]{};
+\draw (0,0.8) -- (2.2,0.8) node[circ]{};
+\draw (2.2,3.6) to[D*, l=$D_1$] (4.0,2.2) to[D*, l=$D_3$] (2.2,0.8);
+\draw (0.4,2.2) to[D*, l=$D_4$] (2.2,3.6);
+\draw (0.4,2.2) to[D*, l_=$D_2$] (2.2,0.8);
+\draw (4.0,2.2) -- (5.4,2.2) to[C, *-*, l=$C$] (5.4,0.0) -- (0.4,0.0) -- (0.4,2.2);
+\draw (5.4,2.2) -- (7.0,2.2) to[R, l=$R_L$] (7.0,0.0) -- (5.4,0.0);
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Full-Wave Bridge Rectifier with Shunt Capacitor Filter};
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,27 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\node[npn] (Q1) at (3.6,2.4) {$Q_1$};
+\draw (Q1.E) -- (3.6,1.0) node[ground]{};
+\draw (1.2,4.2) to[L, l_=$L_1$] (1.2,2.4) to[L, l_=$L_2$] (1.2,0.6);
+\draw (1.2,2.4) node[circ]{} -- (0.4,2.4) node[ground]{};
+\draw (2.4,4.2) to[C, l=$C$] (2.4,0.6);
+\draw (1.2,4.2) -- (3.6,4.2) -- (Q1.C);
+\draw (1.2,0.6) -- (2.4,0.6) -- (2.6,0.6) -- (2.6,2.4) -- (Q1.B);
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) Hartley Oscillator};
+\begin{scope}[local bounding box=subB]
+\node[npn] (Q2) at (9.6,2.4) {$Q_1$};
+\draw (Q2.E) -- (9.6,1.0) node[ground]{};
+\draw (7.2,4.2) to[C, l_=$C_1$] (7.2,2.4) to[C, l_=$C_2$] (7.2,0.6);
+\draw (7.2,2.4) node[circ]{} -- (6.4,2.4) node[ground]{};
+\draw (8.4,4.2) to[L, l=$L$] (8.4,0.6);
+\draw (7.2,4.2) -- (9.6,4.2) -- (Q2.C);
+\draw (7.2,0.6) -- (8.4,0.6) -- (8.6,0.6) -- (8.6,2.4) -- (Q2.B);
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) Colpitts Oscillator};
+\end{circuitikz}
+\end{document}

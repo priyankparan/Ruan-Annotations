@@ -1,0 +1,12 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\draw (0,0.5) node[ground]{} to[V, l=$V_S$] (0,2.8) to[R, l=$R_S$, i=$I_S$] (3.0,2.8) -- (5.2,2.8);
+\draw (3.0,0.5) to[zD*, *-*, l=$Z$, i<=$I_Z$] (3.0,2.8);
+\draw (5.2,2.8) to[R, *-*, l=$R_L$, i=$I_L$] (5.2,0.5) -- (0,0.5);
+\draw (5.2,2.8) -- (6.2,2.8) node[ocirc, label=right:$V_O$]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Zener Shunt Voltage Regulator};
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,16 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[npn] (Q1) at (3.4,4.0) {$Q_1$};
+\node[pnp] (Q2) at (3.4,1.6) {$Q_2$};
+\draw (Q1.C) -- (3.4,5.2) node[vcc]{$+V_{CC}$};
+\draw (Q1.E) -- (Q2.E);
+\draw (Q2.C) -- (3.4,0.4) node[vee]{$-V_{CC}$};
+\draw (Q1.B) -- (1.6,4.0) -- (1.6,1.6) -- (Q2.B);
+\draw (1.6,2.8) to[short, *-o] (0.5,2.8) node[left]{$v_{\text{in}}$};
+\draw (3.4,2.8) to[short, *-] (5.2,2.8) to[R, l=$R_L$] (5.2,1.0) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Complementary-Symmetry Class B Push–Pull};
+\end{circuitikz}
+\end{document}

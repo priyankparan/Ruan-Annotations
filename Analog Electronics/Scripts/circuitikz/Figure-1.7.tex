@@ -1,0 +1,22 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+% (a) Diode OR Gate
+\begin{scope}[local bounding box=subA]
+\draw (0,3.2) node[left]{$V_A$} to[D*, o-*, l=$D_1$] (2.4,3.2) -- (2.4,2.4) to[short, *-o] (3.6,2.4) node[right]{$V_Y$};
+\draw (0,1.6) node[left]{$V_B$} to[D*, o-*, l_=$D_2$] (2.4,1.6) -- (2.4,2.4);
+\draw (2.4,1.6) to[R, l=$R$] (2.4,0) node[ground]{};
+% (b) Diode AND Gate
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) Diode OR Gate};
+\begin{scope}[local bounding box=subB]
+\draw (9.2,4.0) node[vcc]{$+V_{CC}$} to[R, l=$R$] (9.2,2.4) to[short, *-o] (10.4,2.4) node[right]{$V_Y$};
+\draw (9.2,3.2) to[D*, *-o, l_=$D_1$] (6.8,3.2) node[left]{$V_A$};
+\draw (9.2,1.6) to[D*, *-o, l_=$D_2$] (6.8,1.6) node[left]{$V_B$};
+\draw (9.2,3.2) -- (9.2,1.6);
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) Diode AND Gate};
+\end{circuitikz}
+\end{document}

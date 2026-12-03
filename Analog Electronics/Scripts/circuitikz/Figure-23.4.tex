@@ -1,0 +1,24 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\node[op amp] (OA1) at (3.2,2.4) {};
+\draw (OA1.+) -- (2.0,1.9) node[ground]{};
+\draw (0,2.9) node[ocirc, label=left:$v_{\text{in}}$]{} to[R, l=$R$] (1.8,2.9) -- (OA1.-);
+\draw (1.8,2.9) -- (1.8,4.0) to[C, *-, l=$C$] (4.6,4.0) -- (4.6,2.4) -- (OA1.out);
+\draw (1.8,4.0) -- (1.8,5.0) to[R, l=$R_f$] (4.6,5.0) -- (4.6,4.0);
+\draw (OA1.out) to[short, *-o] (5.4,2.4) node[right]{$v_o$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) Lossy Miller Integrator};
+\begin{scope}[local bounding box=subB]
+\node[op amp] (OA2) at (9.6,2.4) {};
+\draw (OA2.+) -- (8.4,1.9) node[ground]{};
+\draw (6.0,2.9) node[ocirc, label=left:$v_{\text{in}}$]{} to[R, l=$R_s$] (7.2,2.9) to[C, l=$C$] (8.4,2.9) -- (OA2.-);
+\draw (8.4,2.9) -- (8.4,4.0) to[R, *-, l=$R_f$] (11.0,4.0) -- (11.0,2.4) -- (OA2.out);
+\draw (OA2.out) to[short, *-o] (11.8,2.4) node[right]{$v_o$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) Band-Limited Differentiator};
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,12 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[npn] (Q1) at (3.4,2.4) {$Q_1$};
+\draw (3.4,4.8) node[vcc]{$+V_{CC}$} to[R, l=$R_C$] (3.4,3.4) node[circ]{} -- (Q1.C);
+\draw (3.4,3.4) -- (1.4,3.4) to[R, l_=$R_B$] (1.4,2.4) -- (Q1.B);
+\draw (Q1.E) to[R, l=$R_E$] (3.4,0.4) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Collector-to-Base Feedback Bias};
+\end{circuitikz}
+\end{document}

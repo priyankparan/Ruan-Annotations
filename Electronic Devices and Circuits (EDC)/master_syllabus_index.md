@@ -1,0 +1,779 @@
+# EC Concepts
+
+## Solid State Electronic Devices
+
+### [[01-Crystal-Properties-and-Growth-of-Semiconductors|Chapter 1: Crystal Properties and Growth of Semiconductors]]
+
+- 1.1 Semiconductor Materials
+  - 1.1.1 Conductors, insulators, semiconductors
+  - 1.1.2 Elemental semiconductors (Si, Ge)
+  - 1.1.3 Compound semiconductors (GaAs, InP, GaN, SiC)
+  - 1.1.4 Ternary and quaternary alloys
+  - 1.1.5 Material properties relevant to devices
+- 1.2 Crystal Lattices
+  - 1.2.1 Periodic structures and unit cells
+  - 1.2.2 Bravais lattices
+  - 1.2.3 Cubic lattices: simple, body-centered, face-centered
+  - 1.2.4 Diamond lattice
+  - 1.2.5 Zinc-blende and wurtzite structures
+  - 1.2.6 Packing fraction and atomic density
+- 1.3 Crystal Planes and Directions
+  - 1.3.1 Miller indices
+  - 1.3.2 Planes and directions in cubic crystals
+  - 1.3.3 Surface density of atoms on a plane
+  - 1.3.4 Importance of crystal orientation for devices
+- 1.4 Atomic Bonding
+  - 1.4.1 Covalent bonding
+  - 1.4.2 Ionic and metallic bonding
+  - 1.4.3 Van der Waals bonding
+  - 1.4.4 Mixed bonding in compound semiconductors
+- 1.5 Crystal Defects and Imperfections
+  - 1.5.1 Point defects: vacancies, interstitials, Frenkel and Schottky defects
+  - 1.5.2 Line defects: dislocations
+  - 1.5.3 Planar defects: stacking faults, grain boundaries
+  - 1.5.4 Impurities: substitutional and interstitial
+  - 1.5.5 Effect of defects on device performance
+- 1.6 Growth of Semiconductor Crystals
+  - 1.6.1 Raw material purification
+  - 1.6.2 Czochralski growth
+  - 1.6.3 Float-zone growth
+  - 1.6.4 Bridgman growth
+  - 1.6.5 Wafer slicing, lapping, and polishing
+  - 1.6.6 Doping during growth and segregation coefficient
+- 1.7 Epitaxial Growth
+  - 1.7.1 Lattice-matched and strained epitaxy
+  - 1.7.2 Vapor-phase epitaxy
+  - 1.7.3 Liquid-phase epitaxy
+  - 1.7.4 Molecular beam epitaxy
+  - 1.7.5 MOCVD
+  - 1.7.6 Heteroepitaxy and critical thickness
+
+### [[02-Atoms-Electrons-and-Quantum-Mechanics|Chapter 2: Atoms, Electrons, and Quantum Mechanics]]
+
+- 2.1 Introduction to Quantum Physics
+  - 2.1.1 Limitations of classical mechanics
+  - 2.1.2 Blackbody radiation and the photoelectric effect
+  - 2.1.3 Wave-particle duality and de Broglie wavelength
+  - 2.1.4 Heisenberg uncertainty principle
+- 2.2 Atomic Models
+  - 2.2.1 Bohr model of the hydrogen atom
+  - 2.2.2 Quantized energy levels and spectra
+  - 2.2.3 Limitations of the Bohr model
+  - 2.2.4 Quantum numbers
+  - 2.2.5 Pauli exclusion principle
+  - 2.2.6 Electron configuration of atoms and periodic table
+- 2.3 Wave Mechanics
+  - 2.3.1 Schrodinger wave equation
+  - 2.3.2 Physical meaning of the wave function
+  - 2.3.3 Boundary conditions
+  - 2.3.4 Time-independent Schrodinger equation
+  - 2.3.5 Operators and expectation values
+- 2.4 Solutions to the Schrodinger Equation
+  - 2.4.1 Free electron
+  - 2.4.2 Infinite potential well
+  - 2.4.3 Finite potential well
+  - 2.4.4 Potential barrier and tunneling
+  - 2.4.5 Harmonic oscillator
+  - 2.4.6 Hydrogen atom
+- 2.5 Periodic Potentials
+  - 2.5.1 Electron in a periodic lattice
+  - 2.5.2 Bloch theorem
+  - 2.5.3 Kronig-Penney model
+  - 2.5.4 k-space diagrams
+  - 2.5.5 Brillouin zones
+- 2.6 Origin of Energy Bands
+  - 2.6.1 Splitting of energy levels in coupled systems
+  - 2.6.2 Formation of bands from isolated atoms
+  - 2.6.3 sp3 hybridization in silicon
+  - 2.6.4 Allowed and forbidden bands
+
+### [[03-Energy-Bands-and-Charge-Carriers-in-Semiconductors|Chapter 3: Energy Bands and Charge Carriers in Semiconductors]]
+
+- 3.1 Band Structure
+  - 3.1.1 Energy band diagrams of metals, insulators, semiconductors
+  - 3.1.2 E-k diagrams
+  - 3.1.3 Direct and indirect band-gap semiconductors
+  - 3.1.4 Band gap and its temperature dependence
+  - 3.1.5 Band structure of Si, Ge, and GaAs
+- 3.2 Charge Carriers
+  - 3.2.1 Electrons and holes
+  - 3.2.2 Effective mass and its determination
+  - 3.2.3 Conductivity effective mass and density-of-states effective mass
+  - 3.2.4 Heavy and light holes
+  - 3.2.5 Generation and recombination at equilibrium
+- 3.3 Intrinsic and Extrinsic Semiconductors
+  - 3.3.1 Intrinsic semiconductors
+  - 3.3.2 Intrinsic carrier concentration
+  - 3.3.3 Donors and acceptors
+  - 3.3.4 n-type and p-type materials
+  - 3.3.5 Ionization energy of impurities
+  - 3.3.6 Compensated and degenerate semiconductors
+  - 3.3.7 Band gap narrowing at high doping
+- 3.4 Density of States and Statistics
+  - 3.4.1 Density of states function
+  - 3.4.2 Fermi-Dirac distribution
+  - 3.4.3 Fermi level
+  - 3.4.4 Boltzmann approximation
+  - 3.4.5 Effective density of states Nc and Nv
+- 3.5 Equilibrium Carrier Concentration
+  - 3.5.1 Electron and hole concentrations in terms of Fermi level
+  - 3.5.2 Law of mass action
+  - 3.5.3 Fermi level in intrinsic, n-type, and p-type material
+  - 3.5.4 Charge neutrality
+  - 3.5.5 Temperature dependence of carrier concentration
+  - 3.5.6 Freeze-out, extrinsic, and intrinsic regimes
+  - 3.5.7 Fermi level versus temperature and doping
+- 3.6 Band Diagrams and Fermi Level Concepts
+  - 3.6.1 Fermi level in equilibrium system is constant
+  - 3.6.2 Work function and electron affinity
+  - 3.6.3 Vacuum level and band bending
+  - 3.6.4 Graded doping and built-in field
+
+### [[04-Carrier-Transport|Chapter 4: Carrier Transport]]
+
+- 4.1 Drift
+  - 4.1.1 Drift velocity and mobility
+  - 4.1.2 Drift current density
+  - 4.1.3 Conductivity and resistivity
+  - 4.1.4 Scattering: lattice and ionized impurity
+  - 4.1.5 Mobility versus temperature and doping
+  - 4.1.6 Matthiessen's rule
+  - 4.1.7 Velocity saturation
+  - 4.1.8 High-field transport and hot electrons
+  - 4.1.9 Negative differential mobility in GaAs
+- 4.2 Diffusion
+  - 4.2.1 Diffusion current
+  - 4.2.2 Diffusion coefficient
+  - 4.2.3 Total current density
+  - 4.2.4 Einstein relation
+  - 4.2.5 Built-in field in graded semiconductors
+- 4.3 Measurements of Transport Properties
+  - 4.3.1 Four-point probe resistivity measurement
+  - 4.3.2 Hall effect
+  - 4.3.3 Hall coefficient, carrier concentration, and mobility
+  - 4.3.4 Van der Pauw method
+  - 4.3.5 Thermoelectric effect (overview)
+- 4.4 Quantum Transport (Overview)
+  - 4.4.1 Ballistic transport
+  - 4.4.2 Quantum wells, wires, and dots
+  - 4.4.3 Two-dimensional electron gas
+  - 4.4.4 Tunneling transport
+
+### [[05-Excess-Carriers-in-Semiconductors|Chapter 5: Excess Carriers in Semiconductors]]
+
+- 5.1 Optical Absorption
+  - 5.1.1 Absorption coefficient
+  - 5.1.2 Band-to-band and sub-gap absorption
+  - 5.1.3 Absorption in direct and indirect semiconductors
+  - 5.1.4 Photon-induced generation of carriers
+- 5.2 Luminescence
+  - 5.2.1 Photoluminescence
+  - 5.2.2 Electroluminescence
+  - 5.2.3 Cathodoluminescence
+  - 5.2.4 Radiative efficiency
+- 5.3 Carrier Lifetime and Photoconductivity
+  - 5.3.1 Excess carrier generation
+  - 5.3.2 Direct recombination
+  - 5.3.3 Indirect (Shockley-Read-Hall) recombination
+  - 5.3.4 Auger recombination
+  - 5.3.5 Surface recombination
+  - 5.3.6 Excess carrier lifetime
+  - 5.3.7 Low-level and high-level injection
+  - 5.3.8 Photoconductive devices
+  - 5.3.9 Steady-state carrier generation and quasi-Fermi levels
+- 5.4 Diffusion of Carriers
+  - 5.4.1 Diffusion processes
+  - 5.4.2 Diffusion and drift of carriers: built-in fields
+  - 5.4.3 Diffusion and recombination: continuity equation
+  - 5.4.4 Minority carrier diffusion equation
+  - 5.4.5 Diffusion length
+  - 5.4.6 Steady-state carrier injection
+  - 5.4.7 Haynes-Shockley experiment
+  - 5.4.8 Gradients in the quasi-Fermi levels
+- 5.5 Basic Equations of Semiconductor Devices
+  - 5.5.1 Poisson equation
+  - 5.5.2 Current density equations
+  - 5.5.3 Continuity equations
+  - 5.5.4 Boundary conditions and device simulation
+
+### [[06-PN-Junctions|Chapter 6: PN Junctions]]
+
+- 6.1 Fabrication of PN Junctions
+  - 6.1.1 Thermal oxidation
+  - 6.1.2 Diffusion
+  - 6.1.3 Rapid thermal processing
+  - 6.1.4 Ion implantation
+  - 6.1.5 Chemical vapor deposition
+  - 6.1.6 Photolithography
+  - 6.1.7 Etching
+  - 6.1.8 Metallization
+- 6.2 Equilibrium Conditions
+  - 6.2.1 Contact potential
+  - 6.2.2 Equilibrium Fermi levels
+  - 6.2.3 Space charge at a junction
+  - 6.2.4 Electric field and potential profile
+  - 6.2.5 Depletion width
+  - 6.2.6 Abrupt, one-sided, and linearly graded junctions
+- 6.3 Forward- and Reverse-Biased Junctions
+  - 6.3.1 Qualitative description of current flow
+  - 6.3.2 Carrier injection
+  - 6.3.3 Minority carrier distributions
+  - 6.3.4 Quasi-Fermi levels under bias
+  - 6.3.5 Reverse bias and depletion width change
+- 6.4 Current-Voltage Characteristics
+  - 6.4.1 Ideal diode equation
+  - 6.4.2 Reverse saturation current
+  - 6.4.3 Long-diode and short-diode approximations
+  - 6.4.4 Temperature dependence
+  - 6.4.5 Generation-recombination currents
+  - 6.4.6 High-injection effects
+  - 6.4.7 Series resistance effects
+  - 6.4.8 Non-ideality factor
+  - 6.4.9 Diode static and dynamic resistance
+- 6.5 Reverse-Bias Breakdown
+  - 6.5.1 Zener breakdown
+  - 6.5.2 Avalanche breakdown
+  - 6.5.3 Impact ionization and ionization coefficients
+  - 6.5.4 Breakdown voltage versus doping
+  - 6.5.5 Junction curvature and edge breakdown
+  - 6.5.6 Rectifier and breakdown diodes
+- 6.6 Transient and A-C Conditions
+  - 6.6.1 Time variation of stored charge
+  - 6.6.2 Reverse recovery transient
+  - 6.6.3 Switching diodes
+  - 6.6.4 Capacitance of PN junctions
+  - 6.6.5 Depletion (transition) capacitance
+  - 6.6.6 Diffusion capacitance
+  - 6.6.7 Varactor behavior
+  - 6.6.8 Small-signal equivalent circuit of the diode
+- 6.7 Deviations from the Simple Theory
+  - 6.7.1 Effects of contact potential on carrier injection
+  - 6.7.2 Recombination and generation in the depletion region
+  - 6.7.3 Ohmic losses
+  - 6.7.4 Graded junctions
+  - 6.7.5 Surface effects and passivation
+- 6.8 Charge-Control Approach
+  - 6.8.1 Charge-control description of diodes
+  - 6.8.2 Transit time
+  - 6.8.3 Relation between charge and current
+
+### [[07-Metal-Semiconductor-Junctions-and-Heterojunctions|Chapter 7: Metal-Semiconductor Junctions and Heterojunctions]]
+
+- 7.1 Schottky Barriers
+  - 7.1.1 Metal work function and semiconductor electron affinity
+  - 7.1.2 Ideal Schottky barrier height
+  - 7.1.3 Fermi-level pinning and surface states
+  - 7.1.4 Band diagram under bias
+  - 7.1.5 Depletion width and capacitance
+  - 7.1.6 Barrier lowering (Schottky effect)
+- 7.2 Schottky Diode Current
+  - 7.2.1 Thermionic emission theory
+  - 7.2.2 Diffusion theory
+  - 7.2.3 Richardson constant
+  - 7.2.4 Majority carrier conduction and absence of storage
+  - 7.2.5 Comparison of Schottky and PN diodes
+  - 7.2.6 Schottky diode switching speed
+- 7.3 Ohmic Contacts
+  - 7.3.1 Tunneling contacts and heavy doping
+  - 7.3.2 Specific contact resistance
+  - 7.3.3 Alloyed and silicide contacts
+  - 7.3.4 Contact resistance measurement
+- 7.4 Heterojunctions
+  - 7.4.1 Heterojunction band alignment
+  - 7.4.2 Anderson model and band offsets
+  - 7.4.3 Types of heterojunctions (straddling, staggered, broken)
+  - 7.4.4 Lattice-matched and strained heterojunctions
+  - 7.4.5 Graded heterojunctions
+  - 7.4.6 Current transport across heterojunctions
+- 7.5 Quantum Wells and Superlattices
+  - 7.5.1 Quantum well subbands
+  - 7.5.2 Modulation doping
+  - 7.5.3 Two-dimensional electron gas
+  - 7.5.4 Superlattices and minibands
+  - 7.5.5 Resonant tunneling
+- 7.6 Semiconductor-Insulator Interfaces
+  - 7.6.1 Interface states
+  - 7.6.2 Fixed oxide charge, mobile ionic charge, oxide trapped charge
+  - 7.6.3 Silicon-silicon dioxide interface
+
+### [[08-Special-Semiconductor-Diodes|Chapter 8: Special Semiconductor Diodes]]
+
+- 8.1 Zener and Avalanche Diodes
+  - 8.1.1 Zener diode device physics
+  - 8.1.2 Avalanche diode
+  - 8.1.3 Temperature coefficient of breakdown
+  - 8.1.4 Reference diodes
+- 8.2 Varactor Diode
+  - 8.2.1 Capacitance-voltage relation
+  - 8.2.2 Abrupt and hyperabrupt junctions
+  - 8.2.3 Quality factor
+- 8.3 Tunnel Diode
+  - 8.3.1 Degenerate PN junction
+  - 8.3.2 Interband tunneling
+  - 8.3.3 Negative resistance region
+  - 8.3.4 Backward diode
+  - 8.3.5 Resonant tunneling diode
+- 8.4 PIN Diode
+  - 8.4.1 Structure and intrinsic region
+  - 8.4.2 Conductivity modulation
+  - 8.4.3 PIN diode as variable resistance
+  - 8.4.4 Power PIN diode
+- 8.5 Step Recovery and Snap-Off Diodes
+  - 8.5.1 Charge storage and abrupt turn-off
+  - 8.5.2 Harmonic generation
+- 8.6 Transit-Time and Transferred-Electron Diodes
+  - 8.6.1 IMPATT diode
+  - 8.6.2 TRAPATT and BARITT diodes
+  - 8.6.3 Gunn effect and Gunn diode
+  - 8.6.4 Two-valley model
+  - 8.6.5 Domain formation and modes of operation
+- 8.7 Diodes for Sensing and Power Applications
+  - 8.7.1 Temperature-sensing diodes
+  - 8.7.2 Photodiodes (cross-reference to optoelectronics)
+  - 8.7.3 Power rectifier diodes
+
+### [[09-Bipolar-Junction-Transistors|Chapter 9: Bipolar Junction Transistors]]
+
+- 9.1 Fundamentals of BJT Operation
+  - 9.1.1 Structure of PNP and NPN transistors
+  - 9.1.2 Circuit symbols and conventions
+  - 9.1.3 Modes of operation: active, saturation, cut-off, inverse active
+  - 9.1.4 Amplification with BJTs
+  - 9.1.5 Carrier flow in the active mode
+  - 9.1.6 Band diagram of the BJT
+- 9.2 Minority Carrier Distributions and Terminal Currents
+  - 9.2.1 Solution of the diffusion equation in each region
+  - 9.2.2 Excess minority carrier distribution in base
+  - 9.2.3 Terminal currents
+  - 9.2.4 Emitter injection efficiency
+  - 9.2.5 Base transport factor
+  - 9.2.6 Current transfer ratio alpha
+  - 9.2.7 Common-emitter gain beta
+  - 9.2.8 Collector leakage currents ICBO and ICEO
+  - 9.2.9 Approximations of the terminal currents
+- 9.3 Generalized Biasing and the Coupled-Diode Model
+  - 9.3.1 Coupled-diode (Ebers-Moll) model
+  - 9.3.2 Transport form of the model
+  - 9.3.3 Reciprocity of coefficients
+  - 9.3.4 Charge-control model
+  - 9.3.5 Gummel-Poon model
+- 9.4 Switching Behavior
+  - 9.4.1 Cut-off, saturation, and active-region charge
+  - 9.4.2 Switching times: delay, rise, storage, fall
+  - 9.4.3 Specifications for switching transistors
+  - 9.4.4 Schottky-clamped transistor
+- 9.5 Other Important Effects
+  - 9.5.1 Drift in the base region
+  - 9.5.2 Base narrowing (Early effect)
+  - 9.5.3 Avalanche breakdown and punch-through
+  - 9.5.4 Injection level and Webster effect
+  - 9.5.5 Emitter crowding and base resistance
+  - 9.5.6 Kirk effect
+  - 9.5.7 Band-gap narrowing in the emitter
+  - 9.5.8 Thermal effects and secondary breakdown
+- 9.6 Frequency Limitations of Transistors
+  - 9.6.1 Capacitance and charging times
+  - 9.6.2 Base transit time and collector delay
+  - 9.6.3 Transit-time frequency fT
+  - 9.6.4 Maximum oscillation frequency fmax
+  - 9.6.5 Small-signal hybrid-pi model (device level)
+- 9.7 Heterojunction Bipolar Transistors
+  - 9.7.1 HBT operation and band diagram
+  - 9.7.2 Emitter injection efficiency improvement
+  - 9.7.3 Graded base and SiGe HBT
+  - 9.7.4 III-V HBTs
+  - 9.7.5 Comparison with homojunction BJT
+- 9.8 BJT Structure and Fabrication
+  - 9.8.1 Planar epitaxial BJT
+  - 9.8.2 Buried layer and isolation
+  - 9.8.3 Lateral and substrate PNP
+  - 9.8.4 Polysilicon emitter and self-aligned structures
+  - 9.8.5 Power BJT structures
+
+### [[10-The-MOS-Capacitor|Chapter 10: The MOS Capacitor]]
+
+- 10.1 Metal-Oxide-Semiconductor Structure
+  - 10.1.1 Structure of MOS capacitor
+  - 10.1.2 Metal and semiconductor work functions
+  - 10.1.3 Work function difference
+  - 10.1.4 Ideal MOS band diagrams
+- 10.2 Ideal MOS Capacitor
+  - 10.2.1 Accumulation
+  - 10.2.2 Depletion
+  - 10.2.3 Inversion
+  - 10.2.4 Surface potential and band bending
+  - 10.2.5 Threshold inversion condition
+  - 10.2.6 Maximum depletion width
+  - 10.2.7 Charge distribution in the semiconductor
+  - 10.2.8 Electric field and potential in depletion
+- 10.3 Capacitance-Voltage Characteristics
+  - 10.3.1 Oxide capacitance
+  - 10.3.2 Depletion capacitance
+  - 10.3.3 Low-frequency C-V
+  - 10.3.4 High-frequency C-V
+  - 10.3.5 Deep depletion
+  - 10.3.6 C-V of p-type and n-type substrates
+- 10.4 Real MOS Capacitor
+  - 10.4.1 Flat-band voltage
+  - 10.4.2 Fixed oxide charge
+  - 10.4.3 Interface trap charge
+  - 10.4.4 Mobile ionic charge
+  - 10.4.5 Oxide trapped charge
+  - 10.4.6 Effect of charges on C-V
+  - 10.4.7 Polysilicon gate depletion
+  - 10.4.8 Quantum-mechanical effects in the inversion layer
+- 10.5 Threshold Voltage
+  - 10.5.1 Threshold voltage of ideal and real MOS
+  - 10.5.2 Substrate bias (body effect)
+  - 10.5.3 Threshold adjustment implants
+  - 10.5.4 Enhancement and depletion devices
+- 10.6 Oxide Reliability and Characterization
+  - 10.6.1 Oxide breakdown and TDDB
+  - 10.6.2 Fowler-Nordheim and direct tunneling
+  - 10.6.3 C-V and conductance measurement methods
+  - 10.6.4 Charge-coupled devices (MOS charge transfer)
+
+### [[11-Field-Effect-Transistors-MOSFET|Chapter 11: Field-Effect Transistors: MOSFET]]
+
+- 11.1 Basic MOSFET Operation
+  - 11.1.1 Structure of n-channel and p-channel MOSFETs
+  - 11.1.2 Symbols and device types
+  - 11.1.3 Channel formation
+  - 11.1.4 Linear (triode) region
+  - 11.1.5 Saturation region and pinch-off
+  - 11.1.6 Cut-off
+  - 11.1.7 Output and transfer characteristics
+- 11.2 MOSFET I-V Characteristics
+  - 11.2.1 Gradual channel approximation
+  - 11.2.2 Square-law model
+  - 11.2.3 Bulk-charge model
+  - 11.2.4 Channel length modulation
+  - 11.2.5 Transconductance and output conductance
+  - 11.2.6 Subthreshold conduction and swing
+  - 11.2.7 Body effect on drain current
+- 11.3 Mobility and Velocity Effects
+  - 11.3.1 Surface scattering and effective mobility
+  - 11.3.2 Mobility degradation with gate field
+  - 11.3.3 Velocity saturation and short-channel I-V
+  - 11.3.4 Carrier velocity overshoot
+- 11.4 Short-Channel Effects
+  - 11.4.1 Threshold voltage roll-off
+  - 11.4.2 Drain-induced barrier lowering
+  - 11.4.3 Charge sharing
+  - 11.4.4 Punch-through
+  - 11.4.5 Hot-carrier effects
+  - 11.4.6 Gate-induced drain leakage
+  - 11.4.7 Narrow-width effect
+- 11.5 MOSFET Capacitances and High-Frequency Behavior
+  - 11.5.1 Gate capacitances
+  - 11.5.2 Overlap and fringing capacitances
+  - 11.5.3 Junction capacitances
+  - 11.5.4 Small-signal model of the MOSFET
+  - 11.5.5 Cut-off frequency
+- 11.6 MOSFET Scaling
+  - 11.6.1 Constant-field scaling
+  - 11.6.2 Constant-voltage scaling
+  - 11.6.3 Generalized scaling
+  - 11.6.4 Scaling limits
+  - 11.6.5 Moore's law and roadmap
+- 11.7 CMOS Device Structure
+  - 11.7.1 n-well, p-well, and twin-well processes
+  - 11.7.2 CMOS cross-section
+  - 11.7.3 Latch-up mechanism
+  - 11.7.4 Latch-up prevention
+  - 11.7.5 Complementary device matching
+- 11.8 MOSFET Types
+  - 11.8.1 Enhancement-mode MOSFET
+  - 11.8.2 Depletion-mode MOSFET
+  - 11.8.3 Power MOSFET
+  - 11.8.4 High-voltage MOSFET structures
+
+### [[12-Advanced-and-Nanoscale-Devices|Chapter 12: Advanced and Nanoscale Devices]]
+
+- 12.1 Engineering Short-Channel Devices
+  - 12.1.1 Lightly doped drain (LDD)
+  - 12.1.2 Halo and pocket implants
+  - 12.1.3 Retrograde channel doping
+  - 12.1.4 Raised source and drain
+  - 12.1.5 Silicide contacts
+- 12.2 Gate Stack Engineering
+  - 12.2.1 Gate oxide scaling and leakage
+  - 12.2.2 High-k dielectrics
+  - 12.2.3 Metal gates
+  - 12.2.4 Equivalent oxide thickness
+- 12.3 Strain and Mobility Enhancement
+  - 12.3.1 Strained silicon and uniaxial strain
+  - 12.3.2 SiGe source and drain
+  - 12.3.3 Alternative channel materials (Ge, III-V)
+- 12.4 Silicon-on-Insulator Devices
+  - 12.4.1 SOI structure and fabrication
+  - 12.4.2 Partially and fully depleted SOI
+  - 12.4.3 Advantages and floating-body effects
+- 12.5 Multi-Gate Devices
+  - 12.5.1 Double-gate MOSFET
+  - 12.5.2 FinFET
+  - 12.5.3 Gate-all-around and nanowire devices
+  - 12.5.4 Nanosheet transistors
+  - 12.5.5 Electrostatic control and natural length
+- 12.6 Beyond-CMOS Devices
+  - 12.6.1 Tunnel FET
+  - 12.6.2 Negative-capacitance FET
+  - 12.6.3 Carbon nanotube and graphene transistors
+  - 12.6.4 2D-material transistors
+  - 12.6.5 Single-electron transistor
+  - 12.6.6 Spintronic devices (overview)
+
+### [[13-Junction-FET-MESFET-and-HEMT|Chapter 13: Junction FET, MESFET, and HEMT]]
+
+- 13.1 Junction Field-Effect Transistor
+  - 13.1.1 JFET structure and symbols
+  - 13.1.2 Operating principle and channel conductance
+  - 13.1.3 Pinch-off and pinch-off voltage
+  - 13.1.4 Current-voltage characteristics
+  - 13.1.5 Shockley equation
+  - 13.1.6 Linear, saturation, and breakdown regions
+  - 13.1.7 Transconductance
+  - 13.1.8 Channel length modulation
+  - 13.1.9 Gate capacitance and cut-off frequency
+- 13.2 Metal-Semiconductor FET
+  - 13.2.1 MESFET structure
+  - 13.2.2 Schottky gate operation
+  - 13.2.3 Depletion and enhancement MESFETs
+  - 13.2.4 I-V characteristics
+  - 13.2.5 Velocity saturation in short-gate MESFETs
+  - 13.2.6 High-frequency performance
+  - 13.2.7 Materials: GaAs and InP
+- 13.3 High Electron Mobility Transistor
+  - 13.3.1 Modulation-doped heterostructure
+  - 13.3.2 2DEG channel
+  - 13.3.3 HEMT operation and I-V characteristics
+  - 13.3.4 Pseudomorphic HEMT
+  - 13.3.5 GaN HEMT and polarization effects
+  - 13.3.6 Microwave applications
+- 13.4 Comparison of Transistors
+  - 13.4.1 BJT, JFET, MOSFET, MESFET, HEMT
+  - 13.4.2 Input impedance, speed, noise, and power capability
+
+### [[14-Memory-and-Nonvolatile-Devices|Chapter 14: Memory and Nonvolatile Devices]]
+
+- 14.1 Semiconductor Memory Overview
+  - 14.1.1 Memory classification
+  - 14.1.2 Volatile and nonvolatile devices
+  - 14.1.3 Memory cell requirements
+- 14.2 Volatile Memory Cells
+  - 14.2.1 SRAM cell (device view)
+  - 14.2.2 DRAM cell: 1T1C structure
+  - 14.2.3 Storage capacitor technologies: trench and stacked
+  - 14.2.4 Leakage and retention time
+- 14.3 Floating-Gate Devices
+  - 14.3.1 Floating-gate MOSFET structure
+  - 14.3.2 Threshold shift and charge storage
+  - 14.3.3 Hot-electron injection programming
+  - 14.3.4 Fowler-Nordheim tunneling erase
+  - 14.3.5 EPROM, EEPROM
+  - 14.3.6 NOR and NAND flash cells
+  - 14.3.7 Multi-level cells
+  - 14.3.8 3D NAND and charge-trap devices
+  - 14.3.9 Endurance and data retention
+- 14.4 Emerging Memory Devices
+  - 14.4.1 Ferroelectric memory (FeRAM)
+  - 14.4.2 Magnetoresistive memory (MRAM)
+  - 14.4.3 Phase-change memory
+  - 14.4.4 Resistive memory (RRAM, memristor)
+- 14.5 Charge-Coupled Devices
+  - 14.5.1 CCD structure and charge transfer
+  - 14.5.2 Transfer efficiency
+  - 14.5.3 Image sensing
+
+### [[15-Optoelectronic-Devices|Chapter 15: Optoelectronic Devices]]
+
+- 15.1 Photodiodes
+  - 15.1.1 Current and voltage in an illuminated junction
+  - 15.1.2 Photocurrent and quantum efficiency
+  - 15.1.3 Photoconductive and photovoltaic modes
+  - 15.1.4 Responsivity and spectral response
+  - 15.1.5 PIN photodiode
+  - 15.1.6 Avalanche photodiode
+  - 15.1.7 Schottky and heterojunction photodiodes
+  - 15.1.8 Response time and bandwidth
+  - 15.1.9 Noise: shot, thermal, dark current
+  - 15.1.10 Detectivity and noise-equivalent power
+- 15.2 Solar Cells
+  - 15.2.1 Photovoltaic principle
+  - 15.2.2 Solar cell I-V characteristics
+  - 15.2.3 Short-circuit current and open-circuit voltage
+  - 15.2.4 Fill factor and conversion efficiency
+  - 15.2.5 Maximum power point
+  - 15.2.6 Spectral response and band-gap choice
+  - 15.2.7 Series and shunt resistance
+  - 15.2.8 Shockley-Queisser limit
+  - 15.2.9 Silicon, thin-film, and multi-junction cells
+  - 15.2.10 Anti-reflection coatings and light trapping
+- 15.3 Light-Emitting Diodes
+  - 15.3.1 Electroluminescence in PN junctions
+  - 15.3.2 Radiative recombination efficiency
+  - 15.3.3 LED materials: GaAs, GaP, GaN, AlGaInP
+  - 15.3.4 Emission spectrum and color
+  - 15.3.5 Internal, extrinsic, and power efficiency
+  - 15.3.6 Heterostructure and quantum-well LEDs
+  - 15.3.7 White LEDs
+  - 15.3.8 Organic LEDs
+  - 15.3.9 Light extraction
+- 15.4 Semiconductor Lasers
+  - 15.4.1 Spontaneous and stimulated emission
+  - 15.4.2 Einstein coefficients
+  - 15.4.3 Population inversion in semiconductors
+  - 15.4.4 Optical gain and threshold condition
+  - 15.4.5 Optical cavity and modes
+  - 15.4.6 Homojunction and double-heterostructure lasers
+  - 15.4.7 Quantum-well lasers
+  - 15.4.8 DFB lasers and VCSELs
+  - 15.4.9 Laser characteristics: L-I curve and efficiency
+  - 15.4.10 Materials and wavelengths
+- 15.5 Other Optoelectronic Devices
+  - 15.5.1 Phototransistor
+  - 15.5.2 Optocoupler
+  - 15.5.3 Photoconductive detectors (LDR)
+  - 15.5.4 Electro-optic and acousto-optic modulators (overview)
+  - 15.5.5 Image sensors (CCD and CMOS)
+  - 15.5.6 Liquid-crystal displays (overview)
+
+### [[16-High-Frequency-and-High-Power-Devices|Chapter 16: High-Frequency and High-Power Devices]]
+
+- 16.1 Tunnel and Transit-Time Devices
+  - 16.1.1 Tunnel diode (revisited)
+  - 16.1.2 IMPATT operation and power
+  - 16.1.3 Transferred-electron devices (Gunn)
+  - 16.1.4 Microwave device comparison
+- 16.2 Power Device Concepts
+  - 16.2.1 Power device requirements
+  - 16.2.2 Breakdown voltage and drift region design
+  - 16.2.3 Specific on-resistance and Baliga figure of merit
+  - 16.2.4 Switching and conduction losses
+  - 16.2.5 Safe operating area
+  - 16.2.6 Thermal resistance and heat flow
+- 16.3 Thyristors
+  - 16.3.1 Four-layer PNPN structure
+  - 16.3.2 Two-transistor model
+  - 16.3.3 Forward-blocking and forward-conducting states
+  - 16.3.4 Triggering: gate, voltage, dv/dt, thermal, light
+  - 16.3.5 Holding and latching current
+  - 16.3.6 Turn-off mechanisms
+  - 16.3.7 Gate turn-off thyristor (GTO)
+  - 16.3.8 Light-activated SCR
+  - 16.3.9 Bidirectional devices: DIAC and TRIAC
+  - 16.3.10 Silicon controlled switch
+- 16.4 Unijunction and Related Devices
+  - 16.4.1 UJT structure and operation
+  - 16.4.2 Intrinsic stand-off ratio
+  - 16.4.3 Programmable UJT
+- 16.5 Power MOSFET and IGBT
+  - 16.5.1 VDMOS and trench MOSFET structures
+  - 16.5.2 On-resistance components
+  - 16.5.3 Body diode and parasitic BJT
+  - 16.5.4 Superjunction devices
+  - 16.5.5 IGBT structure and operation
+  - 16.5.6 IGBT latch-up and turn-off
+  - 16.5.7 MOS-controlled thyristor
+- 16.6 Wide-Band-Gap Semiconductors
+  - 16.6.1 Silicon carbide devices
+  - 16.6.2 Gallium nitride devices
+  - 16.6.3 Diamond and Ga2O3 (overview)
+  - 16.6.4 Material figures of merit
+  - 16.6.5 High-temperature operation
+
+### [[17-Integrated-Circuit-Fabrication-Technology|Chapter 17: Integrated Circuit Fabrication Technology]]
+
+- 17.1 Process Fundamentals
+  - 17.1.1 Cleanroom and contamination control
+  - 17.1.2 Wafer cleaning
+  - 17.1.3 Process flow overview
+- 17.2 Oxidation
+  - 17.2.1 Deal-Grove model
+  - 17.2.2 Dry and wet oxidation
+  - 17.2.3 Oxide thickness and growth rate
+  - 17.2.4 Dopant redistribution during oxidation
+  - 17.2.5 Gate oxide quality
+- 17.3 Doping Techniques
+  - 17.3.1 Diffusion: Fick's laws
+  - 17.3.2 Constant-source and limited-source diffusion
+  - 17.3.3 Junction depth and sheet resistance
+  - 17.3.4 Diffusion coefficients and temperature dependence
+  - 17.3.5 Ion implantation: range and straggle
+  - 17.3.6 Channeling and damage
+  - 17.3.7 Annealing and activation
+  - 17.3.8 Rapid thermal annealing
+- 17.4 Lithography
+  - 17.4.1 Photoresist and exposure
+  - 17.4.2 Optical lithography and resolution
+  - 17.4.3 Depth of focus
+  - 17.4.4 Immersion lithography
+  - 17.4.5 EUV lithography
+  - 17.4.6 Electron-beam lithography
+  - 17.4.7 Multiple patterning
+- 17.5 Etching and Deposition
+  - 17.5.1 Wet etching
+  - 17.5.2 Dry etching: plasma, RIE
+  - 17.5.3 Selectivity and anisotropy
+  - 17.5.4 Chemical vapor deposition
+  - 17.5.5 Physical vapor deposition
+  - 17.5.6 Atomic layer deposition
+  - 17.5.7 Epitaxy in IC processing
+- 17.6 Metallization and Interconnects
+  - 17.6.1 Aluminum and copper metallization
+  - 17.6.2 Damascene process
+  - 17.6.3 Low-k dielectrics
+  - 17.6.4 Electromigration
+  - 17.6.5 Chemical mechanical polishing
+  - 17.6.6 Contacts and vias
+- 17.7 Device Process Flows
+  - 17.7.1 PN diode process
+  - 17.7.2 Bipolar process
+  - 17.7.3 NMOS and CMOS process
+  - 17.7.4 Self-aligned gate
+  - 17.7.5 LOCOS and shallow trench isolation
+  - 17.7.6 BiCMOS process
+  - 17.7.7 FinFET process
+- 17.8 Integrated Components
+  - 17.8.1 Isolation in integrated circuits
+  - 17.8.2 Integrated resistors
+  - 17.8.3 Integrated capacitors
+  - 17.8.4 Integrated inductors
+  - 17.8.5 Parasitic elements
+- 17.9 Packaging, Yield, and Reliability
+  - 17.9.1 Wafer testing and dicing
+  - 17.9.2 Package types
+  - 17.9.3 Yield models
+  - 17.9.4 Failure mechanisms: electromigration, hot carriers, NBTI, TDDB
+  - 17.9.5 Electrostatic discharge
+
+### [[18-Device-Modeling-and-Characterization|Chapter 18: Device Modeling and Characterization]]
+
+- 18.1 Device Simulation
+  - 18.1.1 Drift-diffusion model
+  - 18.1.2 Numerical solution of Poisson and continuity equations
+  - 18.1.3 TCAD process and device simulation
+  - 18.1.4 Monte Carlo and quantum-corrected models
+- 18.2 Compact Models
+  - 18.2.1 Diode model parameters
+  - 18.2.2 BJT model parameters
+  - 18.2.3 MOSFET compact models (BSIM, PSP)
+  - 18.2.4 Parameter extraction
+- 18.3 Electrical Characterization
+  - 18.3.1 I-V and C-V measurement
+  - 18.3.2 Four-point probe and spreading resistance
+  - 18.3.3 Hall measurement
+  - 18.3.4 Deep-level transient spectroscopy
+  - 18.3.5 Charge pumping
+  - 18.3.6 S-parameter and RF characterization
+- 18.4 Physical Characterization
+  - 18.4.1 Optical microscopy and ellipsometry
+  - 18.4.2 SEM and TEM
+  - 18.4.3 X-ray diffraction
+  - 18.4.4 SIMS and Auger spectroscopy
+- 18.5 Noise in Semiconductor Devices
+  - 18.5.1 Thermal noise
+  - 18.5.2 Shot noise
+  - 18.5.3 Flicker (1/f) noise
+  - 18.5.4 Generation-recombination noise
+  - 18.5.5 Noise in diodes, BJTs, and FETs

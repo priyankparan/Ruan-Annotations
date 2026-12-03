@@ -1,0 +1,37 @@
+import os
+import subprocess
+import sys
+
+SCRIPTS = [
+    "ch01_diode_fundamentals.py",
+    "ch02_special_purpose_diodes.py",
+    "ch03_rectifiers.py",
+    "ch04_rectifier_filters.py",
+    "ch05_clipper_circuits.py",
+    "ch06_clamper_circuits.py",
+    "ch07_zener_diode_circuits.py",
+    "ch08_diode_switching_and_applications.py",
+    "ch09_bjt_device_operation.py",
+    "ch10_mosfet_jfet_operation.py",
+    "ch11_bjt_dc_biasing.py",
+    "ch12_fet_dc_biasing.py",
+    "ch13_bjt_single_stage_amplifiers.py",
+    "ch14_mosfet_single_stage_amplifiers.py",
+    "ch15_multistage_amplifiers.py",
+    "ch16_amplifier_frequency_response.py",
+    "ch17_feedback_amplifiers.py",
+    "ch18_power_amplifiers.py",
+    "ch19_differential_amplifiers.py",
+    "ch20_ic_biasing_current_mirrors.py",
+    "ch21_sinusoidal_oscillators.py",
+    "ch22_tuned_amplifiers.py",
+    "ch23_opamp_fundamentals.py",
+    "ch24_nonlinear_opamp_555.py",
+]
+
+if __name__ == "__main__":
+    os.makedirs("assets", exist_ok=True)
+    for script in SCRIPTS:
+        print(f"Running {script}...")
+        subprocess.run([sys.executable, script], check=True)
+    print("All 134 figures generated into assets/!")

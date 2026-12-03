@@ -1,0 +1,23 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\node[op amp] (OA1) at (3.2,2.6) {};
+\draw (0.8,3.1) node[ocirc, label=left:$v_{\text{in}}$]{} -- (OA1.-);
+\draw (OA1.+) -- (1.8,2.1) to[R, *-, l_=$R_1$] (1.8,0.6) node[ground]{};
+\draw (1.8,2.1) -- (1.8,1.2) to[R, l_=$R_2$] (4.6,1.2) -- (4.6,2.6) -- (OA1.out);
+\draw (OA1.out) to[short, *-o] (5.4,2.6) node[right]{$v_o$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) Inverting Schmitt Trigger};
+\begin{scope}[local bounding box=subB]
+\node[op amp] (OA2) at (9.6,2.6) {};
+\draw (OA2.-) -- (8.2,3.1) node[ground]{};
+\draw (6.4,2.1) node[ocirc, label=left:$v_{\text{in}}$]{} to[R, l=$R_1$] (8.2,2.1) -- (OA2.+);
+\draw (8.2,2.1) -- (8.2,1.0) to[R, *-, l_=$R_2$] (11.0,1.0) -- (11.0,2.6) -- (OA2.out);
+\draw (OA2.out) to[short, *-o] (11.8,2.6) node[right]{$v_o$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) Non-Inverting Schmitt Trigger};
+\end{circuitikz}
+\end{document}

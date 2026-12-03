@@ -1,0 +1,17 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\node[nmos] (M1) at (1.8,1.8) {$M_1$};
+\draw (M1.G) node[left]{$G$} (M1.D) node[above]{$D$} (M1.S) node[below]{$S$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) Enhancement NMOS};
+\begin{scope}[local bounding box=subB]
+\node[pmos] (M2) at (5.8,1.8) {$M_2$};
+\draw (M2.G) node[left]{$G$} (M2.D) node[below]{$D$} (M2.S) node[above]{$S$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) Enhancement PMOS};
+\end{circuitikz}
+\end{document}

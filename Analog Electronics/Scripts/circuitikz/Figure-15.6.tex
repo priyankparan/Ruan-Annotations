@@ -1,0 +1,27 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\node[npn] (Q1) at (1.8,3.0) {$Q_1$};
+\node[npn] (Q2) at (3.2,1.6) {$Q_2$};
+\draw (Q1.C) -- (1.8,4.2) -- (3.2,4.2) -- (Q2.C);
+\draw (2.5,4.2) to[short, *-o] (2.5,4.7) node[above]{$C$};
+\draw (Q1.E) -- (1.8,1.6) -- (Q2.B);
+\draw (Q1.B) -- (0.5,3.0) node[ocirc, label=left:$B$]{};
+\draw (Q2.E) -- (3.2,0.5) node[ocirc, label=below:$E$]{};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) NPN Darlington Pair};
+\begin{scope}[local bounding box=subB]
+\node[npn] (Q3) at (7.2,2.0) {$Q_1$};
+\node[pnp] (Q4) at (8.8,3.4) {$Q_2$};
+\draw (Q3.C) -- (Q4.B);
+\draw (Q3.E) -- (7.2,0.8) -- (8.8,0.8) -- (Q4.E);
+\draw (8.0,0.8) to[short, *-o] (8.0,0.3) node[below]{$E_{\text{eq}}$};
+\draw (Q4.C) -- (8.8,4.5) node[ocirc, label=above:$C_{\text{eq}}$]{};
+\draw (Q3.B) -- (5.8,2.0) node[ocirc, label=left:$B_{\text{eq}}$]{};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) Sziklai Complementary Pair};
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,16 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\draw (0,2.5) node[left]{$A$} to[pD*, o-o] (3,2.5) node[right]{$K$};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) Photodiode Symbol};
+\begin{scope}[local bounding box=subB]
+\draw (5.2,0.5) node[ground]{} to[V, l=$V_R$] (5.2,2.8) to[pD*, l=$D_P$] (8.5,2.8)
+      to[R, l=$R_L$] (8.5,0.5) -- (5.2,0.5);
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) Photoconductive Readout};
+\end{circuitikz}
+\end{document}

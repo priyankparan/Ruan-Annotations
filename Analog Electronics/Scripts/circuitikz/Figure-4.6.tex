@@ -1,0 +1,17 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\draw (0,1.0) node[ground]{} to[sV, l=$V_m\sin\omega t$] (0,3.4)
+      to[C, l=$C_1$] (3.0,3.4) to[C, l=$C_3$] (6.0,3.4);
+\draw (0,1.0) to[C, l_=$C_2$] (4.5,1.0) to[C, l_=$C_4$] (7.5,1.0);
+\draw (1.5,1.0) to[D*, *-*, l=$D_1$] (3.0,3.4) to[D*, *-*, l=$D_2$] (4.5,1.0)
+      to[D*, *-*, l=$D_3$] (6.0,3.4) to[D*, *-*, l=$D_4$] (7.5,1.0);
+\draw (3.0,3.4) -- (3.0,4.1) node[above]{$V_m$};
+\draw (4.5,1.0) -- (4.5,0.3) node[below]{$2V_m$};
+\draw (6.0,3.4) -- (6.0,4.1) node[above]{$3V_m$};
+\draw (7.5,1.0) -- (7.5,0.3) node[below]{$4V_m$};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Four-Stage Cockcroft–Walton Multiplier Ladder};
+\end{circuitikz}
+\end{document}

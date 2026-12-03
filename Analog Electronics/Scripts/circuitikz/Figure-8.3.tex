@@ -1,0 +1,28 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\begin{scope}[local bounding box=subA]
+\node[npn, rotate=-90] (Q1) at (1.8,2.2) {};
+\draw (Q1.E) node[ocirc, label=left:$v_{\text{in}}$]{};
+\draw (Q1.C) node[ocirc, label=right:$v_o$]{};
+\draw (Q1.B) -- ++(0,-0.6) node[ground]{};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subA.north) {(a) CB};
+\begin{scope}[local bounding box=subB]
+\node[npn] (Q2) at (5.5,2.2) {};
+\draw (Q2.B) node[ocirc, label=left:$v_{\text{in}}$]{};
+\draw (Q2.C) -- ++(0,0.6) node[ocirc, label=above:$v_o$]{};
+\draw (Q2.E) -- ++(0,-0.6) node[ground]{};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subB.north) {(b) CE};
+\begin{scope}[local bounding box=subC]
+\node[npn] (Q3) at (9.2,2.2) {};
+\draw (Q3.B) node[ocirc, label=left:$v_{\text{in}}$]{};
+\draw (Q3.C) -- ++(0,0.6) node[vcc]{$+V_{CC}$};
+\draw (Q3.E) -- ++(0,-0.6) node[ocirc, label=below:$v_o$]{};
+\end{scope}
+\node[font=\bfseries, anchor=south, yshift=8pt] at (subC.north) {(c) CC};
+\end{circuitikz}
+\end{document}

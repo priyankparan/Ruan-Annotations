@@ -1,0 +1,14 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\draw (0,2.6) node[ocirc, label=left:$G$]{} -- (1.8,2.6) node[ocirc]{};
+\draw (1.8,0.4) node[below]{$S$} -- (6.2,0.4);
+\draw (3.8,0.4) to[cI, *-*, l=$g_m v_{gs}$] (3.8,2.6);
+\draw (5.4,2.6) to[R, *-*, l=$r_o$] (5.4,0.4);
+\draw (3.8,2.6) -- (6.2,2.6) node[ocirc, label=right:$D$]{};
+\draw (3.8,0.4) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {MOSFET Small-Signal Hybrid-$\pi$ Model (with $r_o$)};
+\end{circuitikz}
+\end{document}

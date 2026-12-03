@@ -1,0 +1,12 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[njfet] (J1) at (3.2,2.2) {$J_1$};
+\draw (3.2,4.5) node[vcc]{$+V_{DD}$} to[R, l=$R_D$] (J1.D);
+\draw (J1.S) -- (3.2,0.5) node[ground]{};
+\draw (J1.G) to[R, l_=$R_G$] (1.0,2.2) to[V, l_=$V_{GG}$] (1.0,0.5) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {JFET Fixed-Bias Circuit ($-V_{GG}$)};
+\end{circuitikz}
+\end{document}

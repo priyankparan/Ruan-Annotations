@@ -1,0 +1,13 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\draw (0,0.5) node[ground]{} to[sV, l=$v_{\text{in}}$] (0,3.0) to[R, l=$R$] (2.8,3.0)
+      to[D*, *-, l=$D_1$] (2.8,1.7) to[V, l=$V_{B1}$] (2.8,0.5) -- (0,0.5);
+\draw (2.8,3.0) -- (4.8,3.0) to[short, *-o] (6.0,3.0) node[right]{$v_{\text{out}}$};
+\draw (4.8,1.7) to[D*, -*, l_=$D_2$] (4.8,3.0);
+\draw (4.8,1.7) to[V, l_=$V_{B2}$] (4.8,0.5) -- (2.8,0.5);
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Double-Ended (Two-Level) Parallel Clipper};
+\end{circuitikz}
+\end{document}

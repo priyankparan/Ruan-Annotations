@@ -1,0 +1,12 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[op amp, yscale=-1] (OA1) at (2.6,2.0) {};
+\draw (OA1.+) -- (0.8,1.5) node[ocirc, label=left:$v_{\text{in}}$]{};
+\draw (OA1.-) -- (0.8,2.5) node[ocirc, label=left:$V_{\text{ref}}$]{};
+\draw (OA1.out) -- (4.4,2.0) node[ocirc, label=right:$v_o$]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Open-Loop Op-Amp Comparator};
+\end{circuitikz}
+\end{document}

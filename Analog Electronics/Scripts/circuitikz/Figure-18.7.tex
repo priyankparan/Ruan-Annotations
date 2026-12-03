@@ -1,0 +1,13 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\draw (0,0.5) node[ground]{} to[I, l=$P_D$] (0,2.2) node[above]{$T_J$}
+      to[R, l=$\theta_{JC}$] (2.4,2.2) node[above]{$T_C$}
+      to[R, l=$\theta_{CS}$] (4.8,2.2) node[above]{$T_S$}
+      to[R, l=$\theta_{SA}$] (7.2,2.2) node[above]{$T_A$}
+      to[V, l=$T_A$] (7.2,0.5) -- (0,0.5);
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Thermal Equivalent Circuit ($T_J \to T_A$)};
+\end{circuitikz}
+\end{document}

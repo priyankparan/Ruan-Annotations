@@ -1,0 +1,14 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[nmos] (M1) at (3.6,2.5) {$M_1$};
+\draw (3.6,4.8) node[vcc]{$+V_{DD}$} to[R, l=$R_D$] (M1.D);
+\draw (1.5,4.8) -- (3.6,4.8) node[circ]{};
+\draw (1.5,4.8) to[R, l_=$R_1$] (1.5,2.5) to[R, l_=$R_2$] (1.5,0.4) node[ground]{};
+\draw (1.5,2.5) to[short, *-] (M1.G);
+\draw (M1.S) to[R, l=$R_S$] (3.6,0.4) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {MOSFET Voltage-Divider Bias};
+\end{circuitikz}
+\end{document}

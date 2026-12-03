@@ -1,0 +1,20 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[npn] (Q1) at (4.0,4.4) {$Q_1$};
+\node[pnp] (Q2) at (4.0,1.6) {$Q_2$};
+\draw (Q1.C) -- (4.0,5.6) node[vcc]{$+V_{CC}$};
+\draw (Q1.E) -- (Q2.E);
+\draw (Q2.C) -- (4.0,0.4) node[vee]{$-V_{CC}$};
+\draw (2.2,5.6) to[R, l_=$R_1$] (2.2,4.4) to[D*, *-, l_=$D_1$] (2.2,3.0)
+      to[D*, *-, l_=$D_2$] (2.2,1.6) to[R, *-, l_=$R_2$] (2.2,0.4);
+\draw (2.2,5.6) -- (4.0,5.6) node[circ]{};
+\draw (2.2,0.4) -- (4.0,0.4) node[circ]{};
+\draw (2.2,4.4) -- (Q1.B) (2.2,1.6) -- (Q2.B);
+\draw (2.2,3.0) to[short, *-o] (0.6,3.0) node[left]{$v_{\text{in}}$};
+\draw (4.0,3.0) to[short, *-] (5.8,3.0) to[R, l=$R_L$] (5.8,1.2) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Class AB Diode-Biased Output Stage};
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,13 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[npn] (Q1) at (3.2,2.0) {$Q_1$};
+\draw (3.2,4.5) node[vcc]{$+V_{CC}$} to[R, l=$R_C$] (Q1.C);
+\draw (1.2,4.5) -- (3.2,4.5) node[circ]{};
+\draw (1.2,4.5) to[R, l_=$R_B$] (1.2,2.0) -- (Q1.B);
+\draw (Q1.E) -- (3.2,0.5) node[ground]{};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Fixed-Base Bias Circuit};
+\end{circuitikz}
+\end{document}

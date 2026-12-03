@@ -1,0 +1,15 @@
+\documentclass[border=12pt]{standalone}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{circuitikz}[line width=0.9pt]
+\node[npn] (Q1) at (4.4,3.0) {$Q_1$};
+\draw (4.4,5.0) node[vcc]{$+V_{CC}$} -- (Q1.C);
+\draw (2.2,5.0) -- (4.4,5.0) node[circ]{};
+\draw (2.2,5.0) to[R, l_=$R_1$] (2.2,3.0) to[R, l_=$R_2$] (2.2,0.5) node[ground]{};
+\draw (0.3,3.0) node[ocirc, label=left:$v_{\text{in}}$]{} to[C, l=$C_{C1}$] (2.2,3.0) to[short, *-] (Q1.B);
+\draw (Q1.E) to[R, l_=$R_E$] (4.4,0.5) node[ground]{};
+\draw (Q1.E) to[C, *-o, l=$C_{C2}$] (6.4,2.2) node[right]{$v_o$};
+\node[font=\bfseries, anchor=south, yshift=10pt] at (current bounding box.north) {Common-Collector (Emitter Follower)};
+\end{circuitikz}
+\end{document}
