@@ -1,0 +1,662 @@
+# EC Concepts
+
+## Network Theory
+
+### [[01-Basic-Network-Concepts|Chapter 1: Basic Network Concepts]]
+
+- 1.1 Introduction to Electrical Networks
+  - 1.1.1 Electric charge, current, voltage, and power
+  - 1.1.2 Energy and sign conventions
+  - 1.1.3 Units and SI prefixes
+  - 1.1.4 Circuit, network, node, branch, loop, and mesh
+  - 1.1.5 Lumped and distributed parameters
+- 1.2 Network Elements
+  - 1.2.1 Active and passive elements
+  - 1.2.2 Linear and nonlinear elements
+  - 1.2.3 Unilateral and bilateral elements
+  - 1.2.4 Lumped and distributed elements
+  - 1.2.5 Time-variant and time-invariant elements
+- 1.3 Passive Elements
+  - 1.3.1 Resistor and Ohm's law
+  - 1.3.2 Inductor and its V-I relation
+  - 1.3.3 Capacitor and its V-I relation
+  - 1.3.4 Energy stored in inductors and capacitors
+  - 1.3.5 Series and parallel combinations of R, L, C
+  - 1.3.6 Conductance, susceptance, and elastance
+  - 1.3.7 Practical elements and non-ideal behavior
+- 1.4 Sources
+  - 1.4.1 Independent voltage and current sources
+  - 1.4.2 Dependent (controlled) sources: VCVS, VCCS, CCVS, CCCS
+  - 1.4.3 Ideal and practical sources
+  - 1.4.4 Source transformation
+  - 1.4.5 Source shifting
+  - 1.4.6 Sources in series and parallel
+- 1.5 Kirchhoff's Laws
+  - 1.5.1 Kirchhoff's current law (KCL)
+  - 1.5.2 Kirchhoff's voltage law (KVL)
+  - 1.5.3 Voltage and current division
+  - 1.5.4 Series-parallel reduction
+  - 1.5.5 Limitations of Kirchhoff's laws
+- 1.6 Star-Delta Transformation
+  - 1.6.1 Delta to star conversion
+  - 1.6.2 Star to delta conversion
+  - 1.6.3 Bridge networks and balanced bridge
+- 1.7 Mesh Analysis
+  - 1.7.1 Mesh current method
+  - 1.7.2 Networks with current sources and supermesh
+  - 1.7.3 Networks with dependent sources
+  - 1.7.4 Matrix form of mesh equations
+  - 1.7.5 Inspection method for mesh equations
+- 1.8 Nodal Analysis
+  - 1.8.1 Node voltage method
+  - 1.8.2 Networks with voltage sources and supernode
+  - 1.8.3 Networks with dependent sources
+  - 1.8.4 Matrix form of nodal equations
+  - 1.8.5 Inspection method for nodal equations
+  - 1.8.6 Choice between mesh and nodal analysis
+- 1.9 Duality
+  - 1.9.1 Dual elements and dual relations
+  - 1.9.2 Dual networks and construction of the dual
+  - 1.9.3 Dual of planar networks
+- 1.10 Signal Waveforms and Basic Signals
+  - 1.10.1 Periodic and non-periodic waveforms
+  - 1.10.2 Average, RMS, and peak values
+  - 1.10.3 Form factor and peak factor
+  - 1.10.4 Unit step, ramp, and impulse functions
+  - 1.10.5 Singularity functions and their properties
+  - 1.10.6 Shifted and scaled signals
+  - 1.10.7 Gate (pulse) and waveform synthesis from step functions
+
+### [[02-Network-Theorems-DC-Circuits|Chapter 2: Network Theorems (DC Circuits)]]
+
+- 2.1 Introduction to Network Theorems
+  - 2.1.1 Linearity and superposition principle
+  - 2.1.2 Domain of validity of theorems
+- 2.2 Superposition Theorem
+  - 2.2.1 Statement and proof
+  - 2.2.2 Handling dependent sources
+  - 2.2.3 Limitations: power is not superposable
+- 2.3 Thevenin's Theorem
+  - 2.3.1 Statement and proof
+  - 2.3.2 Finding the Thevenin voltage
+  - 2.3.3 Finding the Thevenin resistance
+  - 2.3.4 Thevenin equivalent with dependent sources
+  - 2.3.5 Thevenin equivalent by test source method
+  - 2.3.6 Thevenin equivalent of a network with no independent source
+- 2.4 Norton's Theorem
+  - 2.4.1 Statement and proof
+  - 2.4.2 Norton current and resistance
+  - 2.4.3 Relation between Thevenin and Norton equivalents
+- 2.5 Maximum Power Transfer Theorem
+  - 2.5.1 Statement and proof for resistive load
+  - 2.5.2 Efficiency at maximum power transfer
+  - 2.5.3 Maximum power transfer with variable load
+  - 2.5.4 Maximum power transfer in networks with dependent sources
+- 2.6 Reciprocity Theorem
+  - 2.6.1 Statement and proof
+  - 2.6.2 Applicability and exceptions
+- 2.7 Substitution Theorem
+  - 2.7.1 Statement and proof
+  - 2.7.2 Use in network simplification
+- 2.8 Millman's Theorem
+  - 2.8.1 Statement and proof
+  - 2.8.2 Parallel voltage sources
+- 2.9 Compensation Theorem
+  - 2.9.1 Statement and proof
+  - 2.9.2 Application to bridge sensitivity
+- 2.10 Tellegen's Theorem
+  - 2.10.1 Statement and proof
+  - 2.10.2 Conservation of power
+  - 2.10.3 Relation to Kirchhoff's laws
+- 2.11 Miller's Theorem
+  - 2.11.1 Statement and proof
+  - 2.11.2 Dual of Miller's theorem
+- 2.12 Summary of Theorems
+  - 2.12.1 Comparison table of theorems
+  - 2.12.2 Selecting the right theorem
+
+### [[03-Single-Phase-AC-Circuits|Chapter 3: Single-Phase AC Circuits]]
+
+- 3.1 Alternating Quantities
+  - 3.1.1 Generation of alternating voltage
+  - 3.1.2 Sinusoidal waveform: amplitude, frequency, period, phase
+  - 3.1.3 Average and RMS value of sinusoids
+  - 3.1.4 Form factor and peak factor of common waveforms
+  - 3.1.5 Phase difference and lead/lag
+- 3.2 Phasor Representation
+  - 3.2.1 Phasors and rotating vectors
+  - 3.2.2 Rectangular and polar forms
+  - 3.2.3 Phasor algebra
+  - 3.2.4 Phasor diagrams
+  - 3.2.5 Complex exponential form
+- 3.3 Response of Basic Elements
+  - 3.3.1 AC voltage across a resistor
+  - 3.3.2 AC voltage across an inductor
+  - 3.3.3 AC voltage across a capacitor
+  - 3.3.4 Reactance and susceptance
+- 3.4 Impedance and Admittance
+  - 3.4.1 Complex impedance and admittance
+  - 3.4.2 Impedance of R, L, C combinations
+  - 3.4.3 Impedance triangle
+  - 3.4.4 Admittance triangle
+- 3.5 Series AC Circuits
+  - 3.5.1 R-L series circuit
+  - 3.5.2 R-C series circuit
+  - 3.5.3 R-L-C series circuit
+  - 3.5.4 Voltage drops and phasor diagrams
+- 3.6 Parallel AC Circuits
+  - 3.6.1 R-L parallel circuit
+  - 3.6.2 R-C parallel circuit
+  - 3.6.3 R-L-C parallel circuit
+  - 3.6.4 Admittance method
+  - 3.6.5 Series-parallel circuits
+- 3.7 Power in AC Circuits
+  - 3.7.1 Instantaneous power
+  - 3.7.2 Real (active), reactive, and apparent power
+  - 3.7.3 Power triangle
+  - 3.7.4 Power factor and its improvement
+  - 3.7.5 Complex power
+  - 3.7.6 Power factor correction using capacitors
+- 3.8 Mesh and Nodal Analysis of AC Circuits
+  - 3.8.1 Mesh analysis with phasors
+  - 3.8.2 Nodal analysis with phasors
+  - 3.8.3 Circuits with dependent sources and mutual coupling
+- 3.9 Locus Diagrams
+  - 3.9.1 Locus of series R-L and R-C circuits
+  - 3.9.2 Locus of parallel circuits
+  - 3.9.3 Inversion and circle diagrams
+- 3.10 Frequency Response Concepts
+  - 3.10.1 Variation of impedance with frequency
+  - 3.10.2 Reactance curves
+
+### [[04-Resonance|Chapter 4: Resonance]]
+
+- 4.1 Series Resonance
+  - 4.1.1 Condition for resonance
+  - 4.1.2 Resonant frequency
+  - 4.1.3 Impedance and current versus frequency
+  - 4.1.4 Voltage magnification
+  - 4.1.5 Quality factor Q
+  - 4.1.6 Bandwidth and half-power frequencies
+  - 4.1.7 Selectivity
+  - 4.1.8 Relation between f0, f1, f2 (geometric mean)
+  - 4.1.9 Maximum voltage across L and C
+- 4.2 Parallel Resonance
+  - 4.2.1 Ideal parallel resonant circuit
+  - 4.2.2 Practical parallel circuit (coil with capacitor)
+  - 4.2.3 Resonant frequency and dynamic impedance
+  - 4.2.4 Current magnification
+  - 4.2.5 Q factor and bandwidth
+  - 4.2.6 Effect of load resistance
+  - 4.2.7 Condition for resonance at all frequencies
+- 4.3 Comparison and Applications
+  - 4.3.1 Series versus parallel resonance
+  - 4.3.2 Resonance in other combinations
+  - 4.3.3 Applications in tuning and filtering
+- 4.4 Frequency Response Using Poles and Zeros
+  - 4.4.1 Pole-zero view of resonance
+  - 4.4.2 Magnitude and phase plots
+  - 4.4.3 Universal resonance curves
+- 4.5 Bode Plots
+  - 4.5.1 Logarithmic scales and decibels
+  - 4.5.2 Asymptotic magnitude plots
+  - 4.5.3 Phase plots
+  - 4.5.4 Constructing Bode plots from transfer functions
+
+### [[05-Network-Theorems-AC-Circuits|Chapter 5: Network Theorems (AC Circuits)]]
+
+- 5.1 Superposition Theorem for AC Circuits
+  - 5.1.1 Statement and use with phasors
+  - 5.1.2 Sources at different frequencies
+- 5.2 Thevenin's Theorem for AC Circuits
+  - 5.2.1 Thevenin impedance and voltage
+  - 5.2.2 Procedure with dependent sources
+- 5.3 Norton's Theorem for AC Circuits
+  - 5.3.1 Norton current and admittance
+  - 5.3.2 Equivalence of the two
+- 5.4 Maximum Power Transfer Theorem for AC Circuits
+  - 5.4.1 Complex conjugate matching
+  - 5.4.2 Load with variable resistance only
+  - 5.4.3 Load with variable reactance only
+  - 5.4.4 Load with fixed power factor
+  - 5.4.5 Load with variable magnitude and fixed angle
+  - 5.4.6 Efficiency at maximum power transfer
+- 5.5 Reciprocity, Substitution, and Millman's Theorems for AC
+  - 5.5.1 Reciprocity theorem
+  - 5.5.2 Substitution theorem
+  - 5.5.3 Millman's theorem
+- 5.6 Compensation, Tellegen, and Miller Theorems for AC
+  - 5.6.1 Compensation theorem
+  - 5.6.2 Tellegen's theorem and complex power
+  - 5.6.3 Miller's theorem
+- 5.7 AC Bridges
+  - 5.7.1 Maxwell, Hay, Schering, and Wien bridges
+  - 5.7.2 Balance conditions
+  - 5.7.3 Applications
+
+### [[06-Coupled-Circuits|Chapter 6: Coupled Circuits]]
+
+- 6.1 Self and Mutual Inductance
+  - 6.1.1 Self-inductance
+  - 6.1.2 Mutual inductance
+  - 6.1.3 Magnetic coupling between coils
+  - 6.1.4 Coefficient of coupling
+  - 6.1.5 Dot convention
+  - 6.1.6 Determining dot polarity experimentally
+- 6.2 Analysis of Coupled Circuits
+  - 6.2.1 KVL equations with mutual inductance
+  - 6.2.2 Series connection: aiding and opposing
+  - 6.2.3 Parallel connection of coupled coils
+  - 6.2.4 Equivalent inductance of coupled coils
+  - 6.2.5 Mesh analysis of coupled circuits
+  - 6.2.6 Nodal analysis of coupled circuits
+- 6.3 Conductively Coupled Equivalent Circuits
+  - 6.3.1 Decoupling and T-equivalent circuit
+  - 6.3.2 Pi-equivalent of coupled coils
+  - 6.3.3 Coupled circuits with a common terminal
+- 6.4 Ideal and Practical Transformers
+  - 6.4.1 Ideal transformer relations
+  - 6.4.2 Impedance reflection
+  - 6.4.3 Linear (air-core) transformer
+  - 6.4.4 Equivalent circuit of a practical transformer
+  - 6.4.5 Transformer as impedance-matching device
+  - 6.4.6 Reflected impedance
+- 6.5 Tuned Coupled Circuits
+  - 6.5.1 Single-tuned circuit with magnetic coupling
+  - 6.5.2 Double-tuned coupled circuits
+  - 6.5.3 Critical coupling and bandwidth
+  - 6.5.4 Frequency response of coupled resonators
+
+### [[07-Three-Phase-Circuits|Chapter 7: Three-Phase Circuits]]
+
+- 7.1 Three-Phase Systems
+  - 7.1.1 Generation of three-phase voltages
+  - 7.1.2 Phase sequence
+  - 7.1.3 Balanced and unbalanced systems
+  - 7.1.4 Phasor representation of three-phase quantities
+- 7.2 Star and Delta Connections
+  - 7.2.1 Star (wye) connection
+  - 7.2.2 Delta (mesh) connection
+  - 7.2.3 Line and phase voltages and currents
+  - 7.2.4 Relation between line and phase quantities
+  - 7.2.5 Four-wire and three-wire systems
+- 7.3 Balanced Three-Phase Loads
+  - 7.3.1 Balanced star-connected load
+  - 7.3.2 Balanced delta-connected load
+  - 7.3.3 Per-phase analysis
+  - 7.3.4 Star-delta equivalence
+- 7.4 Power in Three-Phase Circuits
+  - 7.4.1 Active, reactive, and apparent power
+  - 7.4.2 Power factor of three-phase loads
+  - 7.4.3 Instantaneous power in balanced systems
+- 7.5 Unbalanced Three-Phase Loads
+  - 7.5.1 Unbalanced star load with neutral
+  - 7.5.2 Unbalanced star load without neutral
+  - 7.5.3 Neutral shift voltage
+  - 7.5.4 Unbalanced delta load
+  - 7.5.5 Symmetrical components (overview)
+- 7.6 Measurement of Three-Phase Power
+  - 7.6.1 Three-wattmeter method
+  - 7.6.2 Two-wattmeter method
+  - 7.6.3 Power factor from wattmeter readings
+  - 7.6.4 Reactive power measurement
+- 7.7 Phase-Sequence Indicators and Applications
+  - 7.7.1 Phase-sequence detection
+  - 7.7.2 Power factor improvement in three-phase systems
+
+### [[08-Network-Topology|Chapter 8: Network Topology]]
+
+- 8.1 Graph Theory Fundamentals
+  - 8.1.1 Network graph and oriented graph
+  - 8.1.2 Nodes, branches, degree of a node
+  - 8.1.3 Path, loop, and connected graph
+  - 8.1.4 Planar and non-planar graphs
+  - 8.1.5 Subgraph and complete graph
+- 8.2 Trees and Cotrees
+  - 8.2.1 Tree, twigs, and links
+  - 8.2.2 Cotree
+  - 8.2.3 Number of trees in a graph
+  - 8.2.4 Rank of a graph and number of twigs and links
+  - 8.2.5 Fundamental tree properties
+- 8.3 Matrices of a Graph
+  - 8.3.1 Incidence matrix
+  - 8.3.2 Reduced incidence matrix
+  - 8.3.3 Loop (circuit) matrix
+  - 8.3.4 Fundamental loop matrix (tie-set)
+  - 8.3.5 Cut-set matrix
+  - 8.3.6 Fundamental cut-set matrix
+  - 8.3.7 Relationships among the three matrices
+- 8.4 Network Equations from Topology
+  - 8.4.1 KCL and KVL in matrix form
+  - 8.4.2 Tie-set analysis (loop analysis)
+  - 8.4.3 Cut-set analysis (node-pair analysis)
+  - 8.4.4 Branch impedance and admittance matrices
+  - 8.4.5 Loop impedance matrix and node admittance matrix
+  - 8.4.6 Networks with sources
+- 8.5 Duality in Graph Theory
+  - 8.5.1 Dual graphs
+  - 8.5.2 Duality relations among matrices
+- 8.6 Counting Trees
+  - 8.6.1 Counting using Kirchhoff's matrix tree theorem
+  - 8.6.2 Counting using the incidence matrix
+
+### [[09-Transient-Analysis|Chapter 9: Transient Analysis]]
+
+- 9.1 Initial Conditions
+  - 9.1.1 Behavior of R, L, C at t = 0
+  - 9.1.2 Switching and continuity of inductor current and capacitor voltage
+  - 9.1.3 Initial conditions of derivatives
+  - 9.1.4 Equivalent circuits at t = 0+ and t = infinity
+- 9.2 Transient Response of First-Order Circuits (DC)
+  - 9.2.1 R-L series circuit: rise and decay of current
+  - 9.2.2 R-C series circuit: charging and discharging
+  - 9.2.3 Time constant
+  - 9.2.4 Natural (source-free) response
+  - 9.2.5 Forced response and complete response
+  - 9.2.6 Steady-state and transient components
+  - 9.2.7 First-order circuits with multiple switching
+  - 9.2.8 Energy considerations
+- 9.3 Transient Response of Second-Order Circuits (DC)
+  - 9.3.1 Series R-L-C circuit: differential equation
+  - 9.3.2 Overdamped response
+  - 9.3.3 Critically damped response
+  - 9.3.4 Underdamped response
+  - 9.3.5 Damping ratio, natural frequency, and damped frequency
+  - 9.3.6 Parallel R-L-C circuit
+  - 9.3.7 Undamped (lossless) L-C circuit
+  - 9.3.8 Settling time, rise time, and overshoot
+- 9.4 Sinusoidal Response
+  - 9.4.1 Sinusoidal response of R-L circuit
+  - 9.4.2 Sinusoidal response of R-C circuit
+  - 9.4.3 Sinusoidal response of R-L-C circuit
+  - 9.4.4 Effect of switching angle on transient
+- 9.5 Solution Methods
+  - 9.5.1 Classical differential equation method
+  - 9.5.2 Complementary function and particular integral
+  - 9.5.3 State-variable approach (overview)
+  - 9.5.4 Duality in transient analysis
+- 9.6 Step, Ramp, and Impulse Response
+  - 9.6.1 Step response of first-order circuits
+  - 9.6.2 Ramp response
+  - 9.6.3 Impulse response and relation to step response
+  - 9.6.4 Response to pulses and periodic switching
+  - 9.6.5 Convolution integral
+
+### [[10-Application-of-Laplace-Transform-in-Network-Analysis|Chapter 10: Application of Laplace Transform in Network Analysis]]
+
+- 10.1 Laplace Transform Fundamentals
+  - 10.1.1 Definition and region of convergence
+  - 10.1.2 Laplace transforms of common functions
+  - 10.1.3 Properties: linearity, shifting, scaling
+  - 10.1.4 Differentiation and integration in the s-domain
+  - 10.1.5 Initial value and final value theorems
+  - 10.1.6 Laplace transform of periodic functions
+  - 10.1.7 Transforms of singularity functions
+  - 10.1.8 Convolution theorem
+- 10.2 Inverse Laplace Transform
+  - 10.2.1 Partial fraction expansion
+  - 10.2.2 Simple, repeated, and complex poles
+  - 10.2.3 Heaviside expansion
+  - 10.2.4 Inverse transform using tables
+- 10.3 s-Domain Circuit Elements
+  - 10.3.1 Transformed resistor, inductor, and capacitor
+  - 10.3.2 Initial-condition sources
+  - 10.3.3 Thevenin and Norton equivalents in the s-domain
+  - 10.3.4 Impedance and admittance in the s-domain
+- 10.4 Analysis of Circuits Using Laplace Transform
+  - 10.4.1 Transient analysis of R-L, R-C, and R-L-C circuits
+  - 10.4.2 Mesh and nodal analysis in the s-domain
+  - 10.4.3 Circuits with dependent sources
+  - 10.4.4 Circuits with initial energy storage
+  - 10.4.5 Response to step, ramp, impulse, and sinusoidal inputs
+  - 10.4.6 Waveform synthesis and periodic inputs
+- 10.5 Circuits with Switching and Coupled Elements
+  - 10.5.1 Multiple switching in the s-domain
+  - 10.5.2 Mutually coupled circuits in the s-domain
+  - 10.5.3 Ideal transformer in the s-domain
+- 10.6 Relation to Other Transforms
+  - 10.6.1 Laplace versus Fourier transform
+  - 10.6.2 Steady-state response from transfer function
+  - 10.6.3 Time-domain and s-domain correspondence
+
+### [[11-Network-Functions|Chapter 11: Network Functions]]
+
+- 11.1 Concept of Complex Frequency
+  - 11.1.1 Complex frequency s = sigma + j omega
+  - 11.1.2 Physical meaning of sigma and omega
+  - 11.1.3 Generalized impedance and admittance
+- 11.2 Network Functions
+  - 11.2.1 Driving-point impedance and admittance
+  - 11.2.2 Transfer functions: voltage, current, impedance, admittance
+  - 11.2.3 Ports and port variables
+  - 11.2.4 Network function of a one-port and two-port
+  - 11.2.5 Calculation of network functions for ladder networks
+  - 11.2.6 Calculation for general networks
+- 11.3 Poles and Zeros
+  - 11.3.1 Definition of poles and zeros
+  - 11.3.2 Pole-zero plot in the s-plane
+  - 11.3.3 Restrictions on pole and zero locations
+  - 11.3.4 Poles and zeros of driving-point functions
+  - 11.3.5 Poles and zeros of transfer functions
+  - 11.3.6 Zero transmission
+  - 11.3.7 Scale factor and gain constant
+- 11.4 Time-Domain Behavior from Pole-Zero Plot
+  - 11.4.1 Natural response and pole location
+  - 11.4.2 Stability and pole location
+  - 11.4.3 Impulse response from pole-zero plot
+  - 11.4.4 Step response from pole-zero plot
+  - 11.4.5 Effect of dominant poles
+- 11.5 Frequency Response from Pole-Zero Plot
+  - 11.5.1 Magnitude and phase from the s-plane
+  - 11.5.2 Graphical evaluation of frequency response
+  - 11.5.3 Phase response and delay
+  - 11.5.4 Minimum-phase and non-minimum-phase functions
+  - 11.5.5 All-pass functions
+- 11.6 Stability of Active and Passive Networks
+  - 11.6.1 Concept of stability
+  - 11.6.2 BIBO stability
+  - 11.6.3 Hurwitz polynomials
+  - 11.6.4 Routh-Hurwitz criterion
+  - 11.6.5 Continued fraction test for Hurwitz polynomials
+- 11.7 Convolution and Network Response
+  - 11.7.1 Impulse response and transfer function
+  - 11.7.2 Convolution in time domain
+  - 11.7.3 Response of networks to arbitrary inputs
+
+### [[12-Two-Port-Networks|Chapter 12: Two-Port Networks]]
+
+- 12.1 Two-Port Network Fundamentals
+  - 12.1.1 Ports, one-port and two-port networks
+  - 12.1.2 Port variables and sign conventions
+  - 12.1.3 Reciprocal and symmetrical networks
+  - 12.1.4 Passive and active two-ports
+- 12.2 Two-Port Parameters
+  - 12.2.1 Z-parameters (open-circuit impedance)
+  - 12.2.2 Y-parameters (short-circuit admittance)
+  - 12.2.3 ABCD (transmission) parameters
+  - 12.2.4 Inverse transmission parameters
+  - 12.2.5 h-parameters (hybrid)
+  - 12.2.6 g-parameters (inverse hybrid)
+  - 12.2.7 Conditions for reciprocity and symmetry
+  - 12.2.8 Existence of parameter sets
+- 12.3 Conversion Between Parameters
+  - 12.3.1 Z to Y, ABCD, h conversions
+  - 12.3.2 Conversion table
+  - 12.3.3 Determinant relations
+- 12.4 Equivalent Circuits
+  - 12.4.1 T-equivalent network
+  - 12.4.2 Pi-equivalent network
+  - 12.4.3 Equivalent circuit from Z, Y, and h parameters
+  - 12.4.4 Conversion between T and Pi networks
+- 12.5 Interconnection of Two-Ports
+  - 12.5.1 Series connection
+  - 12.5.2 Parallel connection
+  - 12.5.3 Cascade connection
+  - 12.5.4 Series-parallel and parallel-series connections
+  - 12.5.5 Validity test (Brune test)
+- 12.6 Terminated Two-Port Networks
+  - 12.6.1 Input impedance and output impedance
+  - 12.6.2 Voltage gain and current gain
+  - 12.6.3 Source and load effects
+  - 12.6.4 Power gain
+  - 12.6.5 Thevenin equivalent seen at the ports
+- 12.7 Image and Iterative Parameters
+  - 12.7.1 Image impedance
+  - 12.7.2 Iterative impedance
+  - 12.7.3 Characteristic impedance
+  - 12.7.4 Propagation constant, attenuation, and phase constant
+  - 12.7.5 Insertion loss and transducer gain
+  - 12.7.6 Image transfer constant
+- 12.8 Special Two-Ports
+  - 12.8.1 Ladder network
+  - 12.8.2 Lattice network
+  - 12.8.3 Bridged-T network
+  - 12.8.4 Twin-T network
+  - 12.8.5 Ideal transformer, gyrator, and negative impedance converter
+  - 12.8.6 Active two-port models
+
+### [[13-Fourier-Analysis|Chapter 13: Fourier Analysis]]
+
+- 13.1 Fourier Series
+  - 13.1.1 Periodic functions and Dirichlet conditions
+  - 13.1.2 Trigonometric Fourier series
+  - 13.1.3 Evaluation of Fourier coefficients
+  - 13.1.4 Exponential (complex) Fourier series
+  - 13.1.5 Relation between trigonometric and exponential forms
+  - 13.1.6 Amplitude and phase (harmonic) form
+- 13.2 Symmetry Properties
+  - 13.2.1 Even symmetry
+  - 13.2.2 Odd symmetry
+  - 13.2.3 Half-wave symmetry
+  - 13.2.4 Quarter-wave symmetry
+  - 13.2.5 Hidden symmetry
+  - 13.2.6 Fourier series of common waveforms
+- 13.3 Properties of Fourier Series
+  - 13.3.1 Linearity, time shifting, time scaling
+  - 13.3.2 Differentiation and integration
+  - 13.3.3 Parseval's theorem
+  - 13.3.4 RMS value and average power from harmonics
+  - 13.3.5 Total harmonic distortion
+  - 13.3.6 Gibbs phenomenon
+- 13.4 Frequency Spectrum
+  - 13.4.1 Amplitude spectrum
+  - 13.4.2 Phase spectrum
+  - 13.4.3 Line spectra of periodic signals
+- 13.5 Fourier Transform
+  - 13.5.1 From Fourier series to Fourier transform
+  - 13.5.2 Definition and existence
+  - 13.5.3 Fourier transforms of common signals
+  - 13.5.4 Properties of the Fourier transform
+  - 13.5.5 Fourier transform of singularity functions
+  - 13.5.6 Fourier transform of periodic signals
+  - 13.5.7 Parseval's relation and energy spectral density
+  - 13.5.8 Inverse Fourier transform
+- 13.6 Application to Circuits
+  - 13.6.1 Steady-state response to periodic inputs
+  - 13.6.2 Response using Fourier series
+  - 13.6.3 Network response using Fourier transform
+  - 13.6.4 Average power with non-sinusoidal waveforms
+  - 13.6.5 Effective values and power factor with harmonics
+  - 13.6.6 Relation between Fourier and Laplace transforms
+
+### [[14-Filters-and-Attenuators|Chapter 14: Filters and Attenuators]]
+
+- 14.1 Filter Fundamentals
+  - 14.1.1 Classification: low-pass, high-pass, band-pass, band-stop
+  - 14.1.2 Pass band, stop band, and cut-off frequency
+  - 14.1.3 Characteristic impedance of symmetrical networks
+  - 14.1.4 Propagation constant of symmetrical networks
+  - 14.1.5 Attenuation constant and phase constant
+  - 14.1.6 Prototype filter sections
+- 14.2 Constant-k Filters
+  - 14.2.1 Constant-k low-pass filter
+  - 14.2.2 Constant-k high-pass filter
+  - 14.2.3 Constant-k band-pass filter
+  - 14.2.4 Constant-k band-stop filter
+  - 14.2.5 Cut-off frequency and design impedance
+  - 14.2.6 Limitations of constant-k filters
+- 14.3 m-Derived Filters
+  - 14.3.1 Derivation of m-derived sections
+  - 14.3.2 m-derived low-pass and high-pass filters
+  - 14.3.3 m-derived band-pass and band-stop filters
+  - 14.3.4 Frequency of infinite attenuation
+  - 14.3.5 Choice of m
+  - 14.3.6 Terminating half-sections and impedance matching
+- 14.4 Composite Filters
+  - 14.4.1 Cascading constant-k and m-derived sections
+  - 14.4.2 Design of composite filters
+  - 14.4.3 Practical considerations and dissipation
+- 14.5 Active and Passive Filter Approximations
+  - 14.5.1 Butterworth response
+  - 14.5.2 Chebyshev response
+  - 14.5.3 Elliptic and Bessel responses (overview)
+  - 14.5.4 Filter order and specifications
+  - 14.5.5 Frequency and impedance scaling
+  - 14.5.6 Low-pass to other filter transformations
+- 14.6 Attenuators
+  - 14.6.1 Attenuation in decibels and nepers
+  - 14.6.2 Symmetrical T-attenuator
+  - 14.6.3 Symmetrical Pi-attenuator
+  - 14.6.4 Lattice attenuator
+  - 14.6.5 Bridged-T attenuator
+  - 14.6.6 L-type attenuator
+  - 14.6.7 Variable attenuators
+- 14.7 Equalizers
+  - 14.7.1 Need for equalization
+  - 14.7.2 Attenuation and phase equalizers
+  - 14.7.3 Constant-resistance equalizers
+
+### [[15-Network-Synthesis|Chapter 15: Network Synthesis]]
+
+- 15.1 Introduction to Synthesis
+  - 15.1.1 Analysis versus synthesis
+  - 15.1.2 Realizability concept
+  - 15.1.3 Causality and stability requirements
+  - 15.1.4 Realizable driving-point functions
+- 15.2 Positive Real Functions
+  - 15.2.1 Definition of positive real (PR) functions
+  - 15.2.2 Necessary and sufficient conditions
+  - 15.2.3 Properties of PR functions
+  - 15.2.4 Testing a function for positive realness
+  - 15.2.5 Hurwitz polynomial properties
+  - 15.2.6 Even and odd parts of a polynomial
+  - 15.2.7 Sturm's theorem (overview)
+- 15.3 Properties of Driving-Point Functions
+  - 15.3.1 Immittance and its pole-zero locations
+  - 15.3.2 Residue conditions
+  - 15.3.3 Behavior on the j-omega axis
+  - 15.3.4 Maxima and minima of real part
+- 15.4 Synthesis of LC Driving-Point Immittances
+  - 15.4.1 Properties of LC functions
+  - 15.4.2 Foster I form
+  - 15.4.3 Foster II form
+  - 15.4.4 Cauer I form
+  - 15.4.5 Cauer II form
+  - 15.4.6 Synthesis procedure and comparison of forms
+- 15.5 Synthesis of RC Driving-Point Impedances and RL Admittances
+  - 15.5.1 Properties of RC impedance and RL admittance
+  - 15.5.2 Foster I form
+  - 15.5.3 Foster II form
+  - 15.5.4 Cauer I form
+  - 15.5.5 Cauer II form
+- 15.6 Synthesis of RL Impedances and RC Admittances
+  - 15.6.1 Properties of RL impedance and RC admittance
+  - 15.6.2 Foster forms
+  - 15.6.3 Cauer forms
+  - 15.6.4 Relation to RC synthesis
+- 15.7 Synthesis of General RLC Functions
+  - 15.7.1 Removal of poles and zeros on the imaginary axis
+  - 15.7.2 Minimum functions
+  - 15.7.3 Brune's method
+  - 15.7.4 Bott-Duffin synthesis (overview)
+  - 15.7.5 Transformerless synthesis
+- 15.8 Synthesis of Transfer Functions
+  - 15.8.1 Properties of transfer functions
+  - 15.8.2 Synthesis of ladder networks
+  - 15.8.3 Zero-producing sections
+  - 15.8.4 Darlington synthesis (overview)
+  - 15.8.5 Synthesis from Butterworth and Chebyshev responses
+- 15.9 Active Network Elements and Synthesis
+  - 15.9.1 Gyrator
+  - 15.9.2 Negative impedance converter
+  - 15.9.3 Operational-amplifier-based realization (overview)

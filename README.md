@@ -15,8 +15,8 @@ A personal Obsidian study vault for **Electronics and Communication (EC)** engin
 | **Analog Electronics** | `Analog Electronics/` | 24 | 134 PNGs | Notes & figures complete |
 | **Digital Electronics** | `Digital Electronics/` | 19 | 79 PNGs | Notes & figures complete |
 | **Electronic Devices and Circuits (EDC)** | `Electronic Devices and Circuits (EDC)/` | 18 | 0 / 96 (pending) | Notes complete, figures pending |
+| **Network Theory** | `Network Theory/` | 15 | 0 / 56 (pending) | Notes complete, figures pending |
 | **Communications** | `Communications/` | — | — | Planned |
 | **Control Systems** | `Control Systems/` | — | — | Planned |
 | **Electromagnetics** | `Electromagnetics/` | — | — | Planned |
 | **Mathematics** | `Mathematics/` | — | — | Planned |
-| **Network Theory** | `Network Theory/` | — | — | Planned |
