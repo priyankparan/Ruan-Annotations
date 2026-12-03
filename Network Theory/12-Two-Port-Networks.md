@@ -321,6 +321,10 @@ Looking back into Port 2 with source $(V_s, Z_s)$ connected at Port 1, the outpu
 
 ---
 
+
+![Figure 12.9](./assets/Figure-12.9.png)
+> *Figure 12.9: Thévenin equivalent circuit ($V_{th2}, Z_{out}$) seen looking back into output port 2 of a two-port network driven by source $(V_s, Z_s)$ at port 1.*
+
 ## 12.7 Image and Iterative Parameters
 
 Classical filter and transmission-line design characterizes symmetrical and asymmetrical two-ports using **image** and **iterative** impedances, which represent natural matching terminations.

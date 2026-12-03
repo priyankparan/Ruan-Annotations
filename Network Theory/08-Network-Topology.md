@@ -104,6 +104,10 @@ For a connected graph $\mathcal{G}$ with $N$ nodes and $B$ branches:
 
 A single connected graph generally possesses **many distinct valid trees** (for instance, a complete graph $K_N$ has $N^{N-2}$ distinct spanning trees by Cayley's formula: $3$ trees for $K_3$, $16$ trees for $K_4$, and $125$ trees for $K_5$).
 
+
+![Figure 8.7](./assets/Figure-8.7.png)
+> *Figure 8.7: Complete enumeration of all spanning trees of a 4-node connected graph alongside its cotree links.*
+
 ### 8.2.4 Rank of a graph and number of twigs and links
 
 For a general graph with $N$ nodes, $B$ branches, and $P$ separate connected parts ($P = 1$ for a connected graph):

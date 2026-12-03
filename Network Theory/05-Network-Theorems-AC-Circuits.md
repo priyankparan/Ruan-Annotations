@@ -183,6 +183,10 @@ $$\eta = \frac{P_L}{P_{\text{Th}} + P_L} = \frac{I_L^2 R_L}{I_L^2 (R_{\text{Th}}
 
 ---
 
+
+![Figure 5.7](./assets/Figure-5.7.png)
+> *Figure 5.7: AC maximum power transfer curves plotting load power $P_L$ and efficiency $\\eta$ versus load resistance $R_L$ and load reactance $X_L$.*
+
 ## 5.5 Reciprocity, Substitution, and Millman's Theorems for AC
 
 ### 5.5.1 Reciprocity theorem

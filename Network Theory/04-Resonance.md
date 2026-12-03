@@ -123,6 +123,10 @@ Subtracting $\omega_1$ from $\omega_2$ gives the exact **half-power bandwidth ($
 
 $$BW = \Delta\omega = \omega_2 - \omega_1 = \frac{R}{L} = \frac{\omega_0}{Q} \quad (\text{rad/s}) \qquad \Longleftrightarrow \qquad BW = f_2 - f_1 = \frac{R}{2\pi L} = \frac{f_0}{Q} \quad (\text{Hz})$$
 
+
+![Figure 4.10](./assets/Figure-4.10.png)
+> *Figure 4.10: Series $R\\text{-}L\\text{-}C$ selectivity curves comparing high-$Q$ and low-$Q$ current responses, half-power frequencies $f_1, f_2$ at $I_{\\max}/\\sqrt{2}$, and bandwidth $\\Delta f$.*
+
 ### 4.1.7 Selectivity
 
 **Selectivity** measures the ability of a resonant circuit to pass a desired narrow band of frequencies around $f_0$ while rejecting adjacent interfering frequencies. Higher $Q$ produces a narrower bandwidth $BW = f_0 / Q$ and steeper skirt roll-off, yielding higher selectivity.

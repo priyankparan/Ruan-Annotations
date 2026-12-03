@@ -256,6 +256,10 @@ A sufficient condition for classical convergence is that $f(t)$ satisfies Dirich
 | **Complex Exponential** $e^{j\omega_0 t}$ | $2\pi\,\delta(\omega - \omega_0)$ |
 | **Cosine** $\cos(\omega_0 t)$ / **Sine** $\sin(\omega_0 t)$ | $\pi\big[\delta(\omega - \omega_0) + \delta(\omega + \omega_0)\big]$ / $\dfrac{\pi}{j}\big[\delta(\omega - \omega_0) - \delta(\omega + \omega_0)\big]$ |
 
+
+![Figure 13.7](./assets/Figure-13.7.png)
+> *Figure 13.7: Standard Fourier transform pairs: rectangular pulse $\\leftrightarrow \\text{sinc}$, decaying exponential $\\leftrightarrow$ Lorentzian, unit impulse $\\leftrightarrow$ constant, and cosine $\\leftrightarrow$ impulse pair.*
+
 ### 13.5.4 Properties of the Fourier transform
 
 1. **Linearity:** $a_1 f_1(t) + a_2 f_2(t) \leftrightarrow a_1 F_1(j\omega) + a_2 F_2(j\omega)$.
@@ -337,6 +341,10 @@ $$V_{\text{rms}} = \sqrt{V_0^2 + \sum_{n=1}^{\infty} V_{n,\text{rms}}^2}, \qquad
 The **true (total) power factor** is $\text{PF}_{\text{true}} = \frac{P_{\text{avg}}}{V_{\text{rms}} I_{\text{rms}}}$. When supply voltage is purely sinusoidal ($V_{\text{rms}} = V_{1,\text{rms}}$) and current is distorted by harmonics (e.g., a rectifier or switch-mode power supply), true power factor splits into **displacement power factor** ($\cos\phi_1$) multiplied by **distortion factor**:
 
 $$\text{PF}_{\text{true}} = \left(\frac{I_{1,\text{rms}}}{I_{\text{rms}}}\right)\cos\phi_1 = \frac{\cos\phi_1}{\sqrt{1 + \text{THD}_I^2}}$$
+
+
+![Figure 13.8](./assets/Figure-13.8.png)
+> *Figure 13.8: Harmonic power and distortion factor representation for a non-sinusoidal periodic current driving a linear AC load.*
 
 ### 13.6.6 Relation between Fourier and Laplace transforms
 

@@ -394,6 +394,10 @@ Developed independently by Edward Routh (1877) and Adolf Hurwitz (1895), the **R
 
    * **Entire Row of Zeros (Auxiliary Polynomial):** Indicates symmetric roots about the origin (such as imaginary-axis conjugate pairs $\pm j\omega_0$). Form the **auxiliary polynomial** $A(s)$ from the row immediately *above* the zero row (using descending powers of $s^2$), differentiate $\frac{dA(s)}{ds}$, and replace the zero row with the coefficients of $A'(s)$ to continue; the roots of $A(s) = 0$ give the exact imaginary-axis oscillation frequencies!
 
+
+![Figure 11.7](./assets/Figure-11.7.png)
+> *Figure 11.7: Routh-Hurwitz $s$-plane root distribution (LHP, RHP, and symmetric $j\\omega$-axis roots) corresponding to sign changes and all-zero rows in the Routh array.*
+
 ### 11.6.5 Continued fraction test for Hurwitz polynomials
 
 Decompose $P(s) = M(s) + N(s)$ into its **even part** $M(s)$ (sum of all even powers of $s$) and **odd part** $N(s)$ (sum of all odd powers of $s$). Perform a **continued-fraction expansion** (repeated polynomial division) of $\frac{M(s)}{N(s)}$ (if $n$ is even) or $\frac{N(s)}{M(s)}$ (if $n$ is odd):

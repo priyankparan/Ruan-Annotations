@@ -70,6 +70,10 @@ where the lower limit $0^-$ ensures that impulses and discontinuities occurring 
   f(t) = \mathcal{L}^{-1}\{F(s)\} = \frac{1}{2\pi j}\int_{\sigma - j\infty}^{\sigma + j\infty} F(s)\, e^{s t}\, ds
   $$
 
+
+![Figure 10.5](./assets/Figure-10.5.png)
+> *Figure 10.5: Region of Convergence (ROC) half-planes and vertical strips in the complex $s$-plane for right-sided (causal), left-sided (anti-causal), and two-sided signals.*
+
 ### 10.1.2 Laplace transforms of common functions
 
 | Time-Domain Function $f(t)$ ($t \ge 0^-$) | Laplace Transform $F(s) = \mathcal{L}\{f(t)\}$ | Region of Convergence (ROC) | 
@@ -388,6 +392,10 @@ Express piecewise inputs as sums of shifted steps/ramps (e.g., $x(t) = \sum A_k 
 * **Single Switching at** $t = t_0 > 0$**:** Either shift the time origin to $t' = t - t_0$ (using $i_L(t_0^-)$ and $v_C(t_0^-)$ as initial conditions at $t' = 0$), OR model a switch closing at $t = t_0$ as a step-modulated source/branch and apply the time-shifting property $e^{-s t_0}$.
 
 * **Sequential Switching at** $t = 0$ **and** $t = t_1$**:** Solve Interval 1 ($0 \le t < t_1$) in the $s$-domain, evaluate $i_L(t_1^-)$ and $v_C(t_1^-)$ at $t = t_1$, and re-initialize a fresh $s$-domain equivalent circuit at shifted time $t' = t - t_1$ for Interval 2 ($t \ge t_1$).
+
+
+![Figure 10.6](./assets/Figure-10.6.png)
+> *Figure 10.6: Multi-stage switching in the $s$-domain using delayed step excitations $u(t - T)$ and time-shift factors $e^{-sT}$.*
 
 ### 10.5.2 Mutually coupled circuits in the s-domain
 

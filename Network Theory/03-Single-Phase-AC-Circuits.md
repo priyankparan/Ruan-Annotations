@@ -370,6 +370,10 @@ Controlled sources ($\mu\mathbf{V}_x,\ g_m\mathbf{V}_x,\ r_m\mathbf{I}_x,\ \beta
 
 ---
 
+
+![Figure 3.11](./assets/Figure-3.11.png)
+> *Figure 3.11: AC mesh and nodal phasor analysis of a circuit containing a dependent source and mutual coupling.*
+
 ## 3.9 Locus Diagrams
 
 A **locus diagram** traces the path traced out in the complex plane by the tip of an impedance phasor $\mathbf{Z}$, admittance phasor $\mathbf{Y}$, or current phasor $\mathbf{I}$ as one circuit parameter ($R, L, C,$ or $\omega$) varies continuously from $0$ to $\infty$.

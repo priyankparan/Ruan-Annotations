@@ -143,6 +143,10 @@ $$f(\alpha x_1 + \beta x_2) = \alpha f(x_1) + \beta f(x_2)$$
 * **Bilateral (Bidirectional) Element:** Exhibits the exact same voltage-current relationship when current direction or terminal polarity is reversed ($v(-i) = -v(i)$). Examples: linear $R, L, C$ elements and transmission lines.
 * **Unilateral (Unidirectional) Element:** Exhibits different terminal behavior when current or voltage polarity is reversed. Examples: semiconductor diodes, BJTs, MOSFETs, and SCRs.
 
+
+![Figure 1.14](./assets/Figure-1.14.png)
+> *Figure 1.14: Classification $v$-$i$ characteristic curves comparing linear vs. nonlinear elements and bilateral vs. unilateral elements.*
+
 ### 1.2.4 Lumped and distributed elements
 
 * **Lumped Elements:** Two-terminal or multi-terminal components idealized as occupying a single mathematical point in space with zero propagation delay between terminals.
@@ -551,6 +555,10 @@ Singularity functions model idealized switching actions, linear ramps, and impul
 
 * **Time Shifting:** $x(t - t_0)$ shifts the waveform to the **right (delay)** by $t_0$ if $t_0 > 0$, and to the **left (advance)** by $|t_0|$ if $t_0 < 0$.
 * **Time Scaling:** $x(a t)$ compresses the waveform horizontally in time by factor $a$ if $|a| > 1$, stretches it if $0 < |a| < 1$, and reflects it across the vertical axis if $a < 0$.
+
+
+![Figure 1.13](./assets/Figure-1.13.png)
+> *Figure 1.13: Signal transformations of a prototype waveform $x(t)$: time-shifted $x(t - t_0)$, time-reversed $x(-t)$, and time-scaled $x(at)$.*
 
 ### 1.10.7 Gate (pulse) and waveform synthesis from step functions
 

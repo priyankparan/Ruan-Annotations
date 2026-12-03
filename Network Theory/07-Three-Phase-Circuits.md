@@ -217,6 +217,10 @@ Even though each individual phase pulsates at $2\omega$, the **total instantaneo
 
 ---
 
+
+![Figure 7.9](./assets/Figure-7.9.png)
+> *Figure 7.9: Instantaneous power waveforms $p_a(t), p_b(t), p_c(t)$ in a balanced three-phase load summing to constant total power $p(t) = 3V_p I_p \\cos\\phi$.*
+
 ## 7.5 Unbalanced Three-Phase Loads
 
 When $\mathbf{Z}_A \ne \mathbf{Z}_B \ne \mathbf{Z}_C$, symmetry is lost, per-phase analysis cannot be used directly, and each phase must be solved individually.
@@ -270,6 +274,10 @@ $$\begin{bmatrix} \mathbf{V}_{a0} \\ \mathbf{V}_{a1} \\ \mathbf{V}_{a2} \end{bma
 Symmetrical components decouple unbalanced fault analysis (single-line-to-ground, line-to-line faults) in power systems into three independent single-phase sequence networks.
 
 ---
+
+
+![Figure 7.10](./assets/Figure-7.10.png)
+> *Figure 7.10: Symmetrical components phasor decomposition of an unbalanced three-phase set into positive-sequence ($ABC$), negative-sequence ($ACB$), and zero-sequence ($0$) triplets.*
 
 ## 7.6 Measurement of Three-Phase Power
 

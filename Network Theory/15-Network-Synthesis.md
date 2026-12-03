@@ -165,6 +165,10 @@ $$F_{LC}(s) = H \frac{(s^2 + \omega_1^2)(s^2 + \omega_3^2)\cdots}{s(s^2 + \omega
 
 Every $LC$ function can be realized in **four canonical forms** (using the minimum possible number of reactive elements equal to the degree of the function):
 
+
+![Figure 15.7](./assets/Figure-15.7.png)
+> *Figure 15.7: Pole-zero interlacing patterns and reactance/impedance curves for $LC$ ($j\\omega$-axis poles/zeros) versus $RC$ and $RL$ (negative real $\\sigma$-axis poles/zeros) driving-point functions.*
+
 ### 15.4.2 Foster I form
 
 * **Method (Partial-Fraction Expansion of $Z_{LC}(s)$):** Expand driving-point **impedance** $Z_{LC}(s)$ into partial fractions:
@@ -280,6 +284,10 @@ By exact duality, every $RL$ impedance synthesis ($Z_{RL}(s)$) is algebraically 
 
 ![Figure 15.4](./assets/Figure-15.4.png)
 > *Figure 15.4: $RL$ impedance / $RC$ admittance synthesis networks in Foster I, Foster II, Cauer I, and Cauer II canonical ladder forms.*
+
+
+![Figure 15.8](./assets/Figure-15.8.png)
+> *Figure 15.8: Duality between $RL$ impedance ($Z_{RL}$) and $RC$ admittance ($Y_{RC}$) synthesis in Foster and Cauer canonical structures.*
 
 ## 15.7 Synthesis of General RLC Functions
 

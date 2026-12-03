@@ -97,6 +97,10 @@ For a **lossless reactive ($LC$) filter section**, $Z_1 = j X_1$ and $Z_2 = j X_
   $$\alpha = 2\operatorname{arcsinh}\sqrt{\frac{Z_1}{4 Z_2}} \quad \left(\frac{Z_1}{4Z_2} > 0\right) \qquad \text{or} \qquad \alpha = 2\operatorname{arccosh}\sqrt{-\frac{Z_1}{4 Z_2}} \quad \left(\frac{Z_1}{4Z_2} < -1\right)$$
   and $Z_{0T}, Z_{0\Pi}$ become purely imaginary (reflecting all incident power back to the source).
 
+
+![Figure 14.11](./assets/Figure-14.11.png)
+> *Figure 14.11: Frequency variation of characteristic impedance $Z_0(\\omega)$ (real vs. imaginary) and propagation constants $\\alpha(\\omega), \\beta(\\omega)$ across passband and stopband.*
+
 ### 14.1.6 Prototype filter sections
 
 A **prototype section** is the elementary symmetrical T- or $\Pi$-section (often normalized to design impedance $R_0 = 1\ \Omega$ and cutoff frequency $\omega_c = 1\text{ rad/s}$) from which scaled and composite filters are derived.
@@ -309,6 +313,10 @@ Starting from a normalized low-pass prototype $H_{\text{LP}}(s)$ ($\omega_c = 1\
 | **Band-Stop (center $\omega_0$, width $B$)** | $\dfrac{B\, s}{s^2 + \omega_0^2}$ | Parallel $C_p = \dfrac{1}{B L_n},\ L_p = \dfrac{B L_n}{\omega_0^2}$ | Series $L_s = \dfrac{1}{B C_n},\ C_s = \dfrac{B C_n}{\omega_0^2}$ |
 
 ---
+
+
+![Figure 14.10](./assets/Figure-14.10.png)
+> *Figure 14.10: Frequency transformation mappings converting a normalized low-pass prototype ($\\omega_c = 1$) into high-pass, band-pass, and band-stop filters.*
 
 ## 14.6 Attenuators
 

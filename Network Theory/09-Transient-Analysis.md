@@ -369,6 +369,10 @@ $$h(t) = \frac{d}{dt}\Big[\left(1 - e^{-t/\tau}\right) u(t)\Big] = \frac{1}{\tau
 
 *(Physically, an impulse current source $q_0 \delta(t)$ applied across a parallel $R\text{-}C$ network deposits instantaneous charge $q_0$ onto $C$ at $t = 0^+$, jumping capacitor voltage instantaneously to $v_C(0^+) = q_0 / C$, which then decays exponentially as $\frac{q_0}{C} e^{-t/(RC)}$.)*
 
+
+![Figure 9.9](./assets/Figure-9.9.png)
+> *Figure 9.9: First-order $RC$/$RL$ impulse $h(t)$, step $s(t)$, and ramp $r(t)$ response waveforms illustrating $h(t) = ds(t)/dt$ and $s(t) = dr(t)/dt$.*
+
 ### 9.6.4 Response to pulses and periodic switching
 
 Any finite rectangular pulse $v_{\text{in}}(t) = V_0 [u(t) - u(t - T_p)]$ of duration $T_p$ produces an output equal to the difference of two shifted step responses:

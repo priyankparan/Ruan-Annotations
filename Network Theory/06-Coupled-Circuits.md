@@ -178,6 +178,10 @@ $$L_{\text{eq,parallel}} = \frac{L_1 L_2 - M^2}{L_1 + L_2 \mp 2M}$$
 2. Express each coil's branch current in terms of the mesh currents passing through it.
 3. Traverse each mesh clockwise and include **both** the self-impedance drop ($j\omega L_k \mathbf{I}_{\text{coil},k}$) and the mutual-impedance drop ($\pm j\omega M \mathbf{I}_{\text{coil},j}$) determined strictly by the dot convention.
 
+
+![Figure 6.10](./assets/Figure-6.10.png)
+> *Figure 6.10: Mesh-analysis loop-current setup for magnetically coupled coils showing dot polarities and mutual-voltage terms $\\pm j\\omega M I_k$.*
+
 ### 6.2.6 Nodal analysis of coupled circuits
 
 Because a coupled inductor's voltage depends on *both* branch currents, writing nodal equations directly requires first inverting the $2 \times 2$ inductance matrix (to express branch currents in terms of branch voltages using inverse inductances $\Gamma_1 = \frac{L_2}{\Delta},\ \Gamma_2 = \frac{L_1}{\Delta},\ \Gamma_M = \frac{\mp M}{\Delta}$ with $\Delta = L_1 L_2 - M^2$), or replacing the coupled coils by a conductively coupled **T- or $\Pi$-equivalent circuit**.
@@ -271,6 +275,10 @@ Any secondary circuit (including sources and impedances) can be referred entirel
 > *Figure 6.3: (a) Ideal transformer ($N_1 : N_2$) showing voltage/current scaling and reflected input impedance $\mathbf{Z}_{\text{in}} = (N_1/N_2)^2 \mathbf{Z}_L$, and (b) Steinmetz exact equivalent circuit of a practical iron-core transformer including winding resistances ($R_1, R_2$), leakage reactances ($X_{\ell 1}, X_{\ell 2}$), and shunt magnetizing branch ($R_c \parallel j X_m$).*
 
 ---
+
+
+![Figure 6.9](./assets/Figure-6.9.png)
+> *Figure 6.9: Air-core transformer primary equivalent circuit incorporating reflected impedance $Z_r = \\omega^2 M^2 / Z_{22}$ from the secondary loop.*
 
 ## 6.5 Tuned Coupled Circuits
 

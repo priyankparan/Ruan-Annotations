@@ -342,6 +342,10 @@ If a floating branch of admittance $Y$ (or impedance $Z$) carries current $I_1$ 
 
 ---
 
+
+![Figure 2.11](./assets/Figure-2.11.png)
+> *Figure 2.11: Dual of Miller's theorem splitting a series impedance $Z$ in a current-gain ($I_2 = K I_1$) two-node network into decoupled series elements.*
+
 ## 2.12 Summary of Theorems
 
 ### 2.12.1 Comparison table of theorems
