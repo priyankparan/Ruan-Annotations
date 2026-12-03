@@ -7,8 +7,8 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 | Subject | Notes | Cheatsheet / Index | Figures (`assets/`) | Overall Status |
 |---|---|---|---|---|
 | Signals and Systems | 12 / 12 chapters | `CHEATSHEET.md`, `EC-Concepts.md` | 0 / 160 PNGs (see `FIGURES-CHECKLIST.md`) | Notes ready, figures pending |
-| Analog Electronics | 24 / 24 chapters | `CHEATSHEET.md`, `INDEX.md` | 134 / 200 PNGs | Notes complete, 66 new figures pending |
-| Digital Electronics | 19 / 19 chapters | `CHEATSHEET.md`, `INDEX.md` | 79 / 123 PNGs | Notes complete, 44 new figures pending |
+| Analog Electronics | 24 / 24 chapters | `CHEATSHEET.md`, `INDEX.md` | 200 / 200 PNGs | Complete |
+| Digital Electronics | 19 / 19 chapters | `CHEATSHEET.md`, `INDEX.md` | 123 / 123 PNGs | Complete |
 | Electronic Devices and Circuits (EDC) | 18 / 18 chapters | `CHEATSHEET.md`, `INDEX.md` | 0 / 129 PNGs | Notes ready, figures pending |
 | Network Theory | 15 / 15 chapters | `CHEATSHEET.md`, `INDEX.md` | 164 / 164 PNGs | Complete |
 | Communications | 0 | — | — | Planned |
@@ -26,14 +26,12 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 ## Analog Electronics (`Analog Electronics/`)
 - [x] Chapters 01–24 Markdown notes
 - [x] `CHEATSHEET.md` and `INDEX.md`
-- [x] 134 initial figures in `Analog Electronics/assets/` verified
-- [ ] Add 66 new circuit/waveform PNGs to `Analog Electronics/assets/` (see `FIGURES-CHECKLIST.md`)
+- [x] All 200 figures in `Analog Electronics/assets/` verified against `FIGURES-CHECKLIST.md`
 
 ## Digital Electronics (`Digital Electronics/`)
 - [x] Chapters 01–19 Markdown notes
 - [x] `CHEATSHEET.md` and `INDEX.md`
-- [x] 79 initial figures in `Digital Electronics/assets/` verified
-- [ ] Add 44 new logic/timing/architecture PNGs to `Digital Electronics/assets/` (see `FIGURES-CHECKLIST.md`)
+- [x] All 123 figures in `Digital Electronics/assets/` verified against `FIGURES-CHECKLIST.md`
 
 ## Electronic Devices and Circuits (`Electronic Devices and Circuits (EDC)/`)
 - [x] Chapters 01–18 Markdown notes

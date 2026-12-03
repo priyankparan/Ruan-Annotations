@@ -2,7 +2,7 @@
 
 Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 134 / 200 figures ready in `assets/`
+**Progress:** 200 / 200 figures ready in `assets/`
 
 ## [1. Diode Fundamentals for Circuit Analysis](./01-Diode-Fundamentals-for-Circuit-Analysis.md) (14 figures)
 
@@ -14,12 +14,12 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 1.6** (`assets/Figure-1.6.png`) — (a) Series-connected diodes with shunt equalizing resistors $R_P$ to balance reverse breakdown voltage sharing, and (b) parallel-connected diodes with series ballast resistors $R_B$ to prevent thermal current hogging.
 - [x] **Figure 1.7** (`assets/Figure-1.7.png`) — Positive-logic diode gates: (a) two-input Diode OR gate with pull-down resistor $R$, and (b) two-input Diode AND gate with pull-up resistor $R$ connected to $+V_{CC}$.
 - [x] **Figure 1.8** (`assets/Figure-1.8.png`) — (a) High-frequency small-signal equivalent circuit of a PN junction diode showing $r_d$ in parallel with junction capacitance $C_j$ and diffusion capacitance $C_d$, and (b) variation of $C_j$ (dominant in reverse bias) and $C_d$ (dominant in forward bias) with applied diode voltage $V_D$.
-- [ ] **Figure 1.9** (`assets/Figure-1.9.png`) — Comparison of diode circuit models: (a) Constant-voltage-drop model ($V_D = 0.7\\text{ V}$), (b) Piecewise-linear model ($V_\\gamma + r_f$), and (c) Small-signal dynamic resistance model ($r_d = nV_T/I_{DQ}$).
-- [ ] **Figure 1.10** (`assets/Figure-1.10.png`) — Forward-bias exponential conduction ($V > 0$) versus reverse-bias saturation ($-V_Z < V < 0$) and breakdown region on the PN junction $I$-$V$ curve.
-- [ ] **Figure 1.11** (`assets/Figure-1.11.png`) — Graphical interpretation of small-signal dynamic resistance $r_d = (dI_D/dV_D)^{-1}$ as the inverse slope of the tangent line at the operating $Q$-point.
-- [ ] **Figure 1.12** (`assets/Figure-1.12.png`) — Multi-diode network solved by the method of assumed states, showing ON/OFF diode replacements and node-voltage verification.
-- [ ] **Figure 1.13** (`assets/Figure-1.13.png`) — Shockley diode equation $I_D = I_S(e^{V_D/(nV_T)} - 1)$ plotted on linear and semi-log axes comparing ideality factors $n = 1$ (diffusion) and $n = 2$ (recombination).
-- [ ] **Figure 1.14** (`assets/Figure-1.14.png`) — Physical PN-junction depletion-layer intuition: depletion barrier narrowing under forward bias versus widening under reverse bias.
+- [x] **Figure 1.9** (`assets/Figure-1.9.png`) — Comparison of diode circuit models: (a) Constant-voltage-drop model ($V_D = 0.7\\text{ V}$), (b) Piecewise-linear model ($V_\\gamma + r_f$), and (c) Small-signal dynamic resistance model ($r_d = nV_T/I_{DQ}$).
+- [x] **Figure 1.10** (`assets/Figure-1.10.png`) — Forward-bias exponential conduction ($V > 0$) versus reverse-bias saturation ($-V_Z < V < 0$) and breakdown region on the PN junction $I$-$V$ curve.
+- [x] **Figure 1.11** (`assets/Figure-1.11.png`) — Graphical interpretation of small-signal dynamic resistance $r_d = (dI_D/dV_D)^{-1}$ as the inverse slope of the tangent line at the operating $Q$-point.
+- [x] **Figure 1.12** (`assets/Figure-1.12.png`) — Multi-diode network solved by the method of assumed states, showing ON/OFF diode replacements and node-voltage verification.
+- [x] **Figure 1.13** (`assets/Figure-1.13.png`) — Shockley diode equation $I_D = I_S(e^{V_D/(nV_T)} - 1)$ plotted on linear and semi-log axes comparing ideality factors $n = 1$ (diffusion) and $n = 2$ (recombination).
+- [x] **Figure 1.14** (`assets/Figure-1.14.png`) — Physical PN-junction depletion-layer intuition: depletion barrier narrowing under forward bias versus widening under reverse bias.
 
 ## [2. Special-Purpose Diodes](./02-Special-Purpose-Diodes.md) (8 figures)
 
@@ -30,7 +30,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 2.5** (`assets/Figure-2.5.png`) — (a) Varactor diode circuit symbol, (b) nonlinear decrease of junction capacitance $C_j(V_R)$ with reverse bias voltage $V_R$ for abrupt ($m = 1/2$) and hyperabrupt ($m > 1$) doping profiles, and (c) simplified LC tank tuning circuit using a varactor.
 - [x] **Figure 2.6** (`assets/Figure-2.6.png`) — (a) Tunnel diode circuit symbol, (b) $N$-shaped $I\text{-}V$ characteristic showing peak point $(V_P, I_P)$, valley point $(V_V, I_V)$, the negative differential resistance region ($V_P < V_D < V_V$), and (c) small-signal high-frequency equivalent circuit with negative resistance $-R_n$.
 - [x] **Figure 2.7** (`assets/Figure-2.7.png`) — (a) PIN diode $P\text{-}I\text{-}N$ cross-section showing the wide intrinsic $I$-layer, and (b) RF resistance $R_s$ versus DC forward bias current $I_F$ illustrating its operation as a current-controlled variable RF resistor.
-- [ ] **Figure 2.8** (`assets/Figure-2.8.png`) — Comparison of forward $I$-$V$ turn-on curves for Germanium ($0.3\\text{ V}$), Schottky ($0.25\\text{ V}$), Silicon ($0.7\\text{ V}$), and LED ($1.8\\text{–}3.3\\text{ V}$) diodes.
+- [x] **Figure 2.8** (`assets/Figure-2.8.png`) — Comparison of forward $I$-$V$ turn-on curves for Germanium ($0.3\\text{ V}$), Schottky ($0.25\\text{ V}$), Silicon ($0.7\\text{ V}$), and LED ($1.8\\text{–}3.3\\text{ V}$) diodes.
 
 ## [3. Rectifiers](./03-Rectifiers.md) (7 figures)
 
@@ -39,8 +39,8 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 3.3** (`assets/Figure-3.3.png`) — (a) Full-wave bridge rectifier circuit with four diodes $D_1\text{–}D_4$, highlighting current conduction paths for positive ($D_1, D_2$ ON) and negative ($D_3, D_4$ ON) half-cycles, and (b) resulting full-wave load voltage $v_L(\theta)$ and diode reverse voltage $v_{D3}(\theta)$ bounded by $-V_m$.
 - [x] **Figure 3.4** (`assets/Figure-3.4.png`) — Effect of diode forward threshold drop $V_\gamma$ on full-wave bridge rectifier output: conduction occurs only when $|v_s(\theta)| > 2V_\gamma$ (between conduction angles $\theta_1$ and $\pi - \theta_1$), reducing the peak output voltage to $V_m - 2V_\gamma$ and creating zero-voltage dead zones.
 - [x] **Figure 3.5** (`assets/Figure-3.5.png`) — Half-wave rectifier with inductive ($R_L\text{-}L$) load: (a) circuit without and with a freewheeling diode $D_{\text{FW}}$, (b) delayed current peak and conduction extending past $\pi$ up to extinction angle $\beta > \pi$ causing a negative excursion in $v_L(\theta)$ without $D_{\text{FW}}$, and (c) clamping of negative load voltage to zero when $D_{\text{FW}}$ is added.
-- [ ] **Figure 3.6** (`assets/Figure-3.6.png`) — Peak Inverse Voltage (PIV) stress across reverse-biased diodes in half-wave ($V_m$), center-tapped full-wave ($2V_m$), and bridge full-wave ($V_m$) rectifiers.
-- [ ] **Figure 3.7** (`assets/Figure-3.7.png`) — Effect of transformer winding resistance $R_s$ and diode forward resistance $r_f$ reducing peak and DC rectifier output voltage under load.
+- [x] **Figure 3.6** (`assets/Figure-3.6.png`) — Peak Inverse Voltage (PIV) stress across reverse-biased diodes in half-wave ($V_m$), center-tapped full-wave ($2V_m$), and bridge full-wave ($V_m$) rectifiers.
+- [x] **Figure 3.7** (`assets/Figure-3.7.png`) — Effect of transformer winding resistance $R_s$ and diode forward resistance $r_f$ reducing peak and DC rectifier output voltage under load.
 
 ## [4. Rectifier Filters](./04-Rectifier-Filters.md) (9 figures)
 
@@ -50,9 +50,9 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 4.4** (`assets/Figure-4.4.png`) — Passive multi-element rectifier filter topologies: (a) series inductor (choke) filter, (b) L-section LC filter, and (c) $\pi$-section CLC and CRC filters.
 - [x] **Figure 4.5** (`assets/Figure-4.5.png`) — Voltage doubler circuits: (a) half-wave voltage doubler (Villard/Greinacher cascade) with single-ended common ground, and (b) full-wave voltage doubler with symmetric series output capacitors $C_1$ and $C_2$.
 - [x] **Figure 4.6** (`assets/Figure-4.6.png`) — Four-stage Cockcroft–Walton diode-capacitor ladder generating $V_m$, $2V_m$ (doubler), $3V_m$ (tripler), and $4V_m$ (quadrupler) outputs from a sinusoidal input of peak amplitude $V_m$.
-- [ ] **Figure 4.7** (`assets/Figure-4.7.png`) — Peak surge diode current $i_D(t)$ flowing during the brief conduction angle $\\theta_c$ when recharging the filter capacitor near the AC voltage peak.
-- [ ] **Figure 4.8** (`assets/Figure-4.8.png`) — Choke-input $LC$ rectifier filter circuit and its smoothed output current and voltage waveforms.
-- [ ] **Figure 4.9** (`assets/Figure-4.9.png`) — Capacitor-input $\\pi$-section $RC$ and $LC$ rectifier filter topologies providing two-stage ripple attenuation.
+- [x] **Figure 4.7** (`assets/Figure-4.7.png`) — Peak surge diode current $i_D(t)$ flowing during the brief conduction angle $\\theta_c$ when recharging the filter capacitor near the AC voltage peak.
+- [x] **Figure 4.8** (`assets/Figure-4.8.png`) — Choke-input $LC$ rectifier filter circuit and its smoothed output current and voltage waveforms.
+- [x] **Figure 4.9** (`assets/Figure-4.9.png`) — Capacitor-input $\\pi$-section $RC$ and $LC$ rectifier filter topologies providing two-stage ripple attenuation.
 
 ## [5. Clipper Circuits](./05-Clipper-Circuits.md) (9 figures)
 
@@ -63,8 +63,8 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 5.5** (`assets/Figure-5.5.png`) — Zener diode clippers: (a) single shunt Zener clipper clamping positive excursions at $+V_Z$ and negative excursions at $-V_\gamma$, and (b) back-to-back series Zener pair ($Z_1, Z_2$) forming a bidirectional two-level clipper between $+(V_{Z1} + V_{\gamma 2})$ and $-(V_{Z2} + V_{\gamma 1})$.
 - [x] **Figure 5.6** (`assets/Figure-5.6.png`) — Voltage transfer characteristic ($v_{\text{out}}$ vs $v_{\text{in}}$) and graphical waveform projection method for a double-ended biased clipper, showing unity-slope transmission ($m = 1$) inside the window $[-V_{L2}, +V_{L1}]$ and horizontal zero-slope clamping ($m = 0$) beyond the breakpoints.
 - [x] **Figure 5.7** (`assets/Figure-5.7.png`) — Output waveform responses of a biased double-ended clipper (thresholds $+V_{L1}$ and $-V_{L2}$) driven by (a) a symmetrical square-wave input of amplitude $\pm V_m$, and (b) a symmetrical triangular-wave input of amplitude $\pm V_m$ showing trapezoidal flattening.
-- [ ] **Figure 5.8** (`assets/Figure-5.8.png`) — Double-ended (two-level) biased diode clipper circuit and its symmetrical/asymmetrical clipped output waveform.
-- [ ] **Figure 5.9** (`assets/Figure-5.9.png`) — Step-by-step graphical waveform sketching of a biased clipper output directly from its $V_{out}$ vs. $V_{in}$ transfer characteristic.
+- [x] **Figure 5.8** (`assets/Figure-5.8.png`) — Double-ended (two-level) biased diode clipper circuit and its symmetrical/asymmetrical clipped output waveform.
+- [x] **Figure 5.9** (`assets/Figure-5.9.png`) — Step-by-step graphical waveform sketching of a biased clipper output directly from its $V_{out}$ vs. $V_{in}$ transfer characteristic.
 
 ## [6. Clamper Circuits](./06-Clamper-Circuits.md) (7 figures)
 
@@ -74,7 +74,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 6.4** (`assets/Figure-6.4.png`) — Effect of the discharge time constant $\tau = RC$ on clamper output fidelity: (a) ideal flat-top clamping when $RC \gg T/2$ ($RC \ge 5T$), and (b) exponential droop ("tilt") during the non-conducting interval and peak overshoot during recharge when $RC$ is too small.
 - [x] **Figure 6.5** (`assets/Figure-6.5.png`) — Zener clamper configurations: (a) single Zener diode clamper (clamping positive peak at $+V_Z$ and negative peak at $-V_\gamma$ if $V_{\text{pp}} > V_Z + V_\gamma$), and (b) series combination of a Zener diode $Z$ and standard diode $D$ to achieve pure one-sided biased clamping at $+V_Z$ without secondary breakdown clipping.
 - [x] **Figure 6.6** (`assets/Figure-6.6.png`) — Clamper response to non-sinusoidal inputs ($RC \gg T$): (a) asymmetrical square wave shifted by an unbiased negative clamper so its upper flat level sits at $0\text{ V}$, and (b) triangular wave shifted by a positive clamper biased at $+V_B$.
-- [ ] **Figure 6.7** (`assets/Figure-6.7.png`) — Clamper capacitor fast charging path ($\\tau_c = R_f C$) when diode conducts versus slow discharging path ($\\tau_d = R_L C \\gg T$) when diode is off.
+- [x] **Figure 6.7** (`assets/Figure-6.7.png`) — Clamper capacitor fast charging path ($\\tau_c = R_f C$) when diode conducts versus slow discharging path ($\\tau_d = R_L C \\gg T$) when diode is off.
 
 ## [7. Zener Diode Circuits](./07-Zener-Diode-Circuits.md) (6 figures)
 
@@ -82,19 +82,19 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 7.2** (`assets/Figure-7.2.png`) — (a) Basic shunt Zener diode voltage regulator circuit with series current-limiting resistor $R_S$ and load $R_L$, and (b) small-signal AC/incremental equivalent circuit replacing the Zener with $r_z$ for deriving line and load regulation.
 - [x] **Figure 7.3** (`assets/Figure-7.3.png`) — Variation of Zener temperature coefficient ($\text{mV}/^\circ\text{C}$) as a function of nominal breakdown voltage $V_Z$, illustrating negative $\text{TC}$ below $5\text{ V}$ (Zener tunneling), near-zero $\text{TC}$ around $5.1\text{ V}\text{–}5.6\text{ V}$, and positive $\text{TC}$ above $6\text{ V}$ (avalanche multiplication).
 - [x] **Figure 7.4** (`assets/Figure-7.4.png`) — Zener protection and wave-shaping circuits: (a) unidirectional input overvoltage clamp protecting a sensitive IC/op-amp input between $-0.7\text{ V}$ and $+V_Z$, and (b) bidirectional back-to-back Zener transient voltage suppressor (TVS) across an AC or bipolar signal line.
-- [ ] **Figure 7.5** (`assets/Figure-7.5.png`) — Comparison of Zener breakdown (low $V_Z < 5\\text{ V}$, negative tempco) versus Avalanche breakdown ($V_Z > 6\\text{ V}$, positive tempco) in reverse $I$-$V$ characteristics.
-- [ ] **Figure 7.6** (`assets/Figure-7.6.png`) — Zener voltage regulator under (a) line regulation (varying $V_{in}$ with fixed $R_L$) and (b) load regulation (varying $R_L$ with fixed $V_{in}$).
+- [x] **Figure 7.5** (`assets/Figure-7.5.png`) — Comparison of Zener breakdown (low $V_Z < 5\\text{ V}$, negative tempco) versus Avalanche breakdown ($V_Z > 6\\text{ V}$, positive tempco) in reverse $I$-$V$ characteristics.
+- [x] **Figure 7.6** (`assets/Figure-7.6.png`) — Zener voltage regulator under (a) line regulation (varying $V_{in}$ with fixed $R_L$) and (b) load regulation (varying $R_L$ with fixed $V_{in}$).
 
 ## [8. Diode Switching Behavior and Applications](./08-Diode-Switching-Behavior-and-Applications.md) (8 figures)
 
 - [x] **Figure 8.1** (`assets/Figure-8.1.png`) — Diode switching transient waveforms driven by a step input switching from $+V_F$ to $-V_R$ at $t = t_0$: (a) test circuit, (b) diode current $i_D(t)$ showing forward current $I_F$, reverse recovery current spike $-I_R$, storage phase $t_s$, and transition phase $t_t$, and (c) diode terminal voltage $v_D(t)$ showing forward overshoot $V_{\text{fr}}$ at turn-on and delayed reverse blocking after $t_s$.
 - [x] **Figure 8.2** (`assets/Figure-8.2.png`) — Power-supply protection and routing circuits: (a) diode OR-ing network combining main supply $V_1$ and backup battery $V_2$ into a common load, (b) series and shunt reverse-polarity protection topologies, and (c) freewheeling (flyback) diode $D_{\text{FW}}$ placed across a switched inductive load.
 - [x] **Figure 8.3** (`assets/Figure-8.3.png`) — Signal detection circuits: (a) positive peak detector circuit and stepped hold output waveform tracking successive rising peaks of $v_{\text{in}}(t)$, and (b) AM envelope detector circuit with parallel $R_L C$ discharge network recovering the low-frequency modulation envelope $m(t)$.
-- [ ] **Figure 8.4** (`assets/Figure-8.4.png`) — Diode reverse-recovery current waveform illustrating storage time $t_s$, transition time $t_t$, total $t_{rr} = t_s + t_t$, and peak reverse current $I_{RM}$.
-- [ ] **Figure 8.5** (`assets/Figure-8.5.png`) — Diode protection circuits: (a) series/shunt reverse-polarity protection, and (b) freewheeling (flyback) diode clamping inductive kickback across a switched relay/inductor.
-- [ ] **Figure 8.6** (`assets/Figure-8.6.png`) — Diode AM envelope detector circuit ($D + R_L \\parallel C$) showing modulated RF carrier input and demodulated baseband envelope output.
-- [ ] **Figure 8.7** (`assets/Figure-8.7.png`) — Diode-resistor AND and OR logic gate circuits demonstrating diode switching states.
-- [ ] **Figure 8.8** (`assets/Figure-8.8.png`) — Linear temperature dependence of forward diode voltage ($dV_D/dT \\approx -2\\text{ mV}/^\\circ\\text{C}$) at constant bias current for temperature sensing.
+- [x] **Figure 8.4** (`assets/Figure-8.4.png`) — Diode reverse-recovery current waveform illustrating storage time $t_s$, transition time $t_t$, total $t_{rr} = t_s + t_t$, and peak reverse current $I_{RM}$.
+- [x] **Figure 8.5** (`assets/Figure-8.5.png`) — Diode protection circuits: (a) series/shunt reverse-polarity protection, and (b) freewheeling (flyback) diode clamping inductive kickback across a switched relay/inductor.
+- [x] **Figure 8.6** (`assets/Figure-8.6.png`) — Diode AM envelope detector circuit ($D + R_L \\parallel C$) showing modulated RF carrier input and demodulated baseband envelope output.
+- [x] **Figure 8.7** (`assets/Figure-8.7.png`) — Diode-resistor AND and OR logic gate circuits demonstrating diode switching states.
+- [x] **Figure 8.8** (`assets/Figure-8.8.png`) — Linear temperature dependence of forward diode voltage ($dV_D/dT \\approx -2\\text{ mV}/^\\circ\\text{C}$) at constant bias current for temperature sensing.
 
 ## [9. BJT Device Operation and Models](./09-BJT-Device-Operation-and-Models.md) (7 figures)
 
@@ -104,7 +104,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 9.4** (`assets/Figure-9.4.png`) — Early effect (base-width modulation): upward-sloping CE output characteristics ($I_C$ vs $V_{CE}$) extrapolated backward to intersect the negative voltage axis at the Early voltage $-V_A$.
 - [x] **Figure 9.5** (`assets/Figure-9.5.png`) — Low-frequency small-signal BJT equivalent models: (a) Hybrid-$\pi$ model ($r_\pi$, $g_m v_\pi$, $r_o$) and (b) T model ($r_e$, $\alpha i_e$ or $g_m v_\pi$, $r_o$).
 - [x] **Figure 9.6** (`assets/Figure-9.6.png`) — Two-port Common-Emitter $h$-parameter small-signal model showing input impedance $h_{ie}$, reverse voltage feedback ratio $h_{re} v_{ce}$, forward current gain $h_{fe} i_b$, and output admittance $h_{oe}$.
-- [ ] **Figure 9.7** (`assets/Figure-9.7.png`) — BJT four operating regions (Cutoff, Forward Active, Saturation, Reverse Active) mapped by emitter-base and collector-base junction bias polarities.
+- [x] **Figure 9.7** (`assets/Figure-9.7.png`) — BJT four operating regions (Cutoff, Forward Active, Saturation, Reverse Active) mapped by emitter-base and collector-base junction bias polarities.
 
 ## [10. MOSFET and JFET Device Operation and Models](./10-MOSFET-and-JFET-Device-Operation-and-Models.md) (7 figures)
 
@@ -114,7 +114,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 10.4** (`assets/Figure-10.4.png`) — Channel-length modulation in a MOSFET: upward-sloping saturation output curves ($I_D$ vs $V_{DS}$) extrapolated backward to intersect the negative $V_{DS}$ axis at $-V_A = -1/\lambda$.
 - [x] **Figure 10.5** (`assets/Figure-10.5.png`) — Low-frequency small-signal MOSFET models (with $v_{bs} = 0$): (a) Hybrid-$\pi$ model with open-circuit gate ($r_\pi \to \infty$), dependent current source $g_m v_{gs}$, and output resistance $r_o$, and (b) T model with source resistance $1/g_m$.
 - [x] **Figure 10.6** (`assets/Figure-10.6.png`) — $n$-channel JFET: (a) physical structure showing $n$-type bar with $p^+$ gate regions and circuit symbol, (b) output characteristics ($I_D$ vs $V_{DS}$) showing pinch-off locus $V_{DS,\text{sat}} = V_{GS} - V_P$, and (c) Shockley parabolic transfer curve ($I_D$ vs $V_{GS}$) from $V_{GS} = V_P$ to $V_{GS} = 0$.
-- [ ] **Figure 10.7** (`assets/Figure-10.7.png`) — MOSFET body effect showing threshold voltage $V_{TH}$ increasing with reverse source-to-body voltage $V_{SB}$ and shifting the $I_D$-$V_{GS}$ curve right.
+- [x] **Figure 10.7** (`assets/Figure-10.7.png`) — MOSFET body effect showing threshold voltage $V_{TH}$ increasing with reverse source-to-body voltage $V_{SB}$ and shifting the $I_D$-$V_{GS}$ curve right.
 
 ## [11. BJT DC Biasing and Thermal Stability](./11-BJT-DC-Biasing-and-Thermal-Stability.md) (9 figures)
 
@@ -123,10 +123,10 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 11.3** (`assets/Figure-11.3.png`) — Feedback bias topologies: (a) collector-to-base feedback bias circuit with feedback resistor $R_B$ tied to the collector node, and (b) collector-emitter feedback bias combining collector-to-base feedback $R_B$ with emitter resistor $R_E$.
 - [x] **Figure 11.4** (`assets/Figure-11.4.png`) — DC load line plotted on Common-Emitter output characteristics ($I_C$ vs $V_{CE}$), showing the cutoff intercept $(V_{CC}, 0)$, saturation intercept $(0, V_{CC}/R_{\text{dc}})$, and the centered Q-point $(V_{CC}/2, I_{C,\text{sat}}/2)$ required for maximum unclipped symmetric output swing.
 - [x] **Figure 11.5** (`assets/Figure-11.5.png`) — Temperature compensation techniques for BJT bias stability: (a) forward-biased diode compensation canceling $V_{BE}(T)$ drift, (b) reverse-biased diode compensation canceling $I_{CO}(T)$ leakage drift, and (c) NTC thermistor compensation in the lower voltage-divider leg.
-- [ ] **Figure 11.6** (`assets/Figure-11.6.png`) — Emitter-stabilized (fixed-bias with $R_E$) BJT biasing circuit showing negative feedback stabilization of $I_C$.
-- [ ] **Figure 11.7** (`assets/Figure-11.7.png`) — Collector-to-base (collector-emitter) feedback BJT bias circuit providing self-regulating base current.
-- [ ] **Figure 11.8** (`assets/Figure-11.8.png`) — DC load line on BJT output characteristics ($I_C$ vs. $V_{CE}$) showing centered $Q$-point versus cutoff and saturation clipping limits.
-- [ ] **Figure 11.9** (`assets/Figure-11.9.png`) — Thermal runaway positive-feedback loop linking power dissipation $P_D$, junction temperature $T_J$, reverse saturation current $I_{CBO}$, and collector current $I_C$.
+- [x] **Figure 11.6** (`assets/Figure-11.6.png`) — Emitter-stabilized (fixed-bias with $R_E$) BJT biasing circuit showing negative feedback stabilization of $I_C$.
+- [x] **Figure 11.7** (`assets/Figure-11.7.png`) — Collector-to-base (collector-emitter) feedback BJT bias circuit providing self-regulating base current.
+- [x] **Figure 11.8** (`assets/Figure-11.8.png`) — DC load line on BJT output characteristics ($I_C$ vs. $V_{CE}$) showing centered $Q$-point versus cutoff and saturation clipping limits.
+- [x] **Figure 11.9** (`assets/Figure-11.9.png`) — Thermal runaway positive-feedback loop linking power dissipation $P_D$, junction temperature $T_J$, reverse saturation current $I_{CBO}$, and collector current $I_C$.
 
 ## [12. MOSFET and JFET DC Biasing](./12-MOSFET-and-JFET-DC-Biasing.md) (8 figures)
 
@@ -135,9 +135,9 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 12.3** (`assets/Figure-12.3.png`) — Graphical Q-point determination on the $(V_{GS}, I_D)$ plane: (a) intersection of the self-bias line $V_{GS} = -I_D R_S$ with Shockley's parabolic curve for an $n$-channel JFET, and (b) intersection of the voltage-divider bias line $V_{GS} = V_G - I_D R_S$ with the enhancement NMOS transfer curve.
 - [x] **Figure 12.4** (`assets/Figure-12.4.png`) — FET DC load line on the $(V_{DS}, I_D)$ output characteristics showing intercepts $(V_{DD}, 0)$ and $(0, V_{DD}/(R_D + R_S))$, the parabolic saturation-triode boundary $V_{DS,\text{sat}} = V_{GS} - V_{tn}$, and the Q-point inside the saturation region.
 - [x] **Figure 12.5** (`assets/Figure-12.5.png`) — Conventional positive-supply biasing of complementary $p$-channel / PNP transistors: (a) PMOS voltage-divider bias with source connected to $+V_{DD}$ through $R_S$ and drain to ground through $R_D$, and (b) PNP BJT voltage-divider bias with emitter connected to $+V_{CC}$ through $R_E$.
-- [ ] **Figure 12.6** (`assets/Figure-12.6.png`) — Self-bias circuit for an $n$-channel JFET / depletion MOSFET using source resistor $R_S$ to establish $V_{GS} = -I_D R_S$.
-- [ ] **Figure 12.7** (`assets/Figure-12.7.png`) — Enhancement MOSFET drain-feedback bias circuit ($R_G$ from drain to gate) and constant-current-source biasing topology.
-- [ ] **Figure 12.8** (`assets/Figure-12.8.png`) — Graphical $Q$-point solution for a JFET self-bias circuit at the intersection of Shockley's square-law curve and the bias line $V_{GS} = -I_D R_S$.
+- [x] **Figure 12.6** (`assets/Figure-12.6.png`) — Self-bias circuit for an $n$-channel JFET / depletion MOSFET using source resistor $R_S$ to establish $V_{GS} = -I_D R_S$.
+- [x] **Figure 12.7** (`assets/Figure-12.7.png`) — Enhancement MOSFET drain-feedback bias circuit ($R_G$ from drain to gate) and constant-current-source biasing topology.
+- [x] **Figure 12.8** (`assets/Figure-12.8.png`) — Graphical $Q$-point solution for a JFET self-bias circuit at the intersection of Shockley's square-law curve and the bias line $V_{GS} = -I_D R_S$.
 
 ## [13. BJT Single-Stage Amplifiers](./13-BJT-Single-Stage-Amplifiers.md) (9 figures)
 
@@ -147,9 +147,9 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 13.4** (`assets/Figure-13.4.png`) — Common-Base (CB) amplifier: (a) complete circuit schematic with base bypass capacitor $C_B$ and emitter input coupling $C_{C1}$, and (b) midband T-model equivalent circuit demonstrating very low input resistance $r_e$ and non-inverting voltage gain.
 - [x] **Figure 13.5** (`assets/Figure-13.5.png`) — Two-port small-signal voltage amplifier equivalent circuit connected between source $(v_s, R_{\text{sig}})$ and load $R_L$, illustrating input voltage division $\frac{R_{\text{in}}}{R_{\text{in}} + R_{\text{sig}}}$ and output voltage division $\frac{R_L}{R_L + R_{\text{out}}}$.
 - [x] **Figure 13.6** (`assets/Figure-13.6.png`) — Comparison of the DC load line (slope $-1/R_{\text{dc}}$) and the steeper AC load line (slope $-1/R_{\text{ac}}$) intersecting at the Q-point $(V_{CEQ}, I_{CQ})$, illustrating asymmetric clipping when $Q$ is not centered on the AC load line and optimal Q-point placement for maximum unclipped peak swing.
-- [ ] **Figure 13.7** (`assets/Figure-13.7.png`) — DC-to-AC small-signal equivalent construction: shorting DC voltage sources, opening DC current sources, and shorting coupling/bypass capacitors.
-- [ ] **Figure 13.8** (`assets/Figure-13.8.png`) — Small-signal hybrid-$\\pi$ equivalent circuits for Common-Emitter (CE), Common-Collector (CC), and Common-Base (CB) amplifiers showing $R_{in}, R_{out}, A_v$.
-- [ ] **Figure 13.9** (`assets/Figure-13.9.png`) — Common-Emitter amplifier input sine wave versus $180^\\circ$ phase-inverted amplified output riding on $V_{CEQ}$, illustrating cutoff and saturation clipping.
+- [x] **Figure 13.7** (`assets/Figure-13.7.png`) — DC-to-AC small-signal equivalent construction: shorting DC voltage sources, opening DC current sources, and shorting coupling/bypass capacitors.
+- [x] **Figure 13.8** (`assets/Figure-13.8.png`) — Small-signal hybrid-$\\pi$ equivalent circuits for Common-Emitter (CE), Common-Collector (CC), and Common-Base (CB) amplifiers showing $R_{in}, R_{out}, A_v$.
+- [x] **Figure 13.9** (`assets/Figure-13.9.png`) — Common-Emitter amplifier input sine wave versus $180^\\circ$ phase-inverted amplified output riding on $V_{CEQ}$, illustrating cutoff and saturation clipping.
 
 ## [14. MOSFET Single-Stage Amplifiers](./14-MOSFET-Single-Stage-Amplifiers.md) (5 figures)
 
@@ -157,7 +157,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 14.2** (`assets/Figure-14.2.png`) — Common-Source amplifier with unbypassed source degeneration resistor $R_S$: (a) circuit schematic, and (b) midband small-signal T-model equivalent circuit illustrating the total source-branch resistance $1/g_m + R_S$ and reduced, stabilized voltage gain.
 - [x] **Figure 14.3** (`assets/Figure-14.3.png`) — Common-Drain (Source Follower) amplifier: (a) circuit schematic with output taken from the source via $C_{C2}$, and (b) midband small-signal T-model equivalent circuit demonstrating high input impedance, low output impedance $1/g_m$, and near-unity non-inverting gain.
 - [x] **Figure 14.4** (`assets/Figure-14.4.png`) — Common-Gate (CG) amplifier: (a) circuit schematic with gate held at AC ground via $C_G$ and input coupled into the source through $C_{C1}$, and (b) midband small-signal T-model equivalent circuit illustrating low input resistance $1/g_m$ and non-inverting voltage gain.
-- [ ] **Figure 14.5** (`assets/Figure-14.5.png`) — MOSFET small-signal equivalent circuits for Common-Source (CS), Common-Drain (CD), and Common-Gate (CG) stages including channel-length modulation $r_o$.
+- [x] **Figure 14.5** (`assets/Figure-14.5.png`) — MOSFET small-signal equivalent circuits for Common-Source (CS), Common-Drain (CD), and Common-Gate (CG) stages including channel-length modulation $r_o$.
 
 ## [15. Multistage Amplifiers and Coupling Schemes](./15-Multistage-Amplifiers-and-Coupling-Schemes.md) (8 figures)
 
@@ -167,8 +167,8 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 15.4** (`assets/Figure-15.4.png`) — Two-stage direct-coupled NPN-PNP complementary amplifier cascade, illustrating DC level shifting without coupling capacitors to enable amplification down to* $0\text{ Hz}$*.
 - [x] **Figure 15.5** (`assets/Figure-15.5.png`) — (a) BJT CE-CB cascode amplifier and (b) MOSFET CS-CG cascode amplifier, illustrating how the upper CB/CG stage clamps the drain/collector voltage swing of the lower CE/CS stage to suppress Miller capacitance multiplication and boost output resistance.
 - [x] **Figure 15.6** (`assets/Figure-15.6.png`) — Compound BJT configurations: (a) NPN Darlington pair (CC-CC) providing effective current gain* $\beta_D \approx \beta_1 \beta_2$ *and* $2 V_{BE}$ *turn-on drop, and (b) Sziklai (complementary feedback) pair combining an NPN and PNP transistor with a single* $1 V_{BE}$ *turn-on drop.
-- [ ] **Figure 15.7** (`assets/Figure-15.7.png`) — Sziklai pair (complementary compound PNP-NPN) transistor connection and its equivalent single high-$\\beta$ transistor representation.
-- [ ] **Figure 15.8** (`assets/Figure-15.8.png`) — Two-stage cascaded amplifier equivalent model illustrating interstage loading ($R_{out1}$ forming a voltage divider with $R_{in2}$).
+- [x] **Figure 15.7** (`assets/Figure-15.7.png`) — Sziklai pair (complementary compound PNP-NPN) transistor connection and its equivalent single high-$\\beta$ transistor representation.
+- [x] **Figure 15.8** (`assets/Figure-15.8.png`) — Two-stage cascaded amplifier equivalent model illustrating interstage loading ($R_{out1}$ forming a voltage divider with $R_{in2}$).
 
 ## [16. Amplifier Frequency Response](./16-Amplifier-Frequency-Response.md) (8 figures)
 
@@ -177,9 +177,9 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 16.3** (`assets/Figure-16.3.png`) — High-frequency hybrid-$\pi$ small-signal models including internal parasitic capacitances and stray wiring capacitances: (a) BJT model with base spreading resistance $r_x$, diffusion/depletion capacitance $C_\pi$ ($C_{be}$), and collector-base depletion capacitance $C_\mu$ ($C_{bc}$); (b) MOSFET model with gate-source capacitance $C_{gs}$, gate-drain overlap capacitance $C_{gd}$, and drain-body capacitance $C_{db}$.
 - [x] **Figure 16.4** (`assets/Figure-16.4.png`) — Miller's Theorem transformation: (a) floating feedback capacitance $C_f$ bridging input node $1$ and output node $2$ with voltage gain $A_v = v_2/v_1$, and (b) decoupled equivalent circuit with shunt input Miller capacitance $C_{M,\text{in}} = C_f (1 - A_v)$ and shunt output Miller capacitance $C_{M,\text{out}} = C_f (1 - 1/A_v)$.
 - [x] **Figure 16.5** (`assets/Figure-16.5.png`) — Bandwidth shrinkage in $n$ cascaded identical single-pole stages: as $n$ increases from $1$ to $4$, the midband gain multiplies by $n$ in $\text{dB}$ ($n \cdot A_{v(\text{dB})}$), while the overall $-3\text{ dB}$ upper cutoff frequency $f_{H,n}$ shrinks inward and the lower cutoff frequency $f_{L,n}$ shifts upward.
-- [ ] **Figure 16.6** (`assets/Figure-16.6.png`) — Complete amplifier Bode magnitude response showing low cutoff $f_L$, midband flat gain $A_{v,\\text{mid}}$, high cutoff $f_H$, bandwidth $\\text{BW}$, and gain-bandwidth product $\\text{GBW}$.
-- [ ] **Figure 16.7** (`assets/Figure-16.7.png`) — High-frequency hybrid-$\\pi$ BJT/MOSFET model ($C_\\pi, C_\\mu$ / $C_{gs}, C_{gd}$) and unity-gain transition frequency $f_T$ roll-off curve.
-- [ ] **Figure 16.8** (`assets/Figure-16.8.png`) — Decibel voltage gain ($20\\log_{10}|A_v|$) and power gain ($10\\log_{10}|A_p|$) curves versus linear gain ratio showing $-3\\text{ dB}$ and $-20\\text{ dB/dec}$ landmarks.
+- [x] **Figure 16.6** (`assets/Figure-16.6.png`) — Complete amplifier Bode magnitude response showing low cutoff $f_L$, midband flat gain $A_{v,\\text{mid}}$, high cutoff $f_H$, bandwidth $\\text{BW}$, and gain-bandwidth product $\\text{GBW}$.
+- [x] **Figure 16.7** (`assets/Figure-16.7.png`) — High-frequency hybrid-$\\pi$ BJT/MOSFET model ($C_\\pi, C_\\mu$ / $C_{gs}, C_{gd}$) and unity-gain transition frequency $f_T$ roll-off curve.
+- [x] **Figure 16.8** (`assets/Figure-16.8.png`) — Decibel voltage gain ($20\\log_{10}|A_v|$) and power gain ($10\\log_{10}|A_p|$) curves versus linear gain ratio showing $-3\\text{ dB}$ and $-20\\text{ dB/dec}$ landmarks.
 
 ## [17. Feedback Amplifiers](./17-Feedback-Amplifiers.md) (7 figures)
 
@@ -188,8 +188,8 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 17.3** (`assets/Figure-17.3.png`) — The four canonical negative-feedback topologies: (a) Voltage-Series (series-shunt), (b) Voltage-Shunt (shunt-shunt), (c) Current-Series (series-series), and (d) Current-Shunt (shunt-series).
 - [x] **Figure 17.4** (`assets/Figure-17.4.png`) — Practical discrete realizations of the four feedback topologies: (a) Voltage-Series (emitter follower or two-stage CE with emitter-to-emitter divider* $R_f, R_e$*), (b) Voltage-Shunt (CE amplifier with collector-to-base resistor* $R_f$*), (c) Current-Series (CE/CS amplifier with unbypassed emitter/source resistor* $R_E$*), and (d) Current-Shunt (two-stage CE cascade with emitter-to-base feedback resistor* $R_f$*).
 - [x] **Figure 17.5** (`assets/Figure-17.5.png`) — Frequency-domain stability analysis of a multi-pole feedback amplifier: (a) Nyquist polar plot of loop gain* $T(j\omega)$ *relative to the critical point* $(-1, j0)$*, and (b) Bode magnitude and phase plots of* $T(j\omega)$ *defining Gain Crossover Frequency* $\omega_{gc}$*, Phase Crossover Frequency* $\omega_{pc}$*, Phase Margin (**$\text{PM}$**), and Gain Margin (**$\text{GM}$**).
-- [ ] **Figure 17.6** (`assets/Figure-17.6.png`) — Bode magnitude and phase plots of open-loop gain $A(j\\omega)$ and loop gain $A\\beta(j\\omega)$ illustrating Gain Margin (GM) and Phase Margin (PM).
-- [ ] **Figure 17.7** (`assets/Figure-17.7.png`) — Canonical single-loop negative feedback block diagram showing forward amplifier $A$, feedback network $\\beta$, summing junction, and loop gain $T = A\\beta$.
+- [x] **Figure 17.6** (`assets/Figure-17.6.png`) — Bode magnitude and phase plots of open-loop gain $A(j\\omega)$ and loop gain $A\\beta(j\\omega)$ illustrating Gain Margin (GM) and Phase Margin (PM).
+- [x] **Figure 17.7** (`assets/Figure-17.7.png`) — Canonical single-loop negative feedback block diagram showing forward amplifier $A$, feedback network $\\beta$, summing junction, and loop gain $T = A\\beta$.
 
 ## [18. Power Amplifiers (Large-Signal Amplifiers)](./18-Power-Amplifiers-Large-Signal-Amplifiers.md) (10 figures)
 
@@ -200,9 +200,9 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 18.5** (`assets/Figure-18.5.png`) — (a) Transfer characteristic and output waveform of a pure Class B stage illustrating the $\pm 0.7\text{ V}$ dead zone causing crossover distortion, and (b) Class AB diode-biased complementary-symmetry stage eliminating the dead zone.
 - [x] **Figure 18.6** (`assets/Figure-18.6.png`) — (a) Class C tuned RF power amplifier with parallel $LC$ resonant tank load, and (b) input base voltage $v_{BE}(t)$ biased below cutoff, narrow collector current pulses $i_C(t)$ of conduction angle $2\theta_c < 180^\circ$, and filtered sinusoidal collector voltage $v_{CE}(t)$.
 - [x] **Figure 18.7** (`assets/Figure-18.7.png`) — (a) Physical thermal conduction path from transistor junction ($T_J$) through package case ($T_C$) and insulating thermal pad to heat sink ($T_S$) and ambient air ($T_A$), (b) electrical Ohm's-law thermal equivalent circuit, and (c) power derating curve above reference case temperature $T_{C0} = 25^\circ\text{C}$.
-- [ ] **Figure 18.8** (`assets/Figure-18.8.png`) — Class-D switching power amplifier block diagram showing PWM comparator, half-bridge MOSFET gate drivers, and output $LC$ low-pass reconstruction filter.
-- [ ] **Figure 18.9** (`assets/Figure-18.9.png`) — Class-B power dissipation $P_D$ per transistor versus normalized output voltage swing, peaking at $V_p = 2V_{CC}/\\pi$.
-- [ ] **Figure 18.10** (`assets/Figure-18.10.png`) — Harmonic distortion spectrum bar chart illustrating fundamental component $I_1$ and 2nd/3rd/5th harmonic amplitudes contributing to Total Harmonic Distortion (THD).
+- [x] **Figure 18.8** (`assets/Figure-18.8.png`) — Class-D switching power amplifier block diagram showing PWM comparator, half-bridge MOSFET gate drivers, and output $LC$ low-pass reconstruction filter.
+- [x] **Figure 18.9** (`assets/Figure-18.9.png`) — Class-B power dissipation $P_D$ per transistor versus normalized output voltage swing, peaking at $V_p = 2V_{CC}/\\pi$.
+- [x] **Figure 18.10** (`assets/Figure-18.10.png`) — Harmonic distortion spectrum bar chart illustrating fundamental component $I_1$ and 2nd/3rd/5th harmonic amplitudes contributing to Total Harmonic Distortion (THD).
 
 ## [19. Differential Amplifiers](./19-Differential-Amplifiers.md) (7 figures)
 
@@ -210,9 +210,9 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 19.2** (`assets/Figure-19.2.png`) — Half-circuit decomposition of a symmetric differential pair: (a) differential-mode half-circuit with the common emitter node grounded (virtual AC ground) for anti-symmetric inputs $\pm v_{id}/2$, and (b) common-mode half-circuit with the tail resistance doubled to $2 R_{EE}$ for symmetric inputs $v_{icm}$.
 - [x] **Figure 19.3** (`assets/Figure-19.3.png`) — (a) Basic NMOS differential pair with matched drain resistors $R_D$ and tail current source $I_{SS}$, and (b) large-signal DC current-steering transfer curves ($i_{D1}/I_{SS}$ and $i_{D2}/I_{SS}$ vs. $v_{id}/V_{OV}$) illustrating complete current steering at $|v_{id}| = \sqrt{2}\,V_{OV}$.
 - [x] **Figure 19.4** (`assets/Figure-19.4.png`) — (a) BJT differential pair with PNP current-mirror active load ($Q_3, Q_4$) and (b) NMOS differential pair with PMOS current-mirror active load ($M_3, M_4$), illustrating differential-to-single-ended conversion delivering full differential gain $A_d = g_{m1}(r_{o2} \parallel r_{o4})$ at a single-ended output.
-- [ ] **Figure 19.5** (`assets/Figure-19.5.png`) — Differential amplifier tail current-source biasing (replacing $R_{EE}$ with a BJT/MOSFET current source) to boost $R_{EE}$ and maximize CMRR.
-- [ ] **Figure 19.6** (`assets/Figure-19.6.png`) — Differential-mode half-circuit (virtual ground at tail) versus common-mode half-circuit (tail resistor doubled to $2R_{EE}$).
-- [ ] **Figure 19.7** (`assets/Figure-19.7.png`) — Non-ideal differential amplifier model showing input offset voltage $V_{OS}$, input bias currents $I_{B1}, I_{B2}$, and input offset current $I_{OS}$.
+- [x] **Figure 19.5** (`assets/Figure-19.5.png`) — Differential amplifier tail current-source biasing (replacing $R_{EE}$ with a BJT/MOSFET current source) to boost $R_{EE}$ and maximize CMRR.
+- [x] **Figure 19.6** (`assets/Figure-19.6.png`) — Differential-mode half-circuit (virtual ground at tail) versus common-mode half-circuit (tail resistor doubled to $2R_{EE}$).
+- [x] **Figure 19.7** (`assets/Figure-19.7.png`) — Non-ideal differential amplifier model showing input offset voltage $V_{OS}$, input bias currents $I_{B1}, I_{B2}$, and input offset current $I_{OS}$.
 
 ## [20. IC Biasing, Current Mirrors, and Active Loads](./20-IC-Biasing-Current-Mirrors-and-Active-Loads.md) (9 figures)
 
@@ -221,10 +221,10 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 20.3** (`assets/Figure-20.3.png`) — CMOS current mirror topologies: (a) basic NMOS current mirror with $(W/L)$ geometric scaling, (b) NMOS cascode current mirror providing $R_{\text{out}} \approx g_{m4} r_{o4} r_{o2}$, and (c) NMOS Wilson current mirror.
 - [x] **Figure 20.4** (`assets/Figure-20.4.png`) — NMOS Common-Source amplifiers with integrated active loads: (a) diode-connected enhancement NMOS load, (b) depletion-mode NMOS load ($V_{GS2} = 0$), and (c) complementary PMOS current-source load ($M_2$) achieving maximum intrinsic gain $A_v = -g_{m1}(r_{o1} \parallel r_{o2})$.
 - [x] **Figure 20.5** (`assets/Figure-20.5.png`) — Multi-output CMOS current-steering network generating scaled sink currents ($I_1, I_2$) via NMOS mirrors ($M_1\text{–}M_3$) and scaled source currents ($I_3, I_4$) via a PMOS mirror ($M_4, M_5$) from a single master reference current $I_{\text{REF}}$.
-- [ ] **Figure 20.6** (`assets/Figure-20.6.png`) — Widlar current source using emitter degeneration resistor $R_E$ on $Q_2$ to generate stable microampere reference currents.
-- [ ] **Figure 20.7** (`assets/Figure-20.7.png`) — BJT cascode current mirror stacking four transistors to achieve ultra-high output resistance $r_{out} \\approx \\beta r_o / 2$.
-- [ ] **Figure 20.8** (`assets/Figure-20.8.png`) — MOSFET cascode current mirror and MOSFET Wilson current mirror circuits for high-compliance IC biasing.
-- [ ] **Figure 20.9** (`assets/Figure-20.9.png`) — Common-source / common-emitter IC amplifier using a $p$-type current-mirror active load to achieve high single-stage gain $A_v = -g_m(r_{o1} \\parallel r_{o2})$.
+- [x] **Figure 20.6** (`assets/Figure-20.6.png`) — Widlar current source using emitter degeneration resistor $R_E$ on $Q_2$ to generate stable microampere reference currents.
+- [x] **Figure 20.7** (`assets/Figure-20.7.png`) — BJT cascode current mirror stacking four transistors to achieve ultra-high output resistance $r_{out} \\approx \\beta r_o / 2$.
+- [x] **Figure 20.8** (`assets/Figure-20.8.png`) — MOSFET cascode current mirror and MOSFET Wilson current mirror circuits for high-compliance IC biasing.
+- [x] **Figure 20.9** (`assets/Figure-20.9.png`) — Common-source / common-emitter IC amplifier using a $p$-type current-mirror active load to achieve high single-stage gain $A_v = -g_m(r_{o1} \\parallel r_{o2})$.
 
 ## [21. Sinusoidal Oscillators](./21-Sinusoidal-Oscillators.md) (10 figures)
 
@@ -235,9 +235,9 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 21.5** (`assets/Figure-21.5.png`) — Canonical three-reactance LC oscillator model ($X_1, X_2, X_3$) alongside practical implementations: (a) Hartley oscillator using tapped inductor ($L_1, L_2$) and capacitor $C$, and (b) Colpitts oscillator using tapped capacitor divider ($C_1, C_2$) and inductor $L$.
 - [x] **Figure 21.6** (`assets/Figure-21.6.png`) — (a) Clapp oscillator adding a small series tuning capacitor $C_3$ in the inductive branch to isolate $f_0$ from transistor parasitic capacitances, and (b) Pierce crystal oscillator replacing the inductive branch with a quartz crystal operating in its inductive region.
 - [x] **Figure 21.7** (`assets/Figure-21.7.png`) — Quartz crystal resonator: (a) circuit symbol and electrical equivalent circuit ($L_s, C_s, R_s$ in parallel with holder capacitance $C_p$), and (b) crystal reactance $X(\omega)$ vs. frequency illustrating the narrow inductive region between series resonance $f_s$ and parallel antiresonance $f_p$.
-- [ ] **Figure 21.8** (`assets/Figure-21.8.png`) — Hartley $LC$ oscillator circuit using a tapped inductive tank ($L_1, L_2$ with $C$) and RF choke biasing.
-- [ ] **Figure 21.9** (`assets/Figure-21.9.png`) — Colpitts $LC$ oscillator circuit using a capacitive voltage divider ($C_1, C_2$ with $L$) to set feedback ratio $\\beta = C_1 / C_2$.
-- [ ] **Figure 21.10** (`assets/Figure-21.10.png`) — Barkhausen criterion positive-feedback loop ($|A\\beta| = 1, \\angle A\\beta = 0^\\circ$) and pole migration from RHP startup onto the $j\\omega$-axis.
+- [x] **Figure 21.8** (`assets/Figure-21.8.png`) — Hartley $LC$ oscillator circuit using a tapped inductive tank ($L_1, L_2$ with $C$) and RF choke biasing.
+- [x] **Figure 21.9** (`assets/Figure-21.9.png`) — Colpitts $LC$ oscillator circuit using a capacitive voltage divider ($C_1, C_2$ with $L$) to set feedback ratio $\\beta = C_1 / C_2$.
+- [x] **Figure 21.10** (`assets/Figure-21.10.png`) — Barkhausen criterion positive-feedback loop ($|A\\beta| = 1, \\angle A\\beta = 0^\\circ$) and pole migration from RHP startup onto the $j\\omega$-axis.
 
 ## [22. Tuned Amplifiers](./22-Tuned-Amplifiers.md) (7 figures)
 
@@ -246,8 +246,8 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 22.3** (`assets/Figure-22.3.png`) — (a) Double-tuned inductively coupled RF/IF amplifier stage with coupling coefficient $k = M/\sqrt{L_1 L_2}$, and (b) frequency response curves illustrating under-coupled ($k < k_c$), critically coupled ($k = k_c$, maximally flat), and over-coupled ($k > k_c$, double-humped) regimes.
 - [x] **Figure 22.4** (`assets/Figure-22.4.png`) — Stagger-tuned two-stage amplifier response: individual narrowband single-tuned stages peaked at $f_{01} = f_0 - \Delta f$ and $f_{02} = f_0 + \Delta f$ combine multiplicatively to yield a wide, maximally flat composite bandpass response centered at $f_0$.
 - [x] **Figure 22.5** (`assets/Figure-22.5.png`) — Neutralization circuits canceling internal reverse capacitance $C_{bc}$: (a) Hazeltine neutralization using a tapped collector tank coil ($L_1, L_2$) and neutralizing capacitor $C_N$, and (b) Rice neutralization using a center-tapped input base tank coil.
-- [ ] **Figure 22.6** (`assets/Figure-22.6.png`) — Reverse feedback capacitance ($C_{bc}$ / $C_{gd}$) in a tuned RF amplifier causing input-output coupling and potential self-oscillation.
-- [ ] **Figure 22.7** (`assets/Figure-22.7.png`) — Bandwidth shrinkage in $n$ synchronously tuned cascaded stages showing progressive narrowing of $\\text{BW}_n = \\text{BW}_1 \\sqrt{2^{1/n}-1}$.
+- [x] **Figure 22.6** (`assets/Figure-22.6.png`) — Reverse feedback capacitance ($C_{bc}$ / $C_{gd}$) in a tuned RF amplifier causing input-output coupling and potential self-oscillation.
+- [x] **Figure 22.7** (`assets/Figure-22.7.png`) — Bandwidth shrinkage in $n$ synchronously tuned cascaded stages showing progressive narrowing of $\\text{BW}_n = \\text{BW}_1 \\sqrt{2^{1/n}-1}$.
 
 ## [23. Operational Amplifier Fundamentals and Linear IC Applications](./23-Operational-Amplifier-Fundamentals-and-Linear-IC-Applications.md) (9 figures)
 
@@ -256,10 +256,10 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 23.3** (`assets/Figure-23.3.png`) — Multi-input arithmetic op-amp circuits: (a) $n$-input inverting summing amplifier, (b) four-resistor differential (subtractor) amplifier, and (c) three-op-amp instrumentation amplifier (INA) providing ultra-high input impedance and single-resistor gain adjustment.
 - [x] **Figure 23.4** (`assets/Figure-23.4.png`) — Continuous-time op-amp calculus circuits and square-wave responses: (a) ideal and practical lossy Miller integrator producing a linear triangular ramp from a square-wave input, and (b) ideal and practical band-limited differentiator producing narrow spikes from a square-wave input.
 - [x] **Figure 23.5** (`assets/Figure-23.5.png`) — High-frequency and large-signal dynamic limits of a practical op-amp: (a) open-loop Bode magnitude plot showing dominant pole $f_b$, unity-gain crossover frequency $f_t = \text{GBW}$, and closed-loop bandwidth $f_{Hf} = f_t / (1 + R_f/R_1)$; (b) slew-rate limiting turning a high-frequency large-signal sine wave into a triangular ramp of slope $\pm \text{SR}$.
-- [ ] **Figure 23.6** (`assets/Figure-23.6.png`) — Non-inverting op-amp amplifier ($A_v = 1 + R_f/R_1$) and unity-gain voltage follower buffer.
-- [ ] **Figure 23.7** (`assets/Figure-23.7.png`) — Three-op-amp instrumentation amplifier showing differential input buffer stage ($A_1, A_2$) and difference output stage ($A_3$).
-- [ ] **Figure 23.8** (`assets/Figure-23.8.png`) — Op-amp transimpedance (current-to-voltage) converter and voltage-to-current converter (floating-load and Howland current pump).
-- [ ] **Figure 23.9** (`assets/Figure-23.9.png`) — Ideal op-amp virtual short ($v_+ \\approx v_-$) and virtual ground ($v_- = 0$) nodal analysis in inverting and non-inverting configurations.
+- [x] **Figure 23.6** (`assets/Figure-23.6.png`) — Non-inverting op-amp amplifier ($A_v = 1 + R_f/R_1$) and unity-gain voltage follower buffer.
+- [x] **Figure 23.7** (`assets/Figure-23.7.png`) — Three-op-amp instrumentation amplifier showing differential input buffer stage ($A_1, A_2$) and difference output stage ($A_3$).
+- [x] **Figure 23.8** (`assets/Figure-23.8.png`) — Op-amp transimpedance (current-to-voltage) converter and voltage-to-current converter (floating-load and Howland current pump).
+- [x] **Figure 23.9** (`assets/Figure-23.9.png`) — Ideal op-amp virtual short ($v_+ \\approx v_-$) and virtual ground ($v_- = 0$) nodal analysis in inverting and non-inverting configurations.
 
 ## [24. Nonlinear Op-Amp Circuits, Comparators, and Waveform Generators](./24-Nonlinear-Op-Amp-Circuits-Comparators-and-Waveform-Generators.md) (12 figures)
 
@@ -270,8 +270,8 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 24.5** (`assets/Figure-24.5.png`) — Op-amp precision rectifiers ("super-diodes"): (a) non-inverting precision half-wave rectifier with* $0\text{ V}$ *threshold, (b) non-saturating inverting precision half-wave rectifier using two steering diodes (*$D_1, D_2$*), and (c) precision full-wave rectifier (absolute-value circuit).
 - [x] **Figure 24.6** (`assets/Figure-24.6.png`) — Nonlinear analog function circuits using matched BJTs: (a) logarithmic amplifier with BJT in the feedback path, and (b) antilogarithmic (exponential) amplifier with BJT in the input path.
 - [x] **Figure 24.7** (`assets/Figure-24.7.png`) — 555 Timer IC: (a) internal functional block diagram showing the three* $5\text{ k}\Omega$ *voltage-divider resistors, upper and lower comparators, SR flip-flop, discharge transistor* $Q_d$*, and high-current output buffer; (b) monostable (one-shot) connection; and (c) astable (free-running oscillator) connection and capacitor waveforms.
-- [ ] **Figure 24.8** (`assets/Figure-24.8.png`) — Schmitt trigger hysteresis transfer curve ($V_{out}$ vs. $V_{in}$) showing Upper Threshold Point (UTP), Lower Threshold Point (LTP), and noise immunity band.
-- [ ] **Figure 24.9** (`assets/Figure-24.9.png`) — Op-amp window detector using two comparators and diode/logic ORing to detect whether $V_{in}$ lies inside $[V_L, V_H]$.
-- [ ] **Figure 24.10** (`assets/Figure-24.10.png`) — Op-amp monostable multivibrator (one-shot) circuit and trigger/capacitor/output timing waveforms.
-- [ ] **Figure 24.11** (`assets/Figure-24.11.png`) — Precision op-amp peak detector and precision active diode clamper eliminating the $0.7\\text{ V}$ diode drop error.
-- [ ] **Figure 24.12** (`assets/Figure-24.12.png`) — Open-loop op-amp comparator intuition showing output snapping cleanly to $+V_{\\text{sat}}$ when $V_+ > V_-$ and $-V_{\\text{sat}}$ when $V_+ < V_-$.
+- [x] **Figure 24.8** (`assets/Figure-24.8.png`) — Schmitt trigger hysteresis transfer curve ($V_{out}$ vs. $V_{in}$) showing Upper Threshold Point (UTP), Lower Threshold Point (LTP), and noise immunity band.
+- [x] **Figure 24.9** (`assets/Figure-24.9.png`) — Op-amp window detector using two comparators and diode/logic ORing to detect whether $V_{in}$ lies inside $[V_L, V_H]$.
+- [x] **Figure 24.10** (`assets/Figure-24.10.png`) — Op-amp monostable multivibrator (one-shot) circuit and trigger/capacitor/output timing waveforms.
+- [x] **Figure 24.11** (`assets/Figure-24.11.png`) — Precision op-amp peak detector and precision active diode clamper eliminating the $0.7\\text{ V}$ diode drop error.
+- [x] **Figure 24.12** (`assets/Figure-24.12.png`) — Open-loop op-amp comparator intuition showing output snapping cleanly to $+V_{\\text{sat}}$ when $V_+ > V_-$ and $-V_{\\text{sat}}$ when $V_+ < V_-$.
