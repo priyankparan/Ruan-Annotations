@@ -250,6 +250,10 @@ To unify all three single-stage BJT configurations under a single systematic fra
 ![Figure 13.8](./assets/Figure-13.8.png)
 > *Figure 13.8: Small-signal hybrid-$\\pi$ equivalent circuits for Common-Emitter (CE), Common-Collector (CC), and Common-Base (CB) amplifiers showing $R_{in}, R_{out}, A_v$.*
 
+
+![Figure 13.9](./assets/Figure-13.9.png)
+> *Figure 13.9: Common-Emitter amplifier input sine wave versus $180^\\circ$ phase-inverted amplified output riding on $V_{CEQ}$, illustrating cutoff and saturation clipping.*
+
 ## 13.8 Loaded Voltage Gain vs Open-Circuit Voltage Gain
 
 Representing the amplifier core by its unilateral two-port Thévenin equivalent—input resistance $R_{\text{in}}$, open-circuit voltage gain $A_{vo}$, and output resistance $R_{\text{out}}$—sandwiched between a practical signal source $(v_s, R_{\text{sig}})$ and an external load $R_L$ exposes two distinct loading attenuation factors:

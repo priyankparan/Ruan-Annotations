@@ -457,6 +457,10 @@ By **Post's Functional Completeness Theorem**, a set of Boolean functions $\math
 
 ---
 
+
+![Figure 2.7](./assets/Figure-2.7.png)
+> *Figure 2.7: Beginner gate reference showing IEEE symbol, Boolean expression, truth table, and input/output timing waveform side-by-side for NOT, AND, OR, NAND, NOR, XOR, and XNOR.*
+
 ## 2.6 Other Operations
 
 Out of the $2^{2^2} = 16$ distinct two-variable Boolean functions, several specialized binary operators play essential roles in arithmetic, parity, and formal verification.

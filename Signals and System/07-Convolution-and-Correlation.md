@@ -215,6 +215,10 @@ $$\int_{-\infty}^{t} y(\lambda)\,d\lambda = \left(\int_{-\infty}^{t} x_1(\lambda
 
 ---
 
+
+![Figure 7.13](./assets/Figure-7.13.png)
+> *Figure 7.13: Step-by-step beginner graphical convolution of two rectangular pulses (flip, shift, multiply, integrate) across $t < 0$, partial overlap, full overlap, and exit.*
+
 ## 7.4 Convolution Theorems
 
 Using the standard Continuous-Time Fourier Transform (CTFT) pair:

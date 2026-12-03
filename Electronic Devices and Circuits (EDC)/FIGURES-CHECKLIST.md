@@ -2,7 +2,7 @@
 
 Tracks all figures referenced across Electronic Devices and Circuits (EDC) notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 0 / 128 figures ready in `assets/`
+**Progress:** 0 / 129 figures ready in `assets/`
 
 ## [1. Crystal Properties and Growth of Semiconductors](./01-Crystal-Properties-and-Growth-of-Semiconductors.md) (11 figures)
 
@@ -41,7 +41,7 @@ Tracks all figures referenced across Electronic Devices and Circuits (EDC) notes
 - [ ] **Figure 3.8** (`assets/Figure-3.8.png`) — Equilibrium energy-band diagram of a non-uniformly doped $n$-type semiconductor ($N_d(x)$ decreasing from left to right), showing a flat Fermi level $E_F$, upward-sloping band edges ($E_c, E_i, E_v$), and the resulting built-in electric field $\mathcal{E}_{\text{bi}}(x)$.
 - [ ] **Figure 3.9** (`assets/Figure-3.9.png`) — Conduction-band electron and valence-band hole energy-momentum ($E$-$k$) dispersion curves illustrating effective mass $m^*$ curvature.
 
-## [4. Carrier Transport](./04-Carrier-Transport.md) (6 figures)
+## [4. Carrier Transport](./04-Carrier-Transport.md) (7 figures)
 
 - [ ] **Figure 4.1** (`assets/Figure-4.1.png`) — Carrier mobility in silicon: (a) electron and hole mobilities $\mu_n, \mu_p$ versus total impurity concentration $N_I$ at $300\text{ K}$, and (b) mobility $\mu$ versus temperature $T$ illustrating ionized-impurity scattering ($\propto T^{3/2}$) at low $T$ and phonon scattering ($\propto T^{-3/2}$) at high $T$.
 - [ ] **Figure 4.2** (`assets/Figure-4.2.png`) — Steady-state electron drift velocity $v_d$ versus electric field $\mathcal{E}$ in $\text{Si}$ (monotonic velocity saturation at $v_{\text{sat}}$) and $\text{GaAs}$ (velocity overshoot to $v_{\text{peak}}$ followed by negative differential mobility due to $\Gamma \to L$ intervalley transfer).
@@ -49,6 +49,7 @@ Tracks all figures referenced across Electronic Devices and Circuits (EDC) notes
 - [ ] **Figure 4.4** (`assets/Figure-4.4.png`) — Collinear four-point probe configuration showing outer current-forcing probes ($I$) and inner high-impedance voltage-sensing probes ($V$) on a semiconductor wafer of thickness $t$.
 - [ ] **Figure 4.5** (`assets/Figure-4.5.png`) — Hall effect geometry in a rectangular bar showing current $I_x$, perpendicular magnetic field $B_z$, Lorentz deflection force $\mathbf{F}_m$, and the resulting transverse Hall voltage $V_H$ polarity for (a) $p$-type and (b) $n$-type semiconductors.
 - [ ] **Figure 4.6** (`assets/Figure-4.6.png`) — Comparison of density of states $g(E)$ versus energy $E$ across (a) 3D bulk ($\propto E^{1/2}$), (b) 2D quantum well (step-function staircase), (c) 1D quantum wire ($\propto E^{-1/2}$ singularities), and (d) 0D quantum dot (discrete $\delta$-function peaks).
+- [ ] **Figure 4.7** (`assets/Figure-4.7.png`) — Particle-level intuition of Drift (carriers accelerated by $\\vec{\\mathcal{E}}$ with random lattice collisions) versus Diffusion (carriers spreading from high to low concentration).
 
 ## [5. Excess Carriers in Semiconductors](./05-Excess-Carriers-in-Semiconductors.md) (7 figures)
 

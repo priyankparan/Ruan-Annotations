@@ -62,6 +62,10 @@ Applying $v_{\text{in}}(t)$ to the inverting ($-$) input and $V_{\text{ref}}$ to
 
 If the input signal $v_{\text{in}}(t)$ changes slowly near $V_{\text{ref}}$ and carries superimposed high-frequency noise $v_n(t)$, the noisy signal crosses $V_{\text{ref}}$ multiple times during a single transition, causing rapid, spurious output oscillations (**chattering**, Figure 24.1c). Dedicated comparator ICs (such as LM311 or LM393) also provide open-collector/open-drain outputs and much faster slew rates than compensated op-amps.
 
+
+![Figure 24.12](./assets/Figure-24.12.png)
+> *Figure 24.12: Open-loop op-amp comparator intuition showing output snapping cleanly to $+V_{\\text{sat}}$ when $V_+ > V_-$ and $-V_{\\text{sat}}$ when $V_+ < V_-$.*
+
 ## 24.2 Schmitt Trigger (Regenerative Comparator): Inverting and Non-Inverting Configurations
 
 A **Schmitt trigger** eliminates noise chattering by applying **positive (regenerative) feedback** from the output $v_o$ to the **non-inverting (**$+$**) input**. Positive feedback splits the single switching threshold into **two distinct threshold levels**—an **Upper Threshold Point (**$V_{\text{UTP}}$**)** for rising inputs and a **Lower Threshold Point (**$V_{\text{LTP}}$**)** for falling inputs—creating a clean **hysteresis loop**.

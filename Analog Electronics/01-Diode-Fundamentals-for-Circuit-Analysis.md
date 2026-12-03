@@ -124,6 +124,10 @@ The Shockley equation simplifies cleanly in the two primary operating regimes:
 ![Figure 1.10](./assets/Figure-1.10.png)
 > *Figure 1.10: Forward-bias exponential conduction ($V > 0$) versus reverse-bias saturation ($-V_Z < V < 0$) and breakdown region on the PN junction $I$-$V$ curve.*
 
+
+![Figure 1.14](./assets/Figure-1.14.png)
+> *Figure 1.14: Physical PN-junction depletion-layer intuition: depletion barrier narrowing under forward bias versus widening under reverse bias.*
+
 ## 1.4 Cut-in (Threshold) Voltage
 
 Because the forward current grows exponentially ($I_D \approx I_S e^{V_D/(\eta V_T)}$) with a very small prefactor $I_S$ ($10^{-15}\text{ A}$ to $10^{-6}\text{ A}$), the current remains virtually zero on a linear milliampere scale until $V_D$ reaches a narrow voltage window where $e^{V_D/(\eta V_T)}$ becomes large enough to compensate for the smallness of $I_S$.

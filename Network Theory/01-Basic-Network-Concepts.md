@@ -74,6 +74,10 @@ Electric circuit theory models electromagnetic energy transfer and signal proces
 4. **Instantaneous Power ($p(t)$):** The time rate of absorbing or delivering energy, measured in **watts ($\text{W} = \text{J/s}$)**:
    $$p(t) = \frac{dw}{dt} = \left(\frac{dw}{dq}\right)\left(\frac{dq}{dt}\right) = v(t)\, i(t)$$
 
+
+![Figure 1.17](./assets/Figure-1.17.png)
+> *Figure 1.17: Beginner intuition: conventional current versus electron flow, voltage as potential difference ($V_{AB} = V_A - V_B$), and reference ground node ($0\\text{ V}$).*
+
 ### 1.1.2 Energy and sign conventions
 
 To assign unambiguous signs to power $p(t) = v(t)i(t)$ across any two-terminal element, circuit theory enforces the **Passive Sign Convention (PSC)**:
@@ -323,6 +327,10 @@ Formulated by Gustav Kirchhoff in 1845, **Kirchhoff's Current Law (KCL)** and **
 
 * **Statement:** Based on **conservation of energy** (conservative electrostatic field $\oint \mathbf{E}\cdot d\mathbf{l} = 0$), the algebraic sum of all branch voltages around any closed loop in a network is zero at every instant $t$:
   $$\sum_{k=1}^{m} v_k(t) = 0 \qquad \Longleftrightarrow \qquad \sum v_{\text{rises}}(t) = \sum v_{\text{drops}}(t)$$
+
+
+![Figure 1.18](./assets/Figure-1.18.png)
+> *Figure 1.18: Visual KCL node-junction arrow balance ($\\sum I_{\\text{in}} = \\sum I_{\\text{out}}$) and KVL closed-loop walk ($\\sum V_{\\text{rise}} = \\sum V_{\\text{drop}}$).*
 
 ### 1.5.3 Voltage and current division
 

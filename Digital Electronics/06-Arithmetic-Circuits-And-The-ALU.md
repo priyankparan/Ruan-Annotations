@@ -175,6 +175,10 @@ such that $X + Y + Z = S + C$ (with $C_0 = 0$). Only after a tree of CSAs reduce
 | **Parallel-Prefix (Kogge-Stone)** | $\mathcal{O}(\log_2 n)$ | $\mathcal{O}(n \log_2 n)$ | High wire congestion | Ultra-high-frequency $64$-bit microprocessors | 
 | **Carry-Save (CSA)** | $\mathcal{O}(1)$ per stage | $\mathcal{O}(n)$ | Zero horizontal carry wires | Multi-operand addition & multiplier reduction trees | 
 
+
+![Figure 6.8](./assets/Figure-6.8.png)
+> *Figure 6.8: Step-by-step carry ripple propagation from LSB to MSB ($C_0 \\to C_1 \\to C_2 \\to C_3 \\to C_4$) in a 4-bit ripple-carry adder.*
+
 ## 6.2 Multiplication
 
 Multiplying an $n$-bit multiplicand $A$ by an $m$-bit multiplier $B$ produces an $(n + m)$-bit product $P = A \times B$ by generating $m$ shifted partial products and summing them.

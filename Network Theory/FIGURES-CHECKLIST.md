@@ -2,9 +2,9 @@
 
 Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 56 / 161 figures ready in `assets/`
+**Progress:** 56 / 164 figures ready in `assets/`
 
-## [1. Basic Network Concepts](./01-Basic-Network-Concepts.md) (16 figures)
+## [1. Basic Network Concepts](./01-Basic-Network-Concepts.md) (18 figures)
 
 - [x] **Figure 1.1** (`assets/Figure-1.1.png`) — Passive sign convention across a two-terminal network element showing (a) power absorption ($p = vi > 0$ when current enters the $+$ terminal) and (b) power delivery ($p = vi < 0$), alongside basic network topology definitions (node, branch, loop, and mesh).
 - [x] **Figure 1.2** (`assets/Figure-1.2.png`) — Terminal symbols, passive-sign-convention $v\text{-}i$ constitutive relations, and linear $v\text{-}i$, $\lambda\text{-}i$, and $q\text{-}v$ characteristic curves for (a) resistor $R$, (b) inductor $L$, and (c) capacitor $C$.
@@ -22,6 +22,8 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 1.14** (`assets/Figure-1.14.png`) — Classification $v$-$i$ characteristic curves comparing linear vs. nonlinear elements and bilateral vs. unilateral elements.
 - [ ] **Figure 1.15** (`assets/Figure-1.15.png`) — Step-by-step series-parallel and ladder resistance reduction compressing a multi-loop resistive network down to a single equivalent resistance $R_{eq}$.
 - [ ] **Figure 1.16** (`assets/Figure-1.16.png`) — Lumped $R, L, C$ element model versus a distributed transmission-line model divided into differential $\\Delta x$ sections with per-unit-length $R', L', G', C'$.
+- [ ] **Figure 1.17** (`assets/Figure-1.17.png`) — Beginner intuition: conventional current versus electron flow, voltage as potential difference ($V_{AB} = V_A - V_B$), and reference ground node ($0\\text{ V}$).
+- [ ] **Figure 1.18** (`assets/Figure-1.18.png`) — Visual KCL node-junction arrow balance ($\\sum I_{\\text{in}} = \\sum I_{\\text{out}}$) and KVL closed-loop walk ($\\sum V_{\\text{rise}} = \\sum V_{\\text{drop}}$).
 
 ## [2. Network Theorems (DC Circuits)](./02-Network-Theorems-DC-Circuits.md) (13 figures)
 
@@ -39,7 +41,7 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 2.12** (`assets/Figure-2.12.png`) — Tellegen's theorem branch-power conservation ($\sum v_k i_k = 0$) illustrated on a 4-branch directed network obeying KCL and KVL.
 - [ ] **Figure 2.13** (`assets/Figure-2.13.png`) — Thévenin equivalent of a linear network containing only dependent sources and resistors ($V_{th} = 0$, $R_{th} = v_t / i_t$ measured via external test source).
 
-## [3. Single-Phase AC Circuits](./03-Single-Phase-AC-Circuits.md) (12 figures)
+## [3. Single-Phase AC Circuits](./03-Single-Phase-AC-Circuits.md) (13 figures)
 
 - [x] **Figure 3.1** (`assets/Figure-3.1.png`) — Sinusoidal waveform $v(t) = V_m \cos(\omega t + \theta_v)$ and $i(t) = I_m \cos(\omega t + \theta_i)$ in the time domain alongside their stationary complex-plane phasor diagram showing phase angle $\Delta\theta = \theta_v - \theta_i$.
 - [x] **Figure 3.2** (`assets/Figure-3.2.png`) — Time-domain waveforms and phasor diagrams for sinusoidal steady-state excitation of (a) an ideal resistor ($\mathbf{V}_R$ in phase with $\mathbf{I}$), (b) an ideal inductor ($\mathbf{V}_L$ leads $\mathbf{I}$ by $90^\circ$), and (c) an ideal capacitor ($\mathbf{V}_C$ lags $\mathbf{I}$ by $90^\circ$).
@@ -53,6 +55,7 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 3.10** (`assets/Figure-3.10.png`) — Combined series-parallel AC impedance network reduced step-by-step into an equivalent impedance $Z_{eq}$ with corresponding branch-current and node-voltage phasors.
 - [ ] **Figure 3.11** (`assets/Figure-3.11.png`) — AC mesh and nodal phasor analysis of a circuit containing a dependent source and mutual coupling.
 - [ ] **Figure 3.12** (`assets/Figure-3.12.png`) — Generation of single-phase sinusoidal EMF $e(t) = E_m \\sin(\\omega t)$ by a loop rotating at angular velocity $\\omega$ inside a uniform magnetic field.
+- [ ] **Figure 3.13** (`assets/Figure-3.13.png`) — Beginner guide to phase lead versus lag on sinusoidal waveforms (identifying which peak occurs earlier in time) and $0^\\circ$, $90^\\circ$, and $180^\\circ$ phase shifts.
 
 ## [4. Resonance](./04-Resonance.md) (12 figures)
 

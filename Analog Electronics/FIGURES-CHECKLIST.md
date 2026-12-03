@@ -2,9 +2,9 @@
 
 Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 134 / 197 figures ready in `assets/`
+**Progress:** 134 / 200 figures ready in `assets/`
 
-## [1. Diode Fundamentals for Circuit Analysis](./01-Diode-Fundamentals-for-Circuit-Analysis.md) (13 figures)
+## [1. Diode Fundamentals for Circuit Analysis](./01-Diode-Fundamentals-for-Circuit-Analysis.md) (14 figures)
 
 - [x] **Figure 1.1** (`assets/Figure-1.1.png`) — Diode circuit symbol (anode $A$ and cathode $K$) alongside the complete piecewise terminal $I\text{-}V$ characteristic curve showing the forward-bias region ($V_D > 0$, sharp rise past $V_\gamma$), the reverse-bias leakage region ($-V_{BR} < V_D < 0$, current $\approx -I_S$), and the reverse breakdown region ($V_D \le -V_{BR}$).
 - [x] **Figure 1.2** (`assets/Figure-1.2.png`) — Effect of temperature on the PN junction $I\text{-}V$ characteristic for $T_2 > T_1$: in forward bias, the curve shifts leftward by approximately $-2\text{ mV}/^\circ\text{C}$ at constant current; in reverse bias, the saturation current increases downward as $I_S$ doubles roughly every $10^\circ\text{C}$.
@@ -19,6 +19,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [ ] **Figure 1.11** (`assets/Figure-1.11.png`) — Graphical interpretation of small-signal dynamic resistance $r_d = (dI_D/dV_D)^{-1}$ as the inverse slope of the tangent line at the operating $Q$-point.
 - [ ] **Figure 1.12** (`assets/Figure-1.12.png`) — Multi-diode network solved by the method of assumed states, showing ON/OFF diode replacements and node-voltage verification.
 - [ ] **Figure 1.13** (`assets/Figure-1.13.png`) — Shockley diode equation $I_D = I_S(e^{V_D/(nV_T)} - 1)$ plotted on linear and semi-log axes comparing ideality factors $n = 1$ (diffusion) and $n = 2$ (recombination).
+- [ ] **Figure 1.14** (`assets/Figure-1.14.png`) — Physical PN-junction depletion-layer intuition: depletion barrier narrowing under forward bias versus widening under reverse bias.
 
 ## [2. Special-Purpose Diodes](./02-Special-Purpose-Diodes.md) (8 figures)
 
@@ -138,7 +139,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [ ] **Figure 12.7** (`assets/Figure-12.7.png`) — Enhancement MOSFET drain-feedback bias circuit ($R_G$ from drain to gate) and constant-current-source biasing topology.
 - [ ] **Figure 12.8** (`assets/Figure-12.8.png`) — Graphical $Q$-point solution for a JFET self-bias circuit at the intersection of Shockley's square-law curve and the bias line $V_{GS} = -I_D R_S$.
 
-## [13. BJT Single-Stage Amplifiers](./13-BJT-Single-Stage-Amplifiers.md) (8 figures)
+## [13. BJT Single-Stage Amplifiers](./13-BJT-Single-Stage-Amplifiers.md) (9 figures)
 
 - [x] **Figure 13.1** (`assets/Figure-13.1.png`) — Common-Emitter (CE) voltage-divider amplifier with unbypassed emitter resistor $R_E$: (a) complete schematic with coupling capacitors $C_{C1}, C_{C2}$, and (b) midband small-signal equivalent circuit using the T model (or hybrid-$\pi$ model) showing $R_B = R_1 \parallel R_2$ and total AC collector load $R'_L = R_C \parallel R_L$.
 - [x] **Figure 13.2** (`assets/Figure-13.2.png`) — Common-Emitter amplifier with bypassed emitter resistor ($C_E$ across $R_E$): (a) circuit schematic, and (b) midband hybrid-$\pi$ small-signal equivalent circuit showing emitter tied to AC ground and $r_o$ in parallel with $R_C \parallel R_L$.
@@ -148,6 +149,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 13.6** (`assets/Figure-13.6.png`) — Comparison of the DC load line (slope $-1/R_{\text{dc}}$) and the steeper AC load line (slope $-1/R_{\text{ac}}$) intersecting at the Q-point $(V_{CEQ}, I_{CQ})$, illustrating asymmetric clipping when $Q$ is not centered on the AC load line and optimal Q-point placement for maximum unclipped peak swing.
 - [ ] **Figure 13.7** (`assets/Figure-13.7.png`) — DC-to-AC small-signal equivalent construction: shorting DC voltage sources, opening DC current sources, and shorting coupling/bypass capacitors.
 - [ ] **Figure 13.8** (`assets/Figure-13.8.png`) — Small-signal hybrid-$\\pi$ equivalent circuits for Common-Emitter (CE), Common-Collector (CC), and Common-Base (CB) amplifiers showing $R_{in}, R_{out}, A_v$.
+- [ ] **Figure 13.9** (`assets/Figure-13.9.png`) — Common-Emitter amplifier input sine wave versus $180^\\circ$ phase-inverted amplified output riding on $V_{CEQ}$, illustrating cutoff and saturation clipping.
 
 ## [14. MOSFET Single-Stage Amplifiers](./14-MOSFET-Single-Stage-Amplifiers.md) (5 figures)
 
@@ -259,7 +261,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [ ] **Figure 23.8** (`assets/Figure-23.8.png`) — Op-amp transimpedance (current-to-voltage) converter and voltage-to-current converter (floating-load and Howland current pump).
 - [ ] **Figure 23.9** (`assets/Figure-23.9.png`) — Ideal op-amp virtual short ($v_+ \\approx v_-$) and virtual ground ($v_- = 0$) nodal analysis in inverting and non-inverting configurations.
 
-## [24. Nonlinear Op-Amp Circuits, Comparators, and Waveform Generators](./24-Nonlinear-Op-Amp-Circuits-Comparators-and-Waveform-Generators.md) (11 figures)
+## [24. Nonlinear Op-Amp Circuits, Comparators, and Waveform Generators](./24-Nonlinear-Op-Amp-Circuits-Comparators-and-Waveform-Generators.md) (12 figures)
 
 - [x] **Figure 24.1** (`assets/Figure-24.1.png`) — Open-loop op-amp comparators: (a) non-inverting zero-crossing detector and voltage comparator with reference* $V_{\text{ref}}$*, (b) ideal step-like voltage transfer characteristic (*$v_o$ *vs.* $v_{\text{in}}$*), and (c) noise-induced multiple false transitions around* $V_{\text{ref}}$ *in a zero-hysteresis comparator.
 - [x] **Figure 24.2** (`assets/Figure-24.2.png`) — Regenerative Schmitt trigger circuits and hysteresis transfer characteristics (*$v_o$ *vs.* $v_{\text{in}}$*): (a) inverting Schmitt trigger with grounded reference showing clockwise hysteresis loop, and (b) non-inverting Schmitt trigger showing counter-clockwise hysteresis loop.
@@ -272,3 +274,4 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [ ] **Figure 24.9** (`assets/Figure-24.9.png`) — Op-amp window detector using two comparators and diode/logic ORing to detect whether $V_{in}$ lies inside $[V_L, V_H]$.
 - [ ] **Figure 24.10** (`assets/Figure-24.10.png`) — Op-amp monostable multivibrator (one-shot) circuit and trigger/capacitor/output timing waveforms.
 - [ ] **Figure 24.11** (`assets/Figure-24.11.png`) — Precision op-amp peak detector and precision active diode clamper eliminating the $0.7\\text{ V}$ diode drop error.
+- [ ] **Figure 24.12** (`assets/Figure-24.12.png`) — Open-loop op-amp comparator intuition showing output snapping cleanly to $+V_{\\text{sat}}$ when $V_+ > V_-$ and $-V_{\\text{sat}}$ when $V_+ < V_-$.

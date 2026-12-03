@@ -107,6 +107,10 @@ $$v(t) = V_m \cos(\omega t + \theta_v), \qquad i(t) = I_m \cos(\omega t + \theta
 
 ---
 
+
+![Figure 3.13](./assets/Figure-3.13.png)
+> *Figure 3.13: Beginner guide to phase lead versus lag on sinusoidal waveforms (identifying which peak occurs earlier in time) and $0^\\circ$, $90^\\circ$, and $180^\\circ$ phase shifts.*
+
 ## 3.2 Phasor Representation
 
 Introduced by Charles Proteus Steinmetz in 1893, the **phasor transform** maps steady-state sinusoidal time functions of a single frequency $\omega$ into stationary complex numbers in the complex plane.

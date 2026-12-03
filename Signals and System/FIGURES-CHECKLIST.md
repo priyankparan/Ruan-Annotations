@@ -1,10 +1,10 @@
-# Figures Checklist — Signals and Systems
+# Figures Checklist — Signals and System
 
-Tracks all figures referenced across Signals and Systems notes (`assets/Figure-X.Y.png`).
+Tracks all figures referenced across Signals and System notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 0 / 158 figures ready in `assets/`
+**Progress:** 0 / 160 figures ready in `assets/`
 
-## [Chapter 1: Signals](./01-Signals.md) (22 figures)
+## [Chapter 1: Signals](./01-Signals.md) (23 figures)
 
 - [ ] **Figure 1.1** (`assets/Figure-1.1.png`) — A continuous-time signal x(t), the sampled discrete-time signal x[n], and the quantised digital signal.
 - [ ] **Figure 1.2** (`assets/Figure-1.2.png`) — Graphical (stem) representation of the sequence x[n] = {1, 2, 3, 2, 1}.
@@ -28,6 +28,7 @@ Tracks all figures referenced across Signals and Systems notes (`assets/Figure-X
 - [ ] **Figure 1.20** (`assets/Figure-1.20.png`) — A periodic CT waveform with its fundamental period T0 marked, and a non-periodic signal for comparison.
 - [ ] **Figure 1.21** (`assets/Figure-1.21.png`) — Examples of causal, anti-causal and non-causal signals.
 - [ ] **Figure 1.22** (`assets/Figure-1.22.png`) — A signal x(t) decomposed into its even part xe(t) and odd part xo(t).
+- [ ] **Figure 1.23** (`assets/Figure-1.23.png`) — Side-by-side beginner comparison of Continuous-Time $x(t)$, Discrete-Time $x[n]$ (sampled in time), and Digital (sampled and amplitude-quantized) signals.
 
 ## [Chapter 2: Systems](./02-Systems.md) (10 figures)
 
@@ -112,7 +113,7 @@ Tracks all figures referenced across Signals and Systems notes (`assets/Figure-X
 - [ ] **Figure 6.13** (`assets/Figure-6.13.png`) — Unit step response $s(t) = (1 - e^{-t/(RC)})u(t)$ of a first-order RC low-pass filter, marking $t_{10\%} \approx 0.105 RC$, $t_{90\%} \approx 2.303 RC$, and the rise time $t_r = t_{90\%} - t_{10\%} \approx 2.2 RC$.
 - [ ] **Figure 6.14** (`assets/Figure-6.14.png`) — Ideal brick-wall versus practical realizable magnitude $|H(j\\omega)|$ and linear-phase responses for LPF, HPF, BPF, and BSF systems.
 
-## [Chapter 7: Convolution and Correlation of Signals](./07-Convolution-and-Correlation.md) (12 figures)
+## [Chapter 7: Convolution and Correlation of Signals](./07-Convolution-and-Correlation.md) (13 figures)
 
 - [ ] **Figure 7.1** (`assets/Figure-7.1.png`) — (a) Block diagram of a continuous-time LTI system with input x(t), impulse response h(t), and output y(t) = x(t) * h(t). (b) Physical intuition: x(t) is decomposed into weighted shifted impulses x(τ)δ(t − τ)dτ, each producing a scaled, shifted impulse response x(τ)h(t − τ)dτ whose superposition forms y(t).
 - [ ] **Figure 7.2** (`assets/Figure-7.2.png`) — System-level meaning of convolution properties: (a) Cascade connection (associative & commutative) with h_eq(t) = h_1(t) * h_2(t); (b) Parallel connection (distributive) with h_eq(t) = h_1(t) + h_2(t).
@@ -126,6 +127,7 @@ Tracks all figures referenced across Signals and Systems notes (`assets/Figure-X
 - [ ] **Figure 7.10** (`assets/Figure-7.10.png`) — (a) Graphical contrast: convolution folds x_2 before shifting, whereas cross-correlation shifts x_2 without folding. (b) Realizing cross-correlation R_12(t) as an LTI matched filter with impulse response h(t) = x_2*(−t).
 - [ ] **Figure 7.11** (`assets/Figure-7.11.png`) — Detecting a periodic signal in noise: (a) noisy received signal r(t) = s(t) + n(t) where s(t) is buried; (b) autocorrelation R_rr(τ) showing a large noise spike at τ = 0 that decays for |τ| > τ_c, leaving periodic R_ss(τ); (c) cross-correlation R_{r, s_ref}(τ) completely suppressing the noise across all τ, including τ = 0.
 - [ ] **Figure 7.12** (`assets/Figure-7.12.png`) — Extraction of a signal from noise by filtering: (a) PSDs S_s(ω) and S_n(ω) with an overlaid extraction filter |H(ω)|² (lowpass/Wiener) passing the signal band and attenuating out-of-band noise; (b) LTI extraction block diagram producing the cleaned waveform ŝ(t) ≈ s(t).
+- [ ] **Figure 7.13** (`assets/Figure-7.13.png`) — Step-by-step beginner graphical convolution of two rectangular pulses (flip, shift, multiply, integrate) across $t < 0$, partial overlap, full overlap, and exit.
 
 ## [Chapter 8: Sampling](./08-Sampling.md) (13 figures)
 

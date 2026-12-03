@@ -143,6 +143,10 @@ Write the values in braces in order. An **up-arrow ($\uparrow$)** marks the samp
 
 ---
 
+
+![Figure 1.23](./assets/Figure-1.23.png)
+> *Figure 1.23: Side-by-side beginner comparison of Continuous-Time $x(t)$, Discrete-Time $x[n]$ (sampled in time), and Digital (sampled and amplitude-quantized) signals.*
+
 ## 1.3 Elementary Signals
 
 These are the standard "building blocks"; most practical signals are combinations of them.

@@ -2,7 +2,7 @@
 
 Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 79 / 115 figures ready in `assets/`
+**Progress:** 79 / 117 figures ready in `assets/`
 
 ## [1. Number Systems and Codes](./01-Number-Systems-And-Codes.md) (9 figures)
 
@@ -16,7 +16,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [ ] **Figure 1.8** (`assets/Figure-1.8.png`) — Positional radix-weight expansion ($d_n r^n + \\dots + d_0 r^0 + d_{-1} r^{-1}$) and repeated-division / repeated-multiplication base conversion diagram.
 - [ ] **Figure 1.9** (`assets/Figure-1.9.png`) — 4-bit two's-complement number wheel showing wrap-around arithmetic and signed overflow detection when carry-in differs from carry-out of the MSB.
 
-## [2. Boolean Algebra and Logic Gates](./02-Boolean-Algebra-And-Logic-Gates.md) (6 figures)
+## [2. Boolean Algebra and Logic Gates](./02-Boolean-Algebra-And-Logic-Gates.md) (7 figures)
 
 - [x] **Figure 2.1** (`assets/Figure-2.1.png`) — Schematic symbol and internal switch-equivalent model of active-high and active-low tri-state buffers, plus a shared tri-state bus where mutually exclusive enable signals prevent bus contention.
 - [x] **Figure 2.2** (`assets/Figure-2.2.png`) — Complete comparison chart of standard logic gates (Buffer, NOT, AND, OR, NAND, NOR, XOR, XNOR, Tri-State Buffer) showing Distinctive-Shape symbols, IEEE/IEC Rectangular symbols, algebraic expressions, and truth tables.
@@ -24,6 +24,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 2.4** (`assets/Figure-2.4.png`) — Synthesis of NOT, AND, and OR primitives using only 2-input NAND gates (top row) and only 2-input NOR gates (bottom row).
 - [x] **Figure 2.5** (`assets/Figure-2.5.png`) — Gate timing diagram showing input waveform $A(t)$ and delayed, finite-slope inverter output waveform $Y(t)$ with $50\%$ voltage crossing points defining $t_{pHL}$ and $t_{pLH}$, as well as $10\%\text{--}90\%$ rise ($t_r$) and fall ($t_f$) transition times.
 - [ ] **Figure 2.6** (`assets/Figure-2.6.png`) — Canonical Sum-of-Products (minterm $m_i$) and Product-of-Sums (maxterm $M_i$) two-level gate realizations derived directly from a truth table.
+- [ ] **Figure 2.7** (`assets/Figure-2.7.png`) — Beginner gate reference showing IEEE symbol, Boolean expression, truth table, and input/output timing waveform side-by-side for NOT, AND, OR, NAND, NOR, XOR, and XNOR.
 
 ## [3. Simplification and Minimization](./03-Simplification-And-Minimization.md) (7 figures)
 
@@ -59,7 +60,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [ ] **Figure 5.8** (`assets/Figure-5.8.png`) — Even/odd parity generator and checker circuit constructed from a cascaded XOR gate tree.
 - [ ] **Figure 5.9** (`assets/Figure-5.9.png`) — Static-1 and static-0 combinational logic hazards (glitches) caused by unequal path delays and elimination via redundant consensus prime implicants.
 
-## [6. Arithmetic Circuits and the ALU](./06-Arithmetic-Circuits-And-The-ALU.md) (7 figures)
+## [6. Arithmetic Circuits and the ALU](./06-Arithmetic-Circuits-And-The-ALU.md) (8 figures)
 
 - [x] **Figure 6.1** (`assets/Figure-6.1.png`) — Four-bit Carry-Lookahead Adder (CLA) architecture showing the local $P_i/G_i$ generator array, two-level Carry-Lookahead Logic block, and final sum XOR gates.
 - [x] **Figure 6.2** (`assets/Figure-6.2.png`) — Comparison of 8-bit Parallel-Prefix Adder graphs: Kogge-Stone topology (minimum depth, dense wiring) versus Brent-Kung topology (minimum area and wiring, deeper tree).
@@ -68,6 +69,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [ ] **Figure 6.5** (`assets/Figure-6.5.png`) — IEEE-754 single-precision floating-point bit layout (sign, 8-bit exponent, 23-bit mantissa) and normalized floating-point adder datapath.
 - [ ] **Figure 6.6** (`assets/Figure-6.6.png`) — Iterative restoring binary divider datapath (dividend/quotient shift register, divisor register, and trial subtractor).
 - [ ] **Figure 6.7** (`assets/Figure-6.7.png`) — Logarithmic barrel shifter (mux-stage shift-by-1/2/4) and 4-to-2 priority encoder datapath blocks.
+- [ ] **Figure 6.8** (`assets/Figure-6.8.png`) — Step-by-step carry ripple propagation from LSB to MSB ($C_0 \\to C_1 \\to C_2 \\to C_3 \\to C_4$) in a 4-bit ripple-carry adder.
 
 ## [7. Latches and Flip-Flops](./07-Latches-And-Flip-Flops.md) (5 figures)
 

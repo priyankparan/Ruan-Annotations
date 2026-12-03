@@ -218,6 +218,10 @@ $$\mathcal{E}_{\text{bi}}(x) = +\frac{D_p}{\mu_p}\frac{1}{p_0(x)}\frac{dp_0(x)}{
 
 ---
 
+
+![Figure 4.7](./assets/Figure-4.7.png)
+> *Figure 4.7: Particle-level intuition of Drift (carriers accelerated by $\\vec{\\mathcal{E}}$ with random lattice collisions) versus Diffusion (carriers spreading from high to low concentration).*
+
 ## 4.3 Measurements of Transport Properties
 
 ### 4.3.1 Four-point probe resistivity measurement
