@@ -232,6 +232,10 @@ Consider a Common-Source NMOS amplifier $M_1$ loaded by a PMOS current-source lo
 
 ---
 
+
+![Figure 20.9](./assets/Figure-20.9.png)
+> *Figure 20.9: Common-source / common-emitter IC amplifier using a $p$-type current-mirror active load to achieve high single-stage gain $A_v = -g_m(r_{o1} \\parallel r_{o2})$.*
+
 ## 20.10 Constant-Current Source Steering Networks in Analog ICs
 
 A complete analog IC (such as an operational amplifier) contains dozens of differential pairs, active loads, level shifters, and output stages that all require tailored DC bias currents. A **current-steering network** distributes a single master reference current $I_{\text{REF}}$ across the entire chip using multiple matched mirror branches.

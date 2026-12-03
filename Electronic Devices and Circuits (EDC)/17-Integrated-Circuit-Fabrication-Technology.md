@@ -79,6 +79,10 @@ Complete IC fabrication divides cleanly into **three sequential manufacturing ph
 2. **Middle-of-Line (MOL / MEOL):** Formation of self-aligned silicides ($\text{NiSi}$), pre-metal dielectric (PMD) planarization, and local tungsten ($\text{W}$) contact plugs connecting individual transistor gates, sources, and drains up to the first metal layer.
 3. **Back-End-of-Line (BEOL):** Sequential deposition, patterning, and CMP planarization of $8\text{ to }15+$ stacked layers of copper ($\text{Cu}$) interconnect wires and vias embedded in low-$\kappa$ dielectrics, terminating in top bond pads and passivation layers.
 
+
+![Figure 17.9](./assets/Figure-17.9.png)
+> *Figure 17.9: Planar silicon IC fabrication cycle: thermal oxidation, photolithography exposure, plasma/wet etching, ion implantation, and rapid thermal annealing.*
+
 ## 17.2 Oxidation
 
 Thermal oxidation converts single-crystal silicon directly into amorphous **silicon dioxide ($\text{SiO}_2$)** at $800\text{–}1200^\circ\text{C}$. Because $\text{SiO}_2$ has a lower molecular density than crystalline $\text{Si}$, growing an oxide layer of thickness $x_o$ consumes $0.44\, x_o$ of underlying silicon, shifting the $\text{Si/SiO}_2$ interface inward into pristine bulk silicon.

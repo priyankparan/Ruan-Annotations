@@ -74,6 +74,10 @@ When negative feedback is connected from the output $v_o$ back to the **invertin
    * **Virtual Short:** The inverting node ($v_-$) tracks the non-inverting node ($v_+$) in voltage without drawing any current between them (unlike a physical short circuit).
    * **Virtual Ground:** Whenever the non-inverting terminal is tied directly to ground ($v_+ = 0\text{ V}$), negative feedback forces $v_- = 0\text{ V}$ as well—creating a **virtual ground** at the inverting node ($i_- = 0$, $v_- = 0$).
 
+
+![Figure 23.9](./assets/Figure-23.9.png)
+> *Figure 23.9: Ideal op-amp virtual short ($v_+ \\approx v_-$) and virtual ground ($v_- = 0$) nodal analysis in inverting and non-inverting configurations.*
+
 ## 23.3 Inverting Amplifier: Gain, Input Impedance, Output Impedance
 
 In the **inverting amplifier**, the input signal $v_{\text{in}}$ is applied through input resistor $R_1$ to the inverting ($-$) terminal, a feedback resistor $R_f$ connects the output $v_o$ back to the inverting terminal, and the non-inverting ($+$) terminal is grounded ($v_+ = 0\text{ V}$).

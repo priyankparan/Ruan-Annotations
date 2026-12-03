@@ -234,4 +234,8 @@ $$\text{BW}_n = \text{BW}_1 \sqrt{2^{1/n} - 1}$$
 
 ---
 
+![Figure 22.7](./assets/Figure-22.7.png)
+> *Figure 22.7: Bandwidth shrinkage in $n$ synchronously tuned cascaded stages showing progressive narrowing of $\\text{BW}_n = \\text{BW}_1 \\sqrt{2^{1/n}-1}$.*
+
+
 [[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[21-Sinusoidal-Oscillators|← Previous]] | [[23-Operational-Amplifier-Fundamentals-and-Linear-IC-Applications|Next →]] | [[CHEATSHEET|Cheat Sheet]]

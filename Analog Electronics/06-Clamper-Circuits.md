@@ -154,6 +154,10 @@ In steady state, a clamper operates under **charge-balance equilibrium** over ev
 
 ---
 
+
+![Figure 6.7](./assets/Figure-6.7.png)
+> *Figure 6.7: Clamper capacitor fast charging path ($\\tau_c = R_f C$) when diode conducts versus slow discharging path ($\\tau_d = R_L C \\gg T$) when diode is off.*
+
 ## 6.6 Effect of Diode Forward Drop on the Clamped Level
 
 When the diode is modeled with its constant forward threshold drop $V_\gamma$ ($\approx 0.7\text{ V}$ for Silicon) instead of an ideal short circuit, the diode stops conducting as soon as its forward voltage drops below $V_\gamma$.

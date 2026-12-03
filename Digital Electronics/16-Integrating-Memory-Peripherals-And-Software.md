@@ -204,4 +204,8 @@ Because embedded SoCs lack desktop monitors and keyboards, processors integrate 
 
 ---
 
+![Figure 16.4](./assets/Figure-16.4.png)
+> *Figure 16.4: Embedded system boot sequence from reset vector in Boot ROM through C runtime startup to main application execution in SRAM.*
+
+
 [[INDEX|← Syllabus]] | [[15-Designing-A-CPU|← Previous]] | [[17-Advanced-Microarchitecture|Next →]]

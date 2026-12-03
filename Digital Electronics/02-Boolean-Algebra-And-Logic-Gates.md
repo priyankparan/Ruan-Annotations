@@ -391,6 +391,10 @@ $$f(x_1, \dots, x_n) = 1 \iff \sum_{i=1}^{n} w_i x_i \ge T$$
 
 ---
 
+
+![Figure 2.6](./assets/Figure-2.6.png)
+> *Figure 2.6: Canonical Sum-of-Products (minterm $m_i$) and Product-of-Sums (maxterm $M_i$) two-level gate realizations derived directly from a truth table.*
+
 ## 2.5 Functional Completeness and Universal Gates
 
 A set of logical operators $\mathcal{G}$ is **functionally complete** (or **universal**) if *every* Boolean function of any number of variables can be constructed using only gates from $\mathcal{G}$.

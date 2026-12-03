@@ -169,6 +169,10 @@ Typically $\chi \approx 0.1 \text{ to } 0.3$. When the body is tied directly to 
 
 ---
 
+
+![Figure 10.7](./assets/Figure-10.7.png)
+> *Figure 10.7: MOSFET body effect showing threshold voltage $V_{TH}$ increasing with reverse source-to-body voltage $V_{SB}$ and shifting the $I_D$-$V_{GS}$ curve right.*
+
 ## 10.6 MOSFET Small-Signal Models (Hybrid-$\pi$ and T Models)
 
 For small AC signals ($|v_{gs}| \ll 2 V_{OV}$) superimposed on a saturation DC bias point $Q(I_{DQ}, V_{GSQ}, V_{DSQ})$, the MOSFET is modeled by linear small-signal circuits identical in form for both NMOS and PMOS.

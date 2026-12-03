@@ -84,6 +84,10 @@ Capacitors serve two distinct frequency-selective roles that decouple the DC bia
 
 ---
 
+
+![Figure 13.7](./assets/Figure-13.7.png)
+> *Figure 13.7: DC-to-AC small-signal equivalent construction: shorting DC voltage sources, opening DC current sources, and shorting coupling/bypass capacitors.*
+
 ## 13.3 Common Emitter (CE) Amplifier with Unbypassed Emitter Resistor
 
 In a **Common Emitter (CE) amplifier**, the AC input signal is applied to the **base**, the amplified AC output is taken from the **collector**, and the **emitter** serves as the common terminal. When the emitter resistor $R_E$ is **unbypassed** (or partially bypassed, leaving an unbypassed segment $R_E$ in the AC path), the circuit exhibits **series-series current-sampling negative feedback (emitter degeneration)**.
@@ -242,6 +246,10 @@ To unify all three single-stage BJT configurations under a single systematic fra
    This universal identity holds for **every** linear amplifier topology (CE, CC, CB, and FET stages) and provides an immediate cross-check between $A_v$, $A_i$, and $R_{\text{in}}$.
 
 ---
+
+
+![Figure 13.8](./assets/Figure-13.8.png)
+> *Figure 13.8: Small-signal hybrid-$\\pi$ equivalent circuits for Common-Emitter (CE), Common-Collector (CC), and Common-Base (CB) amplifiers showing $R_{in}, R_{out}, A_v$.*
 
 ## 13.8 Loaded Voltage Gain vs Open-Circuit Voltage Gain
 

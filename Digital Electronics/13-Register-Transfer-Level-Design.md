@@ -121,6 +121,10 @@ Shift micro-operations transfer shifted register contents either back into the s
 | $R \leftarrow \text{cil } R$ | **Circular Shift (Rotate) Left** | $R(i) \leftarrow R(i-1)$ for $i = n-1 \dots 1$; $R(0) \leftarrow R(n-1)$ |
 | $R \leftarrow \text{cir } R$ | **Circular Shift (Rotate) Right** | $R(i) \leftarrow R(i+1)$ for $i = 0 \dots n-2$; $R(n-1) \leftarrow R(0)$ |
 
+
+![Figure 13.5](./assets/Figure-13.5.png)
+> *Figure 13.5: Register-transfer operation ($R_2 \\leftarrow R_1 + R_3$) implemented with edge-triggered registers, tri-state/mux bus routing, and ALU.*
+
 ## 13.2 Datapath and Control Partition [Key]
 
 Every complex digital processor, DSP accelerator, or hardware controller is cleanly partitioned into two interacting subsystems: a **Datapath** (which stores and transforms multi-bit data) and a **Control Unit** (an FSM that sequences the datapath cycle by cycle).
@@ -399,5 +403,9 @@ $$DR \leftarrow M[SP], \quad SP \leftarrow SP - 1, \quad \text{if}(SP == 0) \; E
 
 ![Figure 13.4](./assets/Figure-13.4.png)
 > *Figure 13.4: Finite State Machine with Datapath (FSMD) partitioning showing control signals from FSM to datapath and status flags returning to the controller.*
+
+![Figure 13.6](./assets/Figure-13.6.png)
+> *Figure 13.6: RTL datapath integrating a multi-port register file, ALU, status flags, and control-word multiplexers.*
+
 
 [[INDEX|← Syllabus]] | [[12-Hardware-Description-Languages|← Previous]] | [[14-Instruction-Set-Architecture|Next →]]

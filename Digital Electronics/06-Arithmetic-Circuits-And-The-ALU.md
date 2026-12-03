@@ -306,6 +306,10 @@ High-performance FPUs compute $A / B = A \times (1 / B)$ using multiplicative co
 
 * **Goldschmidt Division:** Simultaneously multiplies numerator $N_0 = A$ and denominator $D_0 = B$ by successive factors $F_i = 2 - D_i$ so $D_i \to 1$ and $N_i \to A/B$ in parallel multiplications.
 
+
+![Figure 6.6](./assets/Figure-6.6.png)
+> *Figure 6.6: Iterative restoring binary divider datapath (dividend/quotient shift register, divisor register, and trial subtractor).*
+
 ## 6.4 Floating-Point Hardware
 
 Floating-point datapaths manipulate IEEE 754 operands $(S, E, F)$ (defined in Section 1.7.2) by unpacking the implicit leading `1` into an explicit $(p + 1)$-bit significand $M = 1.F$.
@@ -501,5 +505,9 @@ $$
 where $d_i = \text{sign}(z_i) \in \{-1, +1\}$ drives the residual angle $z_i \to 0$ (Rotation Mode, yielding $\cos\theta$ and $\sin\theta$) or drives $y_i \to 0$ (Vectoring Mode, yielding magnitude $\sqrt{x_0^2 + y_0^2}$ and phase $\arctan(y_0/x_0)$), scaled by a constant aggregate gain $K = \prod_{i=0}^{n-1} \sqrt{1 + 2^{-2i}} \approx 1.64676$.
 
 ---
+
+![Figure 6.7](./assets/Figure-6.7.png)
+> *Figure 6.7: Logarithmic barrel shifter (mux-stage shift-by-1/2/4) and 4-to-2 priority encoder datapath blocks.*
+
 
 [[INDEX|← Syllabus]] | [[05-Combinational-Circuit-Design|← Previous]] | [[07-Latches-And-Flip-Flops|Next →]]

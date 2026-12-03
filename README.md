@@ -12,9 +12,9 @@ A personal Obsidian study vault for **Electronics and Communication (EC)** engin
 | Subject | Folder | Chapters | Figures | Status |
 |---|---|---:|---:|---|
 | **Signals and Systems** | `Signals and System/` | 12 | 0 (pending) | Notes complete, figures pending |
-| **Analog Electronics** | `Analog Electronics/` | 24 | 134 / 165 PNGs | Notes complete, 31 new figures pending |
-| **Digital Electronics** | `Digital Electronics/` | 19 | 79 / 98 PNGs | Notes complete, 19 new figures pending |
-| **Electronic Devices and Circuits (EDC)** | `Electronic Devices and Circuits (EDC)/` | 18 | 0 / 119 (pending) | Notes complete, figures pending |
+| **Analog Electronics** | `Analog Electronics/` | 24 | 134 / 194 PNGs | Notes complete, 60 new figures pending |
+| **Digital Electronics** | `Digital Electronics/` | 19 | 79 / 115 PNGs | Notes complete, 36 new figures pending |
+| **Electronic Devices and Circuits (EDC)** | `Electronic Devices and Circuits (EDC)/` | 18 | 0 / 127 (pending) | Notes complete, figures pending |
 | **Network Theory** | `Network Theory/` | 15 | 56 / 161 PNGs | Notes complete, 105 new figures pending |
 | **Communications** | `Communications/` | — | — | Planned |
 | **Control Systems** | `Control Systems/` | — | — | Planned |

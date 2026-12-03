@@ -85,6 +85,10 @@ Standard RISC microarchitectures follow an **edge-triggered synchronous clocking
 
 ---
 
+
+![Figure 15.6](./assets/Figure-15.6.png)
+> *Figure 15.6: Core single-cycle CPU building blocks: Program Counter (PC), Instruction Memory, Register File, Sign Extender, ALU, and Data Memory.*
+
 ## 15.2 Single-Cycle Processor
 
 A **single-cycle processor** executes **every instruction from fetch to register write-back in exactly one clock cycle** ($\text{CPI} = 1.0$). Because no hardware resource can be used more than once per instruction, instruction memory, data memory, and ALU/PC adders must all be separate physical blocks.
@@ -414,5 +418,9 @@ A complete microprogrammed control unit comprises four hardware blocks:
 4. **Control Data Register (`CDR` / Pipeline Register):** Latches the fetched microinstruction word to stabilize control lines during the next clock cycle.
 
 ---
+
+![Figure 15.7](./assets/Figure-15.7.png)
+> *Figure 15.7: Exception and interrupt handling hardware showing `EPC` save, `Cause` register encoding, and PC redirection to the trap vector.*
+
 
 [[INDEX|← Syllabus]] | [[14-Instruction-Set-Architecture|← Previous]] | [[16-Integrating-Memory-Peripherals-And-Software|Next →]]

@@ -50,6 +50,10 @@ The ordered pair $Q = (V_{CEQ}, I_{CQ})$ on the Common-Emitter output characteri
 
 ---
 
+
+![Figure 11.8](./assets/Figure-11.8.png)
+> *Figure 11.8: DC load line on BJT output characteristics ($I_C$ vs. $V_{CE}$) showing centered $Q$-point versus cutoff and saturation clipping limits.*
+
 ## 11.2 Fixed-Bias (Base-Bias) Circuit
 
 The **fixed-bias circuit** (or **base-bias circuit**) is the simplest DC biasing configuration, consisting of a single DC supply $V_{CC}$, a base resistor $R_B$, and a collector resistor $R_C$ (with coupling capacitors $C_1, C_2$ treated as open circuits at DC).
@@ -275,6 +279,10 @@ where $\theta_{JA}$ is the **junction-to-ambient thermal resistance** (in $^\cir
 $$\theta_{JA} = \theta_{JC} + \theta_{CS} + \theta_{SA}$$
 
 ---
+
+
+![Figure 11.9](./assets/Figure-11.9.png)
+> *Figure 11.9: Thermal runaway positive-feedback loop linking power dissipation $P_D$, junction temperature $T_J$, reverse saturation current $I_{CBO}$, and collector current $I_C$.*
 
 ## 11.11 Condition to Prevent Thermal Runaway
 

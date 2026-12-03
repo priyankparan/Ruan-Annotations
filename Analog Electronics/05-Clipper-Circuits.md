@@ -225,6 +225,10 @@ Once the VTC ($v_{\text{out}}$ vs $v_{\text{in}}$) is constructed, sketching the
 
 ---
 
+
+![Figure 5.9](./assets/Figure-5.9.png)
+> *Figure 5.9: Step-by-step graphical waveform sketching of a biased clipper output directly from its $V_{out}$ vs. $V_{in}$ transfer characteristic.*
+
 ## 5.10 Clipper with Non-Sinusoidal Inputs (Square, Triangular)
 
 Applying the VTC mapping method to non-sinusoidal periodic waveforms yields clean analytical shapes:

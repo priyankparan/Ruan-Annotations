@@ -206,6 +206,10 @@ If this inequality fails, the device is operating in the **triode (ohmic) region
 
 ---
 
+
+![Figure 12.8](./assets/Figure-12.8.png)
+> *Figure 12.8: Graphical $Q$-point solution for a JFET self-bias circuit at the intersection of Shockley's square-law curve and the bias line $V_{GS} = -I_D R_S$.*
+
 ## 12.9 DC Load Line for FET Circuits
 
 Just as in BJT circuits, applying KVL around the drain-source output loop yields the **FET DC load line** on the $(V_{DS}, I_D)$ output characteristics:

@@ -175,6 +175,10 @@ When diminishing returns and power limits constrain single-thread ILP extraction
 
 ---
 
+
+![Figure 17.5](./assets/Figure-17.5.png)
+> *Figure 17.5: Issue-slot utilization comparing scalar in-order, superscalar, and Simultaneous Multithreading (SMT) pipelines.*
+
 ## 17.4 Speculation and Security
 
 ### 17.4.1 Speculative execution

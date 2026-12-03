@@ -542,4 +542,8 @@ The charge-control equation $i(t) = \frac{Q(t)}{\tau_T} + \frac{dQ(t)}{dt}$ (whe
 
 ---
 
+![Figure 6.9](./assets/Figure-6.9.png)
+> *Figure 6.9: Charge-control stored minority-carrier distribution triangle $Q_p$ in the quasi-neutral $n$-region of a forward-biased $p^+n$ diode.*
+
+
 [[INDEX|← Syllabus]] | [[05-Excess-Carriers-in-Semiconductors|← Previous]] | [[07-Metal-Semiconductor-Junctions-and-Heterojunctions|Next →]]

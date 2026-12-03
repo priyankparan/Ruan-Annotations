@@ -210,6 +210,10 @@ When $R'_L \ll r_o$ and $g_m r_o \gg 1$, these reduce to the familiar approximat
 
 ---
 
+
+![Figure 14.5](./assets/Figure-14.5.png)
+> *Figure 14.5: MOSFET small-signal equivalent circuits for Common-Source (CS), Common-Drain (CD), and Common-Gate (CG) stages including channel-length modulation $r_o$.*
+
 ## 14.7 Comparison of CS, CD, CG Configurations
 
 | Characteristic / Parameter | Common Source (CS) | Common Drain (CD / Source Follower) | Common Gate (CG) |

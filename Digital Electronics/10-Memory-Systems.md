@@ -371,4 +371,8 @@ Synchronous DRAM timing diagrams specify latency sequences in clock cycles—com
 
 ---
 
+![Figure 10.6](./assets/Figure-10.6.png)
+> *Figure 10.6: Hamming $(7,4)$ Error-Correcting Code (ECC) parity-bit layout ($P_1, P_2, P_4$) and syndrome-based single-bit error correction logic.*
+
+
 [[INDEX|← Syllabus]] | [[09-Timing-Synchronization-And-Clocking|← Previous]] | [[11-Programmable-Logic-Devices|Next →]]

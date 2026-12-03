@@ -380,4 +380,8 @@ To analyze an asynchronous or latch-based sequential circuit containing combinat
 
 ---
 
+![Figure 8.7](./assets/Figure-8.7.png)
+> *Figure 8.7: Practical counter and shift-register applications: ripple frequency-divider chain, 4-bit Johnson counter waveform, and PISO/SIPO serial-link conversion.*
+
+
 [[INDEX|← Syllabus]] | [[07-Latches-And-Flip-Flops|← Previous]] | [[09-Timing-Synchronization-And-Clocking|Next →]]

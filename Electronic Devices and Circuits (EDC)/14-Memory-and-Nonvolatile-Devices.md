@@ -99,6 +99,10 @@ Evaluating memory technologies involves a fundamental trade-off among five devic
 
 ---
 
+
+![Figure 14.6](./assets/Figure-14.6.png)
+> *Figure 14.6: Semiconductor memory cell taxonomy comparing 6T SRAM, 1T1C DRAM, floating-gate Flash, and emerging non-volatile MRAM/RRAM cells.*
+
 ## 14.2 Volatile Memory Cells
 
 ### 14.2.1 SRAM cell (device view)

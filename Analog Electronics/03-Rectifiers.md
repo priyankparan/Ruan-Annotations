@@ -312,6 +312,10 @@ $$\eta_r = \frac{\eta_{r,\text{ideal}}}{1 + \frac{R_{\text{int}}}{R_L}}$$
 
 ---
 
+
+![Figure 3.7](./assets/Figure-3.7.png)
+> *Figure 3.7: Effect of transformer winding resistance $R_s$ and diode forward resistance $r_f$ reducing peak and DC rectifier output voltage under load.*
+
 ## 3.13 Rectifier with Resistive Load
 
 When a rectifier drives a **purely resistive load ($R_L$)**, energy is neither stored nor released by the load. Consequently:

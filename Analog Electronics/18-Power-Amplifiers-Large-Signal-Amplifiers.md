@@ -205,6 +205,10 @@ $$P_{Q,\text{total,max}} = \frac{2 V_{CC}^2}{\pi^2 R_L} = \frac{4}{\pi^2} P_{\te
 
 ---
 
+
+![Figure 18.9](./assets/Figure-18.9.png)
+> *Figure 18.9: Class-B power dissipation $P_D$ per transistor versus normalized output voltage swing, peaking at $V_p = 2V_{CC}/\\pi$.*
+
 ## 18.8 Class C Tuned Amplifier: Operation, Resonant Load, High Efficiency ($>80\%$)
 
 A **Class C amplifier** biases the transistor below cutoff so that collector current flows in narrow, periodic pulses lasting less than half a cycle ($\theta_c < 180^\circ$).

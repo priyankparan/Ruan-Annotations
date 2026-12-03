@@ -102,6 +102,10 @@ Metal-Oxide-Semiconductor Field-Effect Transistors (MOSFETs) are four-terminal (
 
 ---
 
+
+![Figure 4.8](./assets/Figure-4.8.png)
+> *Figure 4.8: Ideal pull-up and pull-down switch network model of a logic inverter illustrating static power versus dynamic switching current.*
+
 ## 4.2 CMOS Logic
 
 **Complementary MOS (CMOS)** combines complementary PMOS and NMOS networks so that in every steady logic state, one network is completely ON while the other is completely OFF—eliminating steady-state DC path current between $V_{DD}$ and $\text{GND}$.
@@ -247,6 +251,10 @@ $$P_{\text{static}} = I_{\text{leak}} \, V_{DD}$$
 | **74AUP** | $0.8\text{ V}\text{--}3.6\text{ V}$ | $\approx 3\text{--}5\text{ ns}$ | Low-voltage CMOS | Ultra-low-power portable systems |
 
 ---
+
+
+![Figure 4.9](./assets/Figure-4.9.png)
+> *Figure 4.9: Classic TTL multi-emitter NAND gate schematic and Emitter-Coupled Logic (ECL) differential OR/NOR gate schematic.*
 
 ## 4.4 Electrical Parameters \[Key\]
 

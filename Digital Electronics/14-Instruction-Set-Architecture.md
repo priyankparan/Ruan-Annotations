@@ -119,6 +119,10 @@ flowchart LR
 
 ---
 
+
+![Figure 14.5](./assets/Figure-14.5.png)
+> *Figure 14.5: Stored-program computer organization comparing Von Neumann (unified instruction/data memory) versus Harvard (separate instruction/data buses).*
+
 ## 14.2 Instruction Formats
 
 An **instruction format** defines the bit-field partitioning of a binary machine instruction word so hardware decoders can extract the operation and operand specifiers in parallel.

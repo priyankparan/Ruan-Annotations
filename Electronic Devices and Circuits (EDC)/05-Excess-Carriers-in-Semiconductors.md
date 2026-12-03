@@ -429,4 +429,8 @@ Because the coupled drift-diffusion-Poisson system is strongly nonlinear, closed
 
 ---
 
+![Figure 5.7](./assets/Figure-5.7.png)
+> *Figure 5.7: Coupled system of fundamental semiconductor device equations: Poisson's equation, electron/hole drift-diffusion equations, and continuity equations.*
+
+
 [[INDEX|← Syllabus]] | [[04-Carrier-Transport|← Previous]] | [[06-PN-Junctions|Next →]]

@@ -54,6 +54,10 @@ mindmap
 
 ---
 
+
+![Figure 17.7](./assets/Figure-17.7.png)
+> *Figure 17.7: Canonical single-loop negative feedback block diagram showing forward amplifier $A$, feedback network $\\beta$, summing junction, and loop gain $T = A\\beta$.*
+
 ## 17.2 General Feedback Equation: $A_f = \frac{A}{1 + A\beta}$
 
 Consider the ideal unilateral signal-flow block diagram of a negative feedback system consisting of a **forward (open-loop) amplifier** with transfer gain $A$ and a passive, linear **feedback network** with reverse transmission factor $\beta$.

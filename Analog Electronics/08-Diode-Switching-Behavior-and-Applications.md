@@ -123,6 +123,10 @@ A diode functions as an **electronically controlled two-state switch** whose sta
 
 ---
 
+
+![Figure 8.7](./assets/Figure-8.7.png)
+> *Figure 8.7: Diode-resistor AND and OR logic gate circuits demonstrating diode switching states.*
+
 ## 8.6 Diode OR-ing of Power Sources
 
 **Diode OR-ing** combines two or more independent DC power supplies (e.g., a primary AC-DC adapter $V_1$ and a backup battery $V_2$) to feed a common critical load without allowing either source to back-feed current into the other.
@@ -251,5 +255,9 @@ $$\alpha_T = \frac{dV_D}{dT} \approx -2.0\text{ mV}/^\circ\text{C} \quad (\text{
   which produces an exact **Proportional-To-Absolute-Temperature (PTAT)** voltage independent of $I_S$ and process variations.
 
 ---
+
+![Figure 8.8](./assets/Figure-8.8.png)
+> *Figure 8.8: Linear temperature dependence of forward diode voltage ($dV_D/dT \\approx -2\\text{ mV}/^\\circ\\text{C}$) at constant bias current for temperature sensing.*
+
 
 [[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[07-Zener-Diode-Circuits|← Previous]] | [[09-BJT-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]

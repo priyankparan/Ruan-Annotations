@@ -75,6 +75,10 @@ Because a BJT contains two PN junctions—the **Emitter-Base (EB) junction** and
 
 ---
 
+
+![Figure 9.7](./assets/Figure-9.7.png)
+> *Figure 9.7: BJT four operating regions (Cutoff, Forward Active, Saturation, Reverse Active) mapped by emitter-base and collector-base junction bias polarities.*
+
 ## 9.3 Current Components in a BJT and $\alpha$/$\beta$ Relationships
 
 Consider an NPN transistor biased in the **forward-active mode** ($V_{BE} > 0$, $V_{CB} > 0$).

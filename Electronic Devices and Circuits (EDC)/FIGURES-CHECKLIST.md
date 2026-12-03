@@ -2,7 +2,7 @@
 
 Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 0 / 119 figures ready in `assets/`
+**Progress:** 0 / 127 figures ready in `assets/`
 
 ## [1. Crystal Properties and Growth of Semiconductors](./01-Crystal-Properties-and-Growth-of-Semiconductors.md) (11 figures)
 
@@ -18,7 +18,7 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 1.10** (`assets/Figure-1.10.png`) — Schematic comparison of (a) an ultra-high-vacuum Molecular Beam Epitaxy (MBE) chamber with Knudsen effusion cells, shutters, and RHEED gun, and (b) a cold-wall Metal-Organic Chemical Vapor Deposition (MOCVD) reactor.
 - [ ] **Figure 1.11** (`assets/Figure-1.11.png`) — Critical thickness $h_c$ versus lattice mismatch $|f|$ illustrating the pseudomorphic coherent-strain regime ($h < h_c$) and the plastically relaxed misfit-dislocation regime ($h > h_c$).
 
-## [2. Atoms, Electrons, and Quantum Mechanics](./02-Atoms-Electrons-and-Quantum-Mechanics.md) (6 figures)
+## [2. Atoms, Electrons, and Quantum Mechanics](./02-Atoms-Electrons-and-Quantum-Mechanics.md) (8 figures)
 
 - [ ] **Figure 2.1** (`assets/Figure-2.1.png`) — Quantized energy-level diagram of the hydrogen atom ($E_n = -13.6\text{ eV}/n^2$) showing the Lyman ($n_f = 1$), Balmer ($n_f = 2$), and Paschen ($n_f = 3$) optical emission transitions.
 - [ ] **Figure 2.2** (`assets/Figure-2.2.png`) — Comparison of energy levels $E_n$, wave functions $\psi_n(x)$, and probability densities $|\psi_n(x)|^2$ in (a) an infinite potential well and (b) a finite potential well showing evanescent wave-function penetration into the barriers.
@@ -26,6 +26,8 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 2.4** (`assets/Figure-2.4.png`) — Graphical solution of the Kronig-Penney dispersion equation $f(\alpha a) = P\frac{\sin(\alpha a)}{\alpha a} + \cos(\alpha a) = \cos(ka)$, highlighting allowed energy bands ($|f(\alpha a)| \le 1$) separated by forbidden energy gaps ($|f(\alpha a)| > 1$).
 - [ ] **Figure 2.5** (`assets/Figure-2.5.png`) — Semiconductor $E\text{-}k$ band structure plotted in (a) the extended zone scheme with Bragg-reflection band gaps at $k = \pm n\pi/a$ and (b) the reduced zone scheme folded into the first Brillouin zone $[-\pi/a, +\pi/a]$.
 - [ ] **Figure 2.6** (`assets/Figure-2.6.png`) — Evolution of discrete $3s$ and $3p$ atomic energy levels of $N$ isolated silicon atoms into hybridized $sp^3$ states and finally into the filled valence band ($4N$ states) and empty conduction band ($4N$ states) separated by band gap $E_g$ at equilibrium spacing $a_0$.
+- [ ] **Figure 2.7** (`assets/Figure-2.7.png`) — Photoelectric threshold energy and Bohr atomic energy-level transitions ($E_n = -13.6/n^2\\text{ eV}$) emitting or absorbing discrete photons.
+- [ ] **Figure 2.8** (`assets/Figure-2.8.png`) — Quantum mechanical particle-in-a-1D-infinite-potential-well energy eigenstates $E_n$, wavefunctions $\\psi_n(x)$, and probability densities $|\\psi_n(x)|^2$.
 
 ## [3. Energy Bands and Charge Carriers in Semiconductors](./03-Energy-Bands-and-Charge-Carriers-in-Semiconductors.md) (9 figures)
 
@@ -48,7 +50,7 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 4.5** (`assets/Figure-4.5.png`) — Hall effect geometry in a rectangular bar showing current $I_x$, perpendicular magnetic field $B_z$, Lorentz deflection force $\mathbf{F}_m$, and the resulting transverse Hall voltage $V_H$ polarity for (a) $p$-type and (b) $n$-type semiconductors.
 - [ ] **Figure 4.6** (`assets/Figure-4.6.png`) — Comparison of density of states $g(E)$ versus energy $E$ across (a) 3D bulk ($\propto E^{1/2}$), (b) 2D quantum well (step-function staircase), (c) 1D quantum wire ($\propto E^{-1/2}$ singularities), and (d) 0D quantum dot (discrete $\delta$-function peaks).
 
-## [5. Excess Carriers in Semiconductors](./05-Excess-Carriers-in-Semiconductors.md) (6 figures)
+## [5. Excess Carriers in Semiconductors](./05-Excess-Carriers-in-Semiconductors.md) (7 figures)
 
 - [ ] **Figure 5.1** (`assets/Figure-5.1.png`) — Exponential attenuation of optical intensity $I(x) = I_0 e^{-\alpha x}$ inside a semiconductor slab of thickness $W$ and band-to-band electron-hole pair generation for photons with $h\nu \ge E_g$.
 - [ ] **Figure 5.2** (`assets/Figure-5.2.png`) — Optical absorption coefficient $\alpha$ versus photon energy $h\nu$ (and wavelength $\lambda$) comparing steep band-edge absorption in direct-gap $\text{GaAs}$ and $\text{InP}$ against gradual phonon-assisted absorption in indirect-gap $\text{Si}$ and $\text{Ge}$.
@@ -56,8 +58,9 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 5.4** (`assets/Figure-5.4.png`) — Steady-state excess minority hole profile $\Delta p(x)$ injected at $x = 0$, comparing exponential decay $\Delta p_0 e^{-x/L_p}$ in a long semi-infinite sample ($W \gg L_p$) against a nearly linear profile in a short sample ($W \ll L_p$) with $\Delta p(W) = 0$.
 - [ ] **Figure 5.5** (`assets/Figure-5.5.png`) — Haynes-Shockley experiment setup and minority-carrier pulse evolution at $t = 0$, $t_1$, and $t_2$, showing downstream drift displacement ($v_d t$), Gaussian diffusive broadening ($\propto \sqrt{D t}$), and exponential area decay ($e^{-t/\tau}$).
 - [ ] **Figure 5.6** (`assets/Figure-5.6.png`) — Photoluminescence and electroluminescence radiative recombination transitions across a direct-bandgap semiconductor.
+- [ ] **Figure 5.7** (`assets/Figure-5.7.png`) — Coupled system of fundamental semiconductor device equations: Poisson's equation, electron/hole drift-diffusion equations, and continuity equations.
 
-## [6. PN Junctions](./06-PN-Junctions.md) (8 figures)
+## [6. PN Junctions](./06-PN-Junctions.md) (9 figures)
 
 - [ ] **Figure 6.1** (`assets/Figure-6.1.png`) — Planar fabrication sequence of a diffused or ion-implanted $p\text{-}n$ junction diode showing (a) thermal oxidation, (b) photolithographic window opening, (c) selective $p$-type dopant introduction into an $n$-type substrate, and (d) contact metallization.
 - [ ] **Figure 6.2** (`assets/Figure-6.2.png`) — Equilibrium electrostatics of an abrupt $p\text{-}n$ junction showing (a) space-charge density $\rho_v(x)$, (b) triangular electric field $\mathcal{E}(x)$ peaking at $x=0$, (c) electrostatic potential $\psi(x)$ rising by $V_{\text{bi}}$, and (d) energy band diagram with constant $E_F$.
@@ -67,6 +70,7 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 6.6** (`assets/Figure-6.6.png`) — Diode reverse-recovery switching transient showing (a) minority carrier profile collapse during storage time $t_s$ and fall time $t_f$, and (b) diode current $i_D(t)$ and voltage $v_D(t)$ waveforms during turn-off.
 - [ ] **Figure 6.7** (`assets/Figure-6.7.png`) — (a) Variation of depletion capacitance $C_j$ and diffusion capacitance $C_d$ across reverse and forward bias, and (b) small-signal AC equivalent circuit of a $p\text{-}n$ junction diode.
 - [ ] **Figure 6.8** (`assets/Figure-6.8.png`) — Deviations from the ideal Shockley diode equation on a semi-log $\ln I$ vs. $V$ plot: recombination current, high-level injection, and series resistance $R_s$ roll-off.
+- [ ] **Figure 6.9** (`assets/Figure-6.9.png`) — Charge-control stored minority-carrier distribution triangle $Q_p$ in the quasi-neutral $n$-region of a forward-biased $p^+n$ diode.
 
 ## [7. Metal-Semiconductor Junctions and Heterojunctions](./07-Metal-Semiconductor-Junctions-and-Heterojunctions.md) (6 figures)
 
@@ -97,15 +101,16 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 9.7** (`assets/Figure-9.7.png`) — Energy-band diagrams of Heterojunction Bipolar Transistors: (a) abrupt wide-gap emitter $N\text{-AlGaAs} / p^+\text{-GaAs} / n\text{-GaAs}$ HBT showing valence-band hole barrier $\Delta E_v$, and (b) compositionally graded-base $\text{Si / Si}_{1-x}\text{Ge}_x\text{ / Si}$ HBT showing the aiding conduction-band drift slope across the base.
 - [ ] **Figure 9.8** (`assets/Figure-9.8.png`) — Cross-sectional device structures of (a) an integrated planar epitaxial $n\text{-}p\text{-}n$ BJT with $n^+$ buried layer, $n^+$ collector sinker, and $p^+$ isolation, and (b) a complementary lateral $p\text{-}n\text{-}p$ transistor.
 
-## [10. The MOS Capacitor](./10-The-MOS-Capacitor.md) (5 figures)
+## [10. The MOS Capacitor](./10-The-MOS-Capacitor.md) (6 figures)
 
 - [ ] **Figure 10.1** (`assets/Figure-10.1.png`) — Energy-band diagrams and charge distributions of an ideal $p$-type MOS capacitor across its four operating states: (a) flat-band ($V_G = 0$), (b) accumulation ($V_G < 0$), (c) depletion ($0 < V_G < V_T$), and (d) strong inversion ($V_G > V_T$).
 - [ ] **Figure 10.2** (`assets/Figure-10.2.png`) — Capacitance-voltage ($C\text{-}V$) characteristics of (a) a $p$-type MOS capacitor showing low-frequency (quasi-static), high-frequency, and deep-depletion branches, and (b) an $n$-type MOS capacitor showing mirrored bias polarity.
 - [ ] **Figure 10.3** (`assets/Figure-10.3.png`) — Impact of non-idealities on high-frequency MOS $C\text{-}V$ curves: (a) rigid horizontal shift $\Delta V_{\text{FB}}$ caused by $\Phi_{ms}$ and positive fixed oxide charge $Q_f$, and (b) voltage stretch-out caused by interface trap states $D_{it}$.
 - [ ] **Figure 10.4** (`assets/Figure-10.4.png`) — Gate oxide tunneling mechanisms: (a) Fowler-Nordheim (FN) tunneling through a steep triangular barrier at high oxide fields, and (b) direct quantum tunneling across the full trapezoidal barrier in ultra-thin oxides ($t_{\text{ox}} < 3\text{ nm}$).
 - [ ] **Figure 10.5** (`assets/Figure-10.5.png`) — Metal-Oxide-Semiconductor (MOS) capacitor cross-section and ideal equilibrium flat-band energy-band diagram.
+- [ ] **Figure 10.6** (`assets/Figure-10.6.png`) — MOSFET threshold voltage $V_T$ energy-band diagram decomposing flat-band work-function difference $\\Phi_{ms}$, oxide charge $Q_f/C_{ox}$, surface potential $2\\phi_F$, and depletion charge $Q_d/C_{ox}$.
 
-## [11. Field-Effect Transistors: MOSFET](./11-Field-Effect-Transistors-MOSFET.md) (8 figures)
+## [11. Field-Effect Transistors: MOSFET](./11-Field-Effect-Transistors-MOSFET.md) (9 figures)
 
 - [ ] **Figure 11.1** (`assets/Figure-11.1.png`) — Cross-sectional device structure of an enhancement-mode $n$-channel MOSFET showing gate length $L$, width $W$, oxide thickness $t_{\text{ox}}$, depletion region, and inversion channel, alongside standard IEEE 4-terminal and 3-terminal circuit symbols for NMOS and PMOS.
 - [ ] **Figure 11.2** (`assets/Figure-11.2.png`) — NMOS transistor electrical characteristics: (a) output characteristics $I_D$ versus $V_{DS}$ showing linear, pinch-off boundary, and saturation regimes, and (b) transfer characteristics $I_D$ and $\sqrt{I_D}$ versus $V_{GS}$ in saturation.
@@ -115,6 +120,7 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 11.6** (`assets/Figure-11.6.png`) — Long-channel enhancement MOSFET $I_D$-$V_{DS}$ output characteristics (cutoff, linear/triode, saturation) and $I_D$-$V_{GS}$ transfer curve.
 - [ ] **Figure 11.7** (`assets/Figure-11.7.png`) — Carrier drift velocity saturation $v_d(E)$ in silicon and its linearizing effect on short-channel MOSFET $I_{D,\text{sat}}$ spacing.
 - [ ] **Figure 11.8** (`assets/Figure-11.8.png`) — Constant-field Dennard MOSFET scaling geometry and short-channel threshold-voltage roll-off / DIBL barrier lowering.
+- [ ] **Figure 11.9** (`assets/Figure-11.9.png`) — Comparison of enhancement vs. depletion and $n$-channel vs. $p$-channel MOSFET cross-sections, transfer curves, and standard IEEE circuit symbols.
 
 ## [12. Advanced and Nanoscale Devices](./12-Advanced-and-Nanoscale-Devices.md) (6 figures)
 
@@ -133,13 +139,14 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 13.4** (`assets/Figure-13.4.png`) — Performance comparison radar/map across BJT/HBT, JFET, Si CMOS MOSFET, GaAs MESFET, and GaAs/GaN HEMT technologies comparing cutoff frequency $f_T$, input impedance, low-frequency $1/f$ noise, and RF power density.
 - [ ] **Figure 13.5** (`assets/Figure-13.5.png`) — GaAs MESFET device cross-section showing Schottky gate depletion region modulation of the $n$-type conducting channel.
 
-## [14. Memory and Nonvolatile Devices](./14-Memory-and-Nonvolatile-Devices.md) (5 figures)
+## [14. Memory and Nonvolatile Devices](./14-Memory-and-Nonvolatile-Devices.md) (6 figures)
 
 - [ ] **Figure 14.1** (`assets/Figure-14.1.png`) — Volatile memory cell architectures: (a) 6T CMOS SRAM cell showing cross-coupled inverters and access transistors, and (b) 1T1C DRAM cell cross-section with high-aspect-ratio stacked storage capacitor and bit-line charge-sharing sense circuit.
 - [ ] **Figure 14.2** (`assets/Figure-14.2.png`) — Floating-Gate MOSFET cross-section showing the tunnel oxide, isolated floating gate, and ONO inter-poly dielectric, alongside $I_D\text{–}V_{\text{CG}}$ transfer curves illustrating the threshold voltage shift $\Delta V_T = -Q_{\text{FG}} / C_{\text{IPD}}$ between erased (`'1'`) and programmed (`'0'`) states.
 - [ ] **Figure 14.3** (`assets/Figure-14.3.png`) — Array architectures and bias conditions of (a) parallel-connected NOR Flash (CHE program, fast random access) and (b) series-string NAND Flash (FN program/erase, ultra-high density).
 - [ ] **Figure 14.4** (`assets/Figure-14.4.png`) — Emerging nonvolatile memory cell structures and switching characteristics: (a) FeRAM ferroelectric $P\text{–}\mathcal{E}$ hysteresis loop, (b) STT-MRAM Magnetic Tunnel Junction (parallel vs. antiparallel states), (c) Phase-Change Memory (PCM) thermal SET/RESET pulses, and (d) RRAM oxygen-vacancy filament switching.
 - [ ] **Figure 14.5** (`assets/Figure-14.5.png`) — Three-phase ($\phi_1, \phi_2, \phi_3$) Charge-Coupled Device (CCD) cross-section and surface potential well progression illustrating sequential packet transfer from gate $\phi_1$ to $\phi_2$.
+- [ ] **Figure 14.6** (`assets/Figure-14.6.png`) — Semiconductor memory cell taxonomy comparing 6T SRAM, 1T1C DRAM, floating-gate Flash, and emerging non-volatile MRAM/RRAM cells.
 
 ## [15. Optoelectronic Devices](./15-Optoelectronic-Devices.md) (5 figures)
 
@@ -158,7 +165,7 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 16.5** (`assets/Figure-16.5.png`) — Esaki tunnel diode energy-band diagrams and negative differential resistance (NDR) $I$-$V$ characteristic curve.
 - [ ] **Figure 16.6** (`assets/Figure-16.6.png`) — Unijunction transistor (UJT) and Silicon Controlled Rectifier (SCR / thyristor) four-layer $pnpn$ structure with latching $I$-$V$ curve.
 
-## [17. Integrated Circuit Fabrication Technology](./17-Integrated-Circuit-Fabrication-Technology.md) (8 figures)
+## [17. Integrated Circuit Fabrication Technology](./17-Integrated-Circuit-Fabrication-Technology.md) (9 figures)
 
 - [ ] **Figure 17.1** (`assets/Figure-17.1.png`) — (a) Oxidant concentration profile across the gas boundary layer and growing $\text{SiO}_2$ film in the Deal-Grove model, and (b) log-log plot of oxide thickness $x_o(t)$ versus oxidation time showing the linear ($x_o \propto t$) and parabolic ($x_o \propto \sqrt{t}$) regimes.
 - [ ] **Figure 17.2** (`assets/Figure-17.2.png`) — Comparison of normalized doping depth profiles $C(x)$ produced by (a) constant-source $\text{erfc}$ diffusion, (b) limited-source Gaussian drive-in diffusion, and (c) subsurface Gaussian ion implantation with projected range $R_p$ and straggle $\Delta R_p$.
@@ -168,6 +175,7 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 17.6** (`assets/Figure-17.6.png`) — Dual-damascene copper metallization process showing trench/via etching, barrier/seed deposition, electroplating, and CMP planarization.
 - [ ] **Figure 17.7** (`assets/Figure-17.7.png`) — Monolithic IC cross-sections of diffused resistor, MOS capacitor, and $n$-well CMOS inverter with isolation.
 - [ ] **Figure 17.8** (`assets/Figure-17.8.png`) — IC packaging cross-sections comparing traditional wire-bond leadframe packaging versus flip-chip solder-bump BGA assembly.
+- [ ] **Figure 17.9** (`assets/Figure-17.9.png`) — Planar silicon IC fabrication cycle: thermal oxidation, photolithography exposure, plasma/wet etching, ion implantation, and rapid thermal annealing.
 
 ## [18. Device Modeling and Characterization](./18-Device-Modeling-and-Characterization.md) (5 figures)
 

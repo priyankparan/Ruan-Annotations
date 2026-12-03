@@ -245,6 +245,10 @@ $$F_{\max} = \sum_{i=1}^{m} 2^{-i} = 1 - 2^{-m}$$
 
 ---
 
+
+![Figure 1.8](./assets/Figure-1.8.png)
+> *Figure 1.8: Positional radix-weight expansion ($d_n r^n + \\dots + d_0 r^0 + d_{-1} r^{-1}$) and repeated-division / repeated-multiplication base conversion diagram.*
+
 ## 1.3 Base Conversion
 
 Converting a number between base $r_1$ and base $r_2$ preserves its underlying numerical value while rewriting its polynomial expansion in powers of the target radix.
@@ -388,6 +392,10 @@ In fixed-width $n$-bit registers, **carry** and **overflow** are distinct hardwa
 * **Overflow ($V$):** An arithmetic error occurring when the true mathematical result falls outside the representable range of the chosen number format. For **signed** numbers, $C_n = 1$ is *not* an error by itself (e.g., adding $+5$ and $-3$ in 2's complement generates $C_n = 1$, which is discarded while the sum $+2$ is completely valid).
 
 ---
+
+
+![Figure 1.9](./assets/Figure-1.9.png)
+> *Figure 1.9: 4-bit two's-complement number wheel showing wrap-around arithmetic and signed overflow detection when carry-in differs from carry-out of the MSB.*
 
 ## 1.5 Signed Number Representation
 

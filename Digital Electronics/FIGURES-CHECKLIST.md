@@ -2,9 +2,9 @@
 
 Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 79 / 98 figures ready in `assets/`
+**Progress:** 79 / 115 figures ready in `assets/`
 
-## [1. Number Systems and Codes](./01-Number-Systems-And-Codes.md) (7 figures)
+## [1. Number Systems and Codes](./01-Number-Systems-And-Codes.md) (9 figures)
 
 - [x] **Figure 1.1** (`assets/Figure-1.1.png`) — Comparison of continuous analog waveform versus discrete-level digital waveform, alongside voltage transfer bands showing $V_{OH}$, $V_{IH}$, $V_{IL}$, $V_{OL}$, the forbidden transition region, and high/low noise margins ($NM_H$ and $NM_L$).
 - [x] **Figure 1.2** (`assets/Figure-1.2.png`) — End-to-end block diagram of a mixed-signal/digital processing system showing physical sensor input, anti-aliasing filter, Sample-and-Hold, ADC, Digital Processing Core (Datapath + Control Unit + Memory), DAC, reconstruction filter, and actuator.
@@ -13,14 +13,17 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 1.5** (`assets/Figure-1.5.png`) — Optical rotary shaft encoder comparing standard binary encoding (showing multi-bit transition race ambiguity at boundary `011` to `100`) against 3-bit Gray code encoding (where every sector boundary changes only a single bit).
 - [x] **Figure 1.6** (`assets/Figure-1.6.png`) — Venn diagram representation of the Hamming $(7,4)$ code showing three intersecting parity circles ($p_1, p_2, p_4$) enclosing data bits ($d_1, d_2, d_3, d_4$) such that every bit position lies in a unique subset of parity circles.
 - [x] **Figure 1.7** (`assets/Figure-1.7.png`) — Bit-field layout of IEEE 754 Single Precision (32-bit: 1 sign bit, 8 exponent bits, 23 fraction bits) and Double Precision (64-bit: 1 sign bit, 11 exponent bits, 52 fraction bits).
+- [ ] **Figure 1.8** (`assets/Figure-1.8.png`) — Positional radix-weight expansion ($d_n r^n + \\dots + d_0 r^0 + d_{-1} r^{-1}$) and repeated-division / repeated-multiplication base conversion diagram.
+- [ ] **Figure 1.9** (`assets/Figure-1.9.png`) — 4-bit two's-complement number wheel showing wrap-around arithmetic and signed overflow detection when carry-in differs from carry-out of the MSB.
 
-## [2. Boolean Algebra and Logic Gates](./02-Boolean-Algebra-And-Logic-Gates.md) (5 figures)
+## [2. Boolean Algebra and Logic Gates](./02-Boolean-Algebra-And-Logic-Gates.md) (6 figures)
 
 - [x] **Figure 2.1** (`assets/Figure-2.1.png`) — Schematic symbol and internal switch-equivalent model of active-high and active-low tri-state buffers, plus a shared tri-state bus where mutually exclusive enable signals prevent bus contention.
 - [x] **Figure 2.2** (`assets/Figure-2.2.png`) — Complete comparison chart of standard logic gates (Buffer, NOT, AND, OR, NAND, NOR, XOR, XNOR, Tri-State Buffer) showing Distinctive-Shape symbols, IEEE/IEC Rectangular symbols, algebraic expressions, and truth tables.
 - [x] **Figure 2.3** (`assets/Figure-2.3.png`) — Graphical De Morgan equivalences (Bubble Pushing) showing NAND $\leftrightarrow$ bubbled-input OR, NOR $\leftrightarrow$ bubbled-input AND, and wire bubble cancellation.
 - [x] **Figure 2.4** (`assets/Figure-2.4.png`) — Synthesis of NOT, AND, and OR primitives using only 2-input NAND gates (top row) and only 2-input NOR gates (bottom row).
 - [x] **Figure 2.5** (`assets/Figure-2.5.png`) — Gate timing diagram showing input waveform $A(t)$ and delayed, finite-slope inverter output waveform $Y(t)$ with $50\%$ voltage crossing points defining $t_{pHL}$ and $t_{pLH}$, as well as $10\%\text{--}90\%$ rise ($t_r$) and fall ($t_f$) transition times.
+- [ ] **Figure 2.6** (`assets/Figure-2.6.png`) — Canonical Sum-of-Products (minterm $m_i$) and Product-of-Sums (maxterm $M_i$) two-level gate realizations derived directly from a truth table.
 
 ## [3. Simplification and Minimization](./03-Simplification-And-Minimization.md) (7 figures)
 
@@ -32,7 +35,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [ ] **Figure 3.6** (`assets/Figure-3.6.png`) — Quine-McCluskey tabular prime-implicant reduction and prime-implicant selection chart.
 - [ ] **Figure 3.7** (`assets/Figure-3.7.png`) — Multi-level factored gate network versus two-level SOP implementation showing reduced fan-in and gate count.
 
-## [4. Electrical Implementation and Logic Families](./04-Electrical-Implementation-And-Logic-Families.md) (7 figures)
+## [4. Electrical Implementation and Logic Families](./04-Electrical-Implementation-And-Logic-Families.md) (9 figures)
 
 - [x] **Figure 4.1** (`assets/Figure-4.1.png`) — Transistor-level schematic of a static CMOS inverter alongside its Voltage Transfer Characteristic (VTC), operating regions of $M_n$ and $M_p$, switching threshold $V_M$, and unity-gain points defining $V_{IL}$ and $V_{IH}$.
 - [x] **Figure 4.2** (`assets/Figure-4.2.png`) — Static CMOS transistor-level schematics for a 2-input NAND gate (series NMOS PDN, parallel PMOS PUN) and a 2-input NOR gate (parallel NMOS PDN, series PMOS PUN).
@@ -41,6 +44,8 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 4.5** (`assets/Figure-4.5.png`) — Schmitt trigger hysteresis transfer curve ($V_{\text{out}}$ vs. $V_{\text{in}}$ showing $V_{T+}$ and $V_{T-}$) and mechanical switch RC debouncing circuit.
 - [ ] **Figure 4.6** (`assets/Figure-4.6.png`) — CMOS Voltage Transfer Characteristic (VTC) curve illustrating $V_{OH}, V_{OL}, V_{IH}, V_{IL}$, noise margins $NM_H, NM_L$, and switching threshold $V_M$.
 - [ ] **Figure 4.7** (`assets/Figure-4.7.png`) — Transmission-line ringing and reflection on an unterminated high-speed digital trace versus series/parallel impedance termination.
+- [ ] **Figure 4.8** (`assets/Figure-4.8.png`) — Ideal pull-up and pull-down switch network model of a logic inverter illustrating static power versus dynamic switching current.
+- [ ] **Figure 4.9** (`assets/Figure-4.9.png`) — Classic TTL multi-emitter NAND gate schematic and Emitter-Coupled Logic (ECL) differential OR/NOR gate schematic.
 
 ## [5. Combinational Circuit Design](./05-Combinational-Circuit-Design.md) (9 figures)
 
@@ -54,13 +59,15 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [ ] **Figure 5.8** (`assets/Figure-5.8.png`) — Even/odd parity generator and checker circuit constructed from a cascaded XOR gate tree.
 - [ ] **Figure 5.9** (`assets/Figure-5.9.png`) — Static-1 and static-0 combinational logic hazards (glitches) caused by unequal path delays and elimination via redundant consensus prime implicants.
 
-## [6. Arithmetic Circuits and the ALU](./06-Arithmetic-Circuits-And-The-ALU.md) (5 figures)
+## [6. Arithmetic Circuits and the ALU](./06-Arithmetic-Circuits-And-The-ALU.md) (7 figures)
 
 - [x] **Figure 6.1** (`assets/Figure-6.1.png`) — Four-bit Carry-Lookahead Adder (CLA) architecture showing the local $P_i/G_i$ generator array, two-level Carry-Lookahead Logic block, and final sum XOR gates.
 - [x] **Figure 6.2** (`assets/Figure-6.2.png`) — Comparison of 8-bit Parallel-Prefix Adder graphs: Kogge-Stone topology (minimum depth, dense wiring) versus Brent-Kung topology (minimum area and wiring, deeper tree).
 - [x] **Figure 6.3** (`assets/Figure-6.3.png`) — Block architecture of a high-speed parallel multiplier combining Radix-4 Booth partial-product generation, a Wallace/Dadda Carry-Save reduction tree, and a final Carry-Propagate Adder (CPA).
 - [x] **Figure 6.4** (`assets/Figure-6.4.png`) — Gate-level schematic of a modular 1-bit ALU slice featuring programmable input inverters (`Ainvert`, `Binvert`), parallel AND/OR/Full-Adder units, and an operation output multiplexer.
 - [ ] **Figure 6.5** (`assets/Figure-6.5.png`) — IEEE-754 single-precision floating-point bit layout (sign, 8-bit exponent, 23-bit mantissa) and normalized floating-point adder datapath.
+- [ ] **Figure 6.6** (`assets/Figure-6.6.png`) — Iterative restoring binary divider datapath (dividend/quotient shift register, divisor register, and trial subtractor).
+- [ ] **Figure 6.7** (`assets/Figure-6.7.png`) — Logarithmic barrel shifter (mux-stage shift-by-1/2/4) and 4-to-2 priority encoder datapath blocks.
 
 ## [7. Latches and Flip-Flops](./07-Latches-And-Flip-Flops.md) (5 figures)
 
@@ -70,7 +77,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 7.4** (`assets/Figure-7.4.png`) — Flip-flop timing diagram illustrating the setup time (*$t_{su}$*), hold time (*$t_h$*), sampling aperture window, and clock-to-Q contamination (*$t_{ccq}$*) and propagation (*$t_{pcq}$*) delays.
 - [x] **Figure 7.5** (`assets/Figure-7.5.png`) — Internal functional block diagram of the 555 timer IC alongside external RC wiring configurations for Monostable (one-shot) and Astable (free-running oscillator) operation.
 
-## [8. Registers, Counters, and Finite State Machines](./08-Registers-Counters-And-Finite-State-Machines.md) (6 figures)
+## [8. Registers, Counters, and Finite State Machines](./08-Registers-Counters-And-Finite-State-Machines.md) (7 figures)
 
 - [x] **Figure 8.1** (`assets/Figure-8.1.png`) — Four-bit Universal Shift Register (`74194` architecture) built from four D flip-flops and four 4-to-1 mode multiplexers controlled by $(S_1, S_0)$ for Hold, Shift-Right, Shift-Left, and Parallel-Load.
 - [x] **Figure 8.2** (`assets/Figure-8.2.png`) — Comparison of a 4-bit Ring Counter (4 states, direct feedback $D_3 = Q_0$) and a 4-bit Johnson Counter (8 glitch-free states, inverted feedback $D_3 = \overline{Q_0}$).
@@ -78,6 +85,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 8.4** (`assets/Figure-8.4.png`) — Structural block diagrams comparing the Moore FSM (outputs depend only on State Register $S$) and the Mealy FSM (outputs depend on both State Register $S$ and primary inputs $X$).
 - [x] **Figure 8.5** (`assets/Figure-8.5.png`) — Basic building blocks of an Algorithmic State Machine (ASM) chart—State Box (Moore outputs), Decision Box, and Conditional Output Box (Mealy outputs)—showing one complete ASM block.
 - [ ] **Figure 8.6** (`assets/Figure-8.6.png`) — Huffman model of an asynchronous sequential circuit showing combinational logic with direct feedback delay paths and race/hazard considerations.
+- [ ] **Figure 8.7** (`assets/Figure-8.7.png`) — Practical counter and shift-register applications: ripple frequency-divider chain, 4-bit Johnson counter waveform, and PISO/SIPO serial-link conversion.
 
 ## [9. Timing, Synchronization, and Clocking](./09-Timing-Synchronization-And-Clocking.md) (5 figures)
 
@@ -87,13 +95,14 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 9.4** (`assets/Figure-9.4.png`) — Symmetric H-Tree clock distribution network showing equalized interconnect path lengths from the root clock buffer to all leaf clock sinks to minimize spatial clock skew.
 - [x] **Figure 9.5** (`assets/Figure-9.5.png`) — Comparison of an unpipelined combinational datapath (delay $3T$, throughput $1/(3T)$) versus a 3-stage pipelined datapath with intermediate registers (clock period $T$, latency $3T$, throughput $1/T$).
 
-## [10. Memory Systems](./10-Memory-Systems.md) (5 figures)
+## [10. Memory Systems](./10-Memory-Systems.md) (6 figures)
 
 - [x] **Figure 10.1** (`assets/Figure-10.1.png`) — The computer memory hierarchy pyramid illustrating registers, L1/L2/L3 SRAM caches, main DRAM memory, NAND Flash SSDs, and magnetic/optical secondary storage ordered by access latency, capacity, and cost per bit.
 - [x] **Figure 10.2** (`assets/Figure-10.2.png`) — Transistor-level schematics comparing a 6-transistor (6T) Static RAM (SRAM) cell (cross-coupled inverters plus two access NMOS transistors) against a 1-transistor, 1-capacitor (1T1C) Dynamic RAM (DRAM) cell.
 - [x] **Figure 10.3** (`assets/Figure-10.3.png`) — Memory array expansion using* $1\text{K} \times 4$ *SRAM chips: (a) Word-width expansion to* $1\text{K} \times 8$ *(shared address and* $\overline{\text{CS}}$*, split data nibbles); (b) Address-capacity expansion to* $2\text{K} \times 4$ *(decoded MSB address line driving separate* $\overline{\text{CS}_0}$ *and* $\overline{\text{CS}_1}$*, shared data bus).
 - [x] **Figure 10.4** (`assets/Figure-10.4.png`) — Comparison of the three cache block placement architectures—Direct-Mapped ($1$-way), $N$-Way Set-Associative, and Fully Associative—showing address breakdown into Tag, Index, and Block Offset fields.
 - [x] **Figure 10.5** (`assets/Figure-10.5.png`) — Virtual-to-physical address translation flow through the Translation Lookaside Buffer (TLB) and multi-level hardware Page Table Walker, showing Page Offset preservation and Page Fault exception path.
+- [ ] **Figure 10.6** (`assets/Figure-10.6.png`) — Hamming $(7,4)$ Error-Correcting Code (ECC) parity-bit layout ($P_1, P_2, P_4$) and syndrome-based single-bit error correction logic.
 
 ## [11. Programmable Logic Devices](./11-Programmable-Logic-Devices.md) (5 figures)
 
@@ -103,45 +112,53 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 11.4** (`assets/Figure-11.4.png`) — Comparison of ASIC physical layout methodologies: (a) Gate Array / Structured ASIC (prefabricated transistor base, custom metal routing only), (b) Standard-Cell ASIC (rows of pre-characterized library cells with custom routing channels), and (c) Full-Custom ASIC (hand-crafted transistor geometries).
 - [ ] **Figure 11.5** (`assets/Figure-11.5.png`) — End-to-end FPGA CAD design flow from RTL entry, synthesis, technology mapping, place-and-route, and static timing analysis to bitstream generation.
 
-## [12. Hardware Description Languages](./12-Hardware-Description-Languages.md) (2 figures)
+## [12. Hardware Description Languages](./12-Hardware-Description-Languages.md) (3 figures)
 
 - [x] **Figure 12.1** (`assets/Figure-12.1.png`) — Dual HDL design and verification workflow showing the Synthesizable RTL Design Under Test (DUT) mapped to gate-level hardware alongside the non-synthesizable Testbench environment driving stimulus and checking assertions.
 - [x] **Figure 12.2** (`assets/Figure-12.2.png`) — Stratified SystemVerilog simulation event-scheduling loop at a single time step* $t$*, illustrating the Active region (blocking assignments), Inactive (`#0`), Non-Blocking Assignment (NBA) update region, Observed (SVA evaluation), and Postponed (`$strobe`) regions.
+- [ ] **Figure 12.3** (`assets/Figure-12.3.png`) — Comparison of HDL modeling styles (structural netlist, continuous-assign dataflow, and procedural behavioral) synthesizing to equivalent hardware.
 
-## [13. Register Transfer Level Design](./13-Register-Transfer-Level-Design.md) (4 figures)
+## [13. Register Transfer Level Design](./13-Register-Transfer-Level-Design.md) (6 figures)
 
 - [x] **Figure 13.1** (`assets/Figure-13.1.png`) — Canonical RTL Datapath-and-Control partition showing external data inputs/outputs flowing through the Datapath (registers, MUXes, ALU) and Control/Status handshake signals (`Control Word` and `Status Flags`) connecting the Control Unit FSM.
 - [x] **Figure 13.2** (`assets/Figure-13.2.png`) — Complete RTL design of Euclid's GCD processor showing the Datapath (registers A and B, operand multiplexers, subtractor, and comparator) alongside the 2-state ASMD Control Chart.
 - [x] **Figure 13.3** (`assets/Figure-13.3.png`) — Complete datapath architecture of the Mano Basic Computer showing the* $4096 \times 16$ *Memory, the eight CPU registers (`AR`, `PC`, `DR`, `AC`, `IR`, `TR`, `INPR`, `OUTR`), the 16-bit Common Bus (`S2:S0`), and the ALU feeding `AC` and `E`.
 - [ ] **Figure 13.4** (`assets/Figure-13.4.png`) — Finite State Machine with Datapath (FSMD) partitioning showing control signals from FSM to datapath and status flags returning to the controller.
+- [ ] **Figure 13.5** (`assets/Figure-13.5.png`) — Register-transfer operation ($R_2 \\leftarrow R_1 + R_3$) implemented with edge-triggered registers, tri-state/mux bus routing, and ALU.
+- [ ] **Figure 13.6** (`assets/Figure-13.6.png`) — RTL datapath integrating a multi-port register file, ALU, status flags, and control-word multiplexers.
 
-## [14. Instruction Set Architecture](./14-Instruction-Set-Architecture.md) (4 figures)
+## [14. Instruction Set Architecture](./14-Instruction-Set-Architecture.md) (5 figures)
 
 - [x] **Figure 14.1** (`assets/Figure-14.1.png`) — Comparison of fixed-width 32-bit RISC-V instruction formats (R-type, I-type, S-type, B-type, U-type, and J-type), highlighting consistent placement of `opcode`, `rd`, `rs1`, and `rs2` fields for parallel register-file read.
 - [x] **Figure 14.2** (`assets/Figure-14.2.png`) — Downward-growing runtime memory stack layout illustrating nested stack frames, Frame Pointer (`FP`), Stack Pointer (`SP`), saved return addresses (`RA`), callee-saved registers, and local variables.
 - [ ] **Figure 14.3** (`assets/Figure-14.3.png`) — Common ISA addressing modes (immediate, register, base-displacement, PC-relative, indirect) illustrating effective address calculation.
 - [ ] **Figure 14.4** (`assets/Figure-14.4.png`) — Fixed-width 32-bit RISC instruction encoding formats (R-type, I-type, S-type, B-type, U-type, J-type) showing opcode, register, and immediate bit fields.
+- [ ] **Figure 14.5** (`assets/Figure-14.5.png`) — Stored-program computer organization comparing Von Neumann (unified instruction/data memory) versus Harvard (separate instruction/data buses).
 
-## [15. Designing a CPU](./15-Designing-A-CPU.md) (5 figures)
+## [15. Designing a CPU](./15-Designing-A-CPU.md) (7 figures)
 
 - [x] **Figure 15.1** (`assets/Figure-15.1.png`) — Complete Single-Cycle RISC processor datapath and control unit (RV32I / MIPS style) showing Instruction Memory, Register File, Immediate Extender, ALU, Data Memory, PC update multiplexers, and Main/ALU Control Decoders.
 - [x] **Figure 15.2** (`assets/Figure-15.2.png`) — Multi-Cycle processor datapath showing a single Unified Memory, a single shared ALU, intermediate state registers (`IR`, `MDR`, `A`, `B`, `ALUOut`), and a multi-state Control Unit FSM.
 - [x] **Figure 15.3** (`assets/Figure-15.3.png`) — Five-stage pipelined RISC processor (`IF`, `ID`, `EX`, `MEM`, `WB`) showing inter-stage pipeline registers (`IF/ID`, `ID/EX`, `EX/MEM`, `MEM/WB`), data forwarding paths (`ForwardA`, `ForwardB`), and the Hazard Detection Unit.
 - [x] **Figure 15.4** (`assets/Figure-15.4.png`) — Multi-cycle pipeline execution diagram illustrating an EX-to-EX data forwarding path (`add -> sub`) alongside a 1-cycle load-use pipeline stall bubble (`lw -> and`) followed by MEM-to-EX forwarding.
 - [ ] **Figure 15.5** (`assets/Figure-15.5.png`) — Microprogrammed control unit block diagram with control address register (CAR), control store ROM, and microinstruction sequencer.
+- [ ] **Figure 15.6** (`assets/Figure-15.6.png`) — Core single-cycle CPU building blocks: Program Counter (PC), Instruction Memory, Register File, Sign Extender, ALU, and Data Memory.
+- [ ] **Figure 15.7** (`assets/Figure-15.7.png`) — Exception and interrupt handling hardware showing `EPC` save, `Cause` register encoding, and PC redirection to the trap vector.
 
-## [16. Integrating Memory, Peripherals, and Software](./16-Integrating-Memory-Peripherals-And-Software.md) (3 figures)
+## [16. Integrating Memory, Peripherals, and Software](./16-Integrating-Memory-Peripherals-And-Software.md) (4 figures)
 
 - [x] **Figure 16.1** (`assets/Figure-16.1.png`) — Top-level System-on-Chip (SoC) block diagram showing the CPU core, Instruction/Data caches, DMA controller, High-Speed System Crossbar (AXI/AHB), Peripheral Bridge, and Memory-Mapped Peripherals (Boot ROM, SRAM, GPIO, Timer/PWM, UART, SPI, I2C, and Interrupt Controller).
 - [x] **Figure 16.2** (`assets/Figure-16.2.png`) — Internal hardware structure of a single bidirectional GPIO pad cell showing the output push-pull/open-drain driver, tri-state direction enable, programmable pull-up/pull-down resistors, Schmitt-trigger input buffer, 2-FF input synchronizer, and alternate-function multiplexers.
 - [x] **Figure 16.3** (`assets/Figure-16.3.png`) — Standard 8-N-1 UART asynchronous serial frame waveform showing idle HIGH state, Start bit (`0`), 8 LSB-first data bits (`D0`–`D7`), Stop bit (`1`), and receiver 16x oversampling mid-bit sampling points.
+- [ ] **Figure 16.4** (`assets/Figure-16.4.png`) — Embedded system boot sequence from reset vector in Boot ROM through C runtime startup to main application execution in SRAM.
 
-## [17. Advanced Microarchitecture](./17-Advanced-Microarchitecture.md) (4 figures)
+## [17. Advanced Microarchitecture](./17-Advanced-Microarchitecture.md) (5 figures)
 
 - [x] **Figure 17.1** (`assets/Figure-17.1.png`) — Out-of-order superscalar processor microarchitecture illustrating In-Order Fetch/Decode, Register Alias Table (RAT) renaming, Reservation Stations (Issue Queue), parallel Execution Units, Common Data Bus (CDB), Load/Store Queue (LSQ), and in-order Reorder Buffer (ROB) retirement.
 - [x] **Figure 17.2** (`assets/Figure-17.2.png`) — State transition diagram of a 2-bit saturating counter dynamic branch predictor (`Strongly Not-Taken`, `Weakly Not-Taken`, `Weakly Taken`, `Strongly Taken`) alongside a two-level `(m, n)` correlating predictor combining a Global Branch History Register (GHR) with `PC` bits.
 - [x] **Figure 17.3** (`assets/Figure-17.3.png`) — Multiprocessor interconnection topologies comparing (a) Shared Time-Multiplexed Bus, (b)* $N \times N$ *Non-Blocking Crossbar Switch, (c) Omega Multistage Interconnection Network (MIN), and (d) 3D Binary Hypercube (*$P = 8$ *nodes).
 - [ ] **Figure 17.4** (`assets/Figure-17.4.png`) — Dynamic branch prediction (2-bit saturating counter / BTB) and speculative execution pipeline rollback on branch misprediction.
+- [ ] **Figure 17.5** (`assets/Figure-17.5.png`) — Issue-slot utilization comparing scalar in-order, superscalar, and Simultaneous Multithreading (SMT) pipelines.
 
 ## [18. Input/Output and Interconnect](./18-Input-Output-And-Interconnect.md) (5 figures)
 

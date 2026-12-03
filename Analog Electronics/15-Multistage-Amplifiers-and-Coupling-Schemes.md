@@ -81,6 +81,10 @@ $$A_{v,N} = \frac{v_{\text{out}}}{v_{\text{in},N}} = A_{vo,N} \left( \frac{R_L}{
 
 ---
 
+
+![Figure 15.8](./assets/Figure-15.8.png)
+> *Figure 15.8: Two-stage cascaded amplifier equivalent model illustrating interstage loading ($R_{out1}$ forming a voltage divider with $R_{in2}$).*
+
 ## 15.4 Overall Voltage Gain, Current Gain, Input Impedance, Output Impedance
 
 For an $N$-stage cascaded amplifier (with unilateral stages where reverse transmission is negligible):

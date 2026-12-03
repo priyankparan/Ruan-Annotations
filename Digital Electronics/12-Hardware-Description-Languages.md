@@ -430,6 +430,10 @@ endinterface
 
 ---
 
+
+![Figure 12.3](./assets/Figure-12.3.png)
+> *Figure 12.3: Comparison of HDL modeling styles (structural netlist, continuous-assign dataflow, and procedural behavioral) synthesizing to equivalent hardware.*
+
 ## 12.5 Verification Basics
 
 Verification typically consumes $60\%\text{--}70\%$ of total hardware engineering effort. A **testbench** is a non-synthesizable top-level module with no ports that instantiates the **Design Under Test (DUT)**, drives input stimulus, and checks outputs automatically.

@@ -406,4 +406,8 @@ Lateral IC MOSFETs cannot sustain high voltages or high currents because drain-t
 
 ---
 
+![Figure 11.9](./assets/Figure-11.9.png)
+> *Figure 11.9: Comparison of enhancement vs. depletion and $n$-channel vs. $p$-channel MOSFET cross-sections, transfer curves, and standard IEEE circuit symbols.*
+
+
 [[INDEX|← Syllabus]] | [[10-The-MOS-Capacitor|← Previous]] | [[12-Advanced-and-Nanoscale-Devices|Next →]]

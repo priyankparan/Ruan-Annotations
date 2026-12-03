@@ -116,6 +116,10 @@ Now apply identical in-phase signals $v_1 = v_2 = v_{icm}$ ($v_{id} = 0$) to bot
 
 ---
 
+
+![Figure 19.6](./assets/Figure-19.6.png)
+> *Figure 19.6: Differential-mode half-circuit (virtual ground at tail) versus common-mode half-circuit (tail resistor doubled to $2R_{EE}$).*
+
 ## 19.5 Common-Mode Rejection Ratio (CMRR) Definition and dB Conversion
 
 The **Common-Mode Rejection Ratio ($\text{CMRR}$)** is the fundamental figure of merit quantifying a differential amplifier's ability to amplify differential signals while rejecting common-mode interference. It is defined as the ratio of the magnitude of differential voltage gain $\vert{}A_d\vert{}$ to the magnitude of common-mode voltage gain $\vert{}A_{cm}\vert{}$:
@@ -248,5 +252,9 @@ In practical differential amplifiers, tiny lithographic mismatches in transistor
   *(Typically $10\%$ to $20\%$ of $I_B$ in BJT input stages.)*
 
 ---
+
+![Figure 19.7](./assets/Figure-19.7.png)
+> *Figure 19.7: Non-ideal differential amplifier model showing input offset voltage $V_{OS}$, input bias currents $I_{B1}, I_{B2}$, and input offset current $I_{OS}$.*
+
 
 [[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[18-Power-Amplifiers-Large-Signal-Amplifiers|← Previous]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|Next →]] | [[CHEATSHEET|Cheat Sheet]]

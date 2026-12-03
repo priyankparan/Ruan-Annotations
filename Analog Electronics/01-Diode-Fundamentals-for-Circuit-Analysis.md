@@ -116,6 +116,10 @@ The Shockley equation simplifies cleanly in the two primary operating regimes:
 
 ---
 
+
+![Figure 1.10](./assets/Figure-1.10.png)
+> *Figure 1.10: Forward-bias exponential conduction ($V > 0$) versus reverse-bias saturation ($-V_Z < V < 0$) and breakdown region on the PN junction $I$-$V$ curve.*
+
 ## 1.4 Cut-in (Threshold) Voltage
 
 Because the forward current grows exponentially ($I_D \approx I_S e^{V_D/(\eta V_T)}$) with a very small prefactor $I_S$ ($10^{-15}\text{ A}$ to $10^{-6}\text{ A}$), the current remains virtually zero on a linear milliampere scale until $V_D$ reaches a narrow voltage window where $e^{V_D/(\eta V_T)}$ becomes large enough to compensate for the smallness of $I_S$.
@@ -299,6 +303,10 @@ $$i_d(t) = \frac{v_d(t)}{r_d}, \qquad r_d = \frac{\eta V_T}{I_{DQ}}$$
 ![Figure 1.9](./assets/Figure-1.9.png)
 > *Figure 1.9: Comparison of diode circuit models: (a) Constant-voltage-drop model ($V_D = 0.7\\text{ V}$), (b) Piecewise-linear model ($V_\\gamma + r_f$), and (c) Small-signal dynamic resistance model ($r_d = nV_T/I_{DQ}$).*
 
+
+![Figure 1.11](./assets/Figure-1.11.png)
+> *Figure 1.11: Graphical interpretation of small-signal dynamic resistance $r_d = (dI_D/dV_D)^{-1}$ as the inverse slope of the tangent line at the operating $Q$-point.*
+
 ## 1.12 Method of Assumed States for Solving Diode Circuits
 
 In circuits containing $N$ ideal or constant-voltage-drop diodes, each diode can be in one of two states (**ON** or **OFF**), giving $2^N$ possible state combinations. Because only one combination satisfies both Kirchhoff's laws and the diode terminal inequalities simultaneously, the **method of assumed states** provides a systematic deterministic algorithm:
@@ -467,5 +475,9 @@ $$C_d = \frac{dQ_d}{dV_D} = \tau_T \frac{dI_D}{dV_D} = \frac{\tau_T}{r_d} = \fra
 - In **forward bias** ($I_{DQ}$ in $\text{mA}$), $C_d$ increases **linearly with forward current $I_{DQ}$** (typically tens to hundreds of $\text{pF}$) and completely dominates over $C_j$.
 
 ---
+
+![Figure 1.12](./assets/Figure-1.12.png)
+> *Figure 1.12: Multi-diode network solved by the method of assumed states, showing ON/OFF diode replacements and node-voltage verification.*
+
 
 [[analog_electronics_master_syllabus_topic_index|← Syllabus]] | ← Start | [[02-Special-Purpose-Diodes|Next →]] | [[CHEATSHEET|Cheat Sheet]]

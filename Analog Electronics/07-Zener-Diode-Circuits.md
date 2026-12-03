@@ -159,6 +159,10 @@ Setting $\Delta V_{\text{in}} = 0$ (grounding the input source in the incrementa
 
 ---
 
+
+![Figure 7.6](./assets/Figure-7.6.png)
+> *Figure 7.6: Zener voltage regulator under (a) line regulation (varying $V_{in}$ with fixed $R_L$) and (b) load regulation (varying $R_L$ with fixed $V_{in}$).*
+
 ## 7.6 Minimum and Maximum Zener Current Limits
 
 For the shunt regulator to function safely without losing regulation or overheating the Zener diode, the Zener current $I_Z$ must remain strictly within two boundaries across all operating conditions:

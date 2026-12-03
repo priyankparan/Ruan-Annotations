@@ -71,6 +71,10 @@ This complex identity splits into two real conditions known as the **Barkhausen 
 
 ---
 
+
+![Figure 21.10](./assets/Figure-21.10.png)
+> *Figure 21.10: Barkhausen criterion positive-feedback loop ($|A\\beta| = 1, \\angle A\\beta = 0^\\circ$) and pole migration from RHP startup onto the $j\\omega$-axis.*
+
 ## 21.3 Mechanism of Oscillation Buildup and Amplitude Stabilization
 
 If a physical oscillator were built with $|A\beta| = 1.000$ initially, tiny component tolerances or thermal drift could drop $|A\beta|$ to $0.999$, causing oscillations to die out completely. Conversely, if $|A\beta| > 1$ remained constant forever, the amplitude would grow without bound. Practical oscillators solve both issues through **nonlinear amplitude limiting**:
