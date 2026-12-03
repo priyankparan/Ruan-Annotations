@@ -229,4 +229,8 @@ Connecting $P$ processors and $M$ memory modules in a multiprocessor system requ
 
 ---
 
+
+![Figure 17.4](./assets/Figure-17.4.png)
+> *Figure 17.4: Dynamic branch prediction (2-bit saturating counter / BTB) and speculative execution pipeline rollback on branch misprediction.*
+
 [[INDEX|← Syllabus]] | [[16-Integrating-Memory-Peripherals-And-Software|← Previous]] | [[18-Input-Output-And-Interconnect|Next →]]

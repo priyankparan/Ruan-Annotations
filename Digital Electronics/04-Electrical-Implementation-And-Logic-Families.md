@@ -306,6 +306,10 @@ When evaluating a digital IC datasheet, verify four critical sections in order:
 
 ---
 
+
+![Figure 4.6](./assets/Figure-4.6.png)
+> *Figure 4.6: CMOS Voltage Transfer Characteristic (VTC) curve illustrating $V_{OH}, V_{OL}, V_{IH}, V_{IL}$, noise margins $NM_H, NM_L$, and switching threshold $V_M$.*
+
 ## 4.5 Practical Interfacing
 
 ### 4.5.1 Level shifting
@@ -397,5 +401,9 @@ Because a CMOS gate input is nearly an open circuit ($Z_L \to \infty$, $\Gamma_L
 **Electrostatic Discharge (ESD)** events (such as the Human Body Model, HBM, delivering $2\text{ kV}\text{--}8\text{ kV}$ pulses) can rupture nanometer-thin MOSFET gate oxides in picoseconds. Every IC I/O pad incorporates on-chip **ESD protection clamps**—typically dual reverse-biased steering diodes connected to $V_{DD}$ and $\text{GND}$ plus an active rail-to-rail SCR/MOSFET clamp—that safely shunt high-current ESD surges around sensitive internal transistor gates.
 
 ---
+
+
+![Figure 4.7](./assets/Figure-4.7.png)
+> *Figure 4.7: Transmission-line ringing and reflection on an unterminated high-speed digital trace versus series/parallel impedance termination.*
 
 [[INDEX|← Syllabus]] | [[03-Simplification-And-Minimization|← Previous]] | [[05-Combinational-Circuit-Design|Next →]]

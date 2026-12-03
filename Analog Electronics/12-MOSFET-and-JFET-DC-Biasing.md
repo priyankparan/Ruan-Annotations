@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 12
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -90,6 +90,10 @@ The **self-bias circuit** eliminates the negative supply $-V_{GG}$ by placing a 
 
 ---
 
+
+![Figure 12.6](./assets/Figure-12.6.png)
+> *Figure 12.6: Self-bias circuit for an $n$-channel JFET / depletion MOSFET using source resistor $R_S$ to establish $V_{GS} = -I_D R_S$.*
+
 ## 12.4 Voltage-Divider Bias for JFET and MOSFET
 
 The **voltage-divider bias circuit** applies a positive DC voltage $V_G$ to the gate via a resistive divider ($R_1, R_2$) across $V_{DD}$, combined with a source degeneration resistor $R_S$. It works universally for **enhancement MOSFETs**, **depletion MOSFETs**, and **JFETs**.
@@ -146,6 +150,10 @@ In modern analog integrated circuits (ICs) and differential pairs, resistive sou
    $$V_{DSQ} = V_{DD} - I_{SS} R_D - V_{SQ}$$
 
 ---
+
+
+![Figure 12.7](./assets/Figure-12.7.png)
+> *Figure 12.7: Enhancement MOSFET drain-feedback bias circuit ($R_G$ from drain to gate) and constant-current-source biasing topology.*
 
 ## 12.7 Graphical Solution using Shockley's Equation / Transfer Characteristic
 

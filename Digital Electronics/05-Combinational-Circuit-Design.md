@@ -245,6 +245,10 @@ $$O_{A<B} = (A_{\text{slice}} < B_{\text{slice}}) + (A_{\text{slice}} = B_{\text
 
 ---
 
+
+![Figure 5.7](./assets/Figure-5.7.png)
+> *Figure 5.7: 4-bit magnitude comparator logic diagram generating $A > B$, $A = B$, and $A < B$ outputs.*
+
 ## 5.4 Decoders and Encoders
 
 ### 5.4.1 Binary decoders
@@ -378,6 +382,10 @@ $$s_1 = p_1 \oplus d_1 \oplus d_2 \oplus d_4, \qquad s_2 = p_2 \oplus d_1 \oplus
 
 ---
 
+
+![Figure 5.8](./assets/Figure-5.8.png)
+> *Figure 5.8: Even/odd parity generator and checker circuit constructed from a cascaded XOR gate tree.*
+
 ## 5.7 Shifters
 
 Shifters reposition bits within an $n$-bit word by $k$ bit positions in a single clock cycle, supporting multiplication/division by $2^k$, bit-field extraction, and floating-point mantissa alignment.
@@ -447,6 +455,10 @@ When a combinational circuit violates its $t_{pd}$ timing budget, four structura
 4. **Logic Restructuring / Retiming:** Collapse multi-level critical cones into flatter two-level or AOI/OAI cells, or relocate pipeline registers across combinational boundaries (Chapter 9).
 
 ---
+
+
+![Figure 5.9](./assets/Figure-5.9.png)
+> *Figure 5.9: Static-1 and static-0 combinational logic hazards (glitches) caused by unequal path delays and elimination via redundant consensus prime implicants.*
 
 ## 5.9 Hierarchical and Modular Design
 

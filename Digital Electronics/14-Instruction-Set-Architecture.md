@@ -185,6 +185,10 @@ An **addressing mode** specifies the mathematical rule used by the CPU to comput
 
 ---
 
+
+![Figure 14.3](./assets/Figure-14.3.png)
+> *Figure 14.3: Common ISA addressing modes (immediate, register, base-displacement, PC-relative, indirect) illustrating effective address calculation.*
+
 ## 14.4 Instruction Types
 
 ### 14.4.1 Data transfer
@@ -226,6 +230,10 @@ Multi-core processors require indivisible **Read-Modify-Write (RMW)** memory ope
 * **Load-Reserved / Store-Conditional (`LR` / `SC`):** `LR` reads a memory address and registers a hardware reservation monitor on that cache line; `SC` writes a new value *only* if no other core has written to that cache line in the interim, returning `0` on success or non-zero on failure (allowing a retry loop without bus locking).
 
 ---
+
+
+![Figure 14.4](./assets/Figure-14.4.png)
+> *Figure 14.4: Fixed-width 32-bit RISC instruction encoding formats (R-type, I-type, S-type, B-type, U-type, J-type) showing opcode, register, and immediate bit fields.*
 
 ## 14.5 ISAs to Study
 

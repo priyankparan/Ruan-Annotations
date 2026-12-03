@@ -257,6 +257,10 @@ A **Microprogram Sequencer** computes the next **Control Address Register (`CAR`
 
 ---
 
+
+![Figure 15.5](./assets/Figure-15.5.png)
+> *Figure 15.5: Microprogrammed control unit block diagram with control address register (CAR), control store ROM, and microinstruction sequencer.*
+
 ## 15.5 Pipelined Processor
 
 **Pipelining** combines the high clock frequency of a multi-cycle processor with the $\text{CPI} \approx 1$ throughput of a single-cycle processor by overlapping the execution of **multiple consecutive instructions simultaneously** across separate hardware stages.

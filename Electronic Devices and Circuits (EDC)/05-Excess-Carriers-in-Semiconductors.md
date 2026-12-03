@@ -133,6 +133,10 @@ In direct-gap semiconductors ($\text{GaAs}, \text{GaN}$), $\tau_r \sim 1\text{â€
 
 ---
 
+
+![Figure 5.6](./assets/Figure-5.6.png)
+> *Figure 5.6: Photoluminescence and electroluminescence radiative recombination transitions across a direct-bandgap semiconductor.*
+
 ## 5.3 Carrier Lifetime and Photoconductivity
 
 ### 5.3.1 Excess carrier generation

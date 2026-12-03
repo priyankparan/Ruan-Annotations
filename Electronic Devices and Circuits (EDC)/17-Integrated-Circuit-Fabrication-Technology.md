@@ -333,6 +333,10 @@ where $J$ is current density, $n \approx 1\text{–}2$, and $E_a$ is the diffusi
 * **Contacts (MOL):** Tungsten ($\text{W}$, deposited by CVD with $\text{Ti/TiN}$ glue/barrier layers) fills high-aspect-ratio holes connecting silicide device terminals to Metal-1.
 * **Vias (BEOL):** Copper dual-damascene plugs connecting adjacent vertical metal routing levels ($M_1 \to M_2 \to \dots \to M_n$).
 
+
+![Figure 17.6](./assets/Figure-17.6.png)
+> *Figure 17.6: Dual-damascene copper metallization process showing trench/via etching, barrier/seed deposition, electroplating, and CMP planarization.*
+
 ## 17.7 Device Process Flows
 
 ### 17.7.1 PN diode process
@@ -407,6 +411,10 @@ Realized as planar **spiral coils** in thick top-level BEOL copper layers ($M_{\
 
 Every integrated device carries unavoidable **parasitics**: substrate-to-well junction capacitances, interconnect wiring resistance and fringe/coupling capacitances, substrate resistive noise coupling, and parasitic bipolar structures.
 
+
+![Figure 17.7](./assets/Figure-17.7.png)
+> *Figure 17.7: Monolithic IC cross-sections of diffused resistor, MOS capacitor, and $n$-well CMOS inverter with isolation.*
+
 ## 17.9 Packaging, Yield, and Reliability
 
 ### 17.9.1 Wafer testing and dicing
@@ -440,5 +448,9 @@ Because yield drops exponentially with die area $A$, large processors partition 
 **Electrostatic Discharge (ESD)** events (Human Body Model $\sim 2\text{ kV}$ pulse delivering $> 1\text{ A}$ in nanoseconds) can instantly rupture thin gate oxides ($V_{\text{BD}} \sim 5\text{ V}$). Every I/O pad incorporates dedicated **on-chip ESD protection clamps** (grounded-gate NMOS snapback clamps, dual-diode rails, and SCR clamps) that safely shunt transient surge currents to $V_{DD}$ or $V_{SS}$ without triggering latch-up.
 
 ---
+
+
+![Figure 17.8](./assets/Figure-17.8.png)
+> *Figure 17.8: IC packaging cross-sections comparing traditional wire-bond leadframe packaging versus flip-chip solder-bump BGA assembly.*
 
 [[INDEX|← Syllabus]] | [[16-High-Frequency-and-High-Power-Devices|← Previous]] | [[18-Device-Modeling-and-Characterization|Next →]]

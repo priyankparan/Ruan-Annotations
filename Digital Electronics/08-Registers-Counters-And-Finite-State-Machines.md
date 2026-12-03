@@ -333,6 +333,10 @@ When a state transition requires **two or more state variables** $(y_1, y_2)$ to
 * **Pulse-Mode Circuits:** Inputs are narrow trigger pulses (rather than levels) whose width is long enough to flip storage elements (such as unclocked SR latches or edge-triggered flip-flops) but shorter than the feedback loop propagation delay, ensuring each pulse triggers at most one state transition.
 * **Handshake Circuits (4-Phase & 2-Phase):** Coordinate asynchronous modules without a shared clock using `Request` (`REQ`) and `Acknowledge` (`ACK`) control wires (e.g., Muller **C-element**, whose output becomes `1` iff all inputs are `1`, becomes `0` iff all inputs are `0`, and holds its previous state otherwise).
 
+
+![Figure 8.6](./assets/Figure-8.6.png)
+> *Figure 8.6: Huffman model of an asynchronous sequential circuit showing combinational logic with direct feedback delay paths and race/hazard considerations.*
+
 ## 8.5 Counter and Register Applications
 
 ### 8.5.1 Design with MSI counters

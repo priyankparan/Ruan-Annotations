@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 3
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -226,6 +226,10 @@ The **Peak Inverse Voltage (PIV)** (or **Peak Repetitive Reverse Voltage $V_{\te
    $$\text{PIV}_{\text{Bridge}} = V_m$$
 
 ---
+
+
+![Figure 3.6](./assets/Figure-3.6.png)
+> *Figure 3.6: Peak Inverse Voltage (PIV) stress across reverse-biased diodes in half-wave ($V_m$), center-tapped full-wave ($2V_m$), and bridge full-wave ($V_m$) rectifiers.*
 
 ## 3.10 Transformer Utilization Factor
 

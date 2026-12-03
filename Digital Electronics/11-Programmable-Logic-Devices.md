@@ -252,4 +252,8 @@ When production volume, clock speed, or energy efficiency exceeds what FPGAs can
 
 ---
 
+
+![Figure 11.5](./assets/Figure-11.5.png)
+> *Figure 11.5: End-to-end FPGA CAD design flow from RTL entry, synthesis, technology mapping, place-and-route, and static timing analysis to bitstream generation.*
+
 [[INDEX|← Syllabus]] | [[10-Memory-Systems|← Previous]] | [[12-Hardware-Description-Languages|Next →]]

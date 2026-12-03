@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 20
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -88,6 +88,10 @@ Generating a very small bias current (e.g., $I_O = 5\text{ }\mu\text{A}$) using 
 
 ---
 
+
+![Figure 20.6](./assets/Figure-20.6.png)
+> *Figure 20.6: Widlar current source using emitter degeneration resistor $R_E$ on $Q_2$ to generate stable microampere reference currents.*
+
 ## 20.4 Wilson Current Mirror: High Output Resistance and Reduced Base-Current Error
 
 The **Wilson current mirror** adds a third transistor $Q_3$ in a negative-feedback loop to simultaneously eliminate the $\frac{2}{\beta}$ base-current error and multiply the output resistance by $\frac{\beta}{2}$.
@@ -132,6 +136,10 @@ The **BJT cascode current mirror** (Figure 20.2b) stacks two basic current mirro
 
 ---
 
+
+![Figure 20.7](./assets/Figure-20.7.png)
+> *Figure 20.7: BJT cascode current mirror stacking four transistors to achieve ultra-high output resistance $r_{out} \\approx \\beta r_o / 2$.*
+
 ## 20.6 Basic MOSFET Current Mirror and Transfer Ratio $W/L$ Scaling
 
 In CMOS analog ICs, the **basic MOSFET current mirror** (Figure 20.3a) uses two matched enhancement NMOS transistors ($M_1, M_2$) sharing a common gate-to-source voltage $V_{GS1} = V_{GS2} = V_{GS}$. Transistor $M_1$ is diode-connected (gate shorted to drain, forcing $V_{DS1} = V_{GS1} > V_{GS1} - V_{tn}$), guaranteeing that $M_1$ always operates in **saturation**.
@@ -171,6 +179,10 @@ Because short-channel MOSFETs have relatively low intrinsic output resistance $r
 * Uses negative feedback through diode-connected $M_2$ and bottom mirror pair $M_1, M_2$ to regulate the gate of output device $M_3$, achieving a comparably high output resistance $R_{\text{out}} \approx g_{m3} r_{o3} r_{o1}$.
 
 ---
+
+
+![Figure 20.8](./assets/Figure-20.8.png)
+> *Figure 20.8: MOSFET cascode current mirror and MOSFET Wilson current mirror circuits for high-compliance IC biasing.*
 
 ## 20.8 Active Loads in IC Amplifiers: Enhancement Load, Depletion Load, and Current-Source Load
 

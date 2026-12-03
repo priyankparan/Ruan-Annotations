@@ -99,6 +99,10 @@ An **ideal MOS capacitor** satisfies three idealized assumptions:
 
 ---
 
+
+![Figure 10.5](./assets/Figure-10.5.png)
+> *Figure 10.5: Metal-Oxide-Semiconductor (MOS) capacitor cross-section and ideal equilibrium flat-band energy-band diagram.*
+
 ## 10.2 Ideal MOS Capacitor
 
 Consider an ideal MOS capacitor on a **$p$-type substrate** ($N_a$, $\phi_F > 0$). Varying the DC gate voltage $V_G$ drives the semiconductor surface beneath the oxide through **three distinct electrostatic regimes**:

@@ -376,6 +376,10 @@ IEEE 754 defines five hardware exception status flags:
 
 5. **Inexact (`NX`):** Rounded result differs from the exact infinite-precision mathematical value (triggered whenever $G + R + S \ne 0$).
 
+
+![Figure 6.5](./assets/Figure-6.5.png)
+> *Figure 6.5: IEEE-754 single-precision floating-point bit layout (sign, 8-bit exponent, 23-bit mantissa) and normalized floating-point adder datapath.*
+
 ## 6.5 The Arithmetic Logic Unit
 
 The **Arithmetic Logic Unit (ALU)** is the central combinational execution block of a processor datapath that performs arithmetic and bitwise logical operations on two $n$-bit operands $A$ and $B$ under the selection of an `ALUControl` opcode.

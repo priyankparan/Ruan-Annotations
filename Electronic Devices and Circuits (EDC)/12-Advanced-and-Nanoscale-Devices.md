@@ -151,6 +151,10 @@ Beyond strained silicon, **high-mobility channel materials** replace silicon in 
 
 ---
 
+
+![Figure 12.6](./assets/Figure-12.6.png)
+> *Figure 12.6: Biaxial tensile and uniaxial compressive strained-silicon band-splitting diagrams showing reduced intervalley scattering and enhanced carrier mobility.*
+
 ## 12.4 Silicon-on-Insulator Devices
 
 In a bulk MOSFET, the active transistor occupies only the top $\sim 100\text{ nm}$ of a $750\ \mu\text{m}$ silicon wafer, while the thick underlying substrate introduces large source/drain junction capacitance, body effect, and CMOS latch-up paths. **Silicon-on-Insulator (SOI)** technology builds transistors inside a thin single-crystal silicon film separated from the mechanical handle wafer by an insulating **Buried Oxide (BOX)** layer ($\text{SiO}_2$).

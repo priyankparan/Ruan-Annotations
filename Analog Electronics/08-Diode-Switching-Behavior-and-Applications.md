@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 8
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -86,6 +86,10 @@ where $I_{RM}$ is the peak reverse recovery current. Standard switching diodes (
 
 ---
 
+
+![Figure 8.4](./assets/Figure-8.4.png)
+> *Figure 8.4: Diode reverse-recovery current waveform illustrating storage time $t_s$, transition time $t_t$, total $t_{rr} = t_s + t_t$, and peak reverse current $I_{RM}$.*
+
 ## 8.3 Effect of Reverse Recovery on Rectifiers at High Frequency
 
 When a standard PN rectifier diode with a long reverse recovery time $t_{rr}$ operates at high switching frequencies (such as in switched-mode power supplies at $50\text{ kHz}\text{–}1\text{ MHz}$, where period $T = 1\text{–}20\text{ }\mu\text{s}$), severe performance degradation occurs:
@@ -169,6 +173,10 @@ Connecting a **freewheeling (flyback / snubber) diode** $D_{\text{FW}}$ in **ant
 
 ---
 
+
+![Figure 8.5](./assets/Figure-8.5.png)
+> *Figure 8.5: Diode protection circuits: (a) series/shunt reverse-polarity protection, and (b) freewheeling (flyback) diode clamping inductive kickback across a switched relay/inductor.*
+
 ## 8.9 Diode Voltage Limiter and Surge Protection
 
 To protect sensitive analog or digital IC input pins against overvoltage transients, electrostatic discharge (ESD), and inductive kickback, **dual rail-clamping diodes** ($D_1, D_2$) are connected between the signal line and the power supply rails ($+V_{DD}$ and $\text{GND}$), preceded by a series current-limiting resistor $R_S$:
@@ -221,6 +229,10 @@ Combining both bounds yields the classic AM envelope-detector design criterion:
 $$\frac{1}{f_c} \ll R_L C \ll \frac{1}{f_m}$$
 
 ---
+
+
+![Figure 8.6](./assets/Figure-8.6.png)
+> *Figure 8.6: Diode AM envelope detector circuit ($D + R_L \\parallel C$) showing modulated RF carrier input and demodulated baseband envelope output.*
 
 ## 8.12 Diode as a Temperature Sensor
 

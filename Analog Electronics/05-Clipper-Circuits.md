@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 5
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -174,6 +174,10 @@ Multi-diode clipper networks combine series and shunt diodes (or parallel branch
 3. **Evaluate Linear Slope in Each Interval:** Within each interval $(V_{\text{in},k}, V_{\text{in},k+1})$, replace ON diodes with $V_\gamma$ (plus $r_f$ if specified) and OFF diodes with open circuits, and find the linear voltage-divider gain $\frac{\Delta v_{\text{out}}}{\Delta v_{\text{in}}}$.
 
 ---
+
+
+![Figure 5.8](./assets/Figure-5.8.png)
+> *Figure 5.8: Double-ended (two-level) biased diode clipper circuit and its symmetrical/asymmetrical clipped output waveform.*
 
 ## 5.7 Effect of Diode Forward Drop on Clipping Levels
 

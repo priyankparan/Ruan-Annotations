@@ -396,4 +396,8 @@ $$DR \leftarrow M[SP], \quad SP \leftarrow SP - 1, \quad \text{if}(SP == 0) \; E
 
 ---
 
+
+![Figure 13.4](./assets/Figure-13.4.png)
+> *Figure 13.4: Finite State Machine with Datapath (FSMD) partitioning showing control signals from FSM to datapath and status flags returning to the controller.*
+
 [[INDEX|← Syllabus]] | [[12-Hardware-Description-Languages|← Previous]] | [[14-Instruction-Set-Architecture|Next →]]

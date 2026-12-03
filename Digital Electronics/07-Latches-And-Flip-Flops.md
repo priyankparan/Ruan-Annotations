@@ -1,7 +1,7 @@
 ---
 subject: "Digital Electronics"
 topic: 7
-status: figures-pending
+status: complete
 tags:
   - ec
   - digital-electronics

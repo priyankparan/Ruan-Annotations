@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 7
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -63,6 +63,10 @@ Two distinct physical mechanisms govern reverse breakdown depending on the dopin
 | **Temperature Coefficient ($\text{TC}$)** | **Negative** ($\frac{dV_Z}{dT} < 0$) | **Positive** ($\frac{dV_Z}{dT} > 0$) |
 
 ---
+
+
+![Figure 7.5](./assets/Figure-7.5.png)
+> *Figure 7.5: Comparison of Zener breakdown (low $V_Z < 5\\text{ V}$, negative tempco) versus Avalanche breakdown ($V_Z > 6\\text{ V}$, positive tempco) in reverse $I$-$V$ characteristics.*
 
 ## 7.2 Zener I-V Characteristic
 

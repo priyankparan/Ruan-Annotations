@@ -124,6 +124,10 @@ Classical **parallel buses** (such as legacy `ISA`, `PCI`, `IDE/PATA`, and `IEEE
 
 ---
 
+
+![Figure 18.4](./assets/Figure-18.4.png)
+> *Figure 18.4: Timing waveforms comparing asynchronous UART framing, synchronous SPI (MOSI/MISO/SCLK/CS), and open-drain I2C (SDA/SCL) protocols.*
+
 ## 18.3 Analog Interfaces
 
 Real-world sensors (microphones, accelerometers, thermocouples, cameras) and actuators (speakers, motors, RF transmitters) operate in the continuous analog domain, requiring **Digital-to-Analog Converters (DACs)** and **Analog-to-Digital Converters (ADCs)**.
@@ -212,5 +216,9 @@ When multiple bus masters (CPU core, DMA controller, PCIe/USB host controllers) 
 3. **Independent Requests with Centralized Arbiter:** Every master has a dedicated `(REQ_i, GNT_i)` wire pair connected to a central arbiter implementing **Fixed Priority**, **Round-Robin (Rotating Priority)**, or **Weighted Fair Queuing**, providing fast single-cycle arbitration and starvation-free fairness.
 
 ---
+
+
+![Figure 18.5](./assets/Figure-18.5.png)
+> *Figure 18.5: Comparison of programmed I/O (polling), interrupt-driven I/O, and Direct Memory Access (DMA) data-transfer paths between peripheral and memory.*
 
 [[INDEX|← Syllabus]] | [[17-Advanced-Microarchitecture|← Previous]] | [[19-Implementation-Verification-And-Test|Next →]]

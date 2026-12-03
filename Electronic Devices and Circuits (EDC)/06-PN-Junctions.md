@@ -512,6 +512,10 @@ Where the metallurgical junction intersects the semiconductor surface, dangling 
 
 ---
 
+
+![Figure 6.8](./assets/Figure-6.8.png)
+> *Figure 6.8: Deviations from the ideal Shockley diode equation on a semi-log $\ln I$ vs. $V$ plot: recombination current, high-level injection, and series resistance $R_s$ roll-off.*
+
 ## 6.8 Charge-Control Approach
 
 ### 6.8.1 Charge-control description of diodes

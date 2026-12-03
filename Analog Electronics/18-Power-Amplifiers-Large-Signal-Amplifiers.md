@@ -230,6 +230,10 @@ A **Class D amplifier** achieves near-100% power efficiency by replacing linear 
 
 ---
 
+
+![Figure 18.8](./assets/Figure-18.8.png)
+> *Figure 18.8: Class-D switching power amplifier block diagram showing PWM comparator, half-bridge MOSFET gate drivers, and output $LC$ low-pass reconstruction filter.*
+
 ## 18.10 Harmonic Distortion (Total Harmonic Distortion THD) and Power Dissipation in Output Transistors
 
 Because large-signal excursions sweep across the nonlinear curvature of the transistor's transfer characteristic, a pure single-tone sinusoidal input $v_{\text{in}}(t) = V_1 \cos(\omega t)$ produces an output containing a fundamental component ($I_1$) plus integer **harmonics** ($I_2, I_3, I_4, \dots$):

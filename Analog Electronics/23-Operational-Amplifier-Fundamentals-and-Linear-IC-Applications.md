@@ -121,6 +121,10 @@ $$A_{vf} = 1 + \frac{0}{\infty} = +1 \quad (0\text{ dB}), \qquad R_{\text{in},f}
 
 Used extensively to isolate high-impedance sensors or voltage references from low-impedance loads without signal attenuation.
 
+
+![Figure 23.6](./assets/Figure-23.6.png)
+> *Figure 23.6: Non-inverting op-amp amplifier ($A_v = 1 + R_f/R_1$) and unity-gain voltage follower buffer.*
+
 ## 23.5 Summing Amplifier (Inverting and Non-Inverting) and Difference Amplifier
 
 ![Figure 23.3](./assets/Figure-23.3.png)
@@ -171,6 +175,10 @@ The **three-op-amp Instrumentation Amplifier (INA)** (Figure 23.3c) overcomes th
 
 **Key Advantages:** Ultra-high input impedance ($\sim \text{G}\Omega\text{–T}\Omega$) on both inputs, exceptionally high $\text{CMRR}$ ($100\text{–}130\text{ dB}$), and single-resistor ($R_G$) gain programmability without disturbing resistor-bridge balance.
 
+
+![Figure 23.7](./assets/Figure-23.7.png)
+> *Figure 23.7: Three-op-amp instrumentation amplifier showing differential input buffer stage ($A_1, A_2$) and difference output stage ($A_3$).*
+
 ## 23.7 Differentiator and Integrator Circuits: Equations, Waveforms, Practical Limitations
 
 Replacing one resistor of an inverting amplifier with a capacitor $C$ creates continuous-time analog calculus operators.
@@ -216,6 +224,10 @@ Replacing one resistor of an inverting amplifier with a capacitor $C$ creates co
   $$i_L = \frac{v_{\text{in}}}{R_1} \quad (\text{completely independent of } Z_L)$$
 * **Grounded-Load $V\text{-to-}I$ Converter (Howland Current Pump):**
   Uses balanced positive and negative feedback networks around a single op-amp ($R_2/R_1 = R_4/R_3$) to drive a precision bi-directional current $i_L = \frac{v_2 - v_1}{R_3}$ into a load connected directly to ground, presenting an effective output resistance $R_{\text{out}} \to \infty$.
+
+
+![Figure 23.8](./assets/Figure-23.8.png)
+> *Figure 23.8: Op-amp transimpedance (current-to-voltage) converter and voltage-to-current converter (floating-load and Howland current pump).*
 
 ## 23.9 Practical Op-Amp Imperfections: Input Offset Voltage, Input Bias Current, Input Offset Current, CMRR, PSRR
 

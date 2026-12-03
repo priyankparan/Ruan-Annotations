@@ -187,6 +187,10 @@ Combining high electron velocity, low gate capacitance, semi-insulating substrat
 
 ---
 
+
+![Figure 13.5](./assets/Figure-13.5.png)
+> *Figure 13.5: GaAs MESFET device cross-section showing Schottky gate depletion region modulation of the $n$-type conducting channel.*
+
 ## 13.3 High Electron Mobility Transistor
 
 The **High Electron Mobility Transistor (HEMT)**—also known as **MODFET** (Modulation-Doped FET), **TEGFET** (Two-Dimensional Electron Gas FET), or **HFET** (Heterostructure FET)—overcomes the fundamental mobility limit of MESFETs (where heavy channel doping $N_d \sim 10^{17}\text{ cm}^{-3}$ scatters electrons via ionized impurities) by confining electrons inside an **undoped quantum-well 2DEG channel**.

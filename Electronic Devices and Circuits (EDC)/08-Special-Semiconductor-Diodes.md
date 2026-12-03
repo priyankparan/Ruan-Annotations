@@ -212,6 +212,10 @@ Driving an SRD with a sinusoidal RF input produces a periodic train of picosecon
 
 ---
 
+
+![Figure 8.6](./assets/Figure-8.6.png)
+> *Figure 8.6: Step recovery diode (SRD) snap-off reverse-recovery current transient generating sharp picosecond/nanosecond harmonic impulses.*
+
 ## 8.6 Transit-Time and Transferred-Electron Diodes
 
 At microwave and millimeter-wave frequencies ($1\text{–}300\text{ GHz}$), conventional three-terminal transistors suffer from transit-time and parasitic-capacitance roll-off. Two-terminal **active microwave diodes** generate RF power directly from a DC bias by creating **AC negative resistance** ($R_{\text{AC}} < 0$) through either transit-time phase delay or bulk intervalley electron transfer.

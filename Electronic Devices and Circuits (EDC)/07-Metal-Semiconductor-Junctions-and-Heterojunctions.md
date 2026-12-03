@@ -183,6 +183,10 @@ Because Schottky barrier heights ($q\Phi_{Bn} \approx 0.5\text{–}0.85\text{ eV
 
 Because there is no stored minority charge to sweep out during turn-off ($t_s \approx 0$), a Schottky diode transitions from forward conduction to reverse blocking almost instantaneously—limited solely by the charging time constant $R_L C_j$ of its small depletion capacitance. This makes Schottky diodes essential in high-frequency RF mixers/detectors, switched-mode power supply freewheeling rectifiers, and Schottky-clamped bipolar logic (preventing BJT saturation).
 
+
+![Figure 7.6](./assets/Figure-7.6.png)
+> *Figure 7.6: Schottky barrier energy-band diagram under forward and reverse bias showing thermionic emission of majority carriers over $\Phi_B$.*
+
 ## 7.3 Ohmic Contacts
 
 An **ohmic contact** is a metal-semiconductor interface that exhibits a linear, symmetric $I\text{-}V$ characteristic with negligible voltage drop compared to the active device region for both current polarities.

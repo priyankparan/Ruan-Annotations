@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 17
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -264,6 +264,10 @@ If at some frequency $\omega_{180}$, the additional high-frequency phase lag rea
 > *Figure 17.5: Frequency-domain stability analysis of a multi-pole feedback amplifier: (a) Nyquist polar plot of loop gain* $T(j\omega)$ *relative to the critical point* $(-1, j0)$*, and (b) Bode magnitude and phase plots of* $T(j\omega)$ *defining Gain Crossover Frequency* $\omega_{gc}$*, Phase Crossover Frequency* $\omega_{pc}$*, Phase Margin (**$\text{PM}$**), and Gain Margin (**$\text{GM}$**).*
 
 ---
+
+
+![Figure 17.6](./assets/Figure-17.6.png)
+> *Figure 17.6: Bode magnitude and phase plots of open-loop gain $A(j\\omega)$ and loop gain $A\\beta(j\\omega)$ illustrating Gain Margin (GM) and Phase Margin (PM).*
 
 ## 17.10 Phase Margin and Gain Margin Definitions and Design for Stability
 

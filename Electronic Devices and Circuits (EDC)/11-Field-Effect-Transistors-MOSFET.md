@@ -191,6 +191,10 @@ $$g_{mb} = \left.\frac{\partial I_D}{\partial V_{BS}}\right|_{V_{GS}, V_{DS}} = 
 
 where $\chi_b \approx 0.1\text{–}0.3$.
 
+
+![Figure 11.6](./assets/Figure-11.6.png)
+> *Figure 11.6: Long-channel enhancement MOSFET $I_D$-$V_{DS}$ output characteristics (cutoff, linear/triode, saturation) and $I_D$-$V_{GS}$ transfer curve.*
+
 ## 11.3 Mobility and Velocity Effects
 
 ### 11.3.1 Surface scattering and effective mobility
@@ -217,6 +221,10 @@ $$I_{D,\text{sat}} = W \, C_{\text{ox}} \, v_{\text{sat}} \, (V_{GS} - V_T - V_{
 ### 11.3.4 Carrier velocity overshoot
 
 In ultra-short-channel MOSFETs ($L < 50\text{ nm}$), carriers enter the high-field channel and exit into the drain within a time shorter than the energy relaxation time ($\tau_E \sim 0.1\text{–}0.3\text{ ps}$) required to emit optical phonons. As a result, carriers transiently accelerate to velocities **exceeding the steady-state bulk saturation velocity $v_{\text{sat}}$** (**velocity overshoot**), boosting nanoscale drive current above the simple velocity-saturation limit.
+
+
+![Figure 11.7](./assets/Figure-11.7.png)
+> *Figure 11.7: Carrier drift velocity saturation $v_d(E)$ in silicon and its linearizing effect on short-channel MOSFET $I_{D,\text{sat}}$ spacing.*
 
 ## 11.4 Short-Channel Effects
 
@@ -339,6 +347,10 @@ Classical planar Dennard scaling stalled around the $90\text{–}65\text{ nm}$ t
 ### 11.6.5 Moore's law and roadmap
 
 Formulated by Gordon Moore in 1965 (and refined in 1975), **Moore's Law** observed that the number of components per integrated circuit doubles approximately every **18–24 months**, driven first by planar dimensional scaling and sustained in the nanoscale era through **equivalent scaling** (strained silicon, high-$\kappa$/metal gates, FinFETs, Gate-All-Around nanosheets, and 3D heterogeneous packaging).
+
+
+![Figure 11.8](./assets/Figure-11.8.png)
+> *Figure 11.8: Constant-field Dennard MOSFET scaling geometry and short-channel threshold-voltage roll-off / DIBL barrier lowering.*
 
 ## 11.7 CMOS Device Structure
 

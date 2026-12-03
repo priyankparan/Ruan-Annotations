@@ -209,6 +209,10 @@ In the Quine-McCluskey method, don't-care minterms are handled cleanly in two ph
 
 ---
 
+
+![Figure 3.6](./assets/Figure-3.6.png)
+> *Figure 3.6: Quine-McCluskey tabular prime-implicant reduction and prime-implicant selection chart.*
+
 ## 3.4 Multi-Output and Multi-Level Optimization
 
 Real digital circuits compute multiple outputs simultaneously ($F_1, F_2, \dots, F_m$) and use multi-level logic networks rather than flat two-level PLA structures.
@@ -363,5 +367,9 @@ An $n$-variable odd-parity function $P_{\text{odd}} = x_1 \oplus x_2 \oplus \dot
 * Multi-level **balanced binary XOR tree** decomposition reduces the circuit to $n - 1$ two-input XOR gates with logarithmic logic depth $D = \lceil \log_2 n \rceil$ gates.
 
 ---
+
+
+![Figure 3.7](./assets/Figure-3.7.png)
+> *Figure 3.7: Multi-level factored gate network versus two-level SOP implementation showing reduced fan-in and gate count.*
 
 [[INDEX|← Syllabus]] | [[02-Boolean-Algebra-And-Logic-Gates|← Previous]] | [[04-Electrical-Implementation-And-Logic-Families|Next →]]

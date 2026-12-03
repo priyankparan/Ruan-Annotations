@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 19
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -148,6 +148,10 @@ From $\text{CMRR} \approx g_m R_{EE}$, maximizing $\text{CMRR}$ requires maximiz
    Using a **cascode current mirror** boosts $R_{EE}$ further to $g_m r_o^2$ (or $\beta r_o$), pushing $\text{CMRR}$ above $100\text{–}120\text{ dB}$ in precision instrumentation amplifiers.
 
 ---
+
+
+![Figure 19.5](./assets/Figure-19.5.png)
+> *Figure 19.5: Differential amplifier tail current-source biasing (replacing $R_{EE}$ with a BJT/MOSFET current source) to boost $R_{EE}$ and maximize CMRR.*
 
 ## 19.7 MOSFET Differential Pair: DC Transfer Characteristics, Small-Signal $A_d$, $A_{cm}$, and CMRR
 

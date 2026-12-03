@@ -177,6 +177,10 @@ In a high-frequency BJT or MOSFET tuned amplifier where **both** the input (base
 
 ---
 
+
+![Figure 22.6](./assets/Figure-22.6.png)
+> *Figure 22.6: Reverse feedback capacitance ($C_{bc}$ / $C_{gd}$) in a tuned RF amplifier causing input-output coupling and potential self-oscillation.*
+
 ## 22.7 Neutralization Techniques: Hazeltine Neutralization and Rice Neutralization
 
 **Neutralization** eliminates the instability caused by internal reverse capacitance $C_{bc}$ (or $C_{gd}$) by introducing an **external neutralizing capacitor** $C_N$ driven by a $180^\circ$ **phase-inverted signal** so that an equal and opposite current cancels the unwanted feedback current flowing through $C_{bc}$ at the base/gate node.

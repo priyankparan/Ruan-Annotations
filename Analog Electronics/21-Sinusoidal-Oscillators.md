@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 21
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -207,6 +207,10 @@ In the **Hartley oscillator** (Figure 21.5a), $X_1$ and $X_2$ are **inductors** 
 
 ---
 
+
+![Figure 21.8](./assets/Figure-21.8.png)
+> *Figure 21.8: Hartley $LC$ oscillator circuit using a tapped inductive tank ($L_1, L_2$ with $C$) and RF choke biasing.*
+
 ## 21.8 Colpitts Oscillator: Circuit Using Capacitive Voltage Divider, Frequency Formula, Feedback Ratio
 
 In the **Colpitts oscillator** (Figure 21.5b), $X_1$ and $X_2$ are **capacitors** ($C_1, C_2$ forming a capacitive voltage divider) and $X_3$ is a single **inductor** ($L$). Colpitts oscillators are preferred over Hartley oscillators at VHF/UHF frequencies because capacitors are smaller, cheaper, and free of mutual-inductance stray coupling.
@@ -225,6 +229,10 @@ In the **Colpitts oscillator** (Figure 21.5b), $X_1$ and $X_2$ are **capacitors*
    $$|A_v| \ge \frac{C_1}{C_2} \qquad \left( \text{or } h_{fe} \ge \frac{C_1}{C_2} \right)$$
 
 ---
+
+
+![Figure 21.9](./assets/Figure-21.9.png)
+> *Figure 21.9: Colpitts $LC$ oscillator circuit using a capacitive voltage divider ($C_1, C_2$ with $L$) to set feedback ratio $\\beta = C_1 / C_2$.*
 
 ## 21.9 Clapp Oscillator: Series-Tuned Modification for Enhanced Frequency Stability
 

@@ -94,6 +94,10 @@ A **Gunn diode** consists of a uniform $n$-type $\text{GaAs}$ or $\text{InP}$ la
 
 ---
 
+
+![Figure 16.5](./assets/Figure-16.5.png)
+> *Figure 16.5: Esaki tunnel diode energy-band diagrams and negative differential resistance (NDR) $I$-$V$ characteristic curve.*
+
 ## 16.2 Power Device Concepts
 
 Power semiconductor devices function as high-efficiency electronic switches in motor drives, electric-vehicle traction inverters, grid converters, and switched-mode power supplies, handling voltages from tens of volts to $> 6.5\text{ kV}$ and currents from amperes to kiloamperes.
@@ -341,5 +345,9 @@ Wide-band-gap (WBG) semiconductors ($E_g > 3\text{ eV}$) overcome the fundamenta
 Because intrinsic carrier concentration scales exponentially as $n_i(T) \propto T^{3/2}\exp\left(-\frac{E_g}{2 k_B T}\right)$, silicon devices fail around $175\text{–}200^\circ\text{C}$ as $n_i$ approaches background drift doping and thermal leakage triggers runaway. In $4\text{H-SiC}$ and $\text{GaN}$ ($E_g > 3.2\text{ eV}$), $n_i$ remains below $10^5\text{ cm}^{-3}$ even at $500^\circ\text{C}$, enabling reliable operation in harsh automotive, aerospace, and downhole geothermal environments ($250\text{–}500^\circ\text{C}$).
 
 ---
+
+
+![Figure 16.6](./assets/Figure-16.6.png)
+> *Figure 16.6: Unijunction transistor (UJT) and Silicon Controlled Rectifier (SCR / thyristor) four-layer $pnpn$ structure with latching $I$-$V$ curve.*
 
 [[INDEX|← Syllabus]] | [[15-Optoelectronic-Devices|← Previous]] | [[17-Integrated-Circuit-Fabrication-Technology|Next →]]

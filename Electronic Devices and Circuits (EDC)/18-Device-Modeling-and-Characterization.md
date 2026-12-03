@@ -139,6 +139,10 @@ Model parameters are extracted systematically from dedicated on-wafer **Process 
 
 ---
 
+
+![Figure 18.4](./assets/Figure-18.4.png)
+> *Figure 18.4: Large-signal BJT Gummel-Poon and MOSFET compact equivalent circuit models used in SPICE simulation.*
+
 ## 18.3 Electrical Characterization
 
 ### 18.3.1 I-V and C-V measurement
@@ -288,4 +292,8 @@ $$
 
 ---
 
-[[INDEX|← Syllabus]] | [[17-Integrated-Circuit-Fabrication-Technology|← Previous]] | [[INDEX|Next →]]
+[[INDEX|← Syllabus]] | [[17-Integrated-Circuit-Fabrication-Technology|← Previous]] | 
+![Figure 18.5](./assets/Figure-18.5.png)
+> *Figure 18.5: Semiconductor physical and electrical characterization workflows: $C$-$V$ doping profiling, Hall-effect measurement, and SIMS/TEM analysis.*
+
+[[INDEX|Next →]]

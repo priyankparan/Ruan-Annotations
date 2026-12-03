@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 1
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -294,6 +294,10 @@ $$i_d(t) = \frac{v_d(t)}{r_d}, \qquad r_d = \frac{\eta V_T}{I_{DQ}}$$
 | **Small-Signal AC** | Linear resistor $r_d = \eta V_T / I_{DQ}$ | Open circuit (or $C_j$) | Small AC variations riding on a DC bias |
 
 ---
+
+
+![Figure 1.9](./assets/Figure-1.9.png)
+> *Figure 1.9: Comparison of diode circuit models: (a) Constant-voltage-drop model ($V_D = 0.7\\text{ V}$), (b) Piecewise-linear model ($V_\\gamma + r_f$), and (c) Small-signal dynamic resistance model ($r_d = nV_T/I_{DQ}$).*
 
 ## 1.12 Method of Assumed States for Solving Diode Circuits
 

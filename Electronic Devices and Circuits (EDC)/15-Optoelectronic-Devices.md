@@ -177,6 +177,10 @@ $$
 
 ---
 
+
+![Figure 15.1](./assets/Figure-15.1.png)
+> *Figure 15.1: p-i-n and avalanche photodiode (APD) cross-sections, energy-band diagrams under reverse bias, and illuminated $I$-$V$ fourth-quadrant response.*
+
 ## 15.2 Solar Cells
 
 A **solar cell (photovoltaic cell)** is a large-area $p\text{-}n$ or heterojunction diode operated without external bias in the **fourth quadrant** to convert broadband solar radiation directly into DC electrical power.
@@ -278,6 +282,10 @@ Because bare polished silicon reflects $> 30\%$ of incident sunlight due to its 
 
 ---
 
+
+![Figure 15.2](./assets/Figure-15.2.png)
+> *Figure 15.2: Solar cell illuminated $I$-$V$ curve illustrating short-circuit current $I_{SC}$, open-circuit voltage $V_{OC}$, maximum power point ($V_m, I_m$), and fill factor.*
+
 ## 15.3 Light-Emitting Diodes
 
 A **Light-Emitting Diode (LED)** is a forward-biased direct-band-gap $p\text{-}n$ or double-heterostructure diode that converts electrical input power directly into incoherent narrow-spectrum optical radiation via **injection electroluminescence**.
@@ -358,6 +366,10 @@ Because semiconductors have a very high refractive index ($n_s \approx 2.4\text{
 > *Figure 15.4: (a) Double-heterostructure / Multi-Quantum-Well (MQW) LED energy-band diagram showing simultaneous carrier confinement and transparent cladding layers, and (b) total internal reflection escape cone (*$\theta_c = \arcsin(n_{\text{enc}}/n_s)$*) versus hemispherical dome encapsulation for light extraction.*
 
 ---
+
+
+![Figure 15.3](./assets/Figure-15.3.png)
+> *Figure 15.3: Double-heterostructure LED energy-band diagram showing carrier confinement and spontaneous photon emission $h\nu \approx E_g$.*
 
 ## 15.4 Semiconductor Lasers
 
@@ -467,6 +479,10 @@ Plotting optical output power $P_{\text{opt}}$ versus forward drive current $I$ 
 
 ---
 
+
+![Figure 15.4](./assets/Figure-15.4.png)
+> *Figure 15.4: Semiconductor laser diode Fabry-Perot optical cavity and $L$-$I$ (light output vs. drive current) curve highlighting threshold current $I_{th}$.*
+
 ## 15.5 Other Optoelectronic Devices
 
 ### 15.5.1 Phototransistor
@@ -504,5 +520,9 @@ A **Light-Dependent Resistor (LDR / photoresistor)** is a bulk semiconductor fil
 A **Liquid-Crystal Display (LCD)** is a non-emissive light-valve display in which an active matrix of thin-film transistors (TFTs) applies pixel voltages across a thin layer of twisted nematic liquid-crystal molecules sandwiched between crossed polarizers, electrically rotating light polarization to modulate transmission from a white LED backlight.
 
 ---
+
+
+![Figure 15.5](./assets/Figure-15.5.png)
+> *Figure 15.5: Phototransistor equivalent circuit (photodiode + BJT current gain $\beta$) and optocoupler galvanic isolation block diagram.*
 
 [[INDEX|← Syllabus]] | [[14-Memory-and-Nonvolatile-Devices|← Previous]] | [[16-High-Frequency-and-High-Power-Devices|Next →]]

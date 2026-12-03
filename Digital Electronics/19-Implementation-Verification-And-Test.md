@@ -118,6 +118,10 @@ The democratization of silicon design has produced complete open-source RTL-to-G
 
 ---
 
+
+![Figure 19.4](./assets/Figure-19.4.png)
+> *Figure 19.4: ASIC RTL-to-GDSII physical design flow (synthesis, floorplanning, placement, clock-tree synthesis, routing, and DRC/LVS signoff).*
+
 ## 19.2 Verification
 
 Because fabricating an ASIC mask set costs millions of dollars and takes months, **pre-silicon verification** must catch functional bugs before tape-out.
@@ -299,5 +303,9 @@ At deep sub-micron process nodes ($< 28\text{ nm}$), sub-wavelength photolithogr
 * **Redundant Vias & Wide Wire Spreading:** Doubles vias on critical nets to prevent open-circuit yield loss and widens non-critical spacing to minimize random particle bridging defects.
 
 ---
+
+
+![Figure 19.5](./assets/Figure-19.5.png)
+> *Figure 19.5: Scan-chain Design-for-Testability (DFT) converting regular D flip-flops into multiplexed scan flip-flops for shift-in/capture/shift-out testing.*
 
 [[INDEX|← Syllabus]] | [[18-Input-Output-And-Interconnect|← Previous]] | End →

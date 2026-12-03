@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 24
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -154,6 +154,10 @@ $$
 
 As long as the peak-to-peak amplitude of superimposed noise $V_{n(\text{pp})}$ is smaller than the hysteresis width ($V_{n(\text{pp})} < V_H$), a noisy crossing of $V_{\text{UTP}}$ immediately lowers the active threshold to $V_{\text{LTP}}$, preventing the noise from re-triggering the comparator and guaranteeing a single, clean output transition.
 
+
+![Figure 24.8](./assets/Figure-24.8.png)
+> *Figure 24.8: Schmitt trigger hysteresis transfer curve ($V_{out}$ vs. $V_{in}$) showing Upper Threshold Point (UTP), Lower Threshold Point (LTP), and noise immunity band.*
+
 ## 24.4 Window Detector (Two-Threshold Comparator)
 
 A **window detector (window comparator)** indicates whether an input voltage $v_{\text{in}}(t)$ lies inside or outside a specified voltage window bounded by a lower threshold $V_L$ and an upper threshold $V_H$ ($V_L < V_H$):
@@ -170,6 +174,10 @@ A **window detector (window comparator)** indicates whether an input voltage $v_
    $$
    v_o = \begin{cases} \text{HIGH } (+V_{CC}), & V_L < v_{\text{in}} < V_H \quad (\text{Inside Window}) \\ \text{LOW } (0\text{ V}), & v_{\text{in}} < V_L \text{ or } v_{\text{in}} > V_H \quad (\text{Outside Window}) \end{cases}
    $$
+
+
+![Figure 24.9](./assets/Figure-24.9.png)
+> *Figure 24.9: Op-amp window detector using two comparators and diode/logic ORing to detect whether $V_{in}$ lies inside $[V_L, V_H]$.*
 
 ## 24.5 Astable Multivibrator (Square-Wave Generator) Using Op-Amp
 
@@ -238,6 +246,10 @@ A **monostable multivibrator (one-shot)** has **one stable state** ($v_o = +V_{\
 
    
    *(For* $R_1 = R_2$*,* $\beta = 0.5 \implies T_p \approx 0.693\,RC$*.)*
+
+
+![Figure 24.10](./assets/Figure-24.10.png)
+> *Figure 24.10: Op-amp monostable multivibrator (one-shot) circuit and trigger/capacitor/output timing waveforms.*
 
 ## 24.7 Triangular Wave and Sawtooth Wave Generators
 
@@ -337,6 +349,10 @@ $$
 
 2. **Precision Clamper:**
    Connecting the diode of a passive RC clamper inside the negative-feedback loop of an op-amp (with the reference level $V_{\text{ref}}$ applied to the non-inverting terminal) pins the positive or negative waveform peak accurately to $V_{\text{ref}}$ without any $0.7\text{ V}$ diode offset error.
+
+
+![Figure 24.11](./assets/Figure-24.11.png)
+> *Figure 24.11: Precision op-amp peak detector and precision active diode clamper eliminating the $0.7\\text{ V}$ diode drop error.*
 
 ## 24.10 Logarithmic and Antilogarithmic Amplifiers
 

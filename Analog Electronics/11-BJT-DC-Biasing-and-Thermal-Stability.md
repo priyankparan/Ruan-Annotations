@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 11
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -91,6 +91,10 @@ Suppose $\beta$ or temperature increases, causing $I_C$ and $I_E$ to rise. The v
 
 ---
 
+
+![Figure 11.6](./assets/Figure-11.6.png)
+> *Figure 11.6: Emitter-stabilized (fixed-bias with $R_E$) BJT biasing circuit showing negative feedback stabilization of $I_C$.*
+
 ## 11.4 Voltage-Divider Bias (Self-Bias) Circuit: Exact and Approximate Analysis
 
 The **voltage-divider bias circuit** (also called **self-bias**) uses a resistive potential divider ($R_1, R_2$) across $V_{CC}$ to establish a stiff base voltage $V_B$, combined with an emitter resistor $R_E$ to fix the emitter current $I_E \approx \frac{V_B - V_{BE}}{R_E}$ independently of $\beta$. It is the most widely used discrete BJT biasing network.
@@ -158,6 +162,10 @@ Combining **collector-to-base feedback** ($R_B$) with an **emitter degeneration 
    $$V_{CEQ} = V_{CC} - I_{EQ} (R_C + R_E)$$
 
 ---
+
+
+![Figure 11.7](./assets/Figure-11.7.png)
+> *Figure 11.7: Collector-to-base (collector-emitter) feedback BJT bias circuit providing self-regulating base current.*
 
 ## 11.7 DC Load Line and Q-Point Selection for Maximum Symmetric Swing
 

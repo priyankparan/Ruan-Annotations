@@ -190,6 +190,10 @@ $$G_{\text{th}}(T) = R_{\text{th}} = \alpha_r n_0 p_0$$
 
 ---
 
+
+![Figure 3.9](./assets/Figure-3.9.png)
+> *Figure 3.9: Conduction-band electron and valence-band hole energy-momentum ($E$-$k$) dispersion curves illustrating effective mass $m^*$ curvature.*
+
 ## 3.3 Intrinsic and Extrinsic Semiconductors
 
 ### 3.3.1 Intrinsic semiconductors

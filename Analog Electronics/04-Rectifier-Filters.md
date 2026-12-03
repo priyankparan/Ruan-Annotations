@@ -1,7 +1,7 @@
 ---
 subject: "Analog Electronics"
 topic: 4
-status: complete
+status: figures-pending
 tags:
   - ec
   - analog-electronics
@@ -144,6 +144,10 @@ Rectifier datasheets specify a **non-repetitive peak surge current rating ($I_{\
 
 ---
 
+
+![Figure 4.7](./assets/Figure-4.7.png)
+> *Figure 4.7: Peak surge diode current $i_D(t)$ flowing during the brief conduction angle $\\theta_c$ when recharging the filter capacitor near the AC voltage peak.*
+
 ## 4.5 Effect of Load Current and Capacitance on Ripple
 
 From the fundamental capacitor-filter equations:
@@ -230,6 +234,10 @@ At the fundamental full-wave ripple frequency $2\omega$, the reactance of the fi
 
 ---
 
+
+![Figure 4.8](./assets/Figure-4.8.png)
+> *Figure 4.8: Choke-input $LC$ rectifier filter circuit and its smoothed output current and voltage waveforms.*
+
 ## 4.9 RC Filter ($\pi$ Filter)
 
 When further ripple attenuation is required beyond a single capacitor filter, a two-stage **$\pi$-filter** (named because its schematic resembles the Greek letter $\pi$) is formed by placing a shunt input capacitor $C_1$, a series impedance element ($R$ or $L$), and a second shunt capacitor $C_2$ across $R_L$.
@@ -254,6 +262,10 @@ Replacing the series resistor $R$ with a choke $L$ yields the **CLC $\pi$-filter
 | **CRC ($\pi$ Filter)** | $\approx V_p - I_{\text{dc}}\left(\frac{1}{4fC_1} + R\right)$ | $\frac{1}{8\sqrt{3}\,\pi f^2 R C_1 C_2}$ | Very High (pulses) | Low-current, ultra-low-ripple analog rails |
 
 ---
+
+
+![Figure 4.9](./assets/Figure-4.9.png)
+> *Figure 4.9: Capacitor-input $\\pi$-section $RC$ and $LC$ rectifier filter topologies providing two-stage ripple attenuation.*
 
 ## 4.10 Voltage Doubler (Half-Wave, Full-Wave)
 
