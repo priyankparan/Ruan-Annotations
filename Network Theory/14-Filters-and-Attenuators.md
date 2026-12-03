@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 14
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -153,6 +153,10 @@ Place parallel $L_1\text{-}C_1$ tank in the series arm $Z_1$ and series $L_2\tex
 
 $$L_1 = \frac{(f_2 - f_1)R_0}{\pi f_1 f_2}, \quad C_1 = \frac{1}{4\pi(f_2 - f_1)R_0}, \qquad L_2 = \frac{R_0}{4\pi(f_2 - f_1)}, \quad C_2 = \frac{f_2 - f_1}{\pi f_1 f_2 R_0}$$
 
+
+![Figure 14.6](./assets/Figure-14.6.png)
+> *Figure 14.6: Constant-$k$ T and $\\Pi$ filter sections for low-pass, high-pass, band-pass, and band-stop configurations.*
+
 ### 14.2.5 Cut-off frequency and design impedance
 
 | Filter Type | Series Arm $Z_1$ | Shunt Arm $Z_2$ | Cut-Off Frequency ($f_c$ or $f_1, f_2$) | Design Impedance $R_0$ |
@@ -195,6 +199,10 @@ Invented by Otto Zobel in 1923, **m-derived filters** modify a constant-$k$ prot
 
 Applying the exact same $Z_1' = m Z_1$ and $Z_2' = \frac{Z_2}{m} + \frac{1-m^2}{4m}Z_1$ transformations to constant-$k$ BPF/BSF impedances produces twin infinite-attenuation notches $f_{\infty 1} < f_1$ and $f_{\infty 2} > f_2$ flanking both edges of the pass band.
 
+
+![Figure 14.7](./assets/Figure-14.7.png)
+> *Figure 14.7: $m$-derived T and $\\Pi$ low-pass and high-pass filter sections showing the resonant shunt/series branch that produces infinite attenuation at $f_\\infty$.*
+
 ### 14.3.4 Frequency of infinite attenuation
 
 In an $m$-derived LPF T-section, infinite attenuation ($\alpha \to \infty$) occurs when the shunt series-resonant branch $Z_2'$ becomes a **dead short circuit** ($Z_2'(j\omega_\infty) = 0$):
@@ -232,6 +240,10 @@ A **composite image-parameter filter** cascades multiple matched T-sections in s
 2. **Constant-$k$ Prototype Section(s):** Provides rising high-frequency attenuation far above $f_c$ ($\alpha \to \infty$ as $f \to \infty$).
 3. **Sharp-Cutoff $m$-Derived Section(s) ($m \approx 0.2\text{–}0.4$):** Places an attenuation pole $f_\infty$ right adjacent to $f_c$ for steep transition selectivity.
 4. **Output Terminating Half-Section ($m = 0.6$):** Matches internal $Z_{0T}$ back to load resistance $R_0$.
+
+
+![Figure 14.8](./assets/Figure-14.8.png)
+> *Figure 14.8: Composite filter cascade combining a constant-$k$ prototype section, an $m$-derived sharp-cutoff section, and terminating $m = 0.6$ half-sections.*
 
 ### 14.4.2 Design of composite filters
 
@@ -362,6 +374,10 @@ Long coaxial cables, twisted-pair telephone lines, optical fibers, and magnetic 
 
 * **Attenuation (Amplitude) Equalizer:** Introduces high attenuation at low frequencies and progressively less attenuation at high frequencies so $\alpha_{\text{channel}}(\omega) + \alpha_{\text{equalizer}}(\omega) = \text{constant}$ across the operating band.
 * **Phase (Delay) Equalizer:** Uses cascaded **all-pass lattice or bridged-T sections** ($\vert{}H(j\omega)\vert{} = 1$ at all frequencies) to add compensating group delay so total group delay $\tau_{g,\text{total}}(\omega) = \tau_{g,\text{channel}}(\omega) + \tau_{g,\text{eq}}(\omega) = \text{constant}$.
+
+
+![Figure 14.9](./assets/Figure-14.9.png)
+> *Figure 14.9: Constant-resistance bridged-T and lattice attenuation/phase equalizer networks with $Z_1 Z_2 = R_0^2$.*
 
 ### 14.7.3 Constant-resistance equalizers
 

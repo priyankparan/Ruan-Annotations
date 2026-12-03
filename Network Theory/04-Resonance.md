@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 4
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -164,6 +164,10 @@ $$\mathbf{Y}(j\omega) = G + j\left(\omega C - \frac{1}{\omega L}\right) = \frac{
 * **Resonant Frequency:** Setting $\operatorname{Im}\{\mathbf{Y}(j\omega_0)\} = 0$ gives $\omega_0 = \frac{1}{\sqrt{LC}}$.
 * **Impedance & Quality Factor:** At $\omega = \omega_0$, admittance is minimum ($\mathbf{Y}_0 = G = 1/R$) and impedance is **maximum** ($\mathbf{Z}_0 = R$), with $Q_p = \frac{R}{\omega_0 L} = \omega_0 R C = R\sqrt{\frac{C}{L}}$ and $BW = \frac{\omega_0}{Q_p} = \frac{1}{RC}$.
 
+
+![Figure 4.5](./assets/Figure-4.5.png)
+> *Figure 4.5: Ideal parallel $R\\text{-}L\\text{-}C$ resonant circuit driven by current source $I_s$, showing total admittance $|Y(\\omega)|$ vs. frequency and the cancelling reactive branch currents $\\mathbf{I}_L, \\mathbf{I}_C$ at $\\omega_0$.*
+
 ### 4.2.2 Practical parallel circuit (coil with capacitor)
 
 In practical RF and power circuits, a capacitor $C$ is connected in parallel with a **practical inductor coil** having finite winding resistance $R_L$ in series with inductance $L$ (a two-branch **tank circuit**).
@@ -210,6 +214,10 @@ For a high-$Q$ tank ($Q_{\text{coil}} \ge 10$), the loaded quality factor is $Q_
 
 If an external load resistor $R_{\text{load}}$ is connected in parallel across the tank circuit, the total effective parallel resistance at resonance drops from $Z_d$ to $R_{\text{eff}} = Z_d \parallel R_{\text{load}} = \frac{Z_d R_{\text{load}}}{Z_d + R_{\text{load}}}$. External resistive loading **reduces the effective quality factor** to $Q_{\text{eff}} = \frac{R_{\text{eff}}}{\omega_0 L} < Q_p$ and **widens the bandwidth** to $BW_{\text{loaded}} = \frac{f_r}{Q_{\text{eff}}}$.
 
+
+![Figure 4.6](./assets/Figure-4.6.png)
+> *Figure 4.6: Practical parallel tank circuit (lossy coil $R_L + j\\omega L$ in parallel with $C$) shunted by external load resistance $R_p$, illustrating reduced effective quality factor $Q_L$ and widened bandwidth.*
+
 ### 4.2.7 Condition for resonance at all frequencies
 
 Consider a two-branch parallel network consisting of an $R_L\text{-}L$ branch in parallel with an $R_C\text{-}C$ branch. Its total input admittance is:
@@ -229,6 +237,10 @@ $$R_L = R_C = \sqrt{\frac{L}{C}}$$
 
 ---
 
+
+![Figure 4.7](./assets/Figure-4.7.png)
+> *Figure 4.7: Two-branch parallel $R_L\\text{-}L$ and $R_C\\text{-}C$ circuit satisfying $R_L = R_C = \\sqrt{L/C}$ for resonance at all frequencies ($\\text{Im}\\{Y(\\omega)\\} = 0$ for all $\\omega$).*
+
 ## 4.3 Comparison and Applications
 
 ### 4.3.1 Series versus parallel resonance
@@ -247,6 +259,10 @@ $$R_L = R_C = \sqrt{\frac{L}{C}}$$
 ### 4.3.2 Resonance in other combinations
 
 In multi-element series-parallel networks (such as a series capacitor $C_s$ in series with a parallel $L\text{-}C_p$ tank, as in quartz crystal oscillators), setting total reactance $X(\omega) = 0$ reveals **multiple resonant frequencies**: a lower **series resonance** $\omega_s$ where impedance approaches zero, and a closely spaced upper **parallel antiresonance** $\omega_p$ where impedance approaches infinity.
+
+
+![Figure 4.8](./assets/Figure-4.8.png)
+> *Figure 4.8: Hybrid series-parallel resonant topologies (such as series $L_1$ with parallel $L_2 \\parallel C$, and tapped tank circuits) exhibiting both series-resonant zero and parallel-resonant pole frequencies.*
 
 ### 4.3.3 Applications in tuning and filtering
 

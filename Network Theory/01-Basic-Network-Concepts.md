@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 1
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -224,6 +224,10 @@ $$v(t) = v(t_0) + \frac{1}{C}\int_{t_0}^{t} i(\tau)\, d\tau$$
 
 *(For two parallel resistors or inductors:* $R_{\text{eq}} = \frac{R_1 R_2}{R_1 + R_2}$*; for two series capacitors:* $C_{\text{eq}} = \frac{C_1 C_2}{C_1 + C_2}$*.)*
 
+
+![Figure 1.8](./assets/Figure-1.8.png)
+> *Figure 1.8: Series and parallel combinations of resistors ($R_{eq}$), inductors ($L_{eq}$), and capacitors ($C_{eq}$) with equivalent two-terminal reductions.*
+
 ### 1.3.6 Conductance, susceptance, and elastance
 
 * **Conductance ($G$):** Reciprocal of resistance ($G = 1/R$), measured in **siemens ($\text{S}$)** (formerly mho, $\mho$).
@@ -264,6 +268,10 @@ A **dependent (controlled) source**—represented by a **diamond-shaped symbol**
 
 * **Practical Voltage Source:** Modeled as an ideal voltage source $v_s$ in **series** with an internal resistance $R_s$, giving terminal voltage $v_L = v_s - i_L R_s$ (drooping linearly as load current increases).
 * **Practical Current Source:** Modeled as an ideal current source $i_s$ in **parallel** with an internal resistance $R_p$, giving terminal current $i_L = i_s - \frac{v_L}{R_p}$.
+
+
+![Figure 1.9](./assets/Figure-1.9.png)
+> *Figure 1.9: Ideal versus practical voltage and current sources showing internal series/parallel resistance $R_s$ and their terminal $v$-$i$ characteristic curves.*
 
 ### 1.4.4 Source transformation
 
@@ -312,6 +320,10 @@ Formulated by Gustav Kirchhoff in 1845, **Kirchhoff's Current Law (KCL)** and **
    $$i_1 = \left(\frac{R_2}{R_1 + R_2}\right) i_{\text{in}} = \left(\frac{G_1}{G_1 + G_2}\right) i_{\text{in}}, \qquad i_2 = \left(\frac{R_1}{R_1 + R_2}\right) i_{\text{in}} = \left(\frac{G_2}{G_1 + G_2}\right) i_{\text{in}}$$
    For $n$ parallel conductances $G_1, \dots, G_n$:
    $$i_k = \left(\frac{G_k}{G_1 + G_2 + \dots + G_n}\right) i_{\text{in}}$$
+
+
+![Figure 1.10](./assets/Figure-1.10.png)
+> *Figure 1.10: Voltage divider circuit (series $R_1, R_2$) and current divider circuit (parallel $R_1, R_2$) with branch voltage and current division formulas.*
 
 ### 1.5.4 Series-parallel reduction
 

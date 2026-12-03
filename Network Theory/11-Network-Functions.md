@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 11
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -141,6 +141,10 @@ H(s) = \frac{N(s)}{D(s)} = \frac{a_m s^m + a_{m-1} s^{m-1} + \dots + a_1 s + a_0
 $$
 
 where $K = a_m / b_n$ is the **scale factor (gain constant)**.
+
+
+![Figure 11.4](./assets/Figure-11.4.png)
+> *Figure 11.4: One-port driving-point network ($Z(s) = V(s)/I(s)$) and two-port transfer network ($H(s) = Y(s)/X(s)$) alongside a ladder network structure.*
 
 ### 11.2.5 Calculation of network functions for ladder networks
 
@@ -321,6 +325,10 @@ An **all-pass network** passes all frequencies with **completely flat unit magni
 $$
 H_{\text{AP}}(s) = \pm \prod_{k} \frac{s - p_k^*}{s + p_k} \qquad \text{(e.g., first-order: } H_{\text{AP}}(s) = \frac{s - a}{s + a},\ \ \vert{}H_{\text{AP}}(j\omega)\vert{} = \frac{\sqrt{\omega^2 + a^2}}{\sqrt{\omega^2 + a^2}} = 1,\ \ \phi(\omega) = -2\arctan\frac{\omega}{a}\text{)}
 $$
+
+
+![Figure 11.5](./assets/Figure-11.5.png)
+> *Figure 11.5: First-order and lattice all-pass network topologies with symmetrical LHP pole ($-\\alpha$) and RHP zero ($+\\alpha$), showing constant $|H(j\\omega)|$ and lagging phase.*
 
 ## 11.6 Stability of Active and Passive Networks
 

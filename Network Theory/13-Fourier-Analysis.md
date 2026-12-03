@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 13
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -199,6 +199,10 @@ When a truncated $N$-term Fourier series $\sum_{n=-N}^{N} c_n e^{jn\omega_0 t}$ 
 
 ---
 
+
+![Figure 13.4](./assets/Figure-13.4.png)
+> *Figure 13.4: Fourier series partial-sum approximation of a square wave illustrating the Gibbs phenomenon (~9% overshoot near jump discontinuities as harmonic count $N$ increases).*
+
 ## 13.4 Frequency Spectrum
 
 ### 13.4.1 Amplitude spectrum
@@ -300,6 +304,10 @@ When a periodic non-sinusoidal voltage $v_s(t) = V_0 + \sum_{n=1}^{\infty} V_{mn
 ### 13.6.2 Response using Fourier series
 
 Because higher harmonics roll off as $1/n$ or $1/n^2$ and low-pass circuits attenuate higher harmonics even further ($|H(jn\omega_0)| \propto 1/n$), summing the DC term plus the first $3\text{–}5$ nonzero harmonics typically captures $> 98\%$ of the output waveform accuracy.
+
+
+![Figure 13.5](./assets/Figure-13.5.png)
+> *Figure 13.5: Linear $R\\text{-}C$ / $R\\text{-}L\\text{-}C$ circuit excited by a periodic non-sinusoidal waveform, solved harmonic-by-harmonic via phasor transfer function $H(jn\\omega_0)$.*
 
 ### 13.6.3 Network response using Fourier transform
 

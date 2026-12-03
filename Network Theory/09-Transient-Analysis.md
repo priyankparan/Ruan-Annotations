@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 9
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -92,6 +92,10 @@ $$\left.\frac{di_L}{dt}\right|_{t=0^+} = \frac{v_L(0^+)}{L}, \qquad \left.\frac{
 > 3. Draw the $t = \infty$ circuit (replacing $L \to \text{short}$, $C \to \text{open}$) to find final steady-state values $x(\infty)$.
 
 ---
+
+
+![Figure 9.5](./assets/Figure-9.5.png)
+> *Figure 9.5: Initial ($t = 0^+$) and steady-state ($t \\to \\infty$) equivalent models of inductors and capacitors showing short/open replacements and initial-condition sources $i_L(0^-), v_C(0^-)$.*
 
 ## 9.2 Transient Response of First-Order Circuits (DC)
 
@@ -236,11 +240,19 @@ $$\alpha_{\text{parallel}} = \frac{1}{2 R C}, \qquad \omega_0 = \frac{1}{\sqrt{L
 
 *(Note the opposite dependence on $R$: increasing $R$ **increases** damping in a series $R\text{-}L\text{-}C$ circuit, whereas increasing $R$ **decreases** damping in a parallel $R\text{-}L\text{-}C$ circuit!)*
 
+
+![Figure 9.6](./assets/Figure-9.6.png)
+> *Figure 9.6: Parallel $R\\text{-}L\\text{-}C$ second-order transient circuit compared with its dual series $R\\text{-}L\\text{-}C$ circuit, highlighting characteristic root damping $\\alpha = 1/(2RC)$.*
+
 ### 9.3.7 Undamped (lossless) L-C circuit
 
 When $R = 0$ in series (or $R = \infty$ in parallel), $\alpha = 0$ and $\zeta = 0$, placing both poles directly on the imaginary axis ($s_{1,2} = \pm j\omega_0$). Energy oscillates endlessly back and forth between the magnetic field of $L$ and electric field of $C$ without decay:
 
 $$v_C(t) = V_s(1 - \cos\omega_0 t) \quad (\text{step response}), \qquad i(t) = I_0 \cos(\omega_0 t + \phi) \quad (\text{source-free})$$
+
+
+![Figure 9.7](./assets/Figure-9.7.png)
+> *Figure 9.7: Undamped (lossless) $L\\text{-}C$ tank circuit exhibiting sustained sinusoidal oscillation where $v_C(t)$ and $i_L(t)$ exchange energy $90^\\circ$ out of phase.*
 
 ### 9.3.8 Settling time, rise time, and overshoot
 

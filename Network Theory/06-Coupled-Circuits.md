@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 6
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -129,6 +129,10 @@ Connecting two coupled coils ($L_1, L_2, M$) in series so they carry the exact s
 > Measuring $L_{\text{eq,aid}}$ and $L_{\text{eq,opp}}$ on an LCR meter immediately determines mutual inductance $M$ without opening the transformer:
 > $$M = \frac{L_{\text{eq,aid}} - L_{\text{eq,opp}}}{4}$$
 
+
+![Figure 6.5](./assets/Figure-6.5.png)
+> *Figure 6.5: Series-aiding ($L_{eq} = L_1 + L_2 + 2M$) and series-opposing ($L_{eq} = L_1 + L_2 - 2M$) magnetically coupled coils with dot markings and flux directions.*
+
 ### 6.2.3 Parallel connection of coupled coils
 
 **Derivation of Equivalent Inductance of Parallel Coupled Coils:**
@@ -150,6 +154,10 @@ $$L_{\text{eq,parallel}} = \frac{L_1 L_2 - M^2}{L_1 + L_2 \mp 2M}$$
 
 * **Parallel-Aiding** (both dots at the same terminal, `$-$` in denominator): $L_{\text{eq}} = \frac{L_1 L_2 - M^2}{L_1 + L_2 - 2M}$.
 * **Parallel-Opposing** (dots at opposite ends, `$+$` in denominator): $L_{\text{eq}} = \frac{L_1 L_2 - M^2}{L_1 + L_2 + 2M}$.
+
+
+![Figure 6.6](./assets/Figure-6.6.png)
+> *Figure 6.6: Parallel-aiding and parallel-opposing coupled-coil connections showing dot polarity, branch currents, and equivalent inductance formulas.*
 
 ### 6.2.4 Equivalent inductance of coupled coils
 
@@ -240,6 +248,10 @@ A **practical iron-core transformer** is modeled by an ideal transformer ($N_1 :
 * **Primary & Secondary Winding Copper Resistances ($R_1, R_2$):** Series ohmic losses ($I^2 R$).
 * **Primary & Secondary Leakage Inductances ($L_{\ell 1}, L_{\ell 2}$):** Flux escaping the core and linking only one winding.
 * **Shunt Magnetizing Branch ($R_c \parallel j\omega L_m$):** Core-loss resistance $R_c$ (modeling hysteresis and eddy-current losses) in parallel with finite magnetizing inductance $L_m$ (carrying the no-load excitation current).
+
+
+![Figure 6.7](./assets/Figure-6.7.png)
+> *Figure 6.7: Practical transformer equivalent circuit including primary/secondary winding resistances ($R_1, R_2$), leakage reactances ($X_1, X_2$), core-loss resistance $R_c$, and magnetizing reactance $X_m$.*
 
 ### 6.4.5 Transformer as impedance-matching device
 

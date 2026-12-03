@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 3
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -215,6 +215,10 @@ Plotting $G$ horizontally and net susceptance $B = B_C + B_L$ vertically forms t
 
 ---
 
+
+![Figure 3.7](./assets/Figure-3.7.png)
+> *Figure 3.7: Impedance triangle ($R, X, Z, \\theta$) and admittance triangle ($G, B, Y, -\\theta$) for inductive and capacitive single-phase AC loads.*
+
 ## 3.5 Series AC Circuits
 
 In a series AC circuit carrying common current phasor $\mathbf{I} = I \angle 0^\circ$:
@@ -262,6 +266,10 @@ $$\mathbf{Y} = \frac{1}{R} + j\omega C = G + j B_C, \qquad \mathbf{I} = \mathbf{
 
 $$\mathbf{Y} = G + j(B_C - B_L) = \frac{1}{R} + j\left(\omega C - \frac{1}{\omega L}\right), \qquad I = \sqrt{I_R^2 + (I_C - I_L)^2}, \qquad \theta_I = \arctan\left(\frac{I_C - I_L}{I_R}\right)$$
 
+
+![Figure 3.8](./assets/Figure-3.8.png)
+> *Figure 3.8: Parallel $R\\text{-}L$, $R\\text{-}C$, and $R\\text{-}L\\text{-}C$ AC circuits alongside their branch-current phasor diagrams ($\\mathbf{I}_R, \\mathbf{I}_L, \\mathbf{I}_C$) and total supply current $\\mathbf{I}$.*
+
 ### 3.6.4 Admittance method
 
 For multiple parallel branches with admittances $\mathbf{Y}_1, \mathbf{Y}_2, \dots, \mathbf{Y}_n$, total admittance is simply $\mathbf{Y}_{\text{eq}} = \sum_{k=1}^n \mathbf{Y}_k = G_{\text{eq}} + j B_{\text{eq}}$, total current is $\mathbf{I} = \mathbf{V}\mathbf{Y}_{\text{eq}}$, and **phasor current division** into branch $k$ is:
@@ -305,6 +313,10 @@ Notice that instantaneous power oscillates at **twice the supply frequency ($2\o
 Plotting active power $P$ horizontally and reactive power $Q$ vertically forms the right-angled **power triangle** with hypotenuse $S = \sqrt{P^2 + Q^2}$ and power-factor angle $\theta = \theta_v - \theta_i$:
 
 $$P = S \cos\theta, \qquad Q = S \sin\theta, \qquad \tan\theta = \frac{Q}{P}$$
+
+
+![Figure 3.9](./assets/Figure-3.9.png)
+> *Figure 3.9: AC power triangle ($P, Q, S, \\theta$) paired with instantaneous power waveform $p(t) = v(t)i(t)$ showing average active power $P$ and double-frequency oscillation.*
 
 ### 3.7.4 Power factor and its improvement
 

@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 5
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -71,6 +71,10 @@ When a linear circuit contains independent sources at **distinct frequencies** $
 
 ---
 
+
+![Figure 5.3](./assets/Figure-5.3.png)
+> *Figure 5.3: AC superposition with sources at different frequencies ($\\omega_1, \\omega_2$): separate phasor-domain circuits solved at each frequency before summing time-domain responses.*
+
 ## 5.2 Thevenin's Theorem for AC Circuits
 
 ### 5.2.1 Thevenin impedance and voltage
@@ -130,6 +134,10 @@ Depending on which parameters of $\mathbf{Z}_L$ are free to vary, five distinct 
   $$\mathbf{Z}_L = \mathbf{Z}_{\text{Th}}^* = R_{\text{Th}} - j X_{\text{Th}} \qquad \Longleftrightarrow \qquad \mathbf{Y}_L = \mathbf{Y}_{\text{Th}}^* = G_{\text{Th}} - j B_{\text{Th}}$$
   yielding the **maximum available active power**:
   $$P_{\max} = \frac{V_{\text{Th,rms}}^2}{4 R_{\text{Th}}} = \frac{V_{\text{Th,peak}}^2}{8 R_{\text{Th}}}$$
+
+
+![Figure 5.4](./assets/Figure-5.4.png)
+> *Figure 5.4: AC maximum power transfer circuit ($V_{th}, Z_{th} = R_{th} + jX_{th}$) comparing complex-conjugate load matching ($Z_L = Z_{th}^*$) and pure resistive load matching ($R_L = |Z_{th}|$).*
 
 ### 5.4.2 Load with variable resistance only
 
@@ -232,6 +240,10 @@ Equating real and imaginary parts yields **two independent balance equations**, 
 2. **Hay Bridge:** Measures a **high-$Q$ inductor** ($Q > 10$, unknown $L_x, R_x$ in arm 1) by placing standard capacitor $C_4$ in **series** with $R_4$ in arm 4 (requiring much smaller $R_4$ values than Maxwell's bridge for high-$Q$ coils).
 3. **Schering Bridge:** Precision high-voltage bridge for measuring **unknown capacitance $C_x$ and dielectric loss / dissipation factor $D = \tan\delta = \omega R_x C_x$** (arm 1 = series $R_x\text{-}C_x$, arm 2 = standard lossless capacitor $C_2$, arm 3 = pure resistor $R_3$, arm 4 = parallel $R_4 \parallel C_4$).
 4. **Wien Bridge:** Frequency-selective bridge with series $R_1\text{-}C_1$ in arm 1, parallel $R_2 \parallel C_2$ in arm 2, and pure resistors $R_3, R_4$ in arms 3 and 4—used both as a **precision audio frequency meter** and as the frequency-determining feedback network in **Wien-bridge sinusoidal oscillators**.
+
+
+![Figure 5.5](./assets/Figure-5.5.png)
+> *Figure 5.5: Four classic AC bridge topologies: Maxwell inductance bridge, Hay high-$Q$ inductance bridge, Schering capacitance bridge, and Wien frequency bridge.*
 
 ### 5.7.2 Balance conditions
 

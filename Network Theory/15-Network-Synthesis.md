@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 15
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -277,6 +277,10 @@ By exact duality, every $RL$ impedance synthesis ($Z_{RL}(s)$) is algebraically 
 
 ---
 
+
+![Figure 15.4](./assets/Figure-15.4.png)
+> *Figure 15.4: $RL$ impedance / $RC$ admittance synthesis networks in Foster I, Foster II, Cauer I, and Cauer II canonical ladder forms.*
+
 ## 15.7 Synthesis of General RLC Functions
 
 When a positive real driving-point function $Z(s)$ contains all three element types ($R, L, C$), poles and zeros can lie anywhere inside the left-half $s$-plane (complex conjugate pairs), requiring systematic **Foster preamble reduction** followed by **Brune** or **Bott-Duffin** synthesis cycles.
@@ -303,6 +307,10 @@ After the Foster preamble, the remaining positive real function $Z_{\min}(s)$ ha
 
 In 1949, Raoul Bott and Richard Duffin proved via **Richards' Theorem** that *every* PR function can be synthesized **without any transformers or mutually coupled coils**, using strictly positive $R, L,$ and $C$ elements arranged in a balanced Wheatstone-bridge structure—at the cost of using more passive elements per cycle ($6$ reactive elements instead of $2$).
 
+
+![Figure 15.5](./assets/Figure-15.5.png)
+> *Figure 15.5: Brune synthesis cycle extracting a series inductance, perfectly coupled transformer, and shunt capacitance from a minimum PR function, alongside Bott-Duffin transformerless synthesis.*
+
 ### 15.7.5 Transformerless synthesis
 
 Used in integrated and PCB designs where magnetic transformers are undesirable, combining Bott-Duffin bridges, Miyata synthesis (for functions whose even part has roots solely at $0$ and $\infty$), and active gyrator circuits.
@@ -327,6 +335,10 @@ For a passive, reciprocal two-port network (such as open-circuit voltage transfe
 ### 15.8.3 Zero-producing sections
 
 To realize a finite $j\omega$-axis transmission zero at $s = \pm j\omega_z$ inside a ladder network, **partial pole removal (zero-shifting)** adjusts a shunt or series reactance so that the remaining immittance vanishes at $\omega_z$, allowing insertion of a **shunt series-resonant tank** or **series parallel-resonant tank** tuned to $\omega_z$ that shorts/blocks the signal completely at $\omega_z$.
+
+
+![Figure 15.6](./assets/Figure-15.6.png)
+> *Figure 15.6: Zero-producing ladder sections (parallel $L\\text{-}C$ tank in series arm and series $L\\text{-}C$ trap in shunt arm) realizing finite transmission zeros.*
 
 ### 15.8.4 Darlington synthesis (overview)
 

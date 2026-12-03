@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 2
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -76,6 +76,10 @@ $$y = \mathcal{L}\left(\sum_{i=1}^{k} \alpha_i x_i\right) = \sum_{i=1}^{k} \alph
   $$\mathbf{V} = \mathbf{G}_{\text{node}}^{-1}\mathbf{I}_s = \sum_{j=1}^{k} \mathbf{G}_{\text{node}}^{-1}\mathbf{I}_{s}^{(j)} = \sum_{j=1}^{k} \mathbf{V}^{(j)}$$
   Hence, every node voltage—and by Ohm's law every branch current—is the exact algebraic sum of individual source responses.
 
+
+![Figure 2.4](./assets/Figure-2.4.png)
+> *Figure 2.4: Superposition theorem circuit decomposition splitting a multi-source DC network into single-source sub-circuits by shorting independent voltage sources and opening independent current sources.*
+
 ### 2.2.2 Handling dependent sources
 
 > [!warning] Common Pitfall
@@ -135,6 +139,10 @@ When dependent sources are present, Method 1 cannot be used because dependent so
   3. Compute the exact Thévenin resistance:
      $$R_{\text{Th}} = \frac{V_{\text{test}}}{I_{\text{test}}}$$
 
+
+![Figure 2.5](./assets/Figure-2.5.png)
+> *Figure 2.5: Test-source method ($v_t, i_t$) applied to a linear network containing dependent sources to determine $R_{th} = v_t / i_t$ after deactivating independent sources.*
+
 ### 2.3.6 Thevenin equivalent of a network with no independent source
 
 If a linear network contains **only resistors and dependent sources** (zero independent sources), then with no external excitation all node voltages and branch currents vanish identically:
@@ -167,6 +175,10 @@ $$V_{\text{Th}} = I_N R_N = I_N R_{\text{Th}}, \qquad I_N = \frac{V_{\text{Th}}}
 *(Special Cases: If $R_{\text{Th}} = 0$, the network has a Thévenin equivalent of an ideal voltage source $V_{\text{Th}}$ with zero series resistance, and **no Norton equivalent** because $I_N \to \infty$. Conversely, if $R_{\text{Th}} = \infty$, the network has a Norton equivalent of an ideal current source $I_N$, and **no Thévenin equivalent** because $V_{\text{Th}} \to \infty$.)*
 
 ---
+
+
+![Figure 2.6](./assets/Figure-2.6.png)
+> *Figure 2.6: Norton equivalent circuit ($I_N \\parallel R_N$) and its direct source-transformation equivalence with the Thévenin circuit ($V_{th}$ in series with $R_{th}$).*
 
 ## 2.5 Maximum Power Transfer Theorem
 
@@ -213,6 +225,10 @@ Because Thévenin's theorem reduces any linear network containing dependent sour
   $$\left.\frac{I_k}{V_{sj}}\right|_{V_{sk}=0} = \left.\frac{I_j}{V_{sk}}\right|_{V_{sj}=0} \qquad \text{and} \qquad \left.\frac{V_k}{I_{sj}}\right|_{I_{sk}=0} = \left.\frac{V_j}{I_{sk}}\right|_{I_{sj}=0}$$
 * **Proof:** In a linear bilateral resistive network, the mesh resistance matrix $\mathbf{R}_{\text{mesh}}$ is **symmetric** ($R_{jk} = R_{kj}$), so its inverse $\mathbf{G} = \mathbf{R}_{\text{mesh}}^{-1}$ is also symmetric ($G_{kj} = G_{jk}$). Applying source $V_s$ solely in mesh $j$ yields $I_k = G_{kj} V_s$; applying $V_s$ solely in mesh $k$ yields $I_j = G_{jk} V_s = G_{kj} V_s = I_k$.
 
+
+![Figure 2.7](./assets/Figure-2.7.png)
+> *Figure 2.7: Reciprocity theorem test setup illustrating interchange of an ideal voltage excitation $V_s$ and ammeter response $I$ between two branches of a bilateral linear network.*
+
 ### 2.6.2 Applicability and exceptions
 
 1. Applies **only** to linear, **bilateral**, passive networks with a **single independent excitation** (or evaluated one source at a time).
@@ -252,6 +268,10 @@ Millman's theorem provides an immediate single-step formula for the common bus v
 
 ---
 
+
+![Figure 2.8](./assets/Figure-2.8.png)
+> *Figure 2.8: Millman's theorem reducing $n$ parallel practical voltage-source branches ($V_k, R_k$) into a single equivalent source $V_M$ in series with $R_M$.*
+
 ## 2.9 Compensation Theorem
 
 ### 2.9.1 Statement and proof
@@ -266,6 +286,10 @@ Millman's theorem provides an immediate single-step formula for the common bus v
 In a balanced Wheatstone bridge ($R_1 R_4 = R_2 R_3$, $I_G = 0$), if a sensor arm $R_1$ (carrying current $I_1$) changes by a small amount $\Delta R_1 \ll R_1$ (such as a strain gauge or RTD), the compensation theorem immediately yields the bridge unbalance detector current $\Delta I_G$ using $V_c \approx I_1 \Delta R_1$ without re-solving the entire bridge.
 
 ---
+
+
+![Figure 2.9](./assets/Figure-2.9.png)
+> *Figure 2.9: Compensation theorem equivalent circuit replacing a resistance perturbation $\\Delta R$ with a compensating voltage source $V_c = I \\Delta R$ to compute incremental branch changes.*
 
 ## 2.10 Tellegen's Theorem
 

@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 7
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -157,6 +157,10 @@ $$\mathbf{I}_{AB} = \frac{\mathbf{V}_{AB}}{\mathbf{Z}_\Delta}, \qquad \mathbf{I}
 
 and line current magnitude is $I_L = \sqrt{3}\, I_p = \frac{\sqrt{3}\, V_L}{\vert{}\mathbf{Z}_\Delta\vert{}}$.
 
+
+![Figure 7.4](./assets/Figure-7.4.png)
+> *Figure 7.4: Balanced three-phase $Y\\text{-}Y$ and $Y\\text{-}\\Delta$ circuits alongside the single-phase per-phase equivalent circuit.*
+
 ### 7.3.3 Per-phase analysis
 
 Because all three phases of a balanced system carry identical magnitudes shifted solely by $\pm 120^\circ$ and neutral nodes sit at identical zero potential ($\mathbf{V}_{Nn} = 0$), **any balanced three-phase network reduces to a single-phase equivalent circuit** (Phase $A$ to Neutral):
@@ -241,6 +245,10 @@ Once $\mathbf{V}_{nN}$ is found, the actual load phase voltages and line current
 
 $$\mathbf{V}_{an} = \mathbf{V}_{aN} - \mathbf{V}_{nN}, \quad \mathbf{V}_{bn} = \mathbf{V}_{bN} - \mathbf{V}_{nN}, \quad \mathbf{V}_{cn} = \mathbf{V}_{cN} - \mathbf{V}_{nN}, \qquad \mathbf{I}_k = \mathbf{Y}_k \mathbf{V}_{kn}$$
 
+
+![Figure 7.5](./assets/Figure-7.5.png)
+> *Figure 7.5: Unbalanced three-phase three-wire star-connected load without neutral showing floating star point $N'$ and neutral-shift voltage phasor $\\mathbf{V}_{N'N}$.*
+
 ### 7.5.4 Unbalanced delta load
 
 In an **unbalanced Delta load** ($\mathbf{Z}_{AB}, \mathbf{Z}_{BC}, \mathbf{Z}_{CA}$) connected across a stiff balanced three-phase line supply ($\mathbf{V}_{AB}, \mathbf{V}_{BC}, \mathbf{V}_{CA}$), the phase voltages remain fixed at the line voltages, so each phase current is computed directly by Ohm's law and line currents follow by KCL at each vertex:
@@ -272,6 +280,10 @@ An electrodynamometer **wattmeter** has a low-impedance **Current Coil (CC)** co
 In a **3-phase 4-wire system** (balanced or unbalanced), three wattmeters have their current coils in lines $A, B, C$ and their potential coils connected between each respective line and the **neutral wire $N$**. Total real power is the algebraic sum of all three readings:
 
 $$P_{\text{total}} = W_1 + W_2 + W_3$$
+
+
+![Figure 7.6](./assets/Figure-7.6.png)
+> *Figure 7.6: Three-wattmeter power measurement circuit for a three-phase four-wire (balanced or unbalanced) load with neutral return.*
 
 ### 7.6.2 Two-wattmeter method
 

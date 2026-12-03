@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 12
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -206,6 +206,10 @@ Any **reciprocal** two-port ($Y_{12} = Y_{21}$) can be synthesized as a passive 
 
 $$Y_a = Y_{11} + Y_{12}, \qquad Y_b = Y_{22} + Y_{12}, \qquad Y_c = -Y_{12}$$
 
+
+![Figure 12.5](./assets/Figure-12.5.png)
+> *Figure 12.5: Reciprocal two-port T-equivalent ($Z_1, Z_2, Z_3$) and $\\Pi$-equivalent ($Y_A, Y_B, Y_C$) networks with parameter conversion formulas.*
+
 ### 12.4.3 Equivalent circuit from Z, Y, and h parameters
 
 When a two-port is **non-reciprocal** ($Z_{12} \ne Z_{21}$), its equivalent circuit requires controlled sources:
@@ -283,6 +287,10 @@ Consider a general two-port network driven at Port 1 by a practical source $(V_s
    * In $Y$-parameters: $Y_{\text{out}} = Y_{22} - \dfrac{Y_{12} Y_{21}}{Y_{11} + Y_s}$
    * In $ABCD$ parameters: $Z_{\text{out}} = \dfrac{D Z_s + B}{C Z_s + A}$
    * In $h$-parameters: $Y_{\text{out}} = h_{22} - \dfrac{h_{12} h_{21}}{h_{11} + Z_s}$
+
+
+![Figure 12.6](./assets/Figure-12.6.png)
+> *Figure 12.6: Terminated two-port network driven by source $(V_s, Z_s)$ at port 1 and loaded by $Z_L$ at port 2, illustrating $Z_{in}$ and $Z_{out}$.*
 
 ### 12.6.2 Voltage gain and current gain
 
@@ -392,6 +400,10 @@ Connects two T-networks **in parallel**—typically a low-pass $R\text{-}R\text{
    > Terminating an ideal gyrator with a **capacitor** $Z_L = \frac{1}{sC}$ produces an inductive input impedance $Z_{\text{in}}(s) = s(r^2 C) = s L_{\text{eq}}$—allowing active op-amp **synthetic inductors** to replace bulky physical coils in integrated circuits!
 3. **Negative Impedance Converter (NIC):** An active two-port with $\mathbf{T} = \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix}$ (current-inversion NIC) or $\begin{bmatrix} -1 & 0 \\ 0 & 1 \end{bmatrix}$ (voltage-inversion NIC) that negates any terminating impedance:
    $$Z_{\text{in}} = -Z_L$$
+
+
+![Figure 12.7](./assets/Figure-12.7.png)
+> *Figure 12.7: Circuit symbols and terminal equations for an ideal transformer, gyrator ($v_1 = -g i_2, v_2 = g i_1$), and negative impedance converter (NIC).*
 
 ### 12.8.6 Active two-port models
 

@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 8
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -266,6 +266,10 @@ $$\big(\mathbf{Q}_f\,\mathbf{Y}_b\,\mathbf{Q}_f^T\big)\mathbf{v}_t = \mathbf{Q}_
 
 where $\mathbf{Y}_{\text{cut}} = \mathbf{Q}_f\,\mathbf{Y}_b\,\mathbf{Q}_f^T$ is the $T \times T$ **cut-set admittance matrix** (and replacing $\mathbf{Q}_f \to \mathbf{A}$ and $\mathbf{v}_t \to \mathbf{e}_n$ yields the standard **nodal admittance matrix equation** $(\mathbf{A}\,\mathbf{Y}_b\,\mathbf{A}^T)\mathbf{e}_n = \mathbf{A}(\mathbf{Y}_b\,\mathbf{V}_s - \mathbf{I}_s)$).
 
+
+![Figure 8.4](./assets/Figure-8.4.png)
+> *Figure 8.4: Oriented network graph partitioned into tree twigs (solid) and cotree links (dashed) illustrating fundamental tie-set loop currents and fundamental cut-set node-pair voltages.*
+
 ### 8.4.4 Branch impedance and admittance matrices
 
 * **Branch Impedance Matrix ($\mathbf{Z}_b$):** A $B \times B$ diagonal matrix $\operatorname{diag}(Z_1, Z_2, \dots, Z_B)$ for uncoupled branches (containing off-diagonal terms $\pm j\omega M_{jk}$ when mutual inductance exists between branches $j$ and $k$).
@@ -296,6 +300,10 @@ Two planar connected graphs $\mathcal{G}$ (with $N$ nodes, $B$ branches, and $M 
 $$B^* = B, \qquad N^* = M + 1 = B - N + 2, \qquad M^* = N - 1$$
 
 Every mesh of $\mathcal{G}$ corresponds one-to-one with a non-reference node of $\mathcal{G}^*$, every twig of a tree $\mathcal{T}$ in $\mathcal{G}$ corresponds to a **link** of the dual cotree $\overline{\mathcal{T}^*}$ in $\mathcal{G}^*$, and every link of $\overline{\mathcal{T}}$ in $\mathcal{G}$ corresponds to a **twig** of $\mathcal{T}^*$ in $\mathcal{G}^*$.
+
+
+![Figure 8.5](./assets/Figure-8.5.png)
+> *Figure 8.5: Graphical construction of a dual graph from a planar network graph by placing vertices inside each mesh and an outer reference vertex, then drawing dual branches across each original edge.*
 
 ### 8.5.2 Duality relations among matrices
 

@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 10
-status: complete
+status: figures-pending
 tags:
   - ec
   - network-theory
@@ -320,6 +320,10 @@ Taking the unilateral Laplace transform of each passive element's time-domain $v
 
 Any linear two-terminal $R\text{-}L\text{-}C$ network with independent sources, dependent sources, and initial stored energies transforms into an $s$-domain Thévenin equivalent $\big(V_{\text{Th}}(s), Z_{\text{Th}}(s)\big)$ or $s$-domain Norton equivalent $\big(I_N(s), Y_N(s)\big)$ where $V_{\text{Th}}(s) = I_N(s) Z_{\text{Th}}(s)$ and $Z_{\text{Th}}(s)$ is the driving-point impedance with all independent external sources *and* all initial-condition sources set to zero.
 
+
+![Figure 10.3](./assets/Figure-10.3.png)
+> *Figure 10.3: Transformed $s$-domain Thévenin ($V_{th}(s), Z_{th}(s)$) and Norton ($I_N(s), Y_N(s)$) equivalent circuits incorporating initial-condition sources.*
+
 ### 10.3.4 Impedance and admittance in the s-domain
 
 For relaxed elements (zero initial conditions):
@@ -398,6 +402,10 @@ V_2(s) = \pm s M I_1(s) + s L_2 I_2(s) - \big[\pm M i_1(0^-) + L_2 i_2(0^-)\big]
 $$
 
 For relaxed coupled coils sharing a common node, the conductively coupled T-equivalent ($L_a = L_1 \mp M,\ L_b = L_2 \mp M,\ L_c = \pm M$) transforms directly into $s$-domain impedances $sL_a, sL_b, sL_c$.
+
+
+![Figure 10.4](./assets/Figure-10.4.png)
+> *Figure 10.4: $s$-domain equivalent circuit of mutually coupled coils ($sL_1, sL_2, sM$) including initial-current sources and coupled dependent voltage sources.*
 
 ### 10.5.3 Ideal transformer in the s-domain
 
