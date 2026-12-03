@@ -1,7 +1,7 @@
 ---
 subject: "Network Theory"
 topic: 14
-status: figures-pending
+status: complete
 tags:
   - ec
   - network-theory

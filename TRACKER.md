@@ -10,7 +10,7 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 | Analog Electronics | 24 / 24 chapters | `CHEATSHEET.md`, `INDEX.md` | 134 / 200 PNGs | Notes complete, 66 new figures pending |
 | Digital Electronics | 19 / 19 chapters | `CHEATSHEET.md`, `INDEX.md` | 79 / 123 PNGs | Notes complete, 44 new figures pending |
 | Electronic Devices and Circuits (EDC) | 18 / 18 chapters | `CHEATSHEET.md`, `INDEX.md` | 0 / 129 PNGs | Notes ready, figures pending |
-| Network Theory | 15 / 15 chapters | `CHEATSHEET.md`, `INDEX.md` | 56 / 164 PNGs | Notes complete, 108 new figures pending |
+| Network Theory | 15 / 15 chapters | `CHEATSHEET.md`, `INDEX.md` | 164 / 164 PNGs | Complete |
 | Communications | 0 | — | — | Planned |
 | Control Systems | 0 | — | — | Planned |
 | Electromagnetics | 0 | — | — | Planned |
@@ -43,8 +43,7 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 ## Network Theory (`Network Theory/`)
 - [x] Chapters 01–15 Markdown notes
 - [x] `INDEX.md` and `CHEATSHEET.md`
-- [x] 56 initial figures in `Network Theory/assets/` verified
-- [ ] Add 108 new circuit/waveform PNGs to `Network Theory/assets/` (see `FIGURES-CHECKLIST.md`)
+- [x] All 164 figures in `Network Theory/assets/` verified against `FIGURES-CHECKLIST.md`
 
 ## Upcoming Subjects
 - [ ] **Control Systems** (`Control Systems/`)
