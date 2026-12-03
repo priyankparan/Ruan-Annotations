@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[18-Input-Output-And-Interconnect|← Previous]] | End →
+[[INDEX|← Syllabus]] | [[18-Input-Output-And-Interconnect|← Previous]] | End → | [[CHEATSHEET|Cheat Sheet]]
 
 # 19. Implementation, Verification, and Test
 
@@ -308,4 +308,4 @@ At deep sub-micron process nodes ($< 28\text{ nm}$), sub-wavelength photolithogr
 ![Figure 19.5](./assets/Figure-19.5.png)
 > *Figure 19.5: Scan-chain Design-for-Testability (DFT) converting regular D flip-flops into multiplexed scan flip-flops for shift-in/capture/shift-out testing.*
 
-[[INDEX|← Syllabus]] | [[18-Input-Output-And-Interconnect|← Previous]] | End →
+[[INDEX|← Syllabus]] | [[18-Input-Output-And-Interconnect|← Previous]] | End → | [[CHEATSHEET|Cheat Sheet]]

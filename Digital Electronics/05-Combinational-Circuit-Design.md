@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[04-Electrical-Implementation-And-Logic-Families|← Previous]] | [[06-Arithmetic-Circuits-And-The-ALU|Next →]]
+[[INDEX|← Syllabus]] | [[04-Electrical-Implementation-And-Logic-Families|← Previous]] | [[06-Arithmetic-Circuits-And-The-ALU|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 5. Combinational Circuit Design
 
@@ -515,4 +515,4 @@ $$\text{BUS} = \begin{cases} \text{SRC}_k, & \text{when } \text{OE}_k = 1 \text{
 
 ---
 
-[[INDEX|← Syllabus]] | [[04-Electrical-Implementation-And-Logic-Families|← Previous]] | [[06-Arithmetic-Circuits-And-The-ALU|Next →]]
+[[INDEX|← Syllabus]] | [[04-Electrical-Implementation-And-Logic-Families|← Previous]] | [[06-Arithmetic-Circuits-And-The-ALU|Next →]] | [[CHEATSHEET|Cheat Sheet]]

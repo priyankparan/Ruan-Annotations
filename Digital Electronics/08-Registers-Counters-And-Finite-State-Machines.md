@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[07-Latches-And-Flip-Flops|← Previous]] | [[09-Timing-Synchronization-And-Clocking|Next →]]
+[[INDEX|← Syllabus]] | [[07-Latches-And-Flip-Flops|← Previous]] | [[09-Timing-Synchronization-And-Clocking|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 8. Registers, Counters, and Finite State Machines
 
@@ -293,6 +293,10 @@ In safety-critical systems (aerospace, automotive, medical) or systems receiving
 1. Explicitly decode **all** $2^n$ binary combinations (using a `default` branch in HDL `case` statements rather than leaving unused states as don't-cares) so every illegal state transitions directly back to `RESET / IDLE` on the very next clock edge.
 2. Optionally assert an `FSM_FAULT` error flag and use Hamming-distance-$3$ (SEC) state encodings for radiation-hardened designs.
 
+
+![Figure 8.8](./assets/Figure-8.8.png)
+> *Figure 8.8: Moore versus Mealy FSM block diagrams and timing waveforms illustrating Moore synchronous output changes versus Mealy immediate input-dependent transitions.*
+
 ## 8.4 Asynchronous Sequential Circuits
 
 **Asynchronous sequential circuits** operate without a master clock; state changes occur immediately in response to input transitions, governed by internal gate and feedback delays.
@@ -384,4 +388,4 @@ To analyze an asynchronous or latch-based sequential circuit containing combinat
 > *Figure 8.7: Practical counter and shift-register applications: ripple frequency-divider chain, 4-bit Johnson counter waveform, and PISO/SIPO serial-link conversion.*
 
 
-[[INDEX|← Syllabus]] | [[07-Latches-And-Flip-Flops|← Previous]] | [[09-Timing-Synchronization-And-Clocking|Next →]]
+[[INDEX|← Syllabus]] | [[07-Latches-And-Flip-Flops|← Previous]] | [[09-Timing-Synchronization-And-Clocking|Next →]] | [[CHEATSHEET|Cheat Sheet]]

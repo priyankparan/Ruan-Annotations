@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[02-Boolean-Algebra-And-Logic-Gates|← Previous]] | [[04-Electrical-Implementation-And-Logic-Families|Next →]]
+[[INDEX|← Syllabus]] | [[02-Boolean-Algebra-And-Logic-Gates|← Previous]] | [[04-Electrical-Implementation-And-Logic-Families|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 3. Simplification and Minimization
 
@@ -372,4 +372,4 @@ An $n$-variable odd-parity function $P_{\text{odd}} = x_1 \oplus x_2 \oplus \dot
 ![Figure 3.7](./assets/Figure-3.7.png)
 > *Figure 3.7: Multi-level factored gate network versus two-level SOP implementation showing reduced fan-in and gate count.*
 
-[[INDEX|← Syllabus]] | [[02-Boolean-Algebra-And-Logic-Gates|← Previous]] | [[04-Electrical-Implementation-And-Logic-Families|Next →]]
+[[INDEX|← Syllabus]] | [[02-Boolean-Algebra-And-Logic-Gates|← Previous]] | [[04-Electrical-Implementation-And-Logic-Families|Next →]] | [[CHEATSHEET|Cheat Sheet]]

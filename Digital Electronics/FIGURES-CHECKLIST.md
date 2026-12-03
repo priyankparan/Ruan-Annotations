@@ -2,9 +2,9 @@
 
 Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 79 / 117 figures ready in `assets/`
+**Progress:** 79 / 123 figures ready in `assets/`
 
-## [1. Number Systems and Codes](./01-Number-Systems-And-Codes.md) (9 figures)
+## [1. Number Systems and Codes](./01-Number-Systems-And-Codes.md) (10 figures)
 
 - [x] **Figure 1.1** (`assets/Figure-1.1.png`) — Comparison of continuous analog waveform versus discrete-level digital waveform, alongside voltage transfer bands showing $V_{OH}$, $V_{IH}$, $V_{IL}$, $V_{OL}$, the forbidden transition region, and high/low noise margins ($NM_H$ and $NM_L$).
 - [x] **Figure 1.2** (`assets/Figure-1.2.png`) — End-to-end block diagram of a mixed-signal/digital processing system showing physical sensor input, anti-aliasing filter, Sample-and-Hold, ADC, Digital Processing Core (Datapath + Control Unit + Memory), DAC, reconstruction filter, and actuator.
@@ -15,6 +15,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 1.7** (`assets/Figure-1.7.png`) — Bit-field layout of IEEE 754 Single Precision (32-bit: 1 sign bit, 8 exponent bits, 23 fraction bits) and Double Precision (64-bit: 1 sign bit, 11 exponent bits, 52 fraction bits).
 - [ ] **Figure 1.8** (`assets/Figure-1.8.png`) — Positional radix-weight expansion ($d_n r^n + \\dots + d_0 r^0 + d_{-1} r^{-1}$) and repeated-division / repeated-multiplication base conversion diagram.
 - [ ] **Figure 1.9** (`assets/Figure-1.9.png`) — 4-bit two's-complement number wheel showing wrap-around arithmetic and signed overflow detection when carry-in differs from carry-out of the MSB.
+- [ ] **Figure 1.10** (`assets/Figure-1.10.png`) — 3-bit and 4-bit Gray code single-bit transition wheel showing why adjacent codes differ by only one bit to prevent multi-bit switching glitches.
 
 ## [2. Boolean Algebra and Logic Gates](./02-Boolean-Algebra-And-Logic-Gates.md) (7 figures)
 
@@ -71,15 +72,16 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [ ] **Figure 6.7** (`assets/Figure-6.7.png`) — Logarithmic barrel shifter (mux-stage shift-by-1/2/4) and 4-to-2 priority encoder datapath blocks.
 - [ ] **Figure 6.8** (`assets/Figure-6.8.png`) — Step-by-step carry ripple propagation from LSB to MSB ($C_0 \\to C_1 \\to C_2 \\to C_3 \\to C_4$) in a 4-bit ripple-carry adder.
 
-## [7. Latches and Flip-Flops](./07-Latches-And-Flip-Flops.md) (5 figures)
+## [7. Latches and Flip-Flops](./07-Latches-And-Flip-Flops.md) (6 figures)
 
 - [x] **Figure 7.1** (`assets/Figure-7.1.png`) — Cross-coupled inverter bistable loop alongside its overlaid Voltage Transfer Characteristics (VTCs), showing the two stable operating points (*$Q = 0$ *and* $Q = 1$*) and the unstable metastable intersection (*$V_M$*).
 - [x] **Figure 7.2** (`assets/Figure-7.2.png`) — Gate-level schematics and timing waveforms of the NOR SR latch, gated D latch (showing transparent window when* $EN = 1$ *and hold window when* $EN = 0$*), and edge-triggered Master-Slave D flip-flop.
 - [x] **Figure 7.3** (`assets/Figure-7.3.png`) — Standard IEEE schematic symbols for D latch, positive-edge-triggered D flip-flop, negative-edge-triggered D flip-flop with asynchronous* $\overline{\text{PRE}}/\overline{\text{CLR}}$*, JK flip-flop, T flip-flop, and clock-enabled D flip-flop.
 - [x] **Figure 7.4** (`assets/Figure-7.4.png`) — Flip-flop timing diagram illustrating the setup time (*$t_{su}$*), hold time (*$t_h$*), sampling aperture window, and clock-to-Q contamination (*$t_{ccq}$*) and propagation (*$t_{pcq}$*) delays.
 - [x] **Figure 7.5** (`assets/Figure-7.5.png`) — Internal functional block diagram of the 555 timer IC alongside external RC wiring configurations for Monostable (one-shot) and Astable (free-running oscillator) operation.
+- [ ] **Figure 7.6** (`assets/Figure-7.6.png`) — Flip-flop conversions using excitation logic: $D \\to T$ (XOR gate), $D \\to JK$ (multiplexed next-state logic), and $JK \\to D$ (inverted $K = \\overline{D}$).
 
-## [8. Registers, Counters, and Finite State Machines](./08-Registers-Counters-And-Finite-State-Machines.md) (7 figures)
+## [8. Registers, Counters, and Finite State Machines](./08-Registers-Counters-And-Finite-State-Machines.md) (8 figures)
 
 - [x] **Figure 8.1** (`assets/Figure-8.1.png`) — Four-bit Universal Shift Register (`74194` architecture) built from four D flip-flops and four 4-to-1 mode multiplexers controlled by $(S_1, S_0)$ for Hold, Shift-Right, Shift-Left, and Parallel-Load.
 - [x] **Figure 8.2** (`assets/Figure-8.2.png`) — Comparison of a 4-bit Ring Counter (4 states, direct feedback $D_3 = Q_0$) and a 4-bit Johnson Counter (8 glitch-free states, inverted feedback $D_3 = \overline{Q_0}$).
@@ -88,16 +90,18 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 8.5** (`assets/Figure-8.5.png`) — Basic building blocks of an Algorithmic State Machine (ASM) chart—State Box (Moore outputs), Decision Box, and Conditional Output Box (Mealy outputs)—showing one complete ASM block.
 - [ ] **Figure 8.6** (`assets/Figure-8.6.png`) — Huffman model of an asynchronous sequential circuit showing combinational logic with direct feedback delay paths and race/hazard considerations.
 - [ ] **Figure 8.7** (`assets/Figure-8.7.png`) — Practical counter and shift-register applications: ripple frequency-divider chain, 4-bit Johnson counter waveform, and PISO/SIPO serial-link conversion.
+- [ ] **Figure 8.8** (`assets/Figure-8.8.png`) — Moore versus Mealy FSM block diagrams and timing waveforms illustrating Moore synchronous output changes versus Mealy immediate input-dependent transitions.
 
-## [9. Timing, Synchronization, and Clocking](./09-Timing-Synchronization-And-Clocking.md) (5 figures)
+## [9. Timing, Synchronization, and Clocking](./09-Timing-Synchronization-And-Clocking.md) (6 figures)
 
 - [x] **Figure 9.1** (`assets/Figure-9.1.png`) — Register-to-register synchronous timing path between launching flip-flop $R_1$ and capturing flip-flop $R_2$ showing clock distribution delays ($t_{\text{clk1}}, t_{\text{clk2}}$), clock-to-Q delays ($t_{ccq}, t_{pcq}$), combinational delays ($t_{cd}, t_{pd}$), and setup/hold timing windows.
 - [x] **Figure 9.2** (`assets/Figure-9.2.png`) — Mechanical hill-analogy of bistable stability and metastability alongside waveforms showing an asynchronous input transition violating the setup/hold aperture and causing a delayed metastable resolution time $t_{\text{res}}$.
 - [x] **Figure 9.3** (`assets/Figure-9.3.png`) — Two-flip-flop (2-FF) synchronizer architecture and timing diagram showing `FF1` resolving a metastable event within one destination clock period $T_{\text{clk,B}}$ before `FF2` samples `SYNC_OUT`.
 - [x] **Figure 9.4** (`assets/Figure-9.4.png`) — Symmetric H-Tree clock distribution network showing equalized interconnect path lengths from the root clock buffer to all leaf clock sinks to minimize spatial clock skew.
 - [x] **Figure 9.5** (`assets/Figure-9.5.png`) — Comparison of an unpipelined combinational datapath (delay $3T$, throughput $1/(3T)$) versus a 3-stage pipelined datapath with intermediate registers (clock period $T$, latency $3T$, throughput $1/T$).
+- [ ] **Figure 9.6** (`assets/Figure-9.6.png`) — Two-flip-flop synchronizer resolving metastability when an asynchronous input signal crosses into a synchronous clock domain.
 
-## [10. Memory Systems](./10-Memory-Systems.md) (6 figures)
+## [10. Memory Systems](./10-Memory-Systems.md) (7 figures)
 
 - [x] **Figure 10.1** (`assets/Figure-10.1.png`) — The computer memory hierarchy pyramid illustrating registers, L1/L2/L3 SRAM caches, main DRAM memory, NAND Flash SSDs, and magnetic/optical secondary storage ordered by access latency, capacity, and cost per bit.
 - [x] **Figure 10.2** (`assets/Figure-10.2.png`) — Transistor-level schematics comparing a 6-transistor (6T) Static RAM (SRAM) cell (cross-coupled inverters plus two access NMOS transistors) against a 1-transistor, 1-capacitor (1T1C) Dynamic RAM (DRAM) cell.
@@ -105,6 +109,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 10.4** (`assets/Figure-10.4.png`) — Comparison of the three cache block placement architectures—Direct-Mapped ($1$-way), $N$-Way Set-Associative, and Fully Associative—showing address breakdown into Tag, Index, and Block Offset fields.
 - [x] **Figure 10.5** (`assets/Figure-10.5.png`) — Virtual-to-physical address translation flow through the Translation Lookaside Buffer (TLB) and multi-level hardware Page Table Walker, showing Page Offset preservation and Page Fault exception path.
 - [ ] **Figure 10.6** (`assets/Figure-10.6.png`) — Hamming $(7,4)$ Error-Correcting Code (ECC) parity-bit layout ($P_1, P_2, P_4$) and syndrome-based single-bit error correction logic.
+- [ ] **Figure 10.7** (`assets/Figure-10.7.png`) — Cache memory address breakdown (`Tag | Index | Block Offset`) comparing direct-mapped versus $N$-way set-associative tag lookup.
 
 ## [11. Programmable Logic Devices](./11-Programmable-Logic-Devices.md) (5 figures)
 
@@ -137,7 +142,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [ ] **Figure 14.4** (`assets/Figure-14.4.png`) — Fixed-width 32-bit RISC instruction encoding formats (R-type, I-type, S-type, B-type, U-type, J-type) showing opcode, register, and immediate bit fields.
 - [ ] **Figure 14.5** (`assets/Figure-14.5.png`) — Stored-program computer organization comparing Von Neumann (unified instruction/data memory) versus Harvard (separate instruction/data buses).
 
-## [15. Designing a CPU](./15-Designing-A-CPU.md) (7 figures)
+## [15. Designing a CPU](./15-Designing-A-CPU.md) (8 figures)
 
 - [x] **Figure 15.1** (`assets/Figure-15.1.png`) — Complete Single-Cycle RISC processor datapath and control unit (RV32I / MIPS style) showing Instruction Memory, Register File, Immediate Extender, ALU, Data Memory, PC update multiplexers, and Main/ALU Control Decoders.
 - [x] **Figure 15.2** (`assets/Figure-15.2.png`) — Multi-Cycle processor datapath showing a single Unified Memory, a single shared ALU, intermediate state registers (`IR`, `MDR`, `A`, `B`, `ALUOut`), and a multi-state Control Unit FSM.
@@ -146,6 +151,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [ ] **Figure 15.5** (`assets/Figure-15.5.png`) — Microprogrammed control unit block diagram with control address register (CAR), control store ROM, and microinstruction sequencer.
 - [ ] **Figure 15.6** (`assets/Figure-15.6.png`) — Core single-cycle CPU building blocks: Program Counter (PC), Instruction Memory, Register File, Sign Extender, ALU, and Data Memory.
 - [ ] **Figure 15.7** (`assets/Figure-15.7.png`) — Exception and interrupt handling hardware showing `EPC` save, `Cause` register encoding, and PC redirection to the trap vector.
+- [ ] **Figure 15.8** (`assets/Figure-15.8.png`) — Classic 5-stage RISC pipeline (`IF -> ID -> EX -> MEM -> WB`) showing pipeline registers, ALU-to-ALU forwarding paths, and load-use hazard stall unit.
 
 ## [16. Integrating Memory, Peripherals, and Software](./16-Integrating-Memory-Peripherals-And-Software.md) (4 figures)
 

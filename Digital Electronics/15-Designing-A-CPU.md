@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[14-Instruction-Set-Architecture|← Previous]] | [[16-Integrating-Memory-Peripherals-And-Software|Next →]]
+[[INDEX|← Syllabus]] | [[14-Instruction-Set-Architecture|← Previous]] | [[16-Integrating-Memory-Peripherals-And-Software|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 15. Designing a CPU
 
@@ -338,6 +338,10 @@ Pipeline execution is visualized using **Multi-Cycle Pipeline Diagrams** (clock 
 
 ---
 
+
+![Figure 15.8](./assets/Figure-15.8.png)
+> *Figure 15.8: Classic 5-stage RISC pipeline (`IF -> ID -> EX -> MEM -> WB`) showing pipeline registers, ALU-to-ALU forwarding paths, and load-use hazard stall unit.*
+
 ## 15.6 Performance Analysis
 
 ### 15.6.1 Iron law
@@ -423,4 +427,4 @@ A complete microprogrammed control unit comprises four hardware blocks:
 > *Figure 15.7: Exception and interrupt handling hardware showing `EPC` save, `Cause` register encoding, and PC redirection to the trap vector.*
 
 
-[[INDEX|← Syllabus]] | [[14-Instruction-Set-Architecture|← Previous]] | [[16-Integrating-Memory-Peripherals-And-Software|Next →]]
+[[INDEX|← Syllabus]] | [[14-Instruction-Set-Architecture|← Previous]] | [[16-Integrating-Memory-Peripherals-And-Software|Next →]] | [[CHEATSHEET|Cheat Sheet]]

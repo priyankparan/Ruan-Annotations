@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[13-Register-Transfer-Level-Design|← Previous]] | [[15-Designing-A-CPU|Next →]]
+[[INDEX|← Syllabus]] | [[13-Register-Transfer-Level-Design|← Previous]] | [[15-Designing-A-CPU|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 14. Instruction Set Architecture
 
@@ -373,4 +373,4 @@ Early 1980s RISC pipelines (MIPS I, SPARC) lacked hardware pipeline-interlock st
 
 ---
 
-[[INDEX|← Syllabus]] | [[13-Register-Transfer-Level-Design|← Previous]] | [[15-Designing-A-CPU|Next →]]
+[[INDEX|← Syllabus]] | [[13-Register-Transfer-Level-Design|← Previous]] | [[15-Designing-A-CPU|Next →]] | [[CHEATSHEET|Cheat Sheet]]

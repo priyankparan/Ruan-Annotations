@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[08-Registers-Counters-And-Finite-State-Machines|← Previous]] | [[10-Memory-Systems|Next →]]
+[[INDEX|← Syllabus]] | [[08-Registers-Counters-And-Finite-State-Machines|← Previous]] | [[10-Memory-Systems|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 9. Timing, Synchronization, and Clocking
 
@@ -267,6 +267,10 @@ When pipelining reaches diminishing returns due to register overhead or data dep
 
 ---
 
+
+![Figure 9.6](./assets/Figure-9.6.png)
+> *Figure 9.6: Two-flip-flop synchronizer resolving metastability when an asynchronous input signal crosses into a synchronous clock domain.*
+
 ## 9.5 Design Methodology and Documentation
 
 ### 9.5.1 Synchronous design rules
@@ -305,4 +309,4 @@ Always infer clock gating via synchronous register enables (`if (en) q <= d;`) s
 
 ---
 
-[[INDEX|← Syllabus]] | [[08-Registers-Counters-And-Finite-State-Machines|← Previous]] | [[10-Memory-Systems|Next →]]
+[[INDEX|← Syllabus]] | [[08-Registers-Counters-And-Finite-State-Machines|← Previous]] | [[10-Memory-Systems|Next →]] | [[CHEATSHEET|Cheat Sheet]]

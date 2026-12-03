@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[15-Designing-A-CPU|← Previous]] | [[17-Advanced-Microarchitecture|Next →]]
+[[INDEX|← Syllabus]] | [[15-Designing-A-CPU|← Previous]] | [[17-Advanced-Microarchitecture|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 16. Integrating Memory, Peripherals, and Software
 
@@ -208,4 +208,4 @@ Because embedded SoCs lack desktop monitors and keyboards, processors integrate 
 > *Figure 16.4: Embedded system boot sequence from reset vector in Boot ROM through C runtime startup to main application execution in SRAM.*
 
 
-[[INDEX|← Syllabus]] | [[15-Designing-A-CPU|← Previous]] | [[17-Advanced-Microarchitecture|Next →]]
+[[INDEX|← Syllabus]] | [[15-Designing-A-CPU|← Previous]] | [[17-Advanced-Microarchitecture|Next →]] | [[CHEATSHEET|Cheat Sheet]]

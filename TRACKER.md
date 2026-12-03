@@ -8,7 +8,7 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 |---|---|---|---|---|
 | Signals and Systems | 12 / 12 chapters | `CHEATSHEET.md`, `EC-Concepts.md` | 0 / 160 PNGs (see `FIGURES-CHECKLIST.md`) | Notes ready, figures pending |
 | Analog Electronics | 24 / 24 chapters | `CHEATSHEET.md`, `INDEX.md` | 134 / 200 PNGs | Notes complete, 66 new figures pending |
-| Digital Electronics | 19 / 19 chapters | `INDEX.md` | 79 / 117 PNGs | Notes complete, 38 new figures pending |
+| Digital Electronics | 19 / 19 chapters | `CHEATSHEET.md`, `INDEX.md` | 79 / 123 PNGs | Notes complete, 44 new figures pending |
 | Electronic Devices and Circuits (EDC) | 18 / 18 chapters | `CHEATSHEET.md`, `INDEX.md` | 0 / 129 PNGs | Notes ready, figures pending |
 | Network Theory | 15 / 15 chapters | `CHEATSHEET.md`, `INDEX.md` | 56 / 164 PNGs | Notes complete, 108 new figures pending |
 | Communications | 0 | — | — | Planned |
@@ -31,9 +31,9 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 
 ## Digital Electronics (`Digital Electronics/`)
 - [x] Chapters 01–19 Markdown notes
-- [x] `INDEX.md`
+- [x] `CHEATSHEET.md` and `INDEX.md`
 - [x] 79 initial figures in `Digital Electronics/assets/` verified
-- [ ] Add 38 new logic/timing/architecture PNGs to `Digital Electronics/assets/` (see `FIGURES-CHECKLIST.md`)
+- [ ] Add 44 new logic/timing/architecture PNGs to `Digital Electronics/assets/` (see `FIGURES-CHECKLIST.md`)
 
 ## Electronic Devices and Circuits (`Electronic Devices and Circuits (EDC)/`)
 - [x] Chapters 01–18 Markdown notes

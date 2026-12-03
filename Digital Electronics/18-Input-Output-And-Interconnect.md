@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[17-Advanced-Microarchitecture|← Previous]] | [[19-Implementation-Verification-And-Test|Next →]]
+[[INDEX|← Syllabus]] | [[17-Advanced-Microarchitecture|← Previous]] | [[19-Implementation-Verification-And-Test|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 18. Input/Output and Interconnect
 
@@ -221,4 +221,4 @@ When multiple bus masters (CPU core, DMA controller, PCIe/USB host controllers) 
 ![Figure 18.5](./assets/Figure-18.5.png)
 > *Figure 18.5: Comparison of programmed I/O (polling), interrupt-driven I/O, and Direct Memory Access (DMA) data-transfer paths between peripheral and memory.*
 
-[[INDEX|← Syllabus]] | [[17-Advanced-Microarchitecture|← Previous]] | [[19-Implementation-Verification-And-Test|Next →]]
+[[INDEX|← Syllabus]] | [[17-Advanced-Microarchitecture|← Previous]] | [[19-Implementation-Verification-And-Test|Next →]] | [[CHEATSHEET|Cheat Sheet]]

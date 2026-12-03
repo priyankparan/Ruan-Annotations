@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[11-Programmable-Logic-Devices|← Previous]] | [[13-Register-Transfer-Level-Design|Next →]]
+[[INDEX|← Syllabus]] | [[11-Programmable-Logic-Devices|← Previous]] | [[13-Register-Transfer-Level-Design|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 12. Hardware Description Languages
 
@@ -555,4 +555,4 @@ To guarantee clean synthesis, zero latches, and simulation-to-hardware equivalen
 
 ---
 
-[[INDEX|← Syllabus]] | [[11-Programmable-Logic-Devices|← Previous]] | [[13-Register-Transfer-Level-Design|Next →]]
+[[INDEX|← Syllabus]] | [[11-Programmable-Logic-Devices|← Previous]] | [[13-Register-Transfer-Level-Design|Next →]] | [[CHEATSHEET|Cheat Sheet]]

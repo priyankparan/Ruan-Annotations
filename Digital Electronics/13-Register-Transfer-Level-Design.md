@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[12-Hardware-Description-Languages|← Previous]] | [[14-Instruction-Set-Architecture|Next →]]
+[[INDEX|← Syllabus]] | [[12-Hardware-Description-Languages|← Previous]] | [[14-Instruction-Set-Architecture|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 13. Register Transfer Level Design
 
@@ -408,4 +408,4 @@ $$DR \leftarrow M[SP], \quad SP \leftarrow SP - 1, \quad \text{if}(SP == 0) \; E
 > *Figure 13.6: RTL datapath integrating a multi-port register file, ALU, status flags, and control-word multiplexers.*
 
 
-[[INDEX|← Syllabus]] | [[12-Hardware-Description-Languages|← Previous]] | [[14-Instruction-Set-Architecture|Next →]]
+[[INDEX|← Syllabus]] | [[12-Hardware-Description-Languages|← Previous]] | [[14-Instruction-Set-Architecture|Next →]] | [[CHEATSHEET|Cheat Sheet]]

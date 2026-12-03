@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[06-Arithmetic-Circuits-And-The-ALU|← Previous]] | [[08-Registers-Counters-And-Finite-State-Machines|Next →]]
+[[INDEX|← Syllabus]] | [[06-Arithmetic-Circuits-And-The-ALU|← Previous]] | [[08-Registers-Counters-And-Finite-State-Machines|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 7. Latches and Flip-Flops
 
@@ -356,4 +356,8 @@ While single-edge-triggered flip-flops dominate standard ASIC/FPGA design, ultra
 
 ---
 
-[[INDEX|← Syllabus]] | [[06-Arithmetic-Circuits-And-The-ALU|← Previous]] | [[08-Registers-Counters-And-Finite-State-Machines|Next →]]
+![Figure 7.6](./assets/Figure-7.6.png)
+> *Figure 7.6: Flip-flop conversions using excitation logic: $D \\to T$ (XOR gate), $D \\to JK$ (multiplexed next-state logic), and $JK \\to D$ (inverted $K = \\overline{D}$).*
+
+
+[[INDEX|← Syllabus]] | [[06-Arithmetic-Circuits-And-The-ALU|← Previous]] | [[08-Registers-Counters-And-Finite-State-Machines|Next →]] | [[CHEATSHEET|Cheat Sheet]]

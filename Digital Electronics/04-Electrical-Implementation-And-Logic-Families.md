@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[03-Simplification-And-Minimization|← Previous]] | [[05-Combinational-Circuit-Design|Next →]]
+[[INDEX|← Syllabus]] | [[03-Simplification-And-Minimization|← Previous]] | [[05-Combinational-Circuit-Design|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 4. Electrical Implementation and Logic Families
 
@@ -414,4 +414,4 @@ Because a CMOS gate input is nearly an open circuit ($Z_L \to \infty$, $\Gamma_L
 ![Figure 4.7](./assets/Figure-4.7.png)
 > *Figure 4.7: Transmission-line ringing and reflection on an unterminated high-speed digital trace versus series/parallel impedance termination.*
 
-[[INDEX|← Syllabus]] | [[03-Simplification-And-Minimization|← Previous]] | [[05-Combinational-Circuit-Design|Next →]]
+[[INDEX|← Syllabus]] | [[03-Simplification-And-Minimization|← Previous]] | [[05-Combinational-Circuit-Design|Next →]] | [[CHEATSHEET|Cheat Sheet]]

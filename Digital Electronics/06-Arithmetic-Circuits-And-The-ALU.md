@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[05-Combinational-Circuit-Design|← Previous]] | [[07-Latches-And-Flip-Flops|Next →]]
+[[INDEX|← Syllabus]] | [[05-Combinational-Circuit-Design|← Previous]] | [[07-Latches-And-Flip-Flops|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 6. Arithmetic Circuits and the ALU
 
@@ -514,4 +514,4 @@ where $d_i = \text{sign}(z_i) \in \{-1, +1\}$ drives the residual angle $z_i \to
 > *Figure 6.7: Logarithmic barrel shifter (mux-stage shift-by-1/2/4) and 4-to-2 priority encoder datapath blocks.*
 
 
-[[INDEX|← Syllabus]] | [[05-Combinational-Circuit-Design|← Previous]] | [[07-Latches-And-Flip-Flops|Next →]]
+[[INDEX|← Syllabus]] | [[05-Combinational-Circuit-Design|← Previous]] | [[07-Latches-And-Flip-Flops|Next →]] | [[CHEATSHEET|Cheat Sheet]]

@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | ← Start | [[02-Boolean-Algebra-And-Logic-Gates|Next →]]
+[[INDEX|← Syllabus]] | ← Start | [[02-Boolean-Algebra-And-Logic-Gates|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 1. Number Systems and Codes
 
@@ -560,6 +560,10 @@ A necessary condition for any weighted 4-bit code $(w_3, w_2, w_1, w_0)$ to be s
 
 ---
 
+
+![Figure 1.10](./assets/Figure-1.10.png)
+> *Figure 1.10: 3-bit and 4-bit Gray code single-bit transition wheel showing why adjacent codes differ by only one bit to prevent multi-bit switching glitches.*
+
 ## 1.6 Binary Codes
 
 A **binary code** is a deterministic mapping from a discrete set of symbols (numbers, characters, machine states) to fixed- or variable-length binary strings (**codewords**).
@@ -788,4 +792,4 @@ $$E = (k - F) + K$$
 
 ---
 
-[[INDEX|← Syllabus]] | ← Start | [[02-Boolean-Algebra-And-Logic-Gates|Next →]]
+[[INDEX|← Syllabus]] | ← Start | [[02-Boolean-Algebra-And-Logic-Gates|Next →]] | [[CHEATSHEET|Cheat Sheet]]

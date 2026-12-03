@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[09-Timing-Synchronization-And-Clocking|← Previous]] | [[11-Programmable-Logic-Devices|Next →]]
+[[INDEX|← Syllabus]] | [[09-Timing-Synchronization-And-Clocking|← Previous]] | [[11-Programmable-Logic-Devices|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 10. Memory Systems
 
@@ -328,6 +328,10 @@ When a virtual page's PTE has `Valid = 0` (meaning the page currently resides on
 
 ---
 
+
+![Figure 10.7](./assets/Figure-10.7.png)
+> *Figure 10.7: Cache memory address breakdown (`Tag | Index | Block Offset`) comparing direct-mapped versus $N$-way set-associative tag lookup.*
+
 ## 10.6 Reliability and Auxiliary Storage
 
 ### 10.6.1 ECC memory (SECDED)
@@ -375,4 +379,4 @@ Synchronous DRAM timing diagrams specify latency sequences in clock cycles—com
 > *Figure 10.6: Hamming $(7,4)$ Error-Correcting Code (ECC) parity-bit layout ($P_1, P_2, P_4$) and syndrome-based single-bit error correction logic.*
 
 
-[[INDEX|← Syllabus]] | [[09-Timing-Synchronization-And-Clocking|← Previous]] | [[11-Programmable-Logic-Devices|Next →]]
+[[INDEX|← Syllabus]] | [[09-Timing-Synchronization-And-Clocking|← Previous]] | [[11-Programmable-Logic-Devices|Next →]] | [[CHEATSHEET|Cheat Sheet]]

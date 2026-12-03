@@ -7,7 +7,7 @@ tags:
   - digital-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[01-Number-Systems-And-Codes|← Previous]] | [[03-Simplification-And-Minimization|Next →]]
+[[INDEX|← Syllabus]] | [[01-Number-Systems-And-Codes|← Previous]] | [[03-Simplification-And-Minimization|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 2. Boolean Algebra and Logic Gates
 
@@ -589,4 +589,4 @@ Because physical pull-up (PMOS) and pull-down (NMOS) drive strengths differ, $t_
 
 ---
 
-[[INDEX|← Syllabus]] | [[01-Number-Systems-And-Codes|← Previous]] | [[03-Simplification-And-Minimization|Next →]]
+[[INDEX|← Syllabus]] | [[01-Number-Systems-And-Codes|← Previous]] | [[03-Simplification-And-Minimization|Next →]] | [[CHEATSHEET|Cheat Sheet]]
