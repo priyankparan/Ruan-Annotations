@@ -162,6 +162,10 @@ Not every two-port possesses all six parameter representations:
 
 ---
 
+
+![Figure 12.11](./assets/Figure-12.11.png)
+> *Figure 12.11: Open-circuit ($I_2 = 0, I_1 = 0$) and short-circuit ($V_2 = 0, V_1 = 0$) port test configurations used to measure $Z$-parameters and $Y$-parameters.*
+
 ## 12.3 Conversion Between Parameters
 
 Because all six parameter sets describe the exact same two-port terminal equations, any existing parameter matrix converts algebraically into any other via matrix inversion and linear rearrangement.

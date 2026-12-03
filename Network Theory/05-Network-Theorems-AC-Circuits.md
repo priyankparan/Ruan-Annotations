@@ -165,6 +165,10 @@ Depending on which parameters of $\mathbf{Z}_L$ are free to vary, five distinct 
 
 This is identical to Case 4 above: fixing the impedance angle $\theta_L$ fixes the power factor $\cos\theta_L$, so varying $|\mathbf{Z}_L|$ achieves maximum active power delivery at $|\mathbf{Z}_L| = |\mathbf{Z}_{\text{Th}}|$.
 
+
+![Figure 5.8](./assets/Figure-5.8.png)
+> *Figure 5.8: AC maximum power transfer when load impedance magnitude $|Z_L|$ varies at a fixed load phase angle $\\theta_L$, peaking at $|Z_L| = |Z_{th}|$.*
+
 ### 5.4.6 Efficiency at maximum power transfer
 
 Under **complex conjugate matching** ($\mathbf{Z}_L = \mathbf{Z}_{\text{Th}}^*$), reactive powers cancel ($Q_{\text{total}} = Q_{\text{Th}} + Q_L = 0$) and active power splits equally between $R_{\text{Th}}$ and $R_L$:

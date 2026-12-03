@@ -111,6 +111,10 @@ Since the denominator $|D(j\omega)|^2 \ge 0$ everywhere, Condition 3 reduces to 
 * A polynomial $P(s) = M(s) + N(s)$ is strictly Hurwitz iff all roots lie in the open LHP ($\operatorname{Re}\{s\} < 0$).
 * **Fundamental Hurwitz Theorem:** For any Hurwitz polynomial $P(s) = M(s) + N(s)$, all roots of $M(s) = 0$ and all roots of $N(s) = 0$ lie **exclusively on the $j\omega$-axis**, are **simple**, and **strictly interlace (alternate)** along the $j\omega$-axis! Furthermore, the ratio $\frac{M(s)}{N(s)}$ (or $\frac{N(s)}{M(s)}$) is always a **lossless $LC$ reactance function**.
 
+
+![Figure 15.10](./assets/Figure-15.10.png)
+> *Figure 15.10: Hurwitz polynomial $s$-plane root distribution showing strict LHP roots versus simple $j\\omega$-axis roots tested via continued-fraction quotient positivity.*
+
 ### 15.2.6 Even and odd parts of a polynomial
 
 For any polynomial $P(s) = a_n s^n + a_{n-1} s^{n-1} + \dots + a_0$:

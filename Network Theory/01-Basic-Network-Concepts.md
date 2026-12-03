@@ -152,6 +152,10 @@ $$f(\alpha x_1 + \beta x_2) = \alpha f(x_1) + \beta f(x_2)$$
 * **Lumped Elements:** Two-terminal or multi-terminal components idealized as occupying a single mathematical point in space with zero propagation delay between terminals.
 * **Distributed Elements:** Components whose physical length spans a significant fraction of a wavelength so current and voltage vary continuously along their spatial coordinates (e.g., coaxial cables, microstrip waveguides).
 
+
+![Figure 1.16](./assets/Figure-1.16.png)
+> *Figure 1.16: Lumped $R, L, C$ element model versus a distributed transmission-line model divided into differential $\\Delta x$ sections with per-unit-length $R', L', G', C'$.*
+
 ### 1.2.5 Time-variant and time-invariant elements
 
 * **Time-Invariant Element:** Parameter values ($R, L, C$) remain constant with respect to time $t$, so shifting the input waveform by $t_0$ simply shifts the output waveform by $t_0$ ($x(t - t_0) \mapsto y(t - t_0)$).
@@ -336,6 +340,10 @@ Formulated by Gustav Kirchhoff in 1845, **Kirchhoff's Current Law (KCL)** and **
 ### 1.5.4 Series-parallel reduction
 
 Complex ladder networks with a single source can be reduced stepwise from the load end back toward the source by repeatedly combining series and parallel groups into single equivalent resistances, finding the total source current, and then working forward using voltage and current division.
+
+
+![Figure 1.15](./assets/Figure-1.15.png)
+> *Figure 1.15: Step-by-step series-parallel and ladder resistance reduction compressing a multi-loop resistive network down to a single equivalent resistance $R_{eq}$.*
 
 ### 1.5.5 Limitations of Kirchhoff's laws
 

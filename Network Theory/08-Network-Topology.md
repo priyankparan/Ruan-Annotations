@@ -152,6 +152,10 @@ $$
 Deleting any single row (corresponding to the chosen **reference / ground node**) from $\mathbf{A}_a$ yields the $(N - 1) \times B$ **Reduced Incidence Matrix** $\mathbf{A}$, which has full row rank $N - 1$:
 * Partitioning the columns of $\mathbf{A}$ into $(N - 1)$ **twigs** ($\mathbf{A}_t$) followed by $(B - N + 1)$ **links** ($\mathbf{A}_\ell$) writes $\mathbf{A} = \begin{bmatrix} \mathbf{A}_t & \mathbf{A}_\ell \end{bmatrix}$, where the $(N - 1) \times (N - 1)$ twig submatrix $\mathbf{A}_t$ is **always nonsingular** ($\det \mathbf{A}_t = \pm 1$).
 
+
+![Figure 8.8](./assets/Figure-8.8.png)
+> *Figure 8.8: Oriented network graph with labeled nodes and branches alongside its complete node-branch incidence matrix $\\mathbf{A}$ and reduced incidence matrix $\\mathbf{A}_r$.*
+
 ### 8.3.3 Loop (circuit) matrix
 
 For a graph with $K$ total possible loops, the **Complete Loop Matrix** $\mathbf{B}_a = [b_{ij}]$ ($K \times B$) assigns each loop $i$ an arbitrary orientation and sets $b_{ij} = +1$ if branch $j$ is in loop $i$ with the same orientation, $-1$ if opposite, and $0$ if absent.

@@ -151,6 +151,10 @@ If a linear network contains **only resistors and dependent sources** (zero inde
 
 ---
 
+
+![Figure 2.13](./assets/Figure-2.13.png)
+> *Figure 2.13: Thévenin equivalent of a linear network containing only dependent sources and resistors ($V_{th} = 0$, $R_{th} = v_t / i_t$ measured via external test source).*
+
 ## 2.4 Norton's Theorem
 
 Formulated independently in 1926 by Edward Lawry Norton and Hans Ferdinand Mayer, **Norton's Theorem** is the exact **dual** of Thévenin's Theorem.

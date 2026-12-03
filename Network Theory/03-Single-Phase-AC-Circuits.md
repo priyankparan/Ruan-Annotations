@@ -64,6 +64,10 @@ $$v(t) = -N\frac{d\Phi(t)}{dt} = N B A \omega \sin(\omega t) = V_m \sin(\omega t
 
 where $V_m = N B A \omega$ is the peak induced voltage amplitude.
 
+
+![Figure 3.12](./assets/Figure-3.12.png)
+> *Figure 3.12: Generation of single-phase sinusoidal EMF $e(t) = E_m \\sin(\\omega t)$ by a loop rotating at angular velocity $\\omega$ inside a uniform magnetic field.*
+
 ### 3.1.2 Sinusoidal waveform: amplitude, frequency, period, phase
 
 A general sinusoidal voltage or current waveform is written in standard cosine or sine reference form:

@@ -289,6 +289,10 @@ where $C_n(x) = \cos(n\arccos x)$ for $\vert{}x\vert{} \le 1$ and $\cosh(n\opera
 ![Figure 14.4](./assets/Figure-14.4.png)
 > *Figure 14.4: Comparison of 4th-order low-pass filter magnitude responses $|H(j\omega)|$ for Butterworth (maximally flat), Chebyshev Type I (pass-band equiripple, steeper roll-off), Elliptic (pass-band and stop-band equiripple, steepest cutoff), and Bessel (linear phase).*
 
+
+![Figure 14.13](./assets/Figure-14.13.png)
+> *Figure 14.13: Comparison of Butterworth (maximally flat), Chebyshev (equiripple passband), Elliptic (equiripple passband and stopband), and Bessel (flat group delay) filter responses.*
+
 ### 14.5.4 Filter order and specifications
 
 Given pass-band edge $\omega_p$ (max attenuation $A_{\max}$ in $\text{dB}$, $\varepsilon = \sqrt{10^{A_{\max}/10} - 1}$) and stop-band edge $\omega_s$ (min attenuation $A_{\min}$ in $\text{dB}$), the minimum integer filter order $n$ is:

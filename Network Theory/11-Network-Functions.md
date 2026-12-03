@@ -210,6 +210,10 @@ Unlike driving-point functions, transfer functions can have zeros in the **right
 
 A **transmission zero** $s = z_i$ is a zero of a transfer function ($H(z_i) = 0$) where the output vanishes identically despite a non-zero input $e^{z_i t}$—physically caused either by a **shunt branch becoming a short circuit** ($Y_{\text{shunt}}(z_i) = \infty$), a **series branch becoming an open circuit** ($Z_{\text{series}}(z_i) = \infty$), or **parallel signal paths canceling destructively** (twin-T / bridge notch).
 
+
+![Figure 11.9](./assets/Figure-11.9.png)
+> *Figure 11.9: Zero-transmission mechanism in a parallel-path or bridged-T network where opposing signal paths cancel at a finite transmission zero $s = z_k$.*
+
 ### 11.3.7 Scale factor and gain constant
 
 The pole-zero plot specifies $H(s)$ up to the single multiplicative **scale factor** $K$, which is determined by evaluating $H(s)$ at one convenient reference frequency—typically DC ($H(0)$ for low-pass) or $s \to \infty$ ($H(\infty)$ for high-pass).
@@ -257,6 +261,10 @@ The step response $S(s) = H(s)/s$ simply adds one extra pole at the origin ($s =
 ### 11.4.5 Effect of dominant poles
 
 When a system has multiple LHP poles, the pole(s) closest to the $j\omega$-axis (smallest $\vert{}\sigma_k\vert{}$, longest time constant $\tau_k = 1/\vert{}\sigma_k\vert{}$) decay most slowly and govern the long-term transient settling behavior. If all other poles lie at least $5\times$ **farther to the left** ($\vert{}\sigma_{\text{far}}\vert{} \ge 5\vert{}\sigma_{\text{dom}}\vert{}$), the far poles decay rapidly and the higher-order system is accurately approximated by its **dominant first- or second-order pole pair** (preserving DC gain $H(0)$).
+
+
+![Figure 11.10](./assets/Figure-11.10.png)
+> *Figure 11.10: Dominant-pole approximation in the $s$-plane contrasting slow poles near the $j\\omega$-axis (which govern settling) against fast far-left poles.*
 
 ## 11.5 Frequency Response from Pole-Zero Plot
 

@@ -214,6 +214,10 @@ $$I_C = \omega_r C V \approx \omega_0 C V = Q_{\text{coil}} I_{\text{line}}, \qq
 
 Thus, the circulating tank current between $L$ and $C$ is **$Q_{\text{coil}}$ times larger than the external supply line current** (**parallel current magnification**).
 
+
+![Figure 4.12](./assets/Figure-4.12.png)
+> *Figure 4.12: Current magnification in a parallel $R\\text{-}L\\text{-}C$ tank showing circulating reactive currents $I_L \\approx Q I_s$ and $I_C \\approx Q I_s$ exceeding the small supply current $I_s$.*
+
 ### 4.2.5 Q factor and bandwidth
 
 For a high-$Q$ tank ($Q_{\text{coil}} \ge 10$), the loaded quality factor is $Q_p = \frac{Z_d}{\omega_0 L} = \frac{\omega_0 L}{R_L} = Q_{\text{coil}}$ and the half-power bandwidth is $BW = \frac{f_r}{Q_p} = \frac{R_L}{2\pi L}$.

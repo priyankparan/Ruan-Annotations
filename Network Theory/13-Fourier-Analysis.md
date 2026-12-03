@@ -233,6 +233,10 @@ Because a periodic signal contains energy exclusively at discrete integer multip
 
 Taking the limit of the exponential Fourier series as the period $T \to \infty$ turns an aperiodic signal $f(t)$ into a single non-repeating waveform: line spacing $\Delta\omega = \omega_0 = 2\pi / T \to d\omega$ becomes infinitesimal, $n\omega_0 \to \omega$ becomes a continuous frequency variable, and the discrete Fourier series summation becomes a continuous **Fourier integral**.
 
+
+![Figure 13.9](./assets/Figure-13.9.png)
+> *Figure 13.9: Transition from discrete Fourier series line spectra ($\\Delta\\omega = 2\\pi/T$) to a continuous Fourier transform spectral envelope as period $T \\to \\infty$.*
+
 ### 13.5.2 Definition and existence
 
 For an aperiodic signal $f(t)$, the **Continuous-Time Fourier Transform (CTFT)** $F(j\omega) = \mathcal{F}\{f(t)\}$ and its **Inverse Fourier Transform** are defined as:

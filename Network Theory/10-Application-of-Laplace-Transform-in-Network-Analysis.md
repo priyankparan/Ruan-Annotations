@@ -175,6 +175,10 @@ $$
 F(s) = \frac{F_1(s)}{1 - e^{-sT}} = \frac{1}{1 - e^{-sT}}\int_{0}^{T} f(t)\, e^{-s t}\, dt
 $$
 
+
+![Figure 10.7](./assets/Figure-10.7.png)
+> *Figure 10.7: Periodic waveform $f(t) = f(t + T)$ decomposed into its first-period window $f_1(t)$ and time-shifted replicas for deriving $\\mathcal{L}\\{f(t)\\} = F_1(s)/(1 - e^{-sT})$.*
+
 ### 10.1.7 Transforms of singularity functions
 
 * **Unit Impulse:** $\mathcal{L}\{\delta(t)\} = 1$, $\quad \mathcal{L}\{\delta(t - t_0)\} = e^{-s t_0}$ ($t_0 \ge 0$).

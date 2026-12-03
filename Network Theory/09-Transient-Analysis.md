@@ -271,6 +271,10 @@ For an underdamped second-order step response ($0 < \zeta < 1$, initially relaxe
 
 ---
 
+
+![Figure 9.11](./assets/Figure-9.11.png)
+> *Figure 9.11: Underdamped second-order step response annotated with delay time $t_d$, rise time $t_r$, peak time $t_p$, maximum overshoot $\\%M_p$, and settling time $t_s$.*
+
 ## 9.4 Sinusoidal Response
 
 When a sinusoidal source $v_s(t) = V_m \sin(\omega t + \psi)$ is switched onto an $R\text{-}L$, $R\text{-}C$, or $R\text{-}L\text{-}C$ circuit at $t = 0$, the complete response consists of a **natural transient component** plus the **AC sinusoidal steady-state forced component**.
