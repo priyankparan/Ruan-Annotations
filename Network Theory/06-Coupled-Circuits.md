@@ -107,6 +107,10 @@ To find the dot polarity of an unmarked two-winding transformer in the lab:
 
 ---
 
+
+![Figure 6.8](./assets/Figure-6.8.png)
+> *Figure 6.8: Experimental dot-polarity test using a DC battery, momentary switch, and center-zero voltmeter observing kick deflection polarity upon switch closure.*
+
 ## 6.2 Analysis of Coupled Circuits
 
 ### 6.2.1 KVL equations with mutual inductance

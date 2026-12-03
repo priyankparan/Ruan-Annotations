@@ -2,9 +2,9 @@
 
 Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 56 / 102 figures ready in `assets/`
+**Progress:** 56 / 116 figures ready in `assets/`
 
-## [1. Basic Network Concepts](./01-Basic-Network-Concepts.md) (10 figures)
+## [1. Basic Network Concepts](./01-Basic-Network-Concepts.md) (12 figures)
 
 - [x] **Figure 1.1** (`assets/Figure-1.1.png`) — Passive sign convention across a two-terminal network element showing (a) power absorption ($p = vi > 0$ when current enters the $+$ terminal) and (b) power delivery ($p = vi < 0$), alongside basic network topology definitions (node, branch, loop, and mesh).
 - [x] **Figure 1.2** (`assets/Figure-1.2.png`) — Terminal symbols, passive-sign-convention $v\text{-}i$ constitutive relations, and linear $v\text{-}i$, $\lambda\text{-}i$, and $q\text{-}v$ characteristic curves for (a) resistor $R$, (b) inductor $L$, and (c) capacitor $C$.
@@ -16,8 +16,10 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 1.8** (`assets/Figure-1.8.png`) — Series and parallel combinations of resistors ($R_{eq}$), inductors ($L_{eq}$), and capacitors ($C_{eq}$) with equivalent two-terminal reductions.
 - [ ] **Figure 1.9** (`assets/Figure-1.9.png`) — Ideal versus practical voltage and current sources showing internal series/parallel resistance $R_s$ and their terminal $v$-$i$ characteristic curves.
 - [ ] **Figure 1.10** (`assets/Figure-1.10.png`) — Voltage divider circuit (series $R_1, R_2$) and current divider circuit (parallel $R_1, R_2$) with branch voltage and current division formulas.
+- [ ] **Figure 1.11** (`assets/Figure-1.11.png`) — Source shifting transformations: $V$-shift pushing an independent voltage source through a node into parallel branches, and $I$-shift splitting a current source around a loop.
+- [ ] **Figure 1.12** (`assets/Figure-1.12.png`) — Standard periodic waveforms (square, triangular, sawtooth, half-wave rectified, and full-wave rectified) annotated with their average, RMS, form factor, and peak factor values.
 
-## [2. Network Theorems (DC Circuits)](./02-Network-Theorems-DC-Circuits.md) (9 figures)
+## [2. Network Theorems (DC Circuits)](./02-Network-Theorems-DC-Circuits.md) (10 figures)
 
 - [x] **Figure 2.1** (`assets/Figure-2.1.png`) — Thévenin and Norton equivalence at terminals $a\text{-}b$: (a) general linear two-terminal network $\mathcal{N}_A$ driving load $R_L$, (b) Thévenin equivalent ($V_{\text{Th}}$ in series with $R_{\text{Th}}$), (c) Norton equivalent ($I_N$ in parallel with $R_N$), and (d) terminal $v_{ab}\text{-}i_L$ load line.
 - [x] **Figure 2.2** (`assets/Figure-2.2.png`) — Normalized load power $P_L / P_{\max}$ and power transfer efficiency $\eta$ versus normalized load resistance $R_L / R_{\text{Th}}$, illustrating the maximum power peak and $50\%$ efficiency at $R_L = R_{\text{Th}}$.
@@ -28,8 +30,9 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 2.7** (`assets/Figure-2.7.png`) — Reciprocity theorem test setup illustrating interchange of an ideal voltage excitation $V_s$ and ammeter response $I$ between two branches of a bilateral linear network.
 - [ ] **Figure 2.8** (`assets/Figure-2.8.png`) — Millman's theorem reducing $n$ parallel practical voltage-source branches ($V_k, R_k$) into a single equivalent source $V_M$ in series with $R_M$.
 - [ ] **Figure 2.9** (`assets/Figure-2.9.png`) — Compensation theorem equivalent circuit replacing a resistance perturbation $\\Delta R$ with a compensating voltage source $V_c = I \\Delta R$ to compute incremental branch changes.
+- [ ] **Figure 2.10** (`assets/Figure-2.10.png`) — Substitution theorem illustrating replacement of any branch carrying current $I_{ab}$ and voltage $V_{ab}$ with an equivalent independent voltage source $V_{ab}$ or current source $I_{ab}$ without altering the rest of the network.
 
-## [3. Single-Phase AC Circuits](./03-Single-Phase-AC-Circuits.md) (9 figures)
+## [3. Single-Phase AC Circuits](./03-Single-Phase-AC-Circuits.md) (10 figures)
 
 - [x] **Figure 3.1** (`assets/Figure-3.1.png`) — Sinusoidal waveform $v(t) = V_m \cos(\omega t + \theta_v)$ and $i(t) = I_m \cos(\omega t + \theta_i)$ in the time domain alongside their stationary complex-plane phasor diagram showing phase angle $\Delta\theta = \theta_v - \theta_i$.
 - [x] **Figure 3.2** (`assets/Figure-3.2.png`) — Time-domain waveforms and phasor diagrams for sinusoidal steady-state excitation of (a) an ideal resistor ($\mathbf{V}_R$ in phase with $\mathbf{I}$), (b) an ideal inductor ($\mathbf{V}_L$ leads $\mathbf{I}$ by $90^\circ$), and (c) an ideal capacitor ($\mathbf{V}_C$ lags $\mathbf{I}$ by $90^\circ$).
@@ -40,8 +43,9 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 3.7** (`assets/Figure-3.7.png`) — Impedance triangle ($R, X, Z, \\theta$) and admittance triangle ($G, B, Y, -\\theta$) for inductive and capacitive single-phase AC loads.
 - [ ] **Figure 3.8** (`assets/Figure-3.8.png`) — Parallel $R\\text{-}L$, $R\\text{-}C$, and $R\\text{-}L\\text{-}C$ AC circuits alongside their branch-current phasor diagrams ($\\mathbf{I}_R, \\mathbf{I}_L, \\mathbf{I}_C$) and total supply current $\\mathbf{I}$.
 - [ ] **Figure 3.9** (`assets/Figure-3.9.png`) — AC power triangle ($P, Q, S, \\theta$) paired with instantaneous power waveform $p(t) = v(t)i(t)$ showing average active power $P$ and double-frequency oscillation.
+- [ ] **Figure 3.10** (`assets/Figure-3.10.png`) — Combined series-parallel AC impedance network reduced step-by-step into an equivalent impedance $Z_{eq}$ with corresponding branch-current and node-voltage phasors.
 
-## [4. Resonance](./04-Resonance.md) (8 figures)
+## [4. Resonance](./04-Resonance.md) (9 figures)
 
 - [x] **Figure 4.1** (`assets/Figure-4.1.png`) — Series $R\text{-}L\text{-}C$ resonance characteristics versus frequency: (a) impedance magnitude $|\mathbf{Z}(f)|$, reactances $X_L, X_C$, and impedance phase $\theta_Z(f)$, and (b) current resonance curve $I(f)$ showing peak current $I_0 = V/R$, half-power current $I_0/\sqrt{2}$, and bandwidth $BW = f_2 - f_1$.
 - [x] **Figure 4.2** (`assets/Figure-4.2.png`) — Practical parallel tank circuit (lossy coil $R_L + j\omega L$ in parallel with capacitor $C$) showing (a) circuit schematic and branch current phasors at resonance, and (b) input impedance $|\mathbf{Z}(f)|$ peaking at dynamic impedance $Z_d = L/(R_L C)$ alongside line current dip $I(f)$.
@@ -51,16 +55,18 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 4.6** (`assets/Figure-4.6.png`) — Practical parallel tank circuit (lossy coil $R_L + j\\omega L$ in parallel with $C$) shunted by external load resistance $R_p$, illustrating reduced effective quality factor $Q_L$ and widened bandwidth.
 - [ ] **Figure 4.7** (`assets/Figure-4.7.png`) — Two-branch parallel $R_L\\text{-}L$ and $R_C\\text{-}C$ circuit satisfying $R_L = R_C = \\sqrt{L/C}$ for resonance at all frequencies ($\\text{Im}\\{Y(\\omega)\\} = 0$ for all $\\omega$).
 - [ ] **Figure 4.8** (`assets/Figure-4.8.png`) — Hybrid series-parallel resonant topologies (such as series $L_1$ with parallel $L_2 \\parallel C$, and tapped tank circuits) exhibiting both series-resonant zero and parallel-resonant pole frequencies.
+- [ ] **Figure 4.9** (`assets/Figure-4.9.png`) — Capacitor voltage $V_C(\\omega)$ and inductor voltage $V_L(\\omega)$ curves in a series $R\\text{-}L\\text{-}C$ circuit peaking at $\\omega_C < \\omega_0$ and $\\omega_L > \\omega_0$ respectively.
 
-## [5. Network Theorems (AC Circuits)](./05-Network-Theorems-AC-Circuits.md) (5 figures)
+## [5. Network Theorems (AC Circuits)](./05-Network-Theorems-AC-Circuits.md) (6 figures)
 
 - [x] **Figure 5.1** (`assets/Figure-5.1.png`) — AC Thévenin equivalent ($\mathbf{V}_{\text{Th}}, \mathbf{Z}_{\text{Th}} = R_{\text{Th}} + j X_{\text{Th}}$) and AC Norton equivalent ($\mathbf{I}_N, \mathbf{Y}_N = G_N + j B_N$) connected to an arbitrary complex load impedance $\mathbf{Z}_L = R_L + j X_L$.
 - [x] **Figure 5.2** (`assets/Figure-5.2.png`) — Standard four-arm AC bridge topologies: (a) Maxwell inductance-capacitance bridge, (b) Hay high-$Q$ inductance bridge, (c) Schering capacitance/dissipation-factor bridge, and (d) Wien frequency bridge.
 - [ ] **Figure 5.3** (`assets/Figure-5.3.png`) — AC superposition with sources at different frequencies ($\\omega_1, \\omega_2$): separate phasor-domain circuits solved at each frequency before summing time-domain responses.
 - [ ] **Figure 5.4** (`assets/Figure-5.4.png`) — AC maximum power transfer circuit ($V_{th}, Z_{th} = R_{th} + jX_{th}$) comparing complex-conjugate load matching ($Z_L = Z_{th}^*$) and pure resistive load matching ($R_L = |Z_{th}|$).
 - [ ] **Figure 5.5** (`assets/Figure-5.5.png`) — Four classic AC bridge topologies: Maxwell inductance bridge, Hay high-$Q$ inductance bridge, Schering capacitance bridge, and Wien frequency bridge.
+- [ ] **Figure 5.6** (`assets/Figure-5.6.png`) — AC Miller's theorem splitting a bridging impedance $Z$ across a voltage-gain block ($K = \\mathbf{V}_2/\\mathbf{V}_1$) into decoupled shunt impedances $Z/(1-K)$ and $Z/(1-1/K)$.
 
-## [6. Coupled Circuits](./06-Coupled-Circuits.md) (7 figures)
+## [6. Coupled Circuits](./06-Coupled-Circuits.md) (8 figures)
 
 - [x] **Figure 6.1** (`assets/Figure-6.1.png`) — Physical winding sense on a shared magnetic core and the resulting schematic dot convention, illustrating (a) aiding fluxes (both currents entering dotted terminals, $+M$) and (b) opposing fluxes (one current entering dotted, one entering undotted, $-M$).
 - [x] **Figure 6.2** (`assets/Figure-6.2.png`) — Conductively coupled T-equivalent circuits for two coupled coils sharing a common ground terminal: (a) dots at the same end ($L_a = L_1 - M,\ L_b = L_2 - M,\ L_c = M$) and (b) dots at opposite ends ($L_a = L_1 + M,\ L_b = L_2 + M,\ L_c = -M$).
@@ -69,8 +75,9 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 6.5** (`assets/Figure-6.5.png`) — Series-aiding ($L_{eq} = L_1 + L_2 + 2M$) and series-opposing ($L_{eq} = L_1 + L_2 - 2M$) magnetically coupled coils with dot markings and flux directions.
 - [ ] **Figure 6.6** (`assets/Figure-6.6.png`) — Parallel-aiding and parallel-opposing coupled-coil connections showing dot polarity, branch currents, and equivalent inductance formulas.
 - [ ] **Figure 6.7** (`assets/Figure-6.7.png`) — Practical transformer equivalent circuit including primary/secondary winding resistances ($R_1, R_2$), leakage reactances ($X_1, X_2$), core-loss resistance $R_c$, and magnetizing reactance $X_m$.
+- [ ] **Figure 6.8** (`assets/Figure-6.8.png`) — Experimental dot-polarity test using a DC battery, momentary switch, and center-zero voltmeter observing kick deflection polarity upon switch closure.
 
-## [7. Three-Phase Circuits](./07-Three-Phase-Circuits.md) (6 figures)
+## [7. Three-Phase Circuits](./07-Three-Phase-Circuits.md) (8 figures)
 
 - [x] **Figure 7.1** (`assets/Figure-7.1.png`) — Balanced three-phase sinusoidal waveforms $v_{an}(t), v_{bn}(t), v_{cn}(t)$ separated by $120^\circ$ alongside their complex-plane phasor diagrams for (a) positive ($ABC$) phase sequence and (b) negative ($ACB$) phase sequence.
 - [x] **Figure 7.2** (`assets/Figure-7.2.png`) — Circuit schematics and phasor constructions for (a) balanced Star ($Y$) connection illustrating $\mathbf{V}_{AB} = \mathbf{V}_{an} - \mathbf{V}_{bn} = \sqrt{3}\,\mathbf{V}_{an}\angle +30^\circ$, and (b) balanced Delta ($\Delta$) connection illustrating $\mathbf{I}_A = \mathbf{I}_{AB} - \mathbf{I}_{CA} = \sqrt{3}\,\mathbf{I}_{AB}\angle -30^\circ$.
@@ -78,16 +85,19 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 7.4** (`assets/Figure-7.4.png`) — Balanced three-phase $Y\\text{-}Y$ and $Y\\text{-}\\Delta$ circuits alongside the single-phase per-phase equivalent circuit.
 - [ ] **Figure 7.5** (`assets/Figure-7.5.png`) — Unbalanced three-phase three-wire star-connected load without neutral showing floating star point $N'$ and neutral-shift voltage phasor $\\mathbf{V}_{N'N}$.
 - [ ] **Figure 7.6** (`assets/Figure-7.6.png`) — Three-wattmeter power measurement circuit for a three-phase four-wire (balanced or unbalanced) load with neutral return.
+- [ ] **Figure 7.7** (`assets/Figure-7.7.png`) — Single-wattmeter reactive power measurement connection in a balanced three-phase three-wire circuit ($Q = \\sqrt{3}\\,W$).
+- [ ] **Figure 7.8** (`assets/Figure-7.8.png`) — Varley's two-lamp and inductor/capacitor phase-sequence indicator circuit showing unequal lamp brightness for $ABC$ versus $ACB$ sequence.
 
-## [8. Network Topology](./08-Network-Topology.md) (5 figures)
+## [8. Network Topology](./08-Network-Topology.md) (6 figures)
 
 - [x] **Figure 8.1** (`assets/Figure-8.1.png`) — (a) An electrical network and its corresponding oriented linear graph ($N = 4, B = 6$), and (b) Kuratowski's two fundamental non-planar graphs: the complete graph $K_5$ and the bipartite graph $K_{3,3}$.
 - [x] **Figure 8.2** (`assets/Figure-8.2.png`) — Decomposition of a 4-node, 6-branch oriented graph into a chosen spanning tree $\mathcal{T}$ ($N - 1 = 3$ solid twigs) and its complementary cotree $\overline{\mathcal{T}}$ ($B - N + 1 = 3$ dashed links).
 - [x] **Figure 8.3** (`assets/Figure-8.3.png`) — Construction of (a) a fundamental loop (tie-set) defined by a single link plus twigs, and (b) a fundamental cut-set defined by cutting a single twig plus bridging links.
 - [ ] **Figure 8.4** (`assets/Figure-8.4.png`) — Oriented network graph partitioned into tree twigs (solid) and cotree links (dashed) illustrating fundamental tie-set loop currents and fundamental cut-set node-pair voltages.
 - [ ] **Figure 8.5** (`assets/Figure-8.5.png`) — Graphical construction of a dual graph from a planar network graph by placing vertices inside each mesh and an outer reference vertex, then drawing dual branches across each original edge.
+- [ ] **Figure 8.6** (`assets/Figure-8.6.png`) — Comparison of planar graphs versus Kuratowski's fundamental non-planar graphs $K_5$ (complete 5-vertex graph) and $K_{3,3}$ (utility graph).
 
-## [9. Transient Analysis](./09-Transient-Analysis.md) (7 figures)
+## [9. Transient Analysis](./09-Transient-Analysis.md) (8 figures)
 
 - [x] **Figure 9.1** (`assets/Figure-9.1.png`) — First-order exponential transient waveforms showing (a) charging response $1 - e^{-t/\tau}$ with initial tangent intersecting steady state at $t = \tau$, and (b) source-free decay response $e^{-t/\tau}$ highlighting values at $1\tau, 2\tau, 3\tau, 4\tau,$ and $5\tau$.
 - [x] **Figure 9.2** (`assets/Figure-9.2.png`) — Step response $v_C(t)/V_s$ of a second-order $R\text{-}L\text{-}C$ circuit comparing overdamped ($\zeta > 1$), critically damped ($\zeta = 1$), underdamped ($0 < \zeta < 1$, showing peak overshoot $M_p$, peak time $t_p$, and settling envelope $e^{-\zeta\omega_n t}$), and undamped lossless ($\zeta = 0$) regimes.
@@ -96,6 +106,7 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 9.5** (`assets/Figure-9.5.png`) — Initial ($t = 0^+$) and steady-state ($t \\to \\infty$) equivalent models of inductors and capacitors showing short/open replacements and initial-condition sources $i_L(0^-), v_C(0^-)$.
 - [ ] **Figure 9.6** (`assets/Figure-9.6.png`) — Parallel $R\\text{-}L\\text{-}C$ second-order transient circuit compared with its dual series $R\\text{-}L\\text{-}C$ circuit, highlighting characteristic root damping $\\alpha = 1/(2RC)$.
 - [ ] **Figure 9.7** (`assets/Figure-9.7.png`) — Undamped (lossless) $L\\text{-}C$ tank circuit exhibiting sustained sinusoidal oscillation where $v_C(t)$ and $i_L(t)$ exchange energy $90^\\circ$ out of phase.
+- [ ] **Figure 9.8** (`assets/Figure-9.8.png`) — Multi-stage switched $RL$/$RC$ circuit switching at $t = 0$ and $t = T_1$ alongside its continuous piecewise exponential response.
 
 ## [10. Application of Laplace Transform in Network Analysis](./10-Application-of-Laplace-Transform-in-Network-Analysis.md) (4 figures)
 
@@ -104,15 +115,16 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 10.3** (`assets/Figure-10.3.png`) — Transformed $s$-domain Thévenin ($V_{th}(s), Z_{th}(s)$) and Norton ($I_N(s), Y_N(s)$) equivalent circuits incorporating initial-condition sources.
 - [ ] **Figure 10.4** (`assets/Figure-10.4.png`) — $s$-domain equivalent circuit of mutually coupled coils ($sL_1, sL_2, sM$) including initial-current sources and coupled dependent voltage sources.
 
-## [11. Network Functions](./11-Network-Functions.md) (5 figures)
+## [11. Network Functions](./11-Network-Functions.md) (6 figures)
 
 - [x] **Figure 11.1** (`assets/Figure-11.1.png`) — Complex* $s$*-plane pole-zero plot showing conjugate poles (`×`), zeros (`○`), and the correspondence between pole locations in the left-half plane (LHP), on the* $j\omega$*-axis, and in the right-half plane (RHP) and their natural time-domain waveforms* $h(t)$*.
 - [x] **Figure 11.2** (`assets/Figure-11.2.png`) — Graphical* $s$*-plane vector evaluation of frequency response* $H(j\omega)$ *showing zero vectors* $M_{zi}\angle\theta_{zi}$ *and pole vectors* $N_{pk}\angle\phi_{pk}$ *drawn to test frequency* $s = j\omega$ *on the imaginary axis.
 - [x] **Figure 11.3** (`assets/Figure-11.3.png`) — Graphical convolution procedure* $y(t) = \int_0^t x(\tau) h(t - \tau)\, d\tau$ *illustrating reflection* $h(-\tau)$*, shifting by* $t$*, and piecewise overlap integration intervals.
 - [ ] **Figure 11.4** (`assets/Figure-11.4.png`) — One-port driving-point network ($Z(s) = V(s)/I(s)$) and two-port transfer network ($H(s) = Y(s)/X(s)$) alongside a ladder network structure.
 - [ ] **Figure 11.5** (`assets/Figure-11.5.png`) — First-order and lattice all-pass network topologies with symmetrical LHP pole ($-\\alpha$) and RHP zero ($+\\alpha$), showing constant $|H(j\\omega)|$ and lagging phase.
+- [ ] **Figure 11.6** (`assets/Figure-11.6.png`) — Comparison of minimum-phase (LHP zero) and non-minimum-phase (RHP zero) pole-zero plots having identical $|H(j\\omega)|$ but distinct phase lag $\\angle H(j\\omega)$.
 
-## [12. Two-Port Networks](./12-Two-Port-Networks.md) (7 figures)
+## [12. Two-Port Networks](./12-Two-Port-Networks.md) (8 figures)
 
 - [x] **Figure 12.1** (`assets/Figure-12.1.png`) — Standard two-port network reference polarities showing port voltages ($V_1, V_2$) and inward-directed port currents ($I_1, I_2$) for $Z, Y, h, g$ formulations versus outward output current ($-I_2$) for $ABCD$ transmission formulations.
 - [x] **Figure 12.2** (`assets/Figure-12.2.png`) — Two-port equivalent circuits: (a) reciprocal T-equivalent from $Z$-parameters, (b) reciprocal $\Pi$-equivalent from $Y$-parameters, and (c) general non-reciprocal hybrid ($h$-parameter) controlled-source equivalent circuit.
@@ -121,14 +133,16 @@ Tracks all figures referenced across Network Theory notes (`assets/Figure-X.Y.pn
 - [ ] **Figure 12.5** (`assets/Figure-12.5.png`) — Reciprocal two-port T-equivalent ($Z_1, Z_2, Z_3$) and $\\Pi$-equivalent ($Y_A, Y_B, Y_C$) networks with parameter conversion formulas.
 - [ ] **Figure 12.6** (`assets/Figure-12.6.png`) — Terminated two-port network driven by source $(V_s, Z_s)$ at port 1 and loaded by $Z_L$ at port 2, illustrating $Z_{in}$ and $Z_{out}$.
 - [ ] **Figure 12.7** (`assets/Figure-12.7.png`) — Circuit symbols and terminal equations for an ideal transformer, gyrator ($v_1 = -g i_2, v_2 = g i_1$), and negative impedance converter (NIC).
+- [ ] **Figure 12.8** (`assets/Figure-12.8.png`) — Brune validity test for series and parallel two-port interconnections showing valid loop-current balance versus internal port-shorting failure.
 
-## [13. Fourier Analysis](./13-Fourier-Analysis.md) (5 figures)
+## [13. Fourier Analysis](./13-Fourier-Analysis.md) (6 figures)
 
 - [x] **Figure 13.1** (`assets/Figure-13.1.png`) — Canonical periodic waveform symmetries illustrating (a) even symmetry ($b_n = 0$), (b) odd symmetry ($a_0 = a_n = 0$), (c) half-wave symmetry (odd harmonics only), and (d) odd quarter-wave symmetry.
 - [x] **Figure 13.2** (`assets/Figure-13.2.png`) — (a) Periodic rectangular pulse train of width $\tau$ and period $T$, and (b) its double-sided discrete amplitude line spectrum $|c_n| = \frac{V_m\tau}{T}|\operatorname{sinc}(n\tau/T)|$ showing spectral line spacing $\omega_0 = 2\pi/T$ and first envelope null at $\omega = 2\pi/\tau$.
 - [x] **Figure 13.3** (`assets/Figure-13.3.png`) — Fundamental Fourier transform pairs illustrating time-bandwidth duality: (a) rectangular time pulse $\Pi(t/\tau) \leftrightarrow \tau\,\operatorname{sinc}(\omega\tau/2\pi)$, and (b) causal exponential $e^{-at}u(t) \leftrightarrow (a + j\omega)^{-1}$.
 - [ ] **Figure 13.4** (`assets/Figure-13.4.png`) — Fourier series partial-sum approximation of a square wave illustrating the Gibbs phenomenon (~9% overshoot near jump discontinuities as harmonic count $N$ increases).
 - [ ] **Figure 13.5** (`assets/Figure-13.5.png`) — Linear $R\\text{-}C$ / $R\\text{-}L\\text{-}C$ circuit excited by a periodic non-sinusoidal waveform, solved harmonic-by-harmonic via phasor transfer function $H(jn\\omega_0)$.
+- [ ] **Figure 13.6** (`assets/Figure-13.6.png`) — Total harmonic distortion (THD) waveform synthesis comparing a pure fundamental sinusoid against a distorted waveform containing 3rd and 5th harmonics.
 
 ## [14. Filters and Attenuators](./14-Filters-and-Attenuators.md) (9 figures)
 

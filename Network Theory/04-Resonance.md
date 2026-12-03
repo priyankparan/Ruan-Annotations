@@ -153,6 +153,10 @@ Notice the exact geometric symmetry: $\sqrt{\omega_{C,\max} \, \omega_{L,\max}} 
 
 ---
 
+
+![Figure 4.9](./assets/Figure-4.9.png)
+> *Figure 4.9: Capacitor voltage $V_C(\\omega)$ and inductor voltage $V_L(\\omega)$ curves in a series $R\\text{-}L\\text{-}C$ circuit peaking at $\\omega_C < \\omega_0$ and $\\omega_L > \\omega_0$ respectively.*
+
 ## 4.2 Parallel Resonance
 
 ### 4.2.1 Ideal parallel resonant circuit

@@ -270,6 +270,10 @@ Complex multi-stage systems (feedback amplifiers, filter banks, transmission cas
 
 ---
 
+
+![Figure 12.8](./assets/Figure-12.8.png)
+> *Figure 12.8: Brune validity test for series and parallel two-port interconnections showing valid loop-current balance versus internal port-shorting failure.*
+
 ## 12.6 Terminated Two-Port Networks
 
 Consider a general two-port network driven at Port 1 by a practical source $(V_s, Z_s)$ ($V_1 = V_s - I_1 Z_s$) and terminated at Port 2 by a load impedance $Z_L$ ($V_2 = -I_2 Z_L \iff I_2 = -Y_L V_2$).

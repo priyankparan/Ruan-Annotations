@@ -318,6 +318,10 @@ Consider two stable transfer functions $H_{\min}(s)$ and $H_{\text{non-min}}(s)$
 
 * **Non-Minimum-Phase Transfer Function:** Possesses one or more **zeros in the right-half** $s$**-plane** ($\text{Re}\{z_i\} > 0$), exhibiting excess phase lag (and initial undershoot in its step response) while maintaining the identical magnitude spectrum $\vert{}j\omega - z_0^*\vert{} = \vert{}j\omega + z_0\vert{}$.
 
+
+![Figure 11.6](./assets/Figure-11.6.png)
+> *Figure 11.6: Comparison of minimum-phase (LHP zero) and non-minimum-phase (RHP zero) pole-zero plots having identical $|H(j\\omega)|$ but distinct phase lag $\\angle H(j\\omega)$.*
+
 ### 11.5.5 All-pass functions
 
 An **all-pass network** passes all frequencies with **completely flat unit magnitude** ($\vert{}H_{\text{AP}}(j\omega)\vert{} = 1$ for all $\omega \in [0, \infty)$) while introducing frequency-dependent phase shift (used for phase equalization and delay lines). Every pole at $s = -p_k$ in the LHP is paired with a symmetric mirror-image zero at $s = +p_k^*$ in the RHP:

@@ -339,6 +339,10 @@ Alternatively, a single wattmeter with its current coil in line $A$ and its pote
 
 ---
 
+
+![Figure 7.7](./assets/Figure-7.7.png)
+> *Figure 7.7: Single-wattmeter reactive power measurement connection in a balanced three-phase three-wire circuit ($Q = \\sqrt{3}\\,W$).*
+
 ## 7.7 Phase-Sequence Indicators and Applications
 
 ### 7.7.1 Phase-sequence detection
@@ -346,6 +350,10 @@ Alternatively, a single wattmeter with its current coil in line $A$ and its pote
 Because reversing phase sequence ($ABC \leftrightarrow ACB$) causes three-phase motors to spin backward (potentially damaging pumps, compressors, and elevators), **phase-sequence indicators** verify line rotation before connecting equipment:
 
 * **Static $R\text{-}L\text{-}C$ Lamp / Voltmeter Indicator:** Connects two identical incandescent lamps ($R$) in Phases $A$ and $B$ and a capacitor $C$ (or inductor $L$) in Phase $C$ in an unbalanced Star configuration. Due to neutral shift $\mathbf{V}_{nN}$, one lamp glows **bright** and the other glows **dim**; swapping two leads reverses which lamp glows bright, unambiguously identifying $ABC$ versus $ACB$ sequence.
+
+
+![Figure 7.8](./assets/Figure-7.8.png)
+> *Figure 7.8: Varley's two-lamp and inductor/capacitor phase-sequence indicator circuit showing unequal lamp brightness for $ABC$ versus $ACB$ sequence.*
 
 ### 7.7.2 Power factor improvement in three-phase systems
 

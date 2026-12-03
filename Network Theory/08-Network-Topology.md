@@ -73,6 +73,10 @@ mindmap
 * **Planar Graph:** A graph that can be drawn on a flat two-dimensional plane such that **no two branches cross each other** except at common nodes.
 * **Non-Planar Graph:** A graph that cannot be drawn in a plane without branch crossings. By **Kuratowski's Theorem**, a graph is non-planar if and only if it contains a subgraph homeomorphic to either the **complete 5-node graph ($K_5$)** or the **complete bipartite utility graph ($K_{3,3}$)**. Non-planar networks cannot use mesh analysis and do not possess planar dual graphs.
 
+
+![Figure 8.6](./assets/Figure-8.6.png)
+> *Figure 8.6: Comparison of planar graphs versus Kuratowski's fundamental non-planar graphs $K_5$ (complete 5-vertex graph) and $K_{3,3}$ (utility graph).*
+
 ### 8.1.5 Subgraph and complete graph
 
 * **Subgraph ($\mathcal{G}_s$):** A subset of nodes and branches belonging to a parent graph $\mathcal{G}$ ($\mathcal{G}_s \subseteq \mathcal{G}$). A **proper subgraph** contains strictly fewer branches or nodes than $\mathcal{G}$.

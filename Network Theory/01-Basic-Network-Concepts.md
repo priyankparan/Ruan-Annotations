@@ -290,6 +290,10 @@ When an ideal voltage source $V_s$ (with no series resistor) or ideal current so
 * **Voltage Source Shifting (E-Shift):** Pushing an ideal voltage source $V_s$ through a node places an identical voltage source $V_s$ in series with **every** branch connected to that node, maintaining the exact same potential differences between all remaining nodes.
 * **Current Source Shifting (I-Shift):** Splitting a single ideal current source $I_s$ connected between nodes $a$ and $b$ into a closed loop of identical current sources $I_s$ passing through an intermediate node $c$ ($a \to c \to b$) preserves KCL at every node ($a, b,$ and $c$) while creating parallel resistors suitable for source transformation.
 
+
+![Figure 1.11](./assets/Figure-1.11.png)
+> *Figure 1.11: Source shifting transformations: $V$-shift pushing an independent voltage source through a node into parallel branches, and $I$-shift splitting a current source around a loop.*
+
 ### 1.4.6 Sources in series and parallel
 
 * **Voltage Sources in Series:** Add algebraically ($v_{\text{eq}} = \sum v_{sk}$). Two ideal voltage sources with $v_{s1} \ne v_{s2}$ **cannot** be connected in parallel (violates KVL).
@@ -519,6 +523,10 @@ For a periodic waveform $x(t)$ with period $T$:
 | **Full-Wave Sinusoid** | $V_m$ | $\dfrac{2}{\pi}V_m \approx 0.637 V_m$ | $\dfrac{V_m}{\sqrt{2}} \approx 0.707 V_m$ | $\dfrac{\pi}{2\sqrt{2}} \approx 1.111$ | $\sqrt{2} \approx 1.414$ |
 | **Half-Wave Rectified Sine** | $V_m$ | $\dfrac{1}{\pi}V_m \approx 0.318 V_m$ | $\dfrac{V_m}{2} = 0.500 V_m$ | $\dfrac{\pi}{2} \approx 1.571$ | $2.000$ |
 | **Triangular / Sawtooth Wave** | $V_m$ | $\dfrac{V_m}{2} = 0.500 V_m$ | $\dfrac{V_m}{\sqrt{3}} \approx 0.577 V_m$ | $\dfrac{2}{\sqrt{3}} \approx 1.155$ | $\sqrt{3} \approx 1.732$ |
+
+
+![Figure 1.12](./assets/Figure-1.12.png)
+> *Figure 1.12: Standard periodic waveforms (square, triangular, sawtooth, half-wave rectified, and full-wave rectified) annotated with their average, RMS, form factor, and peak factor values.*
 
 ### 1.10.4 Unit step, ramp, and impulse functions
 

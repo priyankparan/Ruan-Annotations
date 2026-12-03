@@ -223,6 +223,10 @@ $$\mathbf{Z}_1 = \frac{\mathbf{Z}}{1 - \mathbf{K}}, \qquad \mathbf{Z}_2 = \frac{
 
 ---
 
+
+![Figure 5.6](./assets/Figure-5.6.png)
+> *Figure 5.6: AC Miller's theorem splitting a bridging impedance $Z$ across a voltage-gain block ($K = \\mathbf{V}_2/\\mathbf{V}_1$) into decoupled shunt impedances $Z/(1-K)$ and $Z/(1-1/K)$.*
+
 ## 5.7 AC Bridges
 
 An **AC bridge** generalizes the DC Wheatstone bridge to four complex impedances $\mathbf{Z}_1, \mathbf{Z}_2, \mathbf{Z}_3, \mathbf{Z}_4$ excited by an AC source $\mathbf{V}_s$ at frequency $\omega$ with an AC null detector (headphones, lock-in amplifier, or oscilloscope) across the central diagonal.

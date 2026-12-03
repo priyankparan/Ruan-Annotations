@@ -248,6 +248,10 @@ Because Thévenin's theorem reduces any linear network containing dependent sour
   without altering any voltage or current anywhere else in the network.
 * **Proof:** Replacing branch $k$ by an element enforcing the identical $(v_k, i_k)$ pair leaves every KCL node equation and every KVL loop equation in the entire network completely unchanged. Since the network has a unique solution, all remaining voltages and currents remain identical.
 
+
+![Figure 2.10](./assets/Figure-2.10.png)
+> *Figure 2.10: Substitution theorem illustrating replacement of any branch carrying current $I_{ab}$ and voltage $V_{ab}$ with an equivalent independent voltage source $V_{ab}$ or current source $I_{ab}$ without altering the rest of the network.*
+
 ### 2.7.2 Use in network simplification
 
 The substitution theorem allows replacing a nonlinear element (such as a diode at a known Q-point) or a subnetwork with an equivalent independent source, enabling superposition or sensitivity analysis on the remaining linear portion of the circuit.

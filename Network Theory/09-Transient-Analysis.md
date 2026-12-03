@@ -163,6 +163,10 @@ When switches operate sequentially at $t = t_0, t_1, t_2, \dots$:
 1. Analyze each time interval $[t_k, t_{k+1})$ independently as a separate first-order problem using the shifted time variable $(t - t_k)$ and the circuit topology/time constant $\tau_k$ valid during that interval.
 2. Enforce continuity of inductor current $i_L(t_k^+) = i_L(t_k^-)$ and capacitor voltage $v_C(t_k^+) = v_C(t_k^-)$ at every switching boundary $t_k$.
 
+
+![Figure 9.8](./assets/Figure-9.8.png)
+> *Figure 9.8: Multi-stage switched $RL$/$RC$ circuit switching at $t = 0$ and $t = T_1$ alongside its continuous piecewise exponential response.*
+
 ### 9.2.8 Energy considerations
 
 During charging of an unenergized capacitor $C$ from a constant DC voltage source $V_s$ through a series resistor $R$:

@@ -193,6 +193,10 @@ $$\text{THD} = \frac{\sqrt{\sum_{n=2}^{\infty} F_{n,\text{rms}}^2}}{F_{1,\text{r
 
 *(For a pure sine wave, $\text{THD} = 0\%$; for a symmetric square wave, $\text{THD} = \sqrt{\frac{\pi^2}{8} - 1} \approx 48.3\%$.)*
 
+
+![Figure 13.6](./assets/Figure-13.6.png)
+> *Figure 13.6: Total harmonic distortion (THD) waveform synthesis comparing a pure fundamental sinusoid against a distorted waveform containing 3rd and 5th harmonics.*
+
 ### 13.3.6 Gibbs phenomenon
 
 When a truncated $N$-term Fourier series $\sum_{n=-N}^{N} c_n e^{jn\omega_0 t}$ approximates a waveform containing an abrupt **jump discontinuity** $\Delta f$ (such as a square wave), the partial sums exhibit localized oscillatory ringing near the jump whose peak overshoot converges to $\approx 8.95\%$ ($\approx 9\%$) of the jump height $\Delta f$ on each side—**never vanishing even as $N \to \infty$**, though the width of the overshoot spike narrows to zero as $1/N$.

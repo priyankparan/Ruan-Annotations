@@ -282,6 +282,10 @@ General single-frequency AC ladder and bridge networks reduce by converting ever
 
 ---
 
+
+![Figure 3.10](./assets/Figure-3.10.png)
+> *Figure 3.10: Combined series-parallel AC impedance network reduced step-by-step into an equivalent impedance $Z_{eq}$ with corresponding branch-current and node-voltage phasors.*
+
 ## 3.7 Power in AC Circuits
 
 ### 3.7.1 Instantaneous power
