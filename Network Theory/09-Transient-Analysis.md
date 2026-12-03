@@ -329,6 +329,10 @@ $$\dot{\mathbf{x}}(t) = \mathbf{A}\,\mathbf{x}(t) + \mathbf{B}\,\mathbf{u}(t), \
 
 solved via the matrix exponential $\mathbf{x}(t) = e^{\mathbf{A}t}\mathbf{x}(0^+) + \int_0^t e^{\mathbf{A}(t-\tau)}\mathbf{B}\mathbf{u}(\tau)\, d\tau$ (the foundation of SPICE transient simulation).
 
+
+![Figure 9.10](./assets/Figure-9.10.png)
+> *Figure 9.10: State-variable block diagram ($\\dot{\\mathbf{x}} = \\mathbf{A}\\mathbf{x} + \\mathbf{B}\\mathbf{u}$) for a second-order $R\\text{-}L\\text{-}C$ circuit using inductor current $i_L$ and capacitor voltage $v_C$ as state variables.*
+
 ### 9.5.4 Duality in transient analysis
 
 Every transient equation derived for a series $R\text{-}L\text{-}C$ circuit driven by voltage $v_s(t)$ transforms directly into the equation for a parallel $G\text{-}C\text{-}L$ circuit driven by current $i_s(t)$ under the dual replacements $v \leftrightarrow i$, $R \leftrightarrow G$, and $L \leftrightarrow C$.

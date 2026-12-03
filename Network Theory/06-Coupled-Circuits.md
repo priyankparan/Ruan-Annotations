@@ -296,6 +296,10 @@ At $\omega = \omega_0$, primary and secondary reactances vanish ($\mathbf{Z}_{11
 
 $$\vert{}\mathbf{I}_2(\omega_0)\vert{} = \frac{\omega_0 M V_1}{R_1 R_2 + \omega_0^2 M^2} = \frac{k \sqrt{Q_1 Q_2}}{1 + k^2 Q_1 Q_2} \frac{V_1}{\sqrt{R_1 R_2}}$$
 
+
+![Figure 6.11](./assets/Figure-6.11.png)
+> *Figure 6.11: Single-tuned and double-tuned magnetically coupled transformer stages showing primary/secondary resonant tanks and mutual coupling $M$.*
+
 ### 6.5.3 Critical coupling and bandwidth
 
 Differentiating $\vert{}\mathbf{I}_2(\omega_0)\vert{}$ with respect to the coupling coefficient $k$ and setting $\frac{d\vert{}\mathbf{I}_2\vert{}}{dk} = 0$ shows that maximum secondary current at $\omega_0$ occurs when $\omega_0^2 M^2 = R_1 R_2$, defining the **critical coupling coefficient** $k_c$:

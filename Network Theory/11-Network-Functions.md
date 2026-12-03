@@ -310,6 +310,10 @@ For a transfer function with phase response $\phi(\omega) = \angle H(j\omega)$ (
    
    For distortionless signal transmission without phase dispersion, $\phi(\omega)$ must be strictly **linear with frequency** ($\phi(\omega) = -\omega t_d$), giving constant group delay $\tau_g(\omega) = t_d$.
 
+
+![Figure 11.8](./assets/Figure-11.8.png)
+> *Figure 11.8: Phase delay $\\tau_p(\\omega) = -\\phi(\\omega)/\\omega$ and group delay $\\tau_g(\\omega) = -d\\phi(\\omega)/d\\omega$ plotted alongside the phase response $\\phi(\\omega)$.*
+
 ### 11.5.4 Minimum-phase and non-minimum-phase functions
 
 Consider two stable transfer functions $H_{\min}(s)$ and $H_{\text{non-min}}(s)$ having the **exact same poles** and **identical magnitude response** $\vert{}H_{\min}(j\omega)\vert{} = \vert{}H_{\text{non-min}}(j\omega)\vert{}$, obtained by reflecting a left-half-plane zero at $s = -z_0$ ($\text{Re}\{z_0\} > 0$) across the imaginary axis to its mirror-image right-half-plane location $s = +z_0^*$:

@@ -360,6 +360,10 @@ Sidney Darlington proved in 1939 that **any** physically realizable positive rea
 
 ---
 
+
+![Figure 15.9](./assets/Figure-15.9.png)
+> *Figure 15.9: Doubly terminated lossless $LC$ ladder network ($R_s$–$LC$ ladder–$R_L$) realizing Butterworth or Chebyshev low-pass transfer functions.*
+
 ## 15.9 Active Network Elements and Synthesis
 
 In integrated circuits and audio/instrumentation electronics, inductors are bulky, lossy, and impossible to fabricate on silicon at audio/kHz frequencies. **Active $RC$ synthesis** combines resistors, capacitors, and active operational amplifiers (or OTAs) to synthesize arbitrary complex pole pairs without a single physical inductor.

@@ -419,4 +419,8 @@ Transistors (BJT, MOSFET, JFET) and operational amplifiers are modeled as linear
 
 ---
 
+
+![Figure 12.10](./assets/Figure-12.10.png)
+> *Figure 12.10: Active two-port small-signal hybrid-$h$ dependent-source model representing a transistor or amplifier stage with input impedance $h_{11}$, reverse feedback $h_{12}v_2$, forward gain $h_{21}i_1$, and output admittance $h_{22}$.*
+
 [[INDEX|← Syllabus]] | [[11-Network-Functions|← Previous]] | [[13-Fourier-Analysis|Next →]]

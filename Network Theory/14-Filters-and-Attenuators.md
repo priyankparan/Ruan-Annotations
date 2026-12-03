@@ -372,6 +372,10 @@ Realized either continuously via ganged potentiometers in a bridged-T configurat
 
 ---
 
+
+![Figure 14.12](./assets/Figure-14.12.png)
+> *Figure 14.12: Stepped and switched variable attenuator ladder allowing discrete dB attenuation selection while preserving constant characteristic impedance $R_0$.*
+
 ## 14.7 Equalizers
 
 ### 14.7.1 Need for equalization

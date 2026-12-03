@@ -278,6 +278,10 @@ Resonant circuits form the selective front-end tuning stages of radio/TV receive
 
 ---
 
+
+![Figure 4.11](./assets/Figure-4.11.png)
+> *Figure 4.11: Practical RF/IF tuning and filtering applications: parallel-tuned LC tank amplifier stage and series/parallel wavetrap notch filter.*
+
 ## 4.4 Frequency Response Using Poles and Zeros
 
 ### 4.4.1 Pole-zero view of resonance

@@ -316,6 +316,10 @@ Tellegen's theorem requires **nothing** about element constitutive laws ($v\text
 
 ---
 
+
+![Figure 2.12](./assets/Figure-2.12.png)
+> *Figure 2.12: Tellegen's theorem branch-power conservation ($\sum v_k i_k = 0$) illustrated on a 4-branch directed network obeying KCL and KVL.*
+
 ## 2.11 Miller's Theorem
 
 Formulated by John Milton Miller in 1920, **Miller's Theorem** decouples a floating feedback branch bridging two nodes whose voltage ratio is known—essential for analyzing high-frequency BJT/MOSFET amplifier bandwidth ($C_\mu, C_{gd}$) and op-amp feedback circuits.
