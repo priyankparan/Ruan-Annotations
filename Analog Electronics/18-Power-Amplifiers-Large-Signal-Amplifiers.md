@@ -294,4 +294,8 @@ $$P_{D,\max}(T_C) = P_{D,\max}(25^\circ\text{C}) - \frac{T_C - 25^\circ\text{C}}
 
 ---
 
+![Figure 18.10](./assets/Figure-18.10.png)
+> *Figure 18.10: Harmonic distortion spectrum bar chart illustrating fundamental component $I_1$ and 2nd/3rd/5th harmonic amplitudes contributing to Total Harmonic Distortion (THD).*
+
+
 [[analog_electronics_master_syllabus_topic_index|← Syllabus]] | [[17-Feedback-Amplifiers|← Previous]] | [[19-Differential-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]

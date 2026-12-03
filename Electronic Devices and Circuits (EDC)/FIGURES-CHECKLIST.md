@@ -1,8 +1,8 @@
 # Figures Checklist — Electronic Devices and Circuits (EDC)
 
-Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
+Tracks all figures referenced across Electronic Devices and Circuits (EDC) notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 0 / 127 figures ready in `assets/`
+**Progress:** 0 / 128 figures ready in `assets/`
 
 ## [1. Crystal Properties and Growth of Semiconductors](./01-Crystal-Properties-and-Growth-of-Semiconductors.md) (11 figures)
 
@@ -81,7 +81,7 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 7.5** (`assets/Figure-7.5.png`) — Spatial distribution of the four standard charges in a thermal $\text{Si / SiO}_2$ structure: interface trapped charge ($Q_{it}$), fixed oxide charge ($Q_f$), mobile ionic charge ($Q_m$), and oxide trapped charge ($Q_{ot}$).
 - [ ] **Figure 7.6** (`assets/Figure-7.6.png`) — Schottky barrier energy-band diagram under forward and reverse bias showing thermionic emission of majority carriers over $\Phi_B$.
 
-## [8. Special Semiconductor Diodes](./08-Special-Semiconductor-Diodes.md) (6 figures)
+## [8. Special Semiconductor Diodes](./08-Special-Semiconductor-Diodes.md) (7 figures)
 
 - [ ] **Figure 8.1** (`assets/Figure-8.1.png`) — (a) Reverse $I\text{-}V$ breakdown characteristics comparing sharp avalanche breakdown ($V_Z > 6\text{ V}$) and softer Zener tunneling breakdown ($V_Z < 5\text{ V}$), and (b) temperature coefficient $\text{TC}_V$ versus breakdown voltage $V_Z$ in silicon showing the zero-TC crossover near $5.5\text{ V}$.
 - [ ] **Figure 8.2** (`assets/Figure-8.2.png`) — (a) Doping profiles $N_d(x)$ and (b) normalized depletion capacitance $C_j / C_{j0}$ versus reverse bias voltage $V_R$ for linearly graded ($m = 1/3$), abrupt ($m = 1/2$), and hyperabrupt ($m \approx 1.5$) varactor diodes.
@@ -89,6 +89,7 @@ Tracks all figures referenced across EDC notes (`assets/Figure-X.Y.png`).
 - [ ] **Figure 8.4** (`assets/Figure-8.4.png`) — PIN diode structure and operation showing (a) the $p^+\text{–}i\text{–}n^+$ cross-section, (b) flat electric field profile across $W_i$ under reverse bias ($C_j = \varepsilon_s A / W_i$), and (c) flooded electron-hole plasma ($\Delta n \approx \Delta p$) during forward-bias conductivity modulation.
 - [ ] **Figure 8.5** (`assets/Figure-8.5.png`) — Active microwave diode mechanisms: (a) IMPATT $90^\circ$ avalanche phase delay plus $90^\circ$ drift transit delay yielding $180^\circ$ RF current-voltage opposition, and (b) nucleation and transit of a high-field dipole space-charge domain in an $n\text{-GaAs}$ Gunn diode.
 - [ ] **Figure 8.6** (`assets/Figure-8.6.png`) — Step recovery diode (SRD) snap-off reverse-recovery current transient generating sharp picosecond/nanosecond harmonic impulses.
+- [ ] **Figure 8.7** (`assets/Figure-8.7.png`) — Comparison of sensing and power diode $I$-$V$ characteristics: high-voltage power rectifier ($P$-$i$-$N$), current-regulator diode (CRD), and temperature-sensing diode.
 
 ## [9. Bipolar Junction Transistors](./09-Bipolar-Junction-Transistors.md) (8 figures)
 

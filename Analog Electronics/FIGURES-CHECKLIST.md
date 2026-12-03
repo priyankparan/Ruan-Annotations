@@ -2,9 +2,9 @@
 
 Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 134 / 194 figures ready in `assets/`
+**Progress:** 134 / 197 figures ready in `assets/`
 
-## [1. Diode Fundamentals for Circuit Analysis](./01-Diode-Fundamentals-for-Circuit-Analysis.md) (12 figures)
+## [1. Diode Fundamentals for Circuit Analysis](./01-Diode-Fundamentals-for-Circuit-Analysis.md) (13 figures)
 
 - [x] **Figure 1.1** (`assets/Figure-1.1.png`) — Diode circuit symbol (anode $A$ and cathode $K$) alongside the complete piecewise terminal $I\text{-}V$ characteristic curve showing the forward-bias region ($V_D > 0$, sharp rise past $V_\gamma$), the reverse-bias leakage region ($-V_{BR} < V_D < 0$, current $\approx -I_S$), and the reverse breakdown region ($V_D \le -V_{BR}$).
 - [x] **Figure 1.2** (`assets/Figure-1.2.png`) — Effect of temperature on the PN junction $I\text{-}V$ characteristic for $T_2 > T_1$: in forward bias, the curve shifts leftward by approximately $-2\text{ mV}/^\circ\text{C}$ at constant current; in reverse bias, the saturation current increases downward as $I_S$ doubles roughly every $10^\circ\text{C}$.
@@ -18,6 +18,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [ ] **Figure 1.10** (`assets/Figure-1.10.png`) — Forward-bias exponential conduction ($V > 0$) versus reverse-bias saturation ($-V_Z < V < 0$) and breakdown region on the PN junction $I$-$V$ curve.
 - [ ] **Figure 1.11** (`assets/Figure-1.11.png`) — Graphical interpretation of small-signal dynamic resistance $r_d = (dI_D/dV_D)^{-1}$ as the inverse slope of the tangent line at the operating $Q$-point.
 - [ ] **Figure 1.12** (`assets/Figure-1.12.png`) — Multi-diode network solved by the method of assumed states, showing ON/OFF diode replacements and node-voltage verification.
+- [ ] **Figure 1.13** (`assets/Figure-1.13.png`) — Shockley diode equation $I_D = I_S(e^{V_D/(nV_T)} - 1)$ plotted on linear and semi-log axes comparing ideality factors $n = 1$ (diffusion) and $n = 2$ (recombination).
 
 ## [2. Special-Purpose Diodes](./02-Special-Purpose-Diodes.md) (8 figures)
 
@@ -167,7 +168,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [ ] **Figure 15.7** (`assets/Figure-15.7.png`) — Sziklai pair (complementary compound PNP-NPN) transistor connection and its equivalent single high-$\\beta$ transistor representation.
 - [ ] **Figure 15.8** (`assets/Figure-15.8.png`) — Two-stage cascaded amplifier equivalent model illustrating interstage loading ($R_{out1}$ forming a voltage divider with $R_{in2}$).
 
-## [16. Amplifier Frequency Response](./16-Amplifier-Frequency-Response.md) (7 figures)
+## [16. Amplifier Frequency Response](./16-Amplifier-Frequency-Response.md) (8 figures)
 
 - [x] **Figure 16.1** (`assets/Figure-16.1.png`) — Asymptotic Bode magnitude (in $\text{dB}$) and phase (in degrees) plots of a capacitively coupled AC amplifier across logarithmic frequency, illustrating the flat midband gain $A_{v,\text{mid}}$, the $-3\text{ dB}$ lower and upper cutoff frequencies $f_L$ and $f_H$, the $3\text{-dB}$ bandwidth $\text{BW}$, and the $\pm 20\text{ dB/decade}$ asymptotic roll-off slopes.
 - [x] **Figure 16.2** (`assets/Figure-16.2.png`) — Low-frequency small-signal equivalent circuit of a BJT Common-Emitter amplifier showing the three independent high-pass RC time constants formed by input coupling capacitor $C_{C1}$, emitter bypass capacitor $C_E$, and output coupling capacitor $C_{C2}$.
@@ -176,6 +177,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 16.5** (`assets/Figure-16.5.png`) — Bandwidth shrinkage in $n$ cascaded identical single-pole stages: as $n$ increases from $1$ to $4$, the midband gain multiplies by $n$ in $\text{dB}$ ($n \cdot A_{v(\text{dB})}$), while the overall $-3\text{ dB}$ upper cutoff frequency $f_{H,n}$ shrinks inward and the lower cutoff frequency $f_{L,n}$ shifts upward.
 - [ ] **Figure 16.6** (`assets/Figure-16.6.png`) — Complete amplifier Bode magnitude response showing low cutoff $f_L$, midband flat gain $A_{v,\\text{mid}}$, high cutoff $f_H$, bandwidth $\\text{BW}$, and gain-bandwidth product $\\text{GBW}$.
 - [ ] **Figure 16.7** (`assets/Figure-16.7.png`) — High-frequency hybrid-$\\pi$ BJT/MOSFET model ($C_\\pi, C_\\mu$ / $C_{gs}, C_{gd}$) and unity-gain transition frequency $f_T$ roll-off curve.
+- [ ] **Figure 16.8** (`assets/Figure-16.8.png`) — Decibel voltage gain ($20\\log_{10}|A_v|$) and power gain ($10\\log_{10}|A_p|$) curves versus linear gain ratio showing $-3\\text{ dB}$ and $-20\\text{ dB/dec}$ landmarks.
 
 ## [17. Feedback Amplifiers](./17-Feedback-Amplifiers.md) (7 figures)
 
@@ -187,7 +189,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [ ] **Figure 17.6** (`assets/Figure-17.6.png`) — Bode magnitude and phase plots of open-loop gain $A(j\\omega)$ and loop gain $A\\beta(j\\omega)$ illustrating Gain Margin (GM) and Phase Margin (PM).
 - [ ] **Figure 17.7** (`assets/Figure-17.7.png`) — Canonical single-loop negative feedback block diagram showing forward amplifier $A$, feedback network $\\beta$, summing junction, and loop gain $T = A\\beta$.
 
-## [18. Power Amplifiers (Large-Signal Amplifiers)](./18-Power-Amplifiers-Large-Signal-Amplifiers.md) (9 figures)
+## [18. Power Amplifiers (Large-Signal Amplifiers)](./18-Power-Amplifiers-Large-Signal-Amplifiers.md) (10 figures)
 
 - [x] **Figure 18.1** (`assets/Figure-18.1.png`) — Collector current waveforms $i_C(\theta)$ over one complete $360^\circ$ sinusoidal cycle illustrating the conduction angles for Class A ($\theta_c = 360^\circ$), Class AB ($180^\circ < \theta_c < 360^\circ$), Class B ($\theta_c = 180^\circ$), and Class C ($\theta_c < 180^\circ$).
 - [x] **Figure 18.2** (`assets/Figure-18.2.png`) — (a) Series-fed Class A power amplifier circuit, and (b) collector load line showing quiescent bias point $Q(V_{CEQ}, I_{CQ})$ at the center $(V_{CC}/2, V_{CC}/(2R_C))$ and full-scale sinusoidal voltage and current excursions.
@@ -198,6 +200,7 @@ Tracks all figures referenced across Analog Electronics notes (`assets/Figure-X.
 - [x] **Figure 18.7** (`assets/Figure-18.7.png`) — (a) Physical thermal conduction path from transistor junction ($T_J$) through package case ($T_C$) and insulating thermal pad to heat sink ($T_S$) and ambient air ($T_A$), (b) electrical Ohm's-law thermal equivalent circuit, and (c) power derating curve above reference case temperature $T_{C0} = 25^\circ\text{C}$.
 - [ ] **Figure 18.8** (`assets/Figure-18.8.png`) — Class-D switching power amplifier block diagram showing PWM comparator, half-bridge MOSFET gate drivers, and output $LC$ low-pass reconstruction filter.
 - [ ] **Figure 18.9** (`assets/Figure-18.9.png`) — Class-B power dissipation $P_D$ per transistor versus normalized output voltage swing, peaking at $V_p = 2V_{CC}/\\pi$.
+- [ ] **Figure 18.10** (`assets/Figure-18.10.png`) — Harmonic distortion spectrum bar chart illustrating fundamental component $I_1$ and 2nd/3rd/5th harmonic amplitudes contributing to Total Harmonic Distortion (THD).
 
 ## [19. Differential Amplifiers](./19-Differential-Amplifiers.md) (7 figures)
 

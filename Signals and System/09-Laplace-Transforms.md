@@ -149,6 +149,10 @@ Thus the Laplace transform exists for all $\operatorname{Re}\{s\} > \sigma_0$. T
 
 ---
 
+
+![Figure 9.13](./assets/Figure-9.13.png)
+> *Figure 9.13: Exponential weighting $e^{-\\sigma t}|x(t)|$ illustrating why $X(s)$ converges for $\\sigma > \\sigma_0$ (inside ROC) and diverges for $\\sigma < \\sigma_0$.*
+
 ## 9.4 Advantages and Limitations of Laplace Transform
 
 ### Advantages
@@ -661,6 +665,10 @@ $$K e^{(-\alpha + j\omega_0)t} + K^* e^{(-\alpha - j\omega_0)t} = 2\operatorname
 
 ---
 
+
+![Figure 9.14](./assets/Figure-9.14.png)
+> *Figure 9.14: Partial-fraction pole-residue decomposition mapping real, repeated, and complex-conjugate $s$-plane poles to exponential/damped-sinusoid time components.*
+
 ## 9.9 Inversion of Bilateral Laplace Transform
 
 ### 1. Bromwich Contour Integral
@@ -792,6 +800,10 @@ flowchart LR
 ```
 
 ---
+
+
+![Figure 9.15](./assets/Figure-9.15.png)
+> *Figure 9.15: Complete differential-equation time response $y(t) = y_{zi}(t) + y_{zs}(t)$ decomposing zero-input natural decay and zero-state forced response.*
 
 ## 9.12 Waveform Synthesis
 

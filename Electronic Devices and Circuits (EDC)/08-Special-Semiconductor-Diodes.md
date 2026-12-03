@@ -293,4 +293,8 @@ High-power rectifier diodes convert AC mains to DC in power electronics and are 
 
 ---
 
+![Figure 8.7](./assets/Figure-8.7.png)
+> *Figure 8.7: Comparison of sensing and power diode $I$-$V$ characteristics: high-voltage power rectifier ($P$-$i$-$N$), current-regulator diode (CRD), and temperature-sensing diode.*
+
+
 [[INDEX|← Syllabus]] | [[07-Metal-Semiconductor-Junctions-and-Heterojunctions|← Previous]] | [[09-Bipolar-Junction-Transistors|Next →]]

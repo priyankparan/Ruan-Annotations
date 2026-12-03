@@ -733,4 +733,8 @@ $$\angle H(e^{j\omega}) = \angle b_0 + (N - M)\omega + \sum_{k=1}^{M} \angle(e^{
 
 ---
 
+![Figure 12.12](./assets/Figure-12.12.png)
+> *Figure 12.12: Evaluating DTFT frequency response $H(e^{j\\omega})$ magnitude and phase geometrically from $z$-plane pole/zero vectors around the unit circle $|z| = 1$.*
+
+
 [[EC-Concepts|← Syllabus]] | [[11-System-Realization|← Previous]] | End → | [[CHEATSHEET|Cheat Sheet]]

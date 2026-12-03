@@ -403,6 +403,10 @@ This gives three distinct cases:
 
 ---
 
+
+![Figure 10.9](./assets/Figure-10.9.png)
+> *Figure 10.9: Z-plane Regions of Convergence (ROC) for finite-duration right-sided ($z \\neq 0$), left-sided ($z \\neq \\infty$), and two-sided ($0 < |z| < \\infty$) sequences.*
+
 ## 10.5 Properties of ROC
 
 The Region of Convergence of a Z-transform $X(z)$ obeys **eight fundamental properties**:
@@ -734,6 +738,10 @@ where the interchange of limit and sum is valid precisely when $(1 - z^{-1}) X(z
 
 ---
 
+
+![Figure 10.10](./assets/Figure-10.10.png)
+> *Figure 10.10: Z-transform scaling property ($a^n x[n] \\leftrightarrow X(z/a)$) showing radial pole-zero scaling and angular rotation in the $z$-plane.*
+
 ## 10.7 Inverse Z-Transform
 
 The formal inverse Z-transform is the contour integral $x[n] = \frac{1}{2\pi j} \oint_C X(z)\, z^{n-1}\, dz$. In practice, four standard methods are used to invert $X(z)$ given its ROC.
@@ -938,5 +946,9 @@ $$\mathcal{Z}_u\{y[n - k]\} = z^{-k} Y^+(z) + \sum_{m=1}^{k} y[-m]\, z^{-(k - m)
 4. Optionally classify terms into **transient response** (decays to $0$ as $n \to \infty$, from poles with $|p_k| < 1$) and **steady-state response** (persists as $n \to \infty$, from poles of $X^+(z)$).
 
 ---
+
+![Figure 10.11](./assets/Figure-10.11.png)
+> *Figure 10.11: Discrete-time difference-equation stem plots comparing zero-input response $y_{zi}[n]$, zero-state response $y_{zs}[n]$, and total response $y[n]$.*
+
 
 [[EC-Concepts|← Syllabus]] | [[09-Laplace-Transforms|← Previous]] | [[11-System-Realization|Next →]] | [[CHEATSHEET|Cheat Sheet]]

@@ -99,6 +99,10 @@ At $T = 300\text{ K}$ ($2.3026\,V_T \approx 59.5\text{ mV} \approx 60\text{ mV}$
 
 ---
 
+
+![Figure 1.13](./assets/Figure-1.13.png)
+> *Figure 1.13: Shockley diode equation $I_D = I_S(e^{V_D/(nV_T)} - 1)$ plotted on linear and semi-log axes comparing ideality factors $n = 1$ (diffusion) and $n = 2$ (recombination).*
+
 ## 1.3 Forward and Reverse Bias Regions
 
 The Shockley equation simplifies cleanly in the two primary operating regimes:

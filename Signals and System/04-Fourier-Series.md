@@ -100,6 +100,10 @@ Every representation consists of two paired operations:
 
 ---
 
+
+![Figure 4.15](./assets/Figure-4.15.png)
+> *Figure 4.15: Comparison of trigonometric ($a_n, b_n$), compact cosine-phase ($C_n, \\theta_n$), and two-sided complex exponential ($c_n$) Fourier series amplitude spectra.*
+
 ## 4.3 Existence of Fourier Series
 
 Not every periodic function can be expanded into a pointwise-convergent Fourier series. Let $x_N(t)$ denote the $N$-th partial sum:

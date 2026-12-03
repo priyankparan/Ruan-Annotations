@@ -1,9 +1,8 @@
 # Figures Checklist — Signals and Systems
 
-Save each image inside `Signals and System/assets/` using the exact filename shown below (e.g., `Figure-1.1.png`).
-All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so images will appear automatically in Obsidian and GitHub once added.
-**Total figures to add:** 148
+Tracks all figures referenced across Signals and Systems notes (`assets/Figure-X.Y.png`).
 
+**Progress:** 0 / 158 figures ready in `assets/`
 
 ## [Chapter 1: Signals](./01-Signals.md) (22 figures)
 
@@ -55,7 +54,7 @@ All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so image
 - [ ] **Figure 3.8** (`assets/Figure-3.8.png`) — Approximation of $f(t) = \sin(\pi t)$ on $[0, 1]$ by Walsh functions $W_0(t)$ and $W_1(t)$, showing the constant/staircase approximation $\frac{2}{\pi}W_0(t)$ and the residual error $e(t)$.
 - [ ] **Figure 3.9** (`assets/Figure-3.9.png`) — Complex-plane (Argand) interpretation of $e^{jk\omega_0 t}$ as a phasor rotating on the unit circle. Over one fundamental period $T = 2\pi/\omega_0$, the phasor completes $|k|$ full revolutions ($k = m - n \ne 0$), so its net vector sum (integral) is zero.
 
-## [Chapter 4: Fourier Series Representation of Periodic Signals](./04-Fourier-Series.md) (14 figures)
+## [Chapter 4: Fourier Series Representation of Periodic Signals](./04-Fourier-Series.md) (15 figures)
 
 - [ ] **Figure 4.1** (`assets/Figure-4.1.png`) — A periodic signal x(t) with fundamental period T_0 decomposed into its DC component, fundamental sinusoid (frequency \omega_0), and higher harmonics (2\omega_0, 3\omega_0, ...), whose sum reconstructs x(t).
 - [ ] **Figure 4.2** (`assets/Figure-4.2.png`) — (a) A piecewise-continuous periodic signal satisfying Dirichlet conditions, showing convergence to the midpoint (x(t_0^-) + x(t_0^+))/2 at a jump discontinuity t_0. (b) Pathological signals violating Dirichlet conditions: 1/t (infinite area) and sin(2\pi/t) (infinitely many extrema near t = 0).
@@ -71,8 +70,9 @@ All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so image
 - [ ] **Figure 4.12** (`assets/Figure-4.12.png`) — Discrete power spectrum P_n = |c_n|^2 of the bipolar square wave, showing that 81.06% of the total power resides in the fundamental harmonic (n = \pm 1).
 - [ ] **Figure 4.13** (`assets/Figure-4.13.png`) — Gibbs phenomenon for the bipolar square wave showing partial sums S_N(t) for N = 5, 15, and 50. As N increases, the ringing frequency increases and the overshoot compresses toward t = 0, but the peak overshoot remains fixed at ~8.95% (~9%) of the jump height \Delta = 2A.
 - [ ] **Figure 4.14** (`assets/Figure-4.14.png`) — Visual summary of key CTFS properties: (a) time shifting x(t - t_0) preserves |c_n| while tilting the phase \angle c_n linearly, (b) time scaling x(\alpha t) stretches the frequency spacing to \alpha\omega_0 without changing c_n, and (c) differentiation multiplies high-frequency lines by jn\omega_0.
+- [ ] **Figure 4.15** (`assets/Figure-4.15.png`) — Comparison of trigonometric ($a_n, b_n$), compact cosine-phase ($C_n, \\theta_n$), and two-sided complex exponential ($c_n$) Fourier series amplitude spectra.
 
-## [Chapter 5: Fourier Transforms](./05-Fourier-Transforms.md) (19 figures)
+## [Chapter 5: Fourier Transforms](./05-Fourier-Transforms.md) (20 figures)
 
 - [ ] **Figure 5.1** (`assets/Figure-5.1.png`) — (a) An aperiodic pulse x(t); (b) its periodic extension x_{T_0}(t) with period T_0; (c) as T_0 \to \infty, the neighbouring repetitions move away to \pm\infty, leaving x(t) isolated.
 - [ ] **Figure 5.2** (`assets/Figure-5.2.png`) — Transition from the discrete line spectrum T_0 c_n = X(n\omega_0) with spacing \omega_0 = 2\pi/T_0 to the continuous spectrum X(\omega) as T_0 \to \infty and \omega_0 \to d\omega.
@@ -90,30 +90,32 @@ All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so image
 - [ ] **Figure 5.14** (`assets/Figure-5.14.png`) — Sine wave \sin(\omega_0 t), its magnitude spectrum (impulses of weight \pi at \pm\omega_0), and its phase spectrum (+\pi/2 at -\omega_0 and -\pi/2 at +\omega_0).
 - [ ] **Figure 5.15** (`assets/Figure-5.15.png`) — Amplitude modulation in the frequency domain: a baseband spectrum X(\omega) of bandwidth B is shifted to +\omega_0 and -\omega_0 with half the amplitude when multiplied by \cos(\omega_0 t).
 - [ ] **Figure 5.16** (`assets/Figure-5.16.png`) — A periodic impulse train \sum \delta(t - nT_0) with spacing T_0 and its Fourier transform \omega_0 \sum \delta(\omega - k\omega_0) with spacing \omega_0 = 2\pi/T_0.
-- [ ] **Figure 5.17** (`assets/Figure-5.17.png`) — Block diagram of an LTI system in the time domain (y(t) = h(t)
+- [ ] **Figure 5.17** (`assets/Figure-5.17.png`) — Block diagram of an LTI system in the time domain (y(t) = h(t) * x(t)) and in the frequency domain (Y(\omega) = H(\omega)X(\omega)).
 - [ ] **Figure 5.18** (`assets/Figure-5.18.png`) — Frequency response of the Hilbert transformer: flat all-pass magnitude |H_{\mathcal{H}}(\omega)| = 1 (\omega \ne 0) and phase \angle H_{\mathcal{H}}(\omega) = -(\pi/2)\text{sgn}(\omega).
 - [ ] **Figure 5.19** (`assets/Figure-5.19.png`) — Spectrum of a real signal X(\omega) (two-sided) vs. the spectrum of its analytic signal Z(\omega) = 2u(\omega)X(\omega) (one-sided, negative frequencies suppressed).
+- [ ] **Figure 5.20** (`assets/Figure-5.20.png`) — Dirichlet integrability conditions illustrating absolutely integrable signals ($\\int |x(t)|dt < \\infty$) versus non-integrable signals requiring impulse transforms.
 
-## [Chapter 6: Signal Transmission through Linear Systems](./06-Signal-Transmission-Through-Linear-Systems.md) (13 figures)
+## [Chapter 6: Signal Transmission through Linear Systems](./06-Signal-Transmission-Through-Linear-Systems.md) (14 figures)
 
 - [ ] **Figure 6.1** (`assets/Figure-6.1.png`) — Black-box representation of a continuous-time system $\mathcal{T}$ transforming input $x(t)$ into output $y(t)$, and a discrete-time system transforming $x[n]$ into $y[n]$.
 - [ ] **Figure 6.2** (`assets/Figure-6.2.png`) — Commutative property of LTI systems: swapping the input $x(t)$ and impulse response $h(t)$ yields the identical output $y(t)$.
 - [ ] **Figure 6.3** (`assets/Figure-6.3.png`) — Distributive property: two LTI systems $h_1(t)$ and $h_2(t)$ in parallel simplify to a single LTI system $h_{\text{eq}}(t) = h_1(t) + h_2(t)$.
-- [ ] **Figure 6.4** (`assets/Figure-6.4.png`) — Associative and commutative properties for cascaded LTI systems: $h_1$ followed by $h_2$ is equivalent to $h_2$ followed by $h_1$, and both equal a single system $h_{\text{eq}} = h_1
+- [ ] **Figure 6.4** (`assets/Figure-6.4.png`) — Associative and commutative properties for cascaded LTI systems: $h_1$ followed by $h_2$ is equivalent to $h_2$ followed by $h_1$, and both equal a single system $h_{\text{eq}} = h_1 * h_2$.
 - [ ] **Figure 6.5** (`assets/Figure-6.5.png`) — Impulse response of a causal LTI system ($h(t) = 0$ for $t < 0$) versus a non-causal LTI system ($h(t) \neq 0$ for $t < 0$).
 - [ ] **Figure 6.6** (`assets/Figure-6.6.png`) — Impulse response $h(t) = 3e^{-2t}u(t)$ and its corresponding unit step response $s(t) = \frac{3}{2}(1 - e^{-2t})u(t)$, illustrating that $s(t)$ is the running integral of $h(t)$.
-- [ ] **Figure 6.7** (`assets/Figure-6.7.png`) — Block diagram of an LTI system in the time domain ($y(t) = x(t)
+- [ ] **Figure 6.7** (`assets/Figure-6.7.png`) — Block diagram of an LTI system in the time domain ($y(t) = x(t)*h(t)$) versus the frequency domain ($Y(\omega) = H(\omega)X(\omega)$) and $s$-domain ($Y(s) = H(s)X(s)$).
 - [ ] **Figure 6.8** (`assets/Figure-6.8.png`) — Magnitude response $|H(\omega)| = K$ and phase response $\theta(\omega) = -\omega t_d$ of an ideal distortionless transmission system, along with an example input $x(t)$ and delayed, scaled output $y(t) = K x(t - t_d)$.
 - [ ] **Figure 6.9** (`assets/Figure-6.9.png`) — Comparison of signal bandwidth definitions on a typical baseband magnitude spectrum $|X(f)|$: $3\text{ dB}$ bandwidth, first-null bandwidth, and 99% energy bandwidth.
 - [ ] **Figure 6.10** (`assets/Figure-6.10.png`) — Magnitude response $|H(\omega)|$ of a first-order RC low-pass filter showing the $-3\text{ dB}$ cutoff frequency $\omega_{3\text{dB}} = 1/(RC)$, alongside a band-pass filter showing $B_{\text{sys}} = f_2 - f_1$.
 - [ ] **Figure 6.11** (`assets/Figure-6.11.png`) — Magnitude responses $|H(\omega)|$ and impulse responses $h(t)$ of the four ideal filters: (a) Ideal LPF, (b) Ideal HPF, (c) Ideal BPF, and (d) Ideal BSF.
 - [ ] **Figure 6.12** (`assets/Figure-6.12.png`) — Paley-Wiener criterion comparison: (a) Ideal LPF ($|H(\omega)|=0$ on a band $\implies$ violates), (b) Gaussian filter ($|H(\omega)|=e^{-a\omega^2}$ decays too fast $\implies$ violates), and (c) Practical RC/Butterworth LPF ($|H(\omega)|$ decays algebraically $\implies$ satisfies).
 - [ ] **Figure 6.13** (`assets/Figure-6.13.png`) — Unit step response $s(t) = (1 - e^{-t/(RC)})u(t)$ of a first-order RC low-pass filter, marking $t_{10\%} \approx 0.105 RC$, $t_{90\%} \approx 2.303 RC$, and the rise time $t_r = t_{90\%} - t_{10\%} \approx 2.2 RC$.
+- [ ] **Figure 6.14** (`assets/Figure-6.14.png`) — Ideal brick-wall versus practical realizable magnitude $|H(j\\omega)|$ and linear-phase responses for LPF, HPF, BPF, and BSF systems.
 
 ## [Chapter 7: Convolution and Correlation of Signals](./07-Convolution-and-Correlation.md) (12 figures)
 
-- [ ] **Figure 7.1** (`assets/Figure-7.1.png`) — (a) Block diagram of a continuous-time LTI system with input x(t), impulse response h(t), and output y(t) = x(t)
-- [ ] **Figure 7.2** (`assets/Figure-7.2.png`) — System-level meaning of convolution properties: (a) Cascade connection (associative & commutative) with h_eq(t) = h_1(t)
+- [ ] **Figure 7.1** (`assets/Figure-7.1.png`) — (a) Block diagram of a continuous-time LTI system with input x(t), impulse response h(t), and output y(t) = x(t) * h(t). (b) Physical intuition: x(t) is decomposed into weighted shifted impulses x(τ)δ(t − τ)dτ, each producing a scaled, shifted impulse response x(τ)h(t − τ)dτ whose superposition forms y(t).
+- [ ] **Figure 7.2** (`assets/Figure-7.2.png`) — System-level meaning of convolution properties: (a) Cascade connection (associative & commutative) with h_eq(t) = h_1(t) * h_2(t); (b) Parallel connection (distributive) with h_eq(t) = h_1(t) + h_2(t).
 - [ ] **Figure 7.3** (`assets/Figure-7.3.png`) — Duality of the Convolution Theorems: (a) Time Convolution Theorem — convolution in time corresponds to multiplication in frequency; (b) Frequency Convolution Theorem — multiplication in time corresponds to (1/2π)-scaled convolution in frequency.
 - [ ] **Figure 7.4** (`assets/Figure-7.4.png`) — Graphical convolution of two rectangular pulses x(τ) (width 2) and h(τ) (width 4): (a) fixed h(τ) and folded x(−τ); (b)–(d) shifted x(t − τ) in the entering, full-overlap, and exiting regimes; (e) resulting trapezoidal output y(t) with width 6 and area 8; (f) special case of equal-width pulses (W₁ = W₂ = T) yielding a triangle of width 2T.
 - [ ] **Figure 7.5** (`assets/Figure-7.5.png`) — Cross-correlation in radar/echo ranging: (a) transmitted pulse x_1(t); (b) delayed, attenuated, and noisy received signal x_2(t) = α x_1(t − t_d) + n(t); (c) cross-correlation R_12(τ) exhibiting a sharp peak at τ = −t_d (or R_21(τ) peaking at τ = +t_d), directly revealing the round-trip delay t_d.
@@ -121,7 +123,7 @@ All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so image
 - [ ] **Figure 7.7** (`assets/Figure-7.7.png`) — Energy Spectral Density (ESD): (a) Magnitude spectrum |X(ω)| and ESD Ψ_x(ω) = |X(ω)|², showing the shaded energy in a frequency band [ω_1, ω_2]; (b) Filtering through an LTI system |H(ω)|² yielding Ψ_y(ω) = |H(ω)|² Ψ_x(ω).
 - [ ] **Figure 7.8** (`assets/Figure-7.8.png`) — Power Spectral Density (PSD): (a) Continuous PSD S_x(ω) of a non-periodic/band-limited random power signal; (b) Discrete impulse (line) PSD S_x(ω) = 2π Σ |c_n|² δ(ω − nω_0) of a periodic power signal.
 - [ ] **Figure 7.9** (`assets/Figure-7.9.png`) — The Wiener–Khinchin Theorem: R(τ) and the spectral density (Ψ_x(ω) for energy signals, S_x(ω) for power signals) form a Fourier Transform pair, with τ = 0 yielding total energy E or average power P.
-- [ ] **Figure 7.10** (`assets/Figure-7.10.png`) — (a) Graphical contrast: convolution folds x_2 before shifting, whereas cross-correlation shifts x_2 without folding. (b) Realizing cross-correlation R_12(t) as an LTI matched filter with impulse response h(t) = x_2
+- [ ] **Figure 7.10** (`assets/Figure-7.10.png`) — (a) Graphical contrast: convolution folds x_2 before shifting, whereas cross-correlation shifts x_2 without folding. (b) Realizing cross-correlation R_12(t) as an LTI matched filter with impulse response h(t) = x_2*(−t).
 - [ ] **Figure 7.11** (`assets/Figure-7.11.png`) — Detecting a periodic signal in noise: (a) noisy received signal r(t) = s(t) + n(t) where s(t) is buried; (b) autocorrelation R_rr(τ) showing a large noise spike at τ = 0 that decays for |τ| > τ_c, leaving periodic R_ss(τ); (c) cross-correlation R_{r, s_ref}(τ) completely suppressing the noise across all τ, including τ = 0.
 - [ ] **Figure 7.12** (`assets/Figure-7.12.png`) — Extraction of a signal from noise by filtering: (a) PSDs S_s(ω) and S_n(ω) with an overlaid extraction filter |H(ω)|² (lowpass/Wiener) passing the signal band and attenuating out-of-band noise; (b) LTI extraction block diagram producing the cleaned waveform ŝ(t) ≈ s(t).
 
@@ -141,7 +143,7 @@ All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so image
 - [ ] **Figure 8.12** (`assets/Figure-8.12.png`) — Frequency response of the Zero-Order Hold: (a) magnitude $|H_{\text{ZOH}}(\omega)|$ compared with the ideal reconstruction filter $|H_r(\omega)|$, showing zeros at $n\omega_s$, $-3.92\text{ dB}$ droop at $\omega_s/2$, and sidelobes; (b) linear phase $\angle H_{\text{ZOH}}(\omega)$ with slope $-T_s/2$ (plus $\pm\pi$ phase jumps at spectral zeros).
 - [ ] **Figure 8.13** (`assets/Figure-8.13.png`) — Bandpass sampling: (a) bandpass spectrum on $[-f_H, -f_L] \cup [f_L, f_H]$, (b) interleaved spectral replicas for $f_s = 2f_H/k$ showing the $(k-1)$-th and $k$-th negative-frequency replicas straddling $[f_L, f_H]$ without overlap, and (c) normalised allowable sampling rate $f_s/B$ versus $f_H/B$ (the classic bandpass sampling wedge diagram).
 
-## [Chapter 9: Laplace Transforms](./09-Laplace-Transforms.md) (12 figures)
+## [Chapter 9: Laplace Transforms](./09-Laplace-Transforms.md) (15 figures)
 
 - [ ] **Figure 9.1** (`assets/Figure-9.1.png`) — The complex s-plane (s = σ + jω) showing the real axis σ, imaginary axis jω, and the time-domain behaviour of e^{st}: exponentially decaying oscillations in the left half-plane (σ < 0), sustained oscillations on the jω-axis (σ = 0), and exponentially growing oscillations in the right half-plane (σ > 0).
 - [ ] **Figure 9.2** (`assets/Figure-9.2.png`) — Comparison of ROCs in the s-plane for two signals sharing the algebraic transform X(s) = 1/(s+a): (a) right-sided signal e^{-at}u(t) with pole at s = -a and shaded ROC Re{s} > -a; (b) left-sided signal -e^{-at}u(-t) with pole at s = -a and shaded ROC Re{s} < -a.
@@ -155,8 +157,11 @@ All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so image
 - [ ] **Figure 9.10** (`assets/Figure-9.10.png`) — Series R-L circuit in the time domain and s-domain, along with its unit-step current response i(t) = (1/R)(1 - e^{-t/τ})u(t) and unit-impulse current response h(t) = (1/L)e^{-t/τ}u(t) (τ = L/R).
 - [ ] **Figure 9.11** (`assets/Figure-9.11.png`) — Series R-C circuit in the time domain and s-domain, along with its step responses v_C(t) = V_0(1 - e^{-t/τ})u(t) and i(t) = (V_0/R)e^{-t/τ}u(t) (τ = RC).
 - [ ] **Figure 9.12** (`assets/Figure-9.12.png`) — Series R-L-C circuit in the time domain and s-domain, together with pole locations in the s-plane and normalized step responses v_C(t)/V_0 for overdamped (ζ > 1), critically damped (ζ = 1), and underdamped (0 < ζ < 1) regimes.
+- [ ] **Figure 9.13** (`assets/Figure-9.13.png`) — Exponential weighting $e^{-\\sigma t}|x(t)|$ illustrating why $X(s)$ converges for $\\sigma > \\sigma_0$ (inside ROC) and diverges for $\\sigma < \\sigma_0$.
+- [ ] **Figure 9.14** (`assets/Figure-9.14.png`) — Partial-fraction pole-residue decomposition mapping real, repeated, and complex-conjugate $s$-plane poles to exponential/damped-sinusoid time components.
+- [ ] **Figure 9.15** (`assets/Figure-9.15.png`) — Complete differential-equation time response $y(t) = y_{zi}(t) + y_{zs}(t)$ decomposing zero-input natural decay and zero-state forced response.
 
-## [Chapter 10: Z-Transforms](./10-Z-Transforms.md) (8 figures)
+## [Chapter 10: Z-Transforms](./10-Z-Transforms.md) (11 figures)
 
 - [ ] **Figure 10.1** (`assets/Figure-10.1.png`) — Mapping from the complex s-plane (s = σ + jΩ) to the complex z-plane (z = r e^{jω}) via z = e^{sT_s}. The left-half s-plane (σ < 0) maps inside the unit circle (|z| < 1), the jΩ-axis maps onto the unit circle (|z| = 1), the right-half s-plane (σ > 0) maps outside the unit circle (|z| > 1), and each horizontal strip of width 2π/T_s in the s-plane maps onto the entire z-plane.
 - [ ] **Figure 10.2** (`assets/Figure-10.2.png`) — The complex z-plane showing the unit circle |z| = 1 (z = e^{jω}) with key frequency points ω = 0 (z = 1), ω = π/2 (z = j), ω = ±π (z = −1), and ω = −π/2 (z = −j), lying inside an annular Region of Convergence r_1 < |z| < r_2 (r_1 < 1 < r_2).
@@ -166,6 +171,9 @@ All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so image
 - [ ] **Figure 10.6** (`assets/Figure-10.6.png`) — Counterclockwise integration contour C in the z-plane lying inside an annular ROC r_1 < |z| < r_2, enclosing the origin and all poles with |p_k| ≤ r_1 (while excluding poles with |p_k| ≥ r_2).
 - [ ] **Figure 10.7** (`assets/Figure-10.7.png`) — LTI system interconnections in the z-domain: (a) Cascade connection H_eq(z) = H_1(z)H_2(z), (b) Parallel connection H_eq(z) = H_1(z) + H_2(z), and (c) Negative feedback connection H_eq(z) = G(z) / [1 + G(z)H(z)].
 - [ ] **Figure 10.8** (`assets/Figure-10.8.png`) — Stability and causality in the z-plane: (a) Causal and BIBO stable system — all poles strictly inside |z| = 1, ROC |z| > r_max contains the unit circle; (b) Causal and unstable system — a pole outside |z| = 1, ROC |z| > r_max excludes the unit circle; (c) Non-causal and BIBO stable system — poles inside and outside |z| = 1, annular ROC r_1 < |z| < r_2 contains the unit circle.
+- [ ] **Figure 10.9** (`assets/Figure-10.9.png`) — Z-plane Regions of Convergence (ROC) for finite-duration right-sided ($z \\neq 0$), left-sided ($z \\neq \\infty$), and two-sided ($0 < |z| < \\infty$) sequences.
+- [ ] **Figure 10.10** (`assets/Figure-10.10.png`) — Z-transform scaling property ($a^n x[n] \\leftrightarrow X(z/a)$) showing radial pole-zero scaling and angular rotation in the $z$-plane.
+- [ ] **Figure 10.11** (`assets/Figure-10.11.png`) — Discrete-time difference-equation stem plots comparing zero-input response $y_{zi}[n]$, zero-state response $y_{zs}[n]$, and total response $y[n]$.
 
 ## [Chapter 11: System Realization](./11-System-Realization.md) (5 figures)
 
@@ -175,7 +183,7 @@ All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so image
 - [ ] **Figure 11.4** (`assets/Figure-11.4.png`) — General Cascade Form realization of H(s) = K H_1(s) H_2(s) ... H_L(s). Each first- or second-order section H_k(s) is realized in Direct Form-II, and the sections are connected in series.
 - [ ] **Figure 11.5** (`assets/Figure-11.5.png`) — General Parallel Form realization of H(s) = C + H_1(s) + H_2(s) + ... + H_L(s). All branches receive the common input X(s) and their outputs are combined by a single output summer to produce Y(s).
 
-## [Chapter 12: Discrete-Time Fourier Transform](./12-Discrete-Time-Fourier-Transform.md) (11 figures)
+## [Chapter 12: Discrete-Time Fourier Transform](./12-Discrete-Time-Fourier-Transform.md) (12 figures)
 
 - [ ] **Figure 12.1** (`assets/Figure-12.1.png`) — Transition from the DTFS discrete line spectrum (period $N$, spacing $2\pi/N$) to the continuous, $2\pi$-periodic DTFT spectrum $X(e^{j\omega})$ as $N \to \infty$.
 - [ ] **Figure 12.2** (`assets/Figure-12.2.png`) — Magnitude $|X(e^{j\omega})|$ and phase $\angle X(e^{j\omega})$ of $x[n] = a^n u[n]$ over $\omega \in [-2\pi, 2\pi]$ for $a = 0.6$ (low-pass) and $a = -0.6$ (high-pass), illustrating $2\pi$-periodicity.
@@ -188,3 +196,4 @@ All chapter Markdown files already reference `./assets/Figure-X.Y.png`, so image
 - [ ] **Figure 12.9** (`assets/Figure-12.9.png`) — Modulation theorem: baseband spectrum $X(e^{j\omega})$ (bandlimited to $|\omega| \le \omega_m$) and the modulated spectrum $\frac{1}{2}[X(e^{j(\omega-\omega_0)}) + X(e^{j(\omega+\omega_0)})]$ of $x[n]\cos(\omega_0 n)$.
 - [ ] **Figure 12.10** (`assets/Figure-12.10.png`) — Magnitude response $|H(e^{j\omega})|$ and phase response $\angle H(e^{j\omega})$ over $\omega \in [-\pi, \pi]$ for the first-order IIR system $H(e^{j\omega}) = \frac{1}{1 - ae^{-j\omega}}$ with $a = 0.8$ (low-pass) and $a = -0.8$ (high-pass).
 - [ ] **Figure 12.11** (`assets/Figure-12.11.png`) — Magnitude response $|H(e^{j\omega})| = |\cos(\omega/2)|$ and linear phase response $\angle H(e^{j\omega}) = -\omega/2$ over $\omega \in [-\pi, \pi]$ for the 2-point moving average filter.
+- [ ] **Figure 12.12** (`assets/Figure-12.12.png`) — Evaluating DTFT frequency response $H(e^{j\\omega})$ magnitude and phase geometrically from $z$-plane pole/zero vectors around the unit circle $|z| = 1$.

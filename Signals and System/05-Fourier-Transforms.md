@@ -203,6 +203,10 @@ Yet we can assign them well-defined Fourier transforms by:
 
 ---
 
+
+![Figure 5.20](./assets/Figure-5.20.png)
+> *Figure 5.20: Dirichlet integrability conditions illustrating absolutely integrable signals ($\\int |x(t)|dt < \\infty$) versus non-integrable signals requiring impulse transforms.*
+
 ## 5.5 Fourier Transforms of Standard Signals
 
 We now derive the Fourier transforms of the 11 fundamental signals step by step.

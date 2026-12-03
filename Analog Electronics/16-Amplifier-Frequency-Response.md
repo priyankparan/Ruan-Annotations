@@ -125,6 +125,10 @@ Because cascaded amplifier stages multiply linear gains while frequency response
 
 ---
 
+
+![Figure 16.8](./assets/Figure-16.8.png)
+> *Figure 16.8: Decibel voltage gain ($20\\log_{10}|A_v|$) and power gain ($10\\log_{10}|A_p|$) curves versus linear gain ratio showing $-3\\text{ dB}$ and $-20\\text{ dB/dec}$ landmarks.*
+
 ## 16.5 Low-Frequency Response: Effect of Coupling Capacitors ($C_{C1}$, $C_{C2}$) and Bypass Capacitor ($C_E$ / $C_S$)
 
 Consider a standard single-stage Common-Emitter (or Common-Source) amplifier containing three external low-frequency capacitors:
