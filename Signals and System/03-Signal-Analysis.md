@@ -1,7 +1,7 @@
 ---
 subject: "Signals and Systems"
 topic: 3
-status: figures-pending
+status: complete
 tags:
   - ec
   - signals-and-systems

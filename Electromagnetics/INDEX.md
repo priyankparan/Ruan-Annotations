@@ -1,0 +1,845 @@
+# EC Concepts
+
+## Electromagnetics and Antenna Theory
+
+### [[01-Vector-Algebra|Chapter 1: Vector Algebra]]
+
+- 1.1 Scalars and Vectors
+  - 1.1.1 Scalar and vector quantities
+  - 1.1.2 Unit vectors and position vectors
+  - 1.1.3 Vector components and magnitude
+  - 1.1.4 Field concept: scalar and vector fields
+- 1.2 Vector Addition and Subtraction
+  - 1.2.1 Graphical and component methods
+  - 1.2.2 Laws of vector algebra
+  - 1.2.3 Distance vector between two points
+- 1.3 Products of Vectors
+  - 1.3.1 Dot (scalar) product
+  - 1.3.2 Cross (vector) product
+  - 1.3.3 Scalar triple product
+  - 1.3.4 Vector triple product
+  - 1.3.5 Projection and component of a vector along a direction
+  - 1.3.6 Geometric interpretation of products
+- 1.4 Vector Identities
+  - 1.4.1 Product identities
+  - 1.4.2 Identities involving unit vectors
+
+### [[02-Coordinate-Systems-and-Transformation|Chapter 2: Coordinate Systems and Transformation]]
+
+- 2.1 Cartesian Coordinates
+  - 2.1.1 Coordinates, unit vectors, and base vectors
+  - 2.1.2 Differential length, area, and volume
+- 2.2 Circular Cylindrical Coordinates
+  - 2.2.1 Coordinates and unit vectors
+  - 2.2.2 Differential elements
+  - 2.2.3 Position vector in cylindrical coordinates
+  - 2.2.4 Relation to Cartesian coordinates
+- 2.3 Spherical Coordinates
+  - 2.3.1 Coordinates and unit vectors
+  - 2.3.2 Differential elements
+  - 2.3.3 Relation to Cartesian coordinates
+- 2.4 Coordinate Transformation
+  - 2.4.1 Point transformation between systems
+  - 2.4.2 Vector transformation between systems
+  - 2.4.3 Transformation matrices
+  - 2.4.4 Cartesian to cylindrical and spherical
+  - 2.4.5 Cylindrical to spherical
+- 2.5 Constant-Coordinate Surfaces
+  - 2.5.1 Surfaces in the three systems
+  - 2.5.2 Orthogonality of coordinate surfaces
+  - 2.5.3 Scale factors and metric coefficients
+- 2.6 General Orthogonal Curvilinear Coordinates
+  - 2.6.1 Scale factors (Lame coefficients)
+  - 2.6.2 Differential elements in curvilinear systems
+
+### [[03-Vector-Calculus|Chapter 3: Vector Calculus]]
+
+- 3.1 Differential Length, Area, and Volume
+  - 3.1.1 Differential displacement vector
+  - 3.1.2 Differential surface and volume elements
+- 3.2 Line, Surface, and Volume Integrals
+  - 3.2.1 Line integral
+  - 3.2.2 Surface integral and flux
+  - 3.2.3 Volume integral
+  - 3.2.4 Closed path and closed surface integrals
+- 3.3 Del Operator
+  - 3.3.1 Definition of del
+  - 3.3.2 Del in the three coordinate systems
+- 3.4 Gradient of a Scalar
+  - 3.4.1 Definition and geometrical meaning
+  - 3.4.2 Directional derivative
+  - 3.4.3 Properties of the gradient
+  - 3.4.4 Gradient in three coordinate systems
+- 3.5 Divergence of a Vector and Divergence Theorem
+  - 3.5.1 Divergence as outflow per unit volume
+  - 3.5.2 Divergence in three coordinate systems
+  - 3.5.3 Solenoidal fields
+  - 3.5.4 Divergence theorem (Gauss) and proof
+  - 3.5.5 Applications of divergence theorem
+- 3.6 Curl of a Vector and Stokes's Theorem
+  - 3.6.1 Curl as circulation per unit area
+  - 3.6.2 Curl in three coordinate systems
+  - 3.6.3 Irrotational (conservative) fields
+  - 3.6.4 Stokes's theorem and proof
+  - 3.6.5 Applications of Stokes's theorem
+- 3.7 Laplacian of a Scalar
+  - 3.7.1 Laplacian in three coordinate systems
+  - 3.7.2 Vector Laplacian
+  - 3.7.3 Harmonic functions
+- 3.8 Classification of Vector Fields
+  - 3.8.1 Solenoidal fields
+  - 3.8.2 Irrotational fields
+  - 3.8.3 Helmholtz theorem
+  - 3.8.4 Summary of vector identities
+  - 3.8.5 Second-order vector operations
+
+### [[04-Electrostatic-Fields|Chapter 4: Electrostatic Fields]]
+
+- 4.1 Coulomb's Law and Field Intensity
+  - 4.1.1 Coulomb's law of force
+  - 4.1.2 Permittivity of free space
+  - 4.1.3 Electric field intensity
+  - 4.1.4 Superposition for point charges
+- 4.2 Electric Fields Due to Continuous Charge Distributions
+  - 4.2.1 Line, surface, and volume charge densities
+  - 4.2.2 Field of an infinite line charge
+  - 4.2.3 Field of an infinite sheet of charge
+  - 4.2.4 Field of a ring and a disk of charge
+  - 4.2.5 Field of a finite line charge
+- 4.3 Electric Flux Density
+  - 4.3.1 Definition of flux density D
+  - 4.3.2 Electric flux and flux lines
+  - 4.3.3 Relation between D and E
+- 4.4 Gauss's Law
+  - 4.4.1 Statement of Gauss's law
+  - 4.4.2 Applications to symmetrical charge distributions
+  - 4.4.3 Point charge, line charge, and sheet charge
+  - 4.4.4 Spherical and cylindrical charge distributions
+  - 4.4.5 Coaxial cable and spherical shell
+  - 4.4.6 Maxwell's first equation (electrostatics)
+- 4.5 Divergence of D and Maxwell's Equation
+  - 4.5.1 Point form of Gauss's law
+  - 4.5.2 Divergence theorem applications
+- 4.6 Electric Potential
+  - 4.6.1 Work done in moving a charge
+  - 4.6.2 Potential difference and absolute potential
+  - 4.6.3 Potential due to point, line, and surface charges
+  - 4.6.4 Potential of continuous distributions
+  - 4.6.5 Conservative nature of electrostatic field
+  - 4.6.6 Relation between E and V
+  - 4.6.7 Maxwell's second equation (electrostatics)
+- 4.7 Electric Dipole and Flux Lines
+  - 4.7.1 Electric dipole and dipole moment
+  - 4.7.2 Potential and field of a dipole
+  - 4.7.3 Flux lines and equipotential surfaces
+  - 4.7.4 Quadrupole (overview)
+- 4.8 Energy Density in Electrostatic Fields
+  - 4.8.1 Energy stored in a system of charges
+  - 4.8.2 Energy for continuous charge distributions
+  - 4.8.3 Energy density in terms of E and D
+
+### [[05-Electric-Fields-in-Material-Space|Chapter 5: Electric Fields in Material Space]]
+
+- 5.1 Properties of Materials
+  - 5.1.1 Conductors, semiconductors, dielectrics
+  - 5.1.2 Classification by conductivity
+- 5.2 Convection and Conduction Currents
+  - 5.2.1 Convection current density
+  - 5.2.2 Conduction current density
+  - 5.2.3 Ohm's law in point form
+  - 5.2.4 Current and current density
+  - 5.2.5 Continuity equation
+  - 5.2.6 Relaxation time
+- 5.3 Conductors
+  - 5.3.1 Conductor properties in electrostatics
+  - 5.3.2 Charge distribution on conductors
+  - 5.3.3 Resistance of a conductor
+  - 5.3.4 Power dissipation and Joule's law
+  - 5.3.5 Resistance of various geometries
+- 5.4 Polarization in Dielectrics
+  - 5.4.1 Polarization vector P
+  - 5.4.2 Bound charge densities
+  - 5.4.3 Electric susceptibility and permittivity
+  - 5.4.4 Relative permittivity
+  - 5.4.5 Types of polarization
+  - 5.4.6 Dielectric constant and strength
+  - 5.4.7 Linear, isotropic, homogeneous dielectrics
+- 5.5 Boundary Conditions
+  - 5.5.1 Dielectric-dielectric interface
+  - 5.5.2 Conductor-dielectric interface
+  - 5.5.3 Conductor-free space interface
+  - 5.5.4 Refraction of electric flux lines
+  - 5.5.5 Tangential and normal components
+- 5.6 Capacitance
+  - 5.6.1 Definition of capacitance
+  - 5.6.2 Parallel-plate capacitor
+  - 5.6.3 Coaxial capacitor
+  - 5.6.4 Spherical capacitor
+  - 5.6.5 Series and parallel capacitors
+  - 5.6.6 Multi-dielectric capacitors
+  - 5.6.7 Energy stored in a capacitor
+  - 5.6.8 Capacitance of two-wire line
+- 5.7 Electrostatic Energy and Forces
+  - 5.7.1 Force on a dielectric
+  - 5.7.2 Energy method for force
+  - 5.7.3 Force on conductor surface
+
+### [[06-Electrostatic-Boundary-Value-Problems|Chapter 6: Electrostatic Boundary-Value Problems]]
+
+- 6.1 Poisson's and Laplace's Equations
+  - 6.1.1 Derivation from Gauss's law
+  - 6.1.2 Poisson's and Laplace's equations in three coordinate systems
+  - 6.1.3 Uniqueness theorem
+- 6.2 General Procedure for Solving Poisson's or Laplace's Equation
+  - 6.2.1 Steps of the boundary-value solution
+  - 6.2.2 Resistance and capacitance from Laplace's equation
+  - 6.2.3 Parallel-plate, coaxial, and spherical cases
+- 6.3 Method of Images
+  - 6.3.1 Point charge above a grounded plane
+  - 6.3.2 Line charge above a grounded plane
+  - 6.3.3 Point charge near a conducting sphere
+  - 6.3.4 Image method for dielectric interfaces
+- 6.4 Separation of Variables
+  - 6.4.1 Cartesian coordinates
+  - 6.4.2 Cylindrical coordinates
+  - 6.4.3 Spherical coordinates
+  - 6.4.4 Legendre and Bessel functions (overview)
+- 6.5 Resistance and Capacitance
+  - 6.5.1 Resistance of a general geometry
+  - 6.5.2 Capacitance from boundary-value problems
+  - 6.5.3 Relation RC = epsilon/sigma
+- 6.6 Numerical Solution of Laplace's Equation
+  - 6.6.1 Finite-difference method
+  - 6.6.2 Method of moments (overview)
+
+### [[07-Magnetostatic-Fields|Chapter 7: Magnetostatic Fields]]
+
+- 7.1 Magnetic Field Basics
+  - 7.1.1 Magnetic field and flux lines
+  - 7.1.2 Magnetic field intensity H
+  - 7.1.3 Magnetic flux density B
+  - 7.1.4 Relation between B and H
+- 7.2 Biot-Savart Law
+  - 7.2.1 Statement of Biot-Savart law
+  - 7.2.2 Field of a straight current-carrying conductor
+  - 7.2.3 Field of a circular loop
+  - 7.2.4 Field of a solenoid
+  - 7.2.5 Field of a finite sheet and surface current
+  - 7.2.6 Distributed current sources
+- 7.3 Ampere's Circuital Law
+  - 7.3.1 Statement of Ampere's law
+  - 7.3.2 Applications to infinite line, sheet, and coaxial cable
+  - 7.3.3 Toroid and solenoid
+  - 7.3.4 Maxwell's equation from Ampere's law (static)
+- 7.4 Application of Ampere's Law
+  - 7.4.1 Infinite line current
+  - 7.4.2 Infinite sheet of current
+  - 7.4.3 Infinitely long coaxial transmission line
+  - 7.4.4 Conductors with current distribution
+- 7.5 Magnetic Flux Density
+  - 7.5.1 Magnetic flux and Gauss's law for magnetism
+  - 7.5.2 Maxwell's equation: divergence of B is zero
+  - 7.5.3 Continuity of magnetic flux
+- 7.6 Maxwell's Equations for Static Fields
+  - 7.6.1 Summary of static field equations
+  - 7.6.2 Integral and point forms
+- 7.7 Magnetic Scalar and Vector Potentials
+  - 7.7.1 Magnetic scalar potential
+  - 7.7.2 Magnetic vector potential A
+  - 7.7.3 Vector potential of a line current
+  - 7.7.4 Vector potential and magnetic flux
+  - 7.7.5 Poisson's equation for vector potential
+- 7.8 Derivation of Biot-Savart Law and Ampere's Law
+  - 7.8.1 From vector potential to Biot-Savart law
+  - 7.8.2 Curl of H equals J
+
+### [[08-Magnetic-Forces-Materials-and-Devices|Chapter 8: Magnetic Forces, Materials, and Devices]]
+
+- 8.1 Forces Due to Magnetic Fields
+  - 8.1.1 Force on a moving charge
+  - 8.1.2 Lorentz force equation
+  - 8.1.3 Force on a current element
+  - 8.1.4 Force between two current elements
+  - 8.1.5 Force between parallel conductors
+- 8.2 Magnetic Torque and Moment
+  - 8.2.1 Torque on a current loop
+  - 8.2.2 Magnetic dipole moment
+  - 8.2.3 Magnetic dipole field
+  - 8.2.4 Galvanometer and electric motor principle
+- 8.3 Magnetic Materials
+  - 8.3.1 Magnetization vector M
+  - 8.3.2 Bound current densities
+  - 8.3.3 Magnetic susceptibility and permeability
+  - 8.3.4 Diamagnetic, paramagnetic, and ferromagnetic materials
+  - 8.3.5 Antiferromagnetic and ferrimagnetic materials
+  - 8.3.6 Hysteresis and B-H curve
+  - 8.3.7 Soft and hard magnetic materials
+  - 8.3.8 Curie temperature
+- 8.4 Magnetic Boundary Conditions
+  - 8.4.1 Normal component of B
+  - 8.4.2 Tangential component of H
+  - 8.4.3 Refraction of magnetic flux lines
+- 8.5 Inductors and Inductance
+  - 8.5.1 Definition of inductance
+  - 8.5.2 Self-inductance of solenoid, toroid, coaxial line
+  - 8.5.3 Inductance of two-wire transmission line
+  - 8.5.4 Mutual inductance
+  - 8.5.5 Series and parallel inductors
+  - 8.5.6 Neumann's formula
+- 8.6 Magnetic Energy
+  - 8.6.1 Energy stored in an inductor
+  - 8.6.2 Magnetic energy density
+  - 8.6.3 Energy in a magnetic system
+- 8.7 Magnetic Circuits
+  - 8.7.1 Magnetomotive force and reluctance
+  - 8.7.2 Analogy with electric circuits
+  - 8.7.3 Series and parallel magnetic circuits
+  - 8.7.4 Air gaps and fringing
+  - 8.7.5 Core with air gap
+- 8.8 Force on Magnetic Materials
+  - 8.8.1 Force on a magnetic interface
+  - 8.8.2 Lifting force of electromagnets
+  - 8.8.3 Applications: relays, solenoids, magnetic levitation
+
+### [[09-Maxwells-Equations|Chapter 9: Maxwell's Equations]]
+
+- 9.1 Faraday's Law
+  - 9.1.1 Electromagnetic induction experiments
+  - 9.1.2 Faraday's law and Lenz's law
+  - 9.1.3 Transformer EMF
+  - 9.1.4 Motional EMF
+  - 9.1.5 Combined transformer and motional EMF
+  - 9.1.6 Maxwell's equation from Faraday's law
+- 9.2 Displacement Current
+  - 9.2.1 Inconsistency of Ampere's law for time-varying fields
+  - 9.2.2 Displacement current density
+  - 9.2.3 Modified Ampere's law
+  - 9.2.4 Conduction versus displacement current
+  - 9.2.5 Capacitor charging example
+- 9.3 Maxwell's Equations in Final Forms
+  - 9.3.1 Point (differential) form
+  - 9.3.2 Integral form
+  - 9.3.3 Maxwell's equations for static, time-varying, and harmonic fields
+  - 9.3.4 Maxwell's equations in free space
+  - 9.3.5 Maxwell's equations in different media
+  - 9.3.6 Physical significance of each equation
+- 9.4 Time-Varying Potentials
+  - 9.4.1 Scalar and vector potentials
+  - 9.4.2 Lorenz gauge condition
+  - 9.4.3 Wave equations for potentials
+  - 9.4.4 Retarded potentials
+- 9.5 Time-Harmonic Fields
+  - 9.5.1 Phasors in electromagnetics
+  - 9.5.2 Maxwell's equations in phasor form
+  - 9.5.3 Complex permittivity
+  - 9.5.4 Loss tangent
+  - 9.5.5 Classification of media: lossless, low-loss, good conductor
+- 9.6 Boundary Conditions for Time-Varying Fields
+  - 9.6.1 Dielectric-dielectric interface
+  - 9.6.2 Dielectric-conductor interface
+  - 9.6.3 Perfect conductor boundary
+  - 9.6.4 Summary table of boundary conditions
+- 9.7 Poynting Theorem
+  - 9.7.1 Power and energy in electromagnetic fields
+  - 9.7.2 Poynting vector
+  - 9.7.3 Poynting theorem derivation
+  - 9.7.4 Complex Poynting vector
+  - 9.7.5 Average power density
+  - 9.7.6 Power loss in a conductor
+- 9.8 Duality and Reciprocity
+  - 9.8.1 Electric and magnetic duality
+  - 9.8.2 Equivalence principle
+  - 9.8.3 Lorentz reciprocity theorem
+  - 9.8.4 Uniqueness theorem for time-varying fields
+
+### [[10-Electromagnetic-Wave-Propagation|Chapter 10: Electromagnetic Wave Propagation]]
+
+- 10.1 Wave Equations
+  - 10.1.1 Wave equation in free space
+  - 10.1.2 Wave equation in lossy media
+  - 10.1.3 Helmholtz equation
+  - 10.1.4 Solutions of the wave equation
+- 10.2 Uniform Plane Waves
+  - 10.2.1 Plane-wave solution in free space
+  - 10.2.2 Transverse electromagnetic (TEM) waves
+  - 10.2.3 Intrinsic impedance of free space
+  - 10.2.4 Phase velocity and wavelength
+  - 10.2.5 Wave number and propagation constant
+  - 10.2.6 Relation between E and H
+  - 10.2.7 Power in a plane wave
+- 10.3 Waves in Lossless Dielectrics
+  - 10.3.1 Phase constant and velocity
+  - 10.3.2 Intrinsic impedance
+  - 10.3.3 Refractive index
+- 10.4 Waves in Lossy Dielectrics
+  - 10.4.1 Propagation constant
+  - 10.4.2 Attenuation and phase constants
+  - 10.4.3 Intrinsic impedance of lossy media
+  - 10.4.4 Loss tangent and classification
+  - 10.4.5 Low-loss dielectric approximation
+- 10.5 Waves in Good Conductors
+  - 10.5.1 Skin effect and skin depth
+  - 10.5.2 Intrinsic impedance of a good conductor
+  - 10.5.3 Surface resistance
+  - 10.5.4 Power loss in a good conductor
+  - 10.5.5 Surface impedance
+- 10.6 Wave Polarization
+  - 10.6.1 Linear polarization
+  - 10.6.2 Circular polarization
+  - 10.6.3 Elliptical polarization
+  - 10.6.4 Axial ratio and tilt angle
+  - 10.6.5 Right-hand and left-hand polarization
+  - 10.6.6 Superposition of waves
+  - 10.6.7 Polarization conversion
+- 10.7 Reflection and Transmission at Normal Incidence
+  - 10.7.1 Normal incidence on a perfect conductor
+  - 10.7.2 Standing waves and nodes
+  - 10.7.3 Normal incidence on a dielectric interface
+  - 10.7.4 Reflection and transmission coefficients
+  - 10.7.5 Standing wave ratio
+  - 10.7.6 Multiple dielectric layers
+  - 10.7.7 Quarter-wave matching layer
+- 10.8 Reflection and Transmission at Oblique Incidence
+  - 10.8.1 Snell's laws
+  - 10.8.2 Parallel (TM) polarization
+  - 10.8.3 Perpendicular (TE) polarization
+  - 10.8.4 Fresnel equations
+  - 10.8.5 Brewster angle
+  - 10.8.6 Critical angle and total internal reflection
+  - 10.8.7 Oblique incidence on a perfect conductor
+  - 10.8.8 Evanescent waves
+- 10.9 Dispersion and Group Velocity
+  - 10.9.1 Dispersive and non-dispersive media
+  - 10.9.2 Phase velocity versus group velocity
+  - 10.9.3 Dispersion in dielectrics and plasma
+  - 10.9.4 Pulse propagation
+  - 10.9.5 Plasma frequency
+- 10.10 Wave Propagation in Special Media
+  - 10.10.1 Anisotropic media (overview)
+  - 10.10.2 Ferrites and Faraday rotation
+  - 10.10.3 Plasma and ionosphere
+  - 10.10.4 Metamaterials (overview)
+
+### [[11-Transmission-Lines|Chapter 11: Transmission Lines]]
+
+- 11.1 Transmission Line Fundamentals
+  - 11.1.1 Need for transmission line analysis
+  - 11.1.2 Types of transmission lines
+  - 11.1.3 Distributed parameters R, L, G, C
+  - 11.1.4 Parameters of coaxial, two-wire, and parallel-plate lines
+  - 11.1.5 Equivalent circuit of an elementary section
+- 11.2 Transmission Line Equations
+  - 11.2.1 Telegrapher's equations
+  - 11.2.2 Wave equations for voltage and current
+  - 11.2.3 General solution and propagation constant
+  - 11.2.4 Characteristic impedance
+  - 11.2.5 Attenuation and phase constants
+  - 11.2.6 Phase velocity and wavelength
+- 11.3 Special Cases of Transmission Lines
+  - 11.3.1 Lossless line
+  - 11.3.2 Low-loss line
+  - 11.3.3 Distortionless line and Heaviside condition
+  - 11.3.4 Line at high frequencies
+  - 11.3.5 Line at low frequencies
+- 11.4 Terminated Lines
+  - 11.4.1 Input impedance of a terminated line
+  - 11.4.2 Voltage reflection coefficient
+  - 11.4.3 Reflection coefficient at any point
+  - 11.4.4 Standing waves
+  - 11.4.5 Voltage standing wave ratio (VSWR)
+  - 11.4.6 Return loss and mismatch loss
+  - 11.4.7 Maximum and minimum impedance points
+- 11.5 Special Terminations
+  - 11.5.1 Short-circuited line
+  - 11.5.2 Open-circuited line
+  - 11.5.3 Matched line
+  - 11.5.4 Reactive loads
+  - 11.5.5 Line as reactive element
+  - 11.5.6 Determination of Z0 and gamma from open and short measurements
+- 11.6 Special Lengths of Lines
+  - 11.6.1 Half-wave line
+  - 11.6.2 Quarter-wave line (impedance transformer)
+  - 11.6.3 Eighth-wave line
+  - 11.6.4 Quarter-wave line as an insulator and resonant circuit
+- 11.7 Power on Transmission Lines
+  - 11.7.1 Incident, reflected, and net power
+  - 11.7.2 Power loss in a line
+  - 11.7.3 Power in terms of VSWR
+  - 11.7.4 Maximum power transfer
+- 11.8 Transients on Transmission Lines
+  - 11.8.1 Step voltage on a line
+  - 11.8.2 Reflections and lattice (bounce) diagram
+  - 11.8.3 Pulse propagation
+  - 11.8.4 Capacitive and inductive termination
+  - 11.8.5 Time-domain reflectometry
+- 11.9 Planar Transmission Lines
+  - 11.9.1 Microstrip line
+  - 11.9.2 Stripline
+  - 11.9.3 Coplanar waveguide
+  - 11.9.4 Effective dielectric constant and characteristic impedance
+
+### [[12-Smith-Chart-and-Impedance-Matching|Chapter 12: Smith Chart and Impedance Matching]]
+
+- 12.1 Smith Chart
+  - 12.1.1 Construction from reflection coefficient
+  - 12.1.2 Constant-resistance and constant-reactance circles
+  - 12.1.3 Normalized impedance and admittance
+  - 12.1.4 Wavelengths toward generator and load
+  - 12.1.5 Constant-VSWR circles
+  - 12.1.6 Impedance to admittance conversion
+  - 12.1.7 Finding input impedance using the chart
+  - 12.1.8 Finding VSWR, reflection coefficient, and maxima
+  - 12.1.9 Admittance Smith chart and ZY chart
+- 12.2 Impedance Matching Principles
+  - 12.2.1 Need for impedance matching
+  - 12.2.2 Matching network types
+  - 12.2.3 Bandwidth of matching
+- 12.3 Quarter-Wave Transformer Matching
+  - 12.3.1 Design for resistive load
+  - 12.3.2 Design for complex load
+  - 12.3.3 Multi-section transformers: binomial and Chebyshev
+- 12.4 Stub Matching
+  - 12.4.1 Single-stub matching: shunt
+  - 12.4.2 Single-stub matching: series
+  - 12.4.3 Double-stub matching
+  - 12.4.4 Triple-stub matching (overview)
+  - 12.4.5 Design using Smith chart
+- 12.5 Lumped-Element Matching
+  - 12.5.1 L-section matching
+  - 12.5.2 Pi and T matching networks
+  - 12.5.3 Matching using Smith chart
+- 12.6 Tapered Lines
+  - 12.6.1 Exponential and linear tapers
+  - 12.6.2 Klopfenstein taper
+- 12.7 Microwave Network Parameters
+  - 12.7.1 S-parameters
+  - 12.7.2 ABCD parameters of transmission lines
+  - 12.7.3 Relation between S and Z parameters
+
+### [[13-Waveguides-and-Resonators|Chapter 13: Waveguides and Resonators]]
+
+- 13.1 Waveguide Fundamentals
+  - 13.1.1 Need for waveguides
+  - 13.1.2 Types of waveguides
+  - 13.1.3 Wave propagation between parallel plates
+  - 13.1.4 TEM, TE, and TM modes
+  - 13.1.5 Field components in guided waves
+- 13.2 Rectangular Waveguides
+  - 13.2.1 Wave equations in rectangular waveguide
+  - 13.2.2 TE modes: field solution
+  - 13.2.3 TM modes: field solution
+  - 13.2.4 Cut-off frequency and cut-off wavelength
+  - 13.2.5 Dominant mode TE10
+  - 13.2.6 Propagation constant and guide wavelength
+  - 13.2.7 Phase velocity and group velocity
+  - 13.2.8 Wave impedance of TE and TM modes
+  - 13.2.9 Degenerate modes
+  - 13.2.10 Single-mode operation and bandwidth
+  - 13.2.11 Field patterns and current distribution on walls
+  - 13.2.12 Power transmission
+  - 13.2.13 Attenuation in waveguides
+  - 13.2.14 Excitation of modes: probes and loops
+- 13.3 Circular Waveguides
+  - 13.3.1 Field solutions in cylindrical coordinates
+  - 13.3.2 Bessel functions and cut-off frequencies
+  - 13.3.3 Dominant mode TE11
+  - 13.3.4 Other modes: TM01, TE01
+- 13.4 Dielectric and Surface-Wave Waveguides
+  - 13.4.1 Dielectric slab waveguide
+  - 13.4.2 Surface waves
+  - 13.4.3 Modes in slab guides
+- 13.5 Waveguide Components (Overview)
+  - 13.5.1 Bends, twists, and transitions
+  - 13.5.2 Waveguide tees: E-plane, H-plane, magic tee
+  - 13.5.3 Directional couplers
+  - 13.5.4 Attenuators and phase shifters
+  - 13.5.5 Isolators and circulators
+  - 13.5.6 Irises and posts
+- 13.6 Cavity Resonators
+  - 13.6.1 Resonance concept
+  - 13.6.2 Rectangular cavity resonator
+  - 13.6.3 Resonant frequency and modes
+  - 13.6.4 Circular cavity resonators
+  - 13.6.5 Quality factor Q of cavities
+  - 13.6.6 Coupling to cavities
+  - 13.6.7 Applications of cavities
+- 13.7 Comparison of Guiding Structures
+  - 13.7.1 Transmission line, waveguide, and optical fiber
+  - 13.7.2 Choice of guiding structure by frequency
+
+### [[14-Optical-Fibers-and-Microwave-Devices|Chapter 14: Optical Fibers and Microwave Devices]]
+
+- 14.1 Optical Fiber Fundamentals
+  - 14.1.1 Light propagation and total internal reflection
+  - 14.1.2 Fiber structure: core, cladding
+  - 14.1.3 Acceptance angle and numerical aperture
+  - 14.1.4 Step-index and graded-index fibers
+  - 14.1.5 Single-mode and multimode fibers
+- 14.2 Mode Theory of Fibers
+  - 14.2.1 Maxwell's equations in fibers
+  - 14.2.2 V-number and normalized frequency
+  - 14.2.3 Cut-off conditions
+  - 14.2.4 Number of modes
+  - 14.2.5 Linearly polarized modes
+- 14.3 Fiber Losses and Dispersion
+  - 14.3.1 Attenuation: absorption and scattering
+  - 14.3.2 Bending losses
+  - 14.3.3 Intermodal dispersion
+  - 14.3.4 Chromatic dispersion
+  - 14.3.5 Bandwidth-length product
+  - 14.3.6 Dispersion-shifted fibers
+- 14.4 Microwave Sources and Devices (Overview)
+  - 14.4.1 Klystron
+  - 14.4.2 Magnetron
+  - 14.4.3 Traveling-wave tube
+  - 14.4.4 Solid-state sources
+  - 14.4.5 Microwave passive devices
+
+### [[15-Antenna-Fundamentals|Chapter 15: Antenna Fundamentals]]
+
+- 15.1 Introduction to Antennas
+  - 15.1.1 Antenna as a transducer
+  - 15.1.2 Radiation mechanism
+  - 15.1.3 Types of antennas
+  - 15.1.4 Transmitting and receiving antennas
+  - 15.1.5 Reciprocity in antennas
+- 15.2 Radiation Fundamentals
+  - 15.2.1 Radiation from a current element
+  - 15.2.2 Retarded potentials and radiation fields
+  - 15.2.3 Near field, Fresnel, and far field regions
+  - 15.2.4 Far-field condition
+  - 15.2.5 Radiation fields of time-varying currents
+  - 15.2.6 Fields of a Hertzian dipole
+  - 15.2.7 Radiated power and radiation resistance of a Hertzian dipole
+- 15.3 Antenna Parameters
+  - 15.3.1 Radiation pattern: field, power, and decibel patterns
+  - 15.3.2 Radiation pattern lobes: main, side, back
+  - 15.3.3 Half-power beamwidth and first-null beamwidth
+  - 15.3.4 Radiation intensity
+  - 15.3.5 Solid angle and beam area
+  - 15.3.6 Directivity
+  - 15.3.7 Gain
+  - 15.3.8 Radiation efficiency
+  - 15.3.9 Radiation resistance and loss resistance
+  - 15.3.10 Input impedance
+  - 15.3.11 Antenna efficiency
+  - 15.3.12 Bandwidth
+  - 15.3.13 Polarization of antennas
+  - 15.3.14 Polarization loss factor
+  - 15.3.15 Antenna temperature and noise
+  - 15.3.16 Effective aperture and effective height
+  - 15.3.17 Front-to-back ratio
+  - 15.3.18 Beam efficiency
+- 15.4 Reciprocity and Link Equations
+  - 15.4.1 Equivalence of transmit and receive patterns
+  - 15.4.2 Relation between directivity and effective aperture
+  - 15.4.3 Friis transmission equation
+  - 15.4.4 Radar range equation
+  - 15.4.5 Link budget with polarization and mismatch
+- 15.5 Radiation Integrals
+  - 15.5.1 Vector potential for electric currents
+  - 15.5.2 Vector potential for magnetic currents
+  - 15.5.3 Far-field approximations
+  - 15.5.4 Radiation pattern from current distributions
+
+### [[16-Wire-Antennas|Chapter 16: Wire Antennas]]
+
+- 16.1 Infinitesimal (Short) Dipole
+  - 16.1.1 Current distribution and fields
+  - 16.1.2 Radiation pattern
+  - 16.1.3 Power, radiation resistance, directivity
+  - 16.1.4 Effective length and aperture
+- 16.2 Small Dipole
+  - 16.2.1 Triangular current distribution
+  - 16.2.2 Radiation resistance
+- 16.3 Half-Wave Dipole
+  - 16.3.1 Sinusoidal current distribution
+  - 16.3.2 Field components
+  - 16.3.3 Radiation pattern
+  - 16.3.4 Radiated power and radiation resistance
+  - 16.3.5 Directivity and gain
+  - 16.3.6 Effective area and length
+  - 16.3.7 Input impedance
+- 16.4 Finite-Length Dipoles
+  - 16.4.1 General dipole radiation
+  - 16.4.2 Full-wave and longer dipoles
+  - 16.4.3 Patterns of dipoles of various lengths
+- 16.5 Monopole Antenna
+  - 16.5.1 Quarter-wave monopole above ground
+  - 16.5.2 Image theory
+  - 16.5.3 Radiation resistance and directivity
+  - 16.5.4 Ground-plane effects
+  - 16.5.5 Top-loaded and loaded monopoles
+- 16.6 Loop Antennas
+  - 16.6.1 Small loop: fields and radiation
+  - 16.6.2 Radiation resistance and directivity
+  - 16.6.3 Duality with the short dipole
+  - 16.6.4 Large loop antenna
+  - 16.6.5 Ferrite loop antenna
+- 16.7 Folded Dipole and Variants
+  - 16.7.1 Folded dipole characteristics
+  - 16.7.2 Input impedance
+  - 16.7.3 Sleeve and biconical antennas
+- 16.8 Traveling-Wave and Broadband Antennas
+  - 16.8.1 Long wire and V antennas
+  - 16.8.2 Rhombic antenna
+  - 16.8.3 Helical antenna: normal and axial modes
+  - 16.8.4 Spiral antenna
+  - 16.8.5 Log-periodic dipole array
+  - 16.8.6 Frequency-independent antennas
+- 16.9 Yagi-Uda Antenna
+  - 16.9.1 Driven element, reflector, and directors
+  - 16.9.2 Parasitic excitation
+  - 16.9.3 Pattern, gain, and bandwidth
+  - 16.9.4 Design considerations
+
+### [[17-Antenna-Arrays|Chapter 17: Antenna Arrays]]
+
+- 17.1 Array Fundamentals
+  - 17.1.1 Need for arrays
+  - 17.1.2 Two-element array
+  - 17.1.3 Pattern multiplication principle
+  - 17.1.4 Array factor
+- 17.2 Linear Arrays of Isotropic Sources
+  - 17.2.1 N-element uniform linear array
+  - 17.2.2 Array factor derivation
+  - 17.2.3 Nulls, maxima, and side-lobe level
+  - 17.2.4 Beamwidth
+  - 17.2.5 Directivity of a uniform array
+- 17.3 Types of Linear Arrays
+  - 17.3.1 Broadside array
+  - 17.3.2 End-fire array
+  - 17.3.3 Phased (scanning) array
+  - 17.3.4 Grating lobes and element spacing
+  - 17.3.5 Hansen-Woodyard end-fire array
+- 17.4 Non-Uniform Arrays
+  - 17.4.1 Binomial array
+  - 17.4.2 Dolph-Chebyshev array
+  - 17.4.3 Taylor distribution
+  - 17.4.4 Side-lobe level versus beamwidth trade-off
+- 17.5 Planar and Other Arrays
+  - 17.5.1 Planar arrays
+  - 17.5.2 Circular arrays
+  - 17.5.3 Conformal arrays
+  - 17.5.4 Mutual coupling in arrays
+- 17.6 Smart and Adaptive Antennas
+  - 17.6.1 Beamforming
+  - 17.6.2 Phased-array systems
+  - 17.6.3 MIMO antenna concepts
+- 17.7 Feed Networks and Applications
+  - 17.7.1 Corporate and series feeds
+  - 17.7.2 Phase shifters
+  - 17.7.3 Radar and communication arrays
+
+### [[18-Aperture-Microstrip-and-Special-Antennas|Chapter 18: Aperture, Microstrip, and Special Antennas]]
+
+- 18.1 Aperture Antenna Fundamentals
+  - 18.1.1 Huygens principle
+  - 18.1.2 Field equivalence principle
+  - 18.1.3 Radiation from an aperture
+  - 18.1.4 Rectangular and circular aperture patterns
+  - 18.1.5 Aperture efficiency
+- 18.2 Horn Antennas
+  - 18.2.1 E-plane, H-plane, and pyramidal horns
+  - 18.2.2 Conical horn
+  - 18.2.3 Gain and beamwidth of horns
+  - 18.2.4 Optimum horn design
+  - 18.2.5 Horn as a feed
+- 18.3 Reflector Antennas
+  - 18.3.1 Plane and corner reflectors
+  - 18.3.2 Parabolic reflector geometry
+  - 18.3.3 Prime-focus and Cassegrain feeds
+  - 18.3.4 Gain, beamwidth, and aperture efficiency
+  - 18.3.5 Spillover and blockage
+  - 18.3.6 Offset reflectors
+- 18.4 Lens Antennas
+  - 18.4.1 Dielectric lens antenna
+  - 18.4.2 Zoning of lenses
+  - 18.4.3 Luneburg lens (overview)
+- 18.5 Slot Antennas
+  - 18.5.1 Slot in a ground plane
+  - 18.5.2 Babinet's principle
+  - 18.5.3 Waveguide slot arrays
+- 18.6 Microstrip Patch Antennas
+  - 18.6.1 Structure and radiation mechanism
+  - 18.6.2 Rectangular patch: transmission-line model
+  - 18.6.3 Cavity model
+  - 18.6.4 Feeding techniques: probe, microstrip line, aperture, proximity
+  - 18.6.5 Resonant frequency and fringing
+  - 18.6.6 Bandwidth and efficiency
+  - 18.6.7 Circular patch and polarization control
+  - 18.6.8 Patch arrays
+- 18.7 Special Antennas
+  - 18.7.1 Dielectric resonator antennas
+  - 18.7.2 Printed and planar inverted-F antennas
+  - 18.7.3 Fractal and reconfigurable antennas (overview)
+  - 18.7.4 Antennas for mobile and satellite communication
+  - 18.7.5 Ultra-wideband antennas
+- 18.8 Antenna Measurements
+  - 18.8.1 Radiation pattern measurement
+  - 18.8.2 Gain measurement: comparison and absolute methods
+  - 18.8.3 Impedance and VSWR measurement
+  - 18.8.4 Antenna ranges and anechoic chambers
+  - 18.8.5 Near-field measurements
+
+### [[19-Radio-Wave-Propagation|Chapter 19: Radio Wave Propagation]]
+
+- 19.1 Propagation Fundamentals
+  - 19.1.1 Electromagnetic spectrum and bands
+  - 19.1.2 Modes of radio wave propagation
+  - 19.1.3 Free-space path loss
+- 19.2 Ground Wave Propagation
+  - 19.2.1 Surface wave and space wave
+  - 19.2.2 Attenuation and ground conductivity
+  - 19.2.3 Ground-wave range
+- 19.3 Space Wave Propagation
+  - 19.3.1 Line-of-sight propagation
+  - 19.3.2 Effect of the Earth's curvature
+  - 19.3.3 Radio horizon and effective Earth radius
+  - 19.3.4 Tropospheric refraction and ducting
+  - 19.3.5 Fading and multipath
+  - 19.3.6 Fresnel zones
+- 19.4 Sky Wave and Ionospheric Propagation
+  - 19.4.1 Structure of the ionosphere
+  - 19.4.2 Refractive index of the ionosphere
+  - 19.4.3 Critical frequency and maximum usable frequency
+  - 19.4.4 Skip distance
+  - 19.4.5 Virtual height
+  - 19.4.6 Ionospheric absorption and fading
+- 19.5 Satellite and Mobile Propagation
+  - 19.5.1 Earth-space links and rain attenuation
+  - 19.5.2 Atmospheric absorption
+  - 19.5.3 Mobile channel propagation models (overview)
+  - 19.5.4 Shadowing and multipath fading (overview)
+- 19.6 Radar Fundamentals (Electromagnetic View)
+  - 19.6.1 Radar principle
+  - 19.6.2 Radar range equation
+  - 19.6.3 Radar cross-section
+  - 19.6.4 Doppler effect in radar
+
+### [[20-Numerical-Methods-and-Special-Topics-in-Electromagnetics|Chapter 20: Numerical Methods and Special Topics in Electromagnetics]]
+
+- 20.1 Introduction to Computational Electromagnetics
+  - 20.1.1 Need for numerical methods
+  - 20.1.2 Classification of methods
+- 20.2 Finite Difference Methods
+  - 20.2.1 Finite-difference approximations
+  - 20.2.2 Finite-difference time-domain (FDTD) method
+  - 20.2.3 Yee grid and stability condition
+  - 20.2.4 Absorbing boundary conditions
+- 20.3 Method of Moments
+  - 20.3.1 Integral equation formulation
+  - 20.3.2 Basis and testing functions
+  - 20.3.3 Applications to wire antennas
+- 20.4 Finite Element Method
+  - 20.4.1 Variational formulation
+  - 20.4.2 Elements and shape functions
+  - 20.4.3 Assembly and solution
+- 20.5 Electromagnetic Compatibility
+  - 20.5.1 Sources and coupling of EMI
+  - 20.5.2 Shielding
+  - 20.5.3 Grounding and filtering
+  - 20.5.4 EMC standards (overview)
+- 20.6 Electromagnetic Radiation Hazards
+  - 20.6.1 Specific absorption rate
+  - 20.6.2 Exposure limits (overview)

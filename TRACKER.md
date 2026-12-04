@@ -6,14 +6,14 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 
 | Subject | Notes | Cheatsheet / Index | Figures (`assets/`) | Overall Status |
 |---|---|---|---|---|
-| Signals and Systems | 12 / 12 chapters | `CHEATSHEET.md`, `EC-Concepts.md` | 0 / 160 PNGs (see `FIGURES-CHECKLIST.md`) | Notes ready, figures pending |
+| Signals and Systems | 12 / 12 chapters | `CHEATSHEET.md`, `EC-Concepts.md` | 160 / 160 PNGs | Complete |
 | Analog Electronics | 24 / 24 chapters | `CHEATSHEET.md`, `INDEX.md` | 200 / 200 PNGs | Complete |
 | Digital Electronics | 19 / 19 chapters | `CHEATSHEET.md`, `INDEX.md` | 123 / 123 PNGs | Complete |
 | Electronic Devices and Circuits (EDC) | 18 / 18 chapters | `CHEATSHEET.md`, `INDEX.md` | 0 / 129 PNGs | Notes ready, figures pending |
 | Network Theory | 15 / 15 chapters | `CHEATSHEET.md`, `INDEX.md` | 164 / 164 PNGs | Complete |
+| Electromagnetics | 20 / 20 chapters | `CHEATSHEET.md`, `INDEX.md` | 0 / 173 PNGs | Notes ready, figures pending |
 | Communications | 0 | — | — | Planned |
 | Control Systems | 0 | — | — | Planned |
-| Electromagnetics | 0 | — | — | Planned |
 | Mathematics | 0 | — | — | Planned |
 
 ---
@@ -21,7 +21,7 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 ## Signals and Systems (`Signals and System/`)
 - [x] Chapters 01–12 Markdown notes
 - [x] `CHEATSHEET.md` and `EC-Concepts.md`
-- [ ] Generate and verify figures listed in `Signals and System/FIGURES-CHECKLIST.md`
+- [x] All 160 figures in `Signals and System/assets/` verified against `FIGURES-CHECKLIST.md`
 
 ## Analog Electronics (`Analog Electronics/`)
 - [x] Chapters 01–24 Markdown notes
@@ -43,8 +43,12 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 - [x] `INDEX.md` and `CHEATSHEET.md`
 - [x] All 164 figures in `Network Theory/assets/` verified against `FIGURES-CHECKLIST.md`
 
+## Electromagnetics (`Electromagnetics/`)
+- [x] Chapters 01–20 Markdown notes
+- [x] `CHEATSHEET.md` and `INDEX.md`
+- [ ] Add 173 PNG figures to `Electromagnetics/assets/` (see `FIGURES-CHECKLIST.md`)
+
 ## Upcoming Subjects
 - [ ] **Control Systems** (`Control Systems/`)
-- [ ] **Electromagnetics** (`Electromagnetics/`)
 - [ ] **Communications** (`Communications/`)
 - [ ] **Mathematics** (`Mathematics/`)
