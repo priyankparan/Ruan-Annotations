@@ -1,7 +1,7 @@
 ---
 subject: "Electromagnetics and Antenna Theory"
 topic: 15
-status: figures-pending
+status: complete
 tags:
   - ec
   - electromagnetics

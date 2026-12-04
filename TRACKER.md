@@ -11,7 +11,7 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 | Digital Electronics | 19 / 19 chapters | `CHEATSHEET.md`, `INDEX.md` | 123 / 123 PNGs | Complete |
 | Electronic Devices and Circuits (EDC) | 18 / 18 chapters | `CHEATSHEET.md`, `INDEX.md` | 0 / 129 PNGs | Notes ready, figures pending |
 | Network Theory | 15 / 15 chapters | `CHEATSHEET.md`, `INDEX.md` | 164 / 164 PNGs | Complete |
-| Electromagnetics | 20 / 20 chapters | `CHEATSHEET.md`, `INDEX.md` | 0 / 173 PNGs | Notes ready, figures pending |
+| Electromagnetics | 20 / 20 chapters | `CHEATSHEET.md`, `INDEX.md` | 173 / 173 PNGs | Complete |
 | Communications | 0 | — | — | Planned |
 | Control Systems | 0 | — | — | Planned |
 | Mathematics | 0 | — | — | Planned |
@@ -46,7 +46,7 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 ## Electromagnetics (`Electromagnetics/`)
 - [x] Chapters 01–20 Markdown notes
 - [x] `CHEATSHEET.md` and `INDEX.md`
-- [ ] Add 173 PNG figures to `Electromagnetics/assets/` (see `FIGURES-CHECKLIST.md`)
+- [x] All 173 figures in `Electromagnetics/assets/` verified against `FIGURES-CHECKLIST.md`
 
 ## Upcoming Subjects
 - [ ] **Control Systems** (`Control Systems/`)
