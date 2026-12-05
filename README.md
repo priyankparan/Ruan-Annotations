@@ -17,5 +17,5 @@ A personal Obsidian study vault for **Electronics and Communication (EC)** engin
 | **Network Theory** | `Network Theory/` | 15 | 164 PNGs | Notes & figures complete |
 | **Electromagnetics** | `Electromagnetics/` | 20 | 173 PNGs | Notes & figures complete |
 | **Communications** | `Communications/` | — | — | Planned |
-| **Control Systems** | `Control Systems/` | — | — | Planned |
+| **Control Systems** | `Control Systems/` | 14 | 73 PNGs | Notes & figures complete |
 | **Mathematics** | `Mathematics/` | — | — | Planned |
