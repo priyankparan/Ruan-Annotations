@@ -153,9 +153,9 @@ $$X(z)\Big|_{z = e^{j\omega}} = X(e^{j\omega}) = \sum_{n=-\infty}^{\infty} x[n]\
 > [!important] Key Fact
 > The DTFT of $x[n]$ exists (in the absolute summability sense) **if and only if the unit circle $|z| = 1$ lies inside the ROC** of $X(z)$.
 
-- **Example 1:** $x[n] = (0.5)^n u[n]$ has $X(z) = \frac{1}{1 - 0.5z^{-1}}$ with ROC $|z| > 0.5$. Since $|z| = 1$ is inside $|z| > 0.5$, its DTFT exists and equals $X(e^{j\omega}) = \frac{1}{1 - 0.5e^{-j\omega}}$.
-- **Example 2:** $x[n] = 2^n u[n]$ has $X(z) = \frac{1}{1 - 2z^{-1}}$ with ROC $|z| > 2$. Since $|z| = 1$ is *outside* the ROC, its DTFT does **not** exist.
-- **Boundary Case ($u[n]$):** $X(z) = \frac{1}{1 - z^{-1}}$ has ROC $|z| > 1$. The pole at $z = 1$ lies right *on* the unit circle, so the unit circle is on the boundary of (not inside) the ROC. Consequently, the DTFT of $u[n]$ does not converge in the ordinary sense and requires Dirac delta impulses ($\frac{1}{1 - e^{-j\omega}} + \pi\delta(\omega)$ for $|\omega| \le \pi$).
+- **Unit circle strictly inside ROC ($|a| < 1$):** For causal $x[n] = a^n u[n]$ ($|a| < 1$), $X(z) = \frac{1}{1 - a z^{-1}}$ with ROC $|z| > |a|$ contains $|z| = 1$, so its DTFT exists directly as $X(e^{j\omega}) = \frac{1}{1 - a e^{-j\omega}}$.
+- **Unit circle outside ROC ($|a| > 1$):** For causal $x[n] = a^n u[n]$ ($|a| > 1$), the ROC $|z| > |a|$ excludes $|z| = 1$, so its DTFT does **not** exist.
+- **Boundary Case ($u[n]$, $a = 1$):** $X(z) = \frac{1}{1 - z^{-1}}$ has ROC $|z| > 1$. The pole at $z = 1$ lies right *on* the unit circle, so the unit circle is on the boundary of (not inside) the ROC. Consequently, the DTFT of $u[n]$ does not converge in the ordinary sense and requires Dirac delta impulses ($\frac{1}{1 - e^{-j\omega}} + \pi\delta(\omega)$ for $|\omega| \le \pi$).
 
 ![Figure 10.2](./assets/Figure-10.2.png)
 > *Figure 10.2: The complex z-plane showing the unit circle |z| = 1 (z = e^{jω}) with key frequency points ω = 0 (z = 1), ω = π/2 (z = j), ω = ±π (z = −1), and ω = −π/2 (z = −j), lying inside an annular Region of Convergence r_1 < |z| < r_2 (r_1 < 1 < r_2).*
@@ -405,7 +405,7 @@ This gives three distinct cases:
 
 
 ![Figure 10.9](./assets/Figure-10.9.png)
-> *Figure 10.9: Z-plane Regions of Convergence (ROC) for finite-duration right-sided ($z \\neq 0$), left-sided ($z \\neq \\infty$), and two-sided ($0 < |z| < \\infty$) sequences.*
+> *Figure 10.9: Z-plane Regions of Convergence (ROC) for finite-duration right-sided ($z \neq 0$), left-sided ($z \neq \infty$), and two-sided ($0 < |z| < \infty$) sequences.*
 
 ## 10.5 Properties of ROC
 
@@ -740,7 +740,7 @@ where the interchange of limit and sum is valid precisely when $(1 - z^{-1}) X(z
 
 
 ![Figure 10.10](./assets/Figure-10.10.png)
-> *Figure 10.10: Z-transform scaling property ($a^n x[n] \\leftrightarrow X(z/a)$) showing radial pole-zero scaling and angular rotation in the $z$-plane.*
+> *Figure 10.10: Z-transform scaling property ($a^n x[n] \leftrightarrow X(z/a)$) showing radial pole-zero scaling and angular rotation in the $z$-plane.*
 
 ## 10.7 Inverse Z-Transform
 

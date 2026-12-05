@@ -1,7 +1,7 @@
 ---
 subject: "Solid State Electronic Devices"
 topic: 10
-status: figures-pending
+status: complete
 tags:
   - ec
   - solid-state-electronic-devices
@@ -342,7 +342,7 @@ Because $Q_f > 0$ and $n^+$ polysilicon gates naturally shift $V_T$ negatively, 
 
 
 ![Figure 10.6](./assets/Figure-10.6.png)
-> *Figure 10.6: MOSFET threshold voltage $V_T$ energy-band diagram decomposing flat-band work-function difference $\\Phi_{ms}$, oxide charge $Q_f/C_{ox}$, surface potential $2\\phi_F$, and depletion charge $Q_d/C_{ox}$.*
+> *Figure 10.6: MOSFET threshold voltage $V_T$ energy-band diagram decomposing flat-band work-function difference $\Phi_{ms}$, oxide charge $Q_f/C_{ox}$, surface potential $2\phi_F$, and depletion charge $Q_d/C_{ox}$.*
 
 ## 10.6 Oxide Reliability and Characterization
 

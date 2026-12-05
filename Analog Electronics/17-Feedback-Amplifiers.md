@@ -56,7 +56,7 @@ mindmap
 
 
 ![Figure 17.7](./assets/Figure-17.7.png)
-> *Figure 17.7: Canonical single-loop negative feedback block diagram showing forward amplifier $A$, feedback network $\\beta$, summing junction, and loop gain $T = A\\beta$.*
+> *Figure 17.7: Canonical single-loop negative feedback block diagram showing forward amplifier $A$, feedback network $\beta$, summing junction, and loop gain $T = A\beta$.*
 
 ## 17.2 General Feedback Equation: $A_f = \frac{A}{1 + A\beta}$
 
@@ -271,7 +271,7 @@ If at some frequency $\omega_{180}$, the additional high-frequency phase lag rea
 
 
 ![Figure 17.6](./assets/Figure-17.6.png)
-> *Figure 17.6: Bode magnitude and phase plots of open-loop gain $A(j\\omega)$ and loop gain $A\\beta(j\\omega)$ illustrating Gain Margin (GM) and Phase Margin (PM).*
+> *Figure 17.6: Bode magnitude and phase plots of open-loop gain $A(j\omega)$ and loop gain $A\beta(j\omega)$ illustrating Gain Margin (GM) and Phase Margin (PM).*
 
 ## 17.10 Phase Margin and Gain Margin Definitions and Design for Stability
 

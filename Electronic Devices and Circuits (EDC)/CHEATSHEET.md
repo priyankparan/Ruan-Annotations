@@ -66,7 +66,7 @@ tags:
   $$V_{\text{bi}} = V_T \ln\left(\frac{N_a N_d}{n_i^2}\right), \qquad W(V_A) = \sqrt{\frac{2\varepsilon_s(V_{\text{bi}} - V_A)}{q}\left(\frac{1}{N_a} + \frac{1}{N_d}\right)}, \qquad |\mathcal{E}_{\max}| = \frac{2(V_{\text{bi}} - V_A)}{W}$$
   $$I = I_0\left(e^{qV_A / \eta k_B T} - 1\right), \qquad I_0 = q A n_i^2 \left(\frac{D_p}{L_p N_d} + \frac{D_n}{L_n N_a}\right), \qquad r_d = \frac{\eta V_T}{I_D}$$
 * **Junction Capacitances & Charge Control:**
-  $$C_j(V_A) = \frac{\varepsilon_s A}{W(V_A)} = \frac{C_{j0}}{(1 - V_A/V_{\text{bi}})^m}, \qquad C_d = \tau_T g_d = \frac{\tau_T I_D}{\eta V_T}, \qquad i_D(t) = \frac{Q_p(t)}{\tau_p} + \frac{dQ_p}{dt}$$
+  $$C_j(V_A) = \frac{\varepsilon_s A}{W(V_A)} = \frac{C_{j0}}{(1 - V_A/V_{\text{bi}})^m}, \qquad C_d = \frac{1}{2}\tau_p g_d = \frac{\tau_p I_D}{2\eta V_T} \;\;(\text{long diode; } \tau_T g_d \text{ with SPICE } \tau_T = \tau_p/2), \qquad i_D(t) = \frac{Q_p(t)}{\tau_p} + \frac{dQ_p}{dt}$$
 * **Schottky Barrier & Heterojunctions:**
   $$q\Phi_{Bn} = q(\Phi_m - \chi), \qquad I = A A^* T^2 \exp\left(-\frac{q\Phi_{Bn}}{k_B T}\right)\left(e^{qV_A / \eta k_B T} - 1\right), \qquad \Delta E_c = q(\chi_1 - \chi_2),\quad \Delta E_g = \Delta E_c + \Delta E_v$$
 * **Photodiodes, Solar Cells & Lasers:**

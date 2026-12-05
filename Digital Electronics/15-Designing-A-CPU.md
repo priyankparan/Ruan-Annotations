@@ -323,13 +323,15 @@ A **control hazard (branch hazard)** arises because the next `PC` after a condit
 
 An **exception** (arithmetic overflow, illegal instruction, page fault) or **interrupt** must preserve **precise exception semantics**: all instructions *before* the faulting instruction must complete normally, and the faulting instruction plus all subsequent speculative instructions in earlier pipeline stages must be cleanly **flushed** without modifying architectural state (`RF` or `DMEM`). Hardware saves the faulting `PC` into an **Exception Program Counter (`EPC` / `mepc`)**, records the reason in a **`Cause` (`mcause`)** register, and redirects `PC` to the OS trap handler vector.
 
-### 15.5.7 Pipeline performance and diagrams
+### 15.5.7 Pipeline performance
 
 Accounting for pipeline stalls from load-use hazards and branch mispredictions:
 
 $$
 \text{CPI}_{\text{pipe}} = 1.0 + \text{Stall Cycles per Instruction}
 $$
+
+### 15.5.8 Pipeline diagrams
 
 Pipeline execution is visualized using **Multi-Cycle Pipeline Diagrams** (clock cycles along the horizontal axis, instructions listed vertically showing `IF | ID | EX | MEM | WB` progression, stalls as `---` or `NOP` bubbles, and forwarding arrows from `EX/MEM` or `MEM/WB` to `EX`).
 

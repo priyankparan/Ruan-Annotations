@@ -43,9 +43,9 @@ tags:
 
 | Topology | $A_v$ | $R_{\text{in}}$ | $R_{\text{out}}$ | Phase |
 |---|---|---|---|---|
-| **CE (bypassed $R_E$)** | $-g_m (R_C \parallel R_L)$ | $r_\pi$ | $R_C \parallel r_o$ | $180^\circ$ |
-| **CE (unbypassed $R_E$)** | $\approx -\frac{R_C \parallel R_L}{r_e + R_E}$ | $r_\pi + (\beta+1)R_E$ | $\approx R_C$ | $180^\circ$ |
-| **CC (Emitter Follower)** | $\approx \frac{R_E \parallel R_L}{r_e + (R_E \parallel R_L)} \approx 1$ | $r_\pi + (\beta+1)(R_E \parallel R_L)$ | $r_e + \frac{R_{\text{sig}} \parallel R_B}{\beta+1}$ | $0^\circ$ |
+| **CE (bypassed $R_E$)** | $-g_m (R_C \parallel R_L)$ | $R_B \parallel r_\pi$ | $R_C \parallel r_o$ | $180^\circ$ |
+| **CE (unbypassed $R_E$)** | $\approx -\frac{R_C \parallel R_L}{r_e + R_E}$ | $R_B \parallel [r_\pi + (\beta+1)R_E]$ | $\approx R_C$ | $180^\circ$ |
+| **CC (Emitter Follower)** | $\approx \frac{R_E \parallel R_L}{r_e + (R_E \parallel R_L)} \approx 1$ | $R_B \parallel [r_\pi + (\beta+1)(R_E \parallel R_L)]$ | $R_E \parallel \left(r_e + \frac{R_{\text{sig}} \parallel R_B}{\beta+1}\right)$ | $0^\circ$ |
 | **CB** | $+g_m (R_C \parallel R_L)$ | $r_e \parallel R_E$ | $R_C \parallel r_o$ | $0^\circ$ |
 | **CS (bypassed $R_S$)** | $-g_m (R_D \parallel R_L \parallel r_o)$ | $R_G$ | $R_D \parallel r_o$ | $180^\circ$ |
 | **CD (Source Follower)** | $\frac{g_m(R_S \parallel R_L)}{1 + g_m(R_S \parallel R_L)}$ | $R_G$ | $\frac{1}{g_m} \parallel R_S$ | $0^\circ$ |

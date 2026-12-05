@@ -76,7 +76,7 @@ When negative feedback is connected from the output $v_o$ back to the **invertin
 
 
 ![Figure 23.9](./assets/Figure-23.9.png)
-> *Figure 23.9: Ideal op-amp virtual short ($v_+ \\approx v_-$) and virtual ground ($v_- = 0$) nodal analysis in inverting and non-inverting configurations.*
+> *Figure 23.9: Ideal op-amp virtual short ($v_+ \approx v_-$) and virtual ground ($v_- = 0$) nodal analysis in inverting and non-inverting configurations.*
 
 ## 23.3 Inverting Amplifier: Gain, Input Impedance, Output Impedance
 
@@ -276,6 +276,65 @@ $$A_{OL}(jf) = \frac{A_0}{1 + j\left(\frac{f}{f_b}\right)}$$
 * **Full-Power Bandwidth ($f_{\text{FP}}$):** For a large sinusoidal output $v_o(t) = V_p \sin(2\pi f t)$, the maximum slope occurs at the zero crossings and equals $\left.\frac{dv_o}{dt}\right\vert_{\max} = 2\pi f V_p$. To avoid **slew-rate distortion** (triangular clipping of the sine wave), this maximum slope must not exceed $\text{SR}$:
   $$2\pi f V_p \le \text{SR} \implies f_{\text{FP}} = \frac{\text{SR}}{2\pi V_p}$$
   **Key Fact:** Even if a signal frequency is well below the small-signal bandwidth $f_{Hf}$, exceeding $f_{\text{FP}}$ at large output amplitude $V_p$ causes severe nonlinear slew-rate distortion.
+
+## 23.11 Active Butterworth Filters (1st- and 2nd-Order LPF, HPF, BPF, and BRF)
+
+Passive $RLC$ filters suffer from bulky inductors at audio/low frequencies, insertion loss, and load-impedance interaction. **Active filters** combine op-amps with precision resistors and capacitors to provide **passband voltage gain**, **high input impedance**, **low output impedance** (allowing non-interacting stage cascading), and exact pole placement.
+
+A **Butterworth filter** of order $n$ is defined by a **maximally flat passband magnitude response** (all first $2n - 1$ derivatives of $|H(j\omega)|^2$ vanish at $\omega = 0$):
+
+$$|H(j\omega)| = \frac{A_F}{\sqrt{1 + \left(\frac{\omega}{\omega_c}\right)^{2n}}} = \frac{A_F}{\sqrt{1 + \left(\frac{f}{f_c}\right)^{2n}}}$$
+
+where $A_F$ is the passband gain and $f_c = \omega_c/(2\pi)$ is the $-3\text{ dB}$ cutoff frequency. Beyond $f_c$, the stopband rolls off asymptotically at **$-20n\text{ dB/decade}$** ($-6n\text{ dB/octave}$).
+
+### 1. First-Order Butterworth Low-Pass (LPF) and High-Pass (HPF) Filters
+
+A single $RC$ network buffered by a non-inverting amplifier of passband gain $A_F = 1 + \frac{R_f}{R_1}$ realizes a first-order filter with roll-off $-20\text{ dB/decade}$:
+
+* **First-Order Active LPF:** Series $R$ followed by shunt $C$ to ground at $v_+$:
+  $$H_{\text{LP}}(s) = \frac{A_F}{1 + sRC} = \frac{A_F}{1 + j(f/f_c)}, \qquad f_c = \frac{1}{2\pi RC}$$
+* **First-Order Active HPF:** Series $C$ followed by shunt $R$ to ground at $v_+$:
+  $$H_{\text{HP}}(s) = \frac{A_F (sRC)}{1 + sRC} = \frac{A_F \cdot j(f/f_c)}{1 + j(f/f_c)}, \qquad f_c = \frac{1}{2\pi RC}$$
+
+### 2. Second-Order Sallen-Key Butterworth LPF and HPF ($-40\text{ dB/decade}$)
+
+A **Sallen-Key (Voltage-Controlled Voltage Source, VCVS)** topology uses a single non-inverting op-amp stage with gain $A_F = 1 + \frac{R_f}{R_1}$ and two equal-component $RC$ sections ($R_a = R_b = R$, $C_a = C_b = C$) to realize complex-conjugate poles without inductors:
+
+* **Standard Second-Order Low-Pass Transfer Function:**
+  $$H_{\text{LP}}(s) = \frac{A_F \, \omega_c^2}{s^2 + \alpha \omega_c s + \omega_c^2} = \frac{A_F \, \omega_c^2}{s^2 + \left(\frac{\omega_c}{Q}\right) s + \omega_c^2}$$
+  For equal components ($R_a = R_b = R$, $C_a = C_b = C$), nodal analysis yields:
+  $$\omega_c = \frac{1}{RC}, \qquad f_c = \frac{1}{2\pi RC}, \qquad \alpha = \frac{1}{Q} = 3 - A_F$$
+* **Butterworth Maximally Flat Condition:** Setting the damping factor $\alpha = \sqrt{2} \approx 1.414$ (quality factor $Q = 1/\sqrt{2} \approx 0.707$, damping ratio $\zeta = 1/\sqrt{2}$) places both poles at $\pm 45^\circ$ from the negative real axis and fixes the required passband gain:
+  $$A_F = 3 - \alpha = 3 - \sqrt{2} \approx 1.586 \implies \frac{R_f}{R_1} = 0.586$$
+* **Second-Order Sallen-Key HPF:** Interchanging the resistors and capacitors ($R \leftrightarrow C$) converts the LPF directly into a second-order HPF with identical cutoff frequency $f_c = \frac{1}{2\pi RC}$ and identical Butterworth gain condition $A_F = 1.586$:
+  $$H_{\text{HP}}(s) = \frac{A_F \, s^2}{s^2 + \alpha \omega_c s + \omega_c^2}$$
+
+> [!warning] Common Pitfall
+> In an equal-component Sallen-Key stage, $\alpha = 3 - A_F$. If $A_F > 1.586$, the filter develops passband peaking (Chebyshev-like underdamped response); if $A_F \ge 3$, $\alpha \le 0$ and the poles cross into the right-half $s$-plane, causing the filter to break into **self-sustained oscillation**.
+
+### 3. Active Band-Pass Filter (BPF)
+
+* **Wide-Band BPF ($Q < 10$):** Formed by cascading an active HPF (lower cutoff $f_L$) with an active LPF (upper cutoff $f_H > f_L$). Because the op-amps buffer each section, the overall transfer function is simply the product $H_{\text{BP}}(s) = H_{\text{HP}}(s) H_{\text{LP}}(s)$:
+  $$f_0 = \sqrt{f_L f_H}, \qquad \text{BW} = f_H - f_L, \qquad Q = \frac{f_0}{\text{BW}}$$
+* **Narrow-Band BPF ($Q \ge 10$, Multiple-Feedback Topology):** Uses a single inverting op-amp with two capacitors and three resistors ($R_1, R_2, R_3, C_1 = C_2 = C$) to realize the canonical second-order band-pass response:
+  $$H_{\text{BP}}(s) = \frac{-A_0 (\omega_0 / Q) s}{s^2 + (\omega_0 / Q) s + \omega_0^2}$$
+  with center frequency $\omega_0 = \frac{1}{C}\sqrt{\frac{1}{R_3 (R_1 \parallel R_2)}}$, quality factor $Q = \frac{\omega_0 R_3 C}{2}$, and center-frequency gain $A_0 = \frac{R_3}{2 R_1}$.
+
+### 4. Active Band-Reject / Notch Filter (BRF)
+
+* **Wide-Band BRF:** Summing the outputs of a parallel LPF ($f_L$) and HPF ($f_H > f_L$) via an op-amp summing amplifier rejects the band $[f_L, f_H]$.
+* **Narrow-Band Active Twin-T Notch Filter:** A passive symmetric twin-T network ($R, R, R/2$ and $C, C, 2C$) produces a transmission zero at $f_0 = \frac{1}{2\pi RC}$ but has a poor quality factor ($Q = 0.25$). Bootstrapping the twin-T ground node with a fraction $k$ of the buffered output via a voltage follower sharpens the notch dramatically:
+  $$H_{\text{BR}}(s) = \frac{s^2 + \omega_0^2}{s^2 + 4(1 - k)\omega_0 s + \omega_0^2}, \qquad Q = \frac{1}{4(1 - k)}$$
+  As $k \to 1^-$, $Q$ increases arbitrarily to create a razor-sharp notch (e.g., rejecting $50/60\text{ Hz}$ mains hum).
+
+### 5. Summary of Active Butterworth Filter Design Parameters
+
+| Order $n$ | Asymptotic Roll-Off | Normalized Butterworth Denominator $B_n(s/\omega_c)$ | Stage Realization |
+| :---: | :---: | :--- | :--- |
+| $1$ | $-20\text{ dB/dec}$ | $s_n + 1$ | Single 1st-order $RC$ + non-inverting buffer |
+| $2$ | $-40\text{ dB/dec}$ | $s_n^2 + 1.414 s_n + 1$ | One Sallen-Key stage ($A_F = 1.586$) |
+| $3$ | $-60\text{ dB/dec}$ | $(s_n + 1)(s_n^2 + s_n + 1)$ | 1st-order stage + Sallen-Key stage ($A_F = 2.000$) |
+| $4$ | $-80\text{ dB/dec}$ | $(s_n^2 + 0.765 s_n + 1)(s_n^2 + 1.848 s_n + 1)$ | Two cascaded Sallen-Key stages ($A_{F1} = 2.235,\; A_{F2} = 1.152$) |
 
 ---
 

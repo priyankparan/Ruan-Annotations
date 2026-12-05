@@ -236,7 +236,7 @@ A **PIN diode** consists of a wide, lightly doped **intrinsic ($I$)** semiconduc
 
 
 ![Figure 2.8](./assets/Figure-2.8.png)
-> *Figure 2.8: Comparison of forward $I$-$V$ turn-on curves for Germanium ($0.3\\text{ V}$), Schottky ($0.25\\text{ V}$), Silicon ($0.7\\text{ V}$), and LED ($1.8\\text{–}3.3\\text{ V}$) diodes.*
+> *Figure 2.8: Comparison of forward $I$-$V$ turn-on curves for Germanium ($0.3\text{ V}$), Schottky ($0.25\text{ V}$), Silicon ($0.7\text{ V}$), and LED ($1.8\text{–}3.3\text{ V}$) diodes.*
 
 ## 2.9 Selection of a Diode by Application
 

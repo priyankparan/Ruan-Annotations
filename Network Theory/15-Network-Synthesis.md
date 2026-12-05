@@ -113,7 +113,7 @@ Since the denominator $|D(j\omega)|^2 \ge 0$ everywhere, Condition 3 reduces to 
 
 
 ![Figure 15.10](./assets/Figure-15.10.png)
-> *Figure 15.10: Hurwitz polynomial $s$-plane root distribution showing strict LHP roots versus simple $j\\omega$-axis roots tested via continued-fraction quotient positivity.*
+> *Figure 15.10: Hurwitz polynomial $s$-plane root distribution showing strict LHP roots versus simple $j\omega$-axis roots tested via continued-fraction quotient positivity.*
 
 ### 15.2.6 Even and odd parts of a polynomial
 
@@ -171,7 +171,7 @@ Every $LC$ function can be realized in **four canonical forms** (using the minim
 
 
 ![Figure 15.7](./assets/Figure-15.7.png)
-> *Figure 15.7: Pole-zero interlacing patterns and reactance/impedance curves for $LC$ ($j\\omega$-axis poles/zeros) versus $RC$ and $RL$ (negative real $\\sigma$-axis poles/zeros) driving-point functions.*
+> *Figure 15.7: Pole-zero interlacing patterns and reactance/impedance curves for $LC$ ($j\omega$-axis poles/zeros) versus $RC$ and $RL$ (negative real $\sigma$-axis poles/zeros) driving-point functions.*
 
 ### 15.4.2 Foster I form
 
@@ -350,7 +350,7 @@ To realize a finite $j\omega$-axis transmission zero at $s = \pm j\omega_z$ insi
 
 
 ![Figure 15.6](./assets/Figure-15.6.png)
-> *Figure 15.6: Zero-producing ladder sections (parallel $L\\text{-}C$ tank in series arm and series $L\\text{-}C$ trap in shunt arm) realizing finite transmission zeros.*
+> *Figure 15.6: Zero-producing ladder sections (parallel $L\text{-}C$ tank in series arm and series $L\text{-}C$ trap in shunt arm) realizing finite transmission zeros.*
 
 ### 15.8.4 Darlington synthesis (overview)
 

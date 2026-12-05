@@ -254,7 +254,7 @@ The **Sziklai pair** (also called the **complementary Darlington** or **compound
 
 
 ![Figure 15.7](./assets/Figure-15.7.png)
-> *Figure 15.7: Sziklai pair (complementary compound PNP-NPN) transistor connection and its equivalent single high-$\\beta$ transistor representation.*
+> *Figure 15.7: Sziklai pair (complementary compound PNP-NPN) transistor connection and its equivalent single high-$\beta$ transistor representation.*
 
 ## 15.11 Comparison of Coupling Methods
 

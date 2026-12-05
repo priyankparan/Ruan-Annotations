@@ -236,7 +236,7 @@ $$\frac{1}{f_c} \ll R_L C \ll \frac{1}{f_m}$$
 
 
 ![Figure 8.6](./assets/Figure-8.6.png)
-> *Figure 8.6: Diode AM envelope detector circuit ($D + R_L \\parallel C$) showing modulated RF carrier input and demodulated baseband envelope output.*
+> *Figure 8.6: Diode AM envelope detector circuit ($D + R_L \parallel C$) showing modulated RF carrier input and demodulated baseband envelope output.*
 
 ## 8.12 Diode as a Temperature Sensor
 
@@ -257,7 +257,7 @@ $$\alpha_T = \frac{dV_D}{dT} \approx -2.0\text{ mV}/^\circ\text{C} \quad (\text{
 ---
 
 ![Figure 8.8](./assets/Figure-8.8.png)
-> *Figure 8.8: Linear temperature dependence of forward diode voltage ($dV_D/dT \\approx -2\\text{ mV}/^\\circ\\text{C}$) at constant bias current for temperature sensing.*
+> *Figure 8.8: Linear temperature dependence of forward diode voltage ($dV_D/dT \approx -2\text{ mV}/^\circ\text{C}$) at constant bias current for temperature sensing.*
 
 
 [[INDEX|← Syllabus]] | [[07-Zener-Diode-Circuits|← Previous]] | [[09-BJT-Device-Operation-and-Models|Next →]] | [[CHEATSHEET|Cheat Sheet]]

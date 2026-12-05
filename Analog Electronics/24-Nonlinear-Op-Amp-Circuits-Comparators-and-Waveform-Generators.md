@@ -64,7 +64,7 @@ If the input signal $v_{\text{in}}(t)$ changes slowly near $V_{\text{ref}}$ and 
 
 
 ![Figure 24.12](./assets/Figure-24.12.png)
-> *Figure 24.12: Open-loop op-amp comparator intuition showing output snapping cleanly to $+V_{\\text{sat}}$ when $V_+ > V_-$ and $-V_{\\text{sat}}$ when $V_+ < V_-$.*
+> *Figure 24.12: Open-loop op-amp comparator intuition showing output snapping cleanly to $+V_{\text{sat}}$ when $V_+ > V_-$ and $-V_{\text{sat}}$ when $V_+ < V_-$.*
 
 ## 24.2 Schmitt Trigger (Regenerative Comparator): Inverting and Non-Inverting Configurations
 
@@ -237,7 +237,7 @@ The circuit combines an **inverting Schmitt trigger** (positive feedback divider
 
 A **monostable multivibrator (one-shot)** has **one stable state** ($v_o = +V_{\text{sat}}$) and **one quasi-stable state** ($v_o = -V_{\text{sat}}$). Upon receiving an external negative trigger pulse, it switches to $-V_{\text{sat}}$ for a precisely controlled pulse duration $T_p$ before automatically returning to $+V_{\text{sat}}$.
 
-1. **Circuit Modification:** Built from the astable multivibrator by connecting a **clamping diode** $D_1$ across capacitor $C$ (anode to ground, cathode to $v_-$) and applying a differentiated negative trigger pulse via capacitor $C_t$ to $v_+$.
+1. **Circuit Modification:** Built from the astable multivibrator by connecting a **clamping diode** $D_1$ across capacitor $C$ (anode to $v_-$, cathode to ground) and applying a differentiated negative trigger pulse via capacitor $C_t$ to $v_+$.
 
 2. **Stable State:** With $v_o = +V_{\text{sat}}$, $C$ charges until $D_1$ turns ON and clamps $v_C = +V_\gamma \approx +0.7\text{ V}$. Since $v_+ = +\beta V_{\text{sat}} > V_\gamma$, the circuit remains indefinitely in $+V_{\text{sat}}$.
 
@@ -356,7 +356,7 @@ $$
 
 
 ![Figure 24.11](./assets/Figure-24.11.png)
-> *Figure 24.11: Precision op-amp peak detector and precision active diode clamper eliminating the $0.7\\text{ V}$ diode drop error.*
+> *Figure 24.11: Precision op-amp peak detector and precision active diode clamper eliminating the $0.7\text{ V}$ diode drop error.*
 
 ## 24.10 Logarithmic and Antilogarithmic Amplifiers
 
@@ -381,11 +381,11 @@ By exploiting the exact exponential $I\text{-}V$ law of a Silicon PN junction or
 
 ### 2. Antilogarithmic (Exponential) Amplifier (Figure 24.6b)
 
-* **Circuit:** Swapping the positions of the BJT and resistor places $Q_1$ in the input path ($v_{\text{in}}$ applied to emitter, base grounded, collector at virtual ground $v_- = 0\text{ V} \implies V_{BE} = -v_{\text{in}}$) and feedback resistor $R_f$ in the feedback loop:
+* **Circuit:** Swapping the positions of the BJT and resistor places $Q_1$ in the input path ($v_{\text{in}} < 0$ applied to the emitter, base grounded, collector at virtual ground $v_- = 0\text{ V} \implies V_{BE} = -v_{\text{in}} > 0$) and feedback resistor $R_f$ in the feedback loop. Because collector current $I_C$ flows into the NPN collector from node $v_-$, KCL at virtual ground requires $R_f$ to source $I_C$ from the output node $v_o$, giving a positive exponential output:
   
 
   $$
-  v_o = -I_C R_f = -I_S R_f e^{-v_{\text{in}} / V_T}
+  v_o = +I_C R_f = +I_S R_f e^{-v_{\text{in}} / V_T} \quad (v_{\text{in}} < 0)
   $$
 
 ## 24.11 555 Timer IC: Internal Block Diagram, Astable and Monostable Modes
@@ -461,6 +461,104 @@ The **555 Timer IC** is a mixed-signal monolithic precision timing circuit capab
 
   
   *(Note: In the standard circuit,* $D$ *is always strictly greater than* $50\%$*; placing a bypass diode in parallel with* $R_B$ *allows charging through* $R_A$ *alone and discharging through* $R_B$ *alone, enabling* $D \le 50\%$*.)*
+
+## 24.12 Analog Multiplier and Its Applications
+
+An **analog multiplier** produces an output voltage proportional to the instantaneous product of two analog input voltages $v_x$ and $v_y$:
+
+$$v_o = K \, v_x v_y = \frac{v_x v_y}{V_{\text{ref}}}$$
+
+where $K = 1/V_{\text{ref}}$ is the scale factor (typically $K = 0.1\text{ V}^{-1}$, corresponding to $V_{\text{ref}} = 10\text{ V}$).
+
+### 1. Realization Principles and Quadrants
+
+* **Log-Antilog Multiplier (One-Quadrant):** Sums the outputs of two logarithmic amplifiers ($\ln v_x + \ln v_y = \ln(v_x v_y)$) and passes the sum through an antilogarithmic amplifier. Restricted to unipolar inputs ($v_x > 0, v_y > 0$).
+* **Variable-Transconductance (Gilbert Cell) Multiplier (Four-Quadrant):** Uses a cross-coupled differential BJT pair whose tail current is linearly modulated by $v_y$ while $v_x$ drives the differential bases (with pre-distortion diodes to linearize the $\tanh$ transfer function). Operates across all four polarity quadrants of $(v_x, v_y)$ with wide bandwidth (e.g., AD633, MPY634).
+
+### 2. Key Signal-Processing Applications
+
+1. **Squaring and Frequency Doubling:** Tying both inputs together ($v_x = v_y = v_{\text{in}}$) yields $v_o = K v_{\text{in}}^2$. For a sinusoidal input $v_{\text{in}}(t) = V_m \cos(\omega t)$:
+   $$v_o(t) = K V_m^2 \cos^2(\omega t) = \frac{K V_m^2}{2}\bigl[1 + \cos(2\omega t)\bigr]$$
+   Removing the DC term with a coupling capacitor yields a pure second-harmonic sinusoid at $2\omega$.
+2. **Analog Division:** Placing a multiplier in the negative-feedback path of an op-amp (with $v_z$ applied through $R$ to $v_-$, multiplier output $K v_x v_o$ fed back through $R$ to $v_-$, and $v_+ = 0\text{ V}$) forces $v_z + K v_x v_o = 0$:
+   $$v_o = -\frac{v_z}{K v_x} \qquad (v_x > 0 \text{ to maintain negative feedback})$$
+3. **Square-Root Extraction:** Connecting a squarer ($v_x = v_y = v_o$) in the negative-feedback path of an inverting op-amp (with a blocking diode to prevent latch-up to the wrong polarity) forces $v_z + K v_o^2 = 0$:
+   $$v_o = -\sqrt{\frac{-v_z}{K}} \qquad (v_z < 0)$$
+4. **Phase Detection and AM Modulation:** Multiplying two equal-frequency sinusoids $V_1 \cos(\omega t)$ and $V_2 \cos(\omega t + \phi)$ yields a DC component $\frac{K V_1 V_2}{2}\cos\phi$ proportional to phase error after low-pass filtering; multiplying a baseband message $m(t)$ by a carrier $\cos(\omega_c t)$ produces DSB-SC amplitude modulation.
+
+## 24.13 Phase-Locked Loop (PLL 565 IC)
+
+A **Phase-Locked Loop (PLL)** is a negative-feedback closed-loop control system that synchronizes the frequency and phase of an internal **Voltage-Controlled Oscillator (VCO)** to an incoming reference signal $v_i(t)$.
+
+### 1. Functional Block Diagram
+
+A monolithic PLL (such as the classic **NE/LM565**) consists of three cascaded blocks in a feedback loop:
+
+1. **Phase Detector (PD):** Compares the input frequency/phase $f_i$ against the VCO output $f_o$ (typically via an analog multiplier or balanced switching mixer), generating an error voltage containing a low-frequency phase-difference term and a high-frequency sum component ($f_i + f_o$).
+2. **Low-Pass Filter (LPF):** Suppresses the high-frequency ripple and noise, passing only the slowly varying DC **control voltage** $v_c(t)$ to the VCO. The LPF bandwidth directly governs dynamic capture behavior and noise rejection.
+3. **Voltage-Controlled Oscillator (VCO):** Oscillates at an instantaneous frequency $f_o = f_{\text{free}} + K_v v_c$, shifting its frequency until $f_o = f_i$ with a small steady-state phase offset.
+
+### 2. Operating States, Free-Running Frequency, Lock Range, and Capture Range
+
+A PLL operates in three regimes: **free-running** (no input or input far outside range), **capture** (acquiring lock), and **phase-locked** (tracking $f_i = f_o$). For the **565 PLL IC** powered by dual supplies $\pm V_S$ (total supply span $V = (+V_S) - (-V_S)$) with external timing components $R_1, C_1$ and loop filter capacitor $C_2$ (with internal $R_2 = 3.6\text{ k}\Omega$):
+
+* **Free-Running VCO Frequency ($f_{\text{out}}$):**
+  $$f_{\text{out}} \approx \frac{1.2}{4 R_1 C_1} = \frac{0.3}{R_1 C_1}$$
+* **Lock Range ($\Delta f_L$):** The maximum frequency band around $f_{\text{out}}$ over which an *already locked* PLL maintains tracking (determined purely by the DC loop gain, independent of $C_2$):
+  $$\Delta f_L = \pm \frac{8 f_{\text{out}}}{V}$$
+* **Capture Range ($\Delta f_C$):** The narrower frequency band around $f_{\text{out}}$ within which an *initially unlocked* PLL can acquire lock (reduced by the LPF attenuation of the beat frequency $|f_i - f_{\text{out}}|$):
+  $$\Delta f_C = \pm \frac{1}{2\pi}\sqrt{\frac{2\pi \, f_L}{R_2 C_2}}, \qquad \Delta f_C \le \Delta f_L$$
+
+> [!important] Key Fact
+> The **capture range is always less than or equal to the lock range** ($\Delta f_C \le \Delta f_L$). Narrowing the LPF ($C_2$ larger) improves noise immunity and output spectral purity, at the expense of a smaller capture range and slower pull-in time.
+
+### 3. Major Applications
+
+* **FM Demodulation:** When locked to an FM carrier $f_i(t) = f_c + k_f m(t)$, the VCO frequency tracks $f_i(t)$ linearly, so the LPF control voltage $v_c(t) = \frac{f_i(t) - f_c}{K_v}$ directly recovers the original baseband message $m(t)$.
+* **FSK Demodulation:** Shifts in carrier frequency between mark ($f_1$) and space ($f_2$) produce two distinct DC levels at $v_c(t)$, which a comparator converts cleanly into binary logic levels.
+* **Frequency Synthesis (Multiplication):** Inserting a digital $\div N$ frequency divider between the VCO output and the phase detector forces $f_{\text{VCO}}/N = f_{\text{ref}}$, locking the VCO to an exact integer multiple $f_{\text{VCO}} = N f_{\text{ref}}$ of a crystal reference.
+
+## 24.14 Voltage Regulators: Linear ICs (78xx/79xx, LM317) and SMPS Principles
+
+A **voltage regulator** maintains a constant DC output voltage $V_o$ despite variations in unregulated input supply voltage $V_{\text{in}}$ and load current $I_L$. Key performance metrics are:
+
+$$\text{Line Regulation} = \frac{\Delta V_o}{\Delta V_{\text{in}}}, \qquad \text{Load Regulation} = \frac{V_{o,\text{NL}} - V_{o,\text{FL}}}{V_{o,\text{FL}}} \times 100\%, \qquad R_o = -\frac{\Delta V_o}{\Delta I_L}$$
+
+### 1. Linear IC Voltage Regulators
+
+Linear series regulators use a **series pass transistor** driven by an internal error amplifier comparing a divided fraction of $V_o$ against a temperature-compensated **bandgap reference** ($V_{\text{ref}} \approx 1.25\text{ V}$), along with built-in current limiting and thermal shutdown.
+
+* **Fixed Three-Terminal Regulators (`78xx` / `79xx` Series):**
+  * `78xx` supplies fixed **positive** voltages ($+05\text{ V}, +09\text{ V}, +12\text{ V}, +15\text{ V}, +24\text{ V}$); `79xx` supplies fixed **negative** voltages ($-05\text{ V}$ to $-24\text{ V}$).
+  * Requires $V_{\text{in}} \ge V_o + V_{\text{DO}}$, where $V_{\text{DO}} \approx 2\text{ V}$ is the **dropout voltage** (Low-Dropout or **LDO** regulators replace the NPN Darlington pass element with a PNP/PMOS transistor to reduce $V_{\text{DO}}$ to $0.1\text{–}0.5\text{ V}$).
+* **Adjustable Three-Terminal Regulator (`LM317`):**
+  Maintains a fixed $V_{\text{ref}} = 1.25\text{ V}$ between its `OUT` and `ADJ` pins using an external resistor divider ($R_1$ from `OUT` to `ADJ`, $R_2$ from `ADJ` to GND):
+  $$V_o = V_{\text{ref}}\left(1 + \frac{R_2}{R_1}\right) + I_{\text{adj}} R_2 \approx 1.25\left(1 + \frac{R_2}{R_1}\right)$$
+  where $I_{\text{adj}} \approx 50\text{ }\mu\text{A}$ is kept negligible by choosing $R_1 \approx 120\text{–}240\text{ }\Omega$.
+* **Power Dissipation and Efficiency Limit:** Because the pass transistor conducts the full load current continuously in its active region, it dissipates $P_D = (V_{\text{in}} - V_o) I_L$, capping ideal linear efficiency at:
+  $$\eta_{\text{linear}} \le \frac{V_o}{V_{\text{in}}}$$
+
+### 2. Switched-Mode Power Supply (SMPS) Principles
+
+Instead of dropping excess voltage across a dissipative active transistor, an **SMPS** operates a power MOSFET strictly as a **high-frequency switch** (either fully ON with $v_{DS} \approx 0$ or fully OFF with $i_D \approx 0$) driven by a **Pulse-Width Modulation (PWM)** controller of duty cycle $D = t_{\text{ON}} / T_s \in (0, 1)$, followed by a lossless reactive $LC$ energy-storage filter and freewheeling diode (or synchronous rectifier).
+
+Applying **inductor volt-second balance** ($\langle v_L \rangle = 0$ over one switching period $T_s$) in **Continuous Conduction Mode (CCM)** yields the ideal DC conversion ratios for the three fundamental non-isolated topologies:
+
+| Topology | Voltage Conversion Function | Ideal CCM Transfer Ratio $V_o / V_{\text{in}}$ | Polarity |
+| :--- | :--- | :---: | :---: |
+| **Buck (Step-Down)** | $V_o < V_{\text{in}}$ | $D$ | Non-inverting |
+| **Boost (Step-Up)** | $V_o > V_{\text{in}}$ | $\dfrac{1}{1 - D}$ | Non-inverting |
+| **Buck-Boost** | $V_o < V_{\text{in}}$ or $V_o > V_{\text{in}}$ | $-\dfrac{D}{1 - D}$ | Inverting |
+
+### 3. Linear Regulator vs. SMPS Trade-Offs
+
+| Parameter | Linear Regulator (`78xx` / `LM317` / LDO) | Switched-Mode Power Supply (SMPS) |
+| :--- | :--- | :--- |
+| **Efficiency** | Low when $V_{\text{in}} \gg V_o$ ($\eta \le V_o / V_{\text{in}}$) | High ($80\%\text{–}96\%$) across wide load/line ranges |
+| **Output Voltage Range** | Step-down only ($V_o \le V_{\text{in}} - V_{\text{DO}}$) | Step-down, step-up, or inverting |
+| **Output Noise & EMI** | Ultra-low ripple, zero switching EMI | Switching ripple and radiated/conducted EMI |
+| **Thermal & Size** | Large heatsink required at high $I_L$ | Compact magnetics at high $f_s$, minimal heat |
+| **Typical Use** | Low-noise analog/RF rails, post-regulation | Battery power, high-current digital/CPU rails |
 
 ---
 

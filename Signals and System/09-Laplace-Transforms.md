@@ -151,7 +151,7 @@ Thus the Laplace transform exists for all $\operatorname{Re}\{s\} > \sigma_0$. T
 
 
 ![Figure 9.13](./assets/Figure-9.13.png)
-> *Figure 9.13: Exponential weighting $e^{-\\sigma t}|x(t)|$ illustrating why $X(s)$ converges for $\\sigma > \\sigma_0$ (inside ROC) and diverges for $\\sigma < \\sigma_0$.*
+> *Figure 9.13: Exponential weighting $e^{-\sigma t}|x(t)|$ illustrating why $X(s)$ converges for $\sigma > \sigma_0$ (inside ROC) and diverges for $\sigma < \sigma_0$.*
 
 ## 9.4 Advantages and Limitations of Laplace Transform
 

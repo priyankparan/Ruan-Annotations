@@ -235,7 +235,7 @@ Taking the limit of the exponential Fourier series as the period $T \to \infty$ 
 
 
 ![Figure 13.9](./assets/Figure-13.9.png)
-> *Figure 13.9: Transition from discrete Fourier series line spectra ($\\Delta\\omega = 2\\pi/T$) to a continuous Fourier transform spectral envelope as period $T \\to \\infty$.*
+> *Figure 13.9: Transition from discrete Fourier series line spectra ($\Delta\omega = 2\pi/T$) to a continuous Fourier transform spectral envelope as period $T \to \infty$.*
 
 ### 13.5.2 Definition and existence
 
@@ -262,7 +262,7 @@ A sufficient condition for classical convergence is that $f(t)$ satisfies Dirich
 
 
 ![Figure 13.7](./assets/Figure-13.7.png)
-> *Figure 13.7: Standard Fourier transform pairs: rectangular pulse $\\leftrightarrow \\text{sinc}$, decaying exponential $\\leftrightarrow$ Lorentzian, unit impulse $\\leftrightarrow$ constant, and cosine $\\leftrightarrow$ impulse pair.*
+> *Figure 13.7: Standard Fourier transform pairs: rectangular pulse $\leftrightarrow \text{sinc}$, decaying exponential $\leftrightarrow$ Lorentzian, unit impulse $\leftrightarrow$ constant, and cosine $\leftrightarrow$ impulse pair.*
 
 ### 13.5.4 Properties of the Fourier transform
 
@@ -319,7 +319,7 @@ Because higher harmonics roll off as $1/n$ or $1/n^2$ and low-pass circuits atte
 
 
 ![Figure 13.5](./assets/Figure-13.5.png)
-> *Figure 13.5: Linear $R\\text{-}C$ / $R\\text{-}L\\text{-}C$ circuit excited by a periodic non-sinusoidal waveform, solved harmonic-by-harmonic via phasor transfer function $H(jn\\omega_0)$.*
+> *Figure 13.5: Linear $R\text{-}C$ / $R\text{-}L\text{-}C$ circuit excited by a periodic non-sinusoidal waveform, solved harmonic-by-harmonic via phasor transfer function $H(jn\omega_0)$.*
 
 ### 13.6.3 Network response using Fourier transform
 

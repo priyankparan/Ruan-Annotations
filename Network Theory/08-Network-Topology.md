@@ -154,7 +154,7 @@ Deleting any single row (corresponding to the chosen **reference / ground node**
 
 
 ![Figure 8.8](./assets/Figure-8.8.png)
-> *Figure 8.8: Oriented network graph with labeled nodes and branches alongside its complete node-branch incidence matrix $\\mathbf{A}$ and reduced incidence matrix $\\mathbf{A}_r$.*
+> *Figure 8.8: Oriented network graph with labeled nodes and branches alongside its complete node-branch incidence matrix $\mathbf{A}$ and reduced incidence matrix $\mathbf{A}_r$.*
 
 ### 8.3.3 Loop (circuit) matrix
 

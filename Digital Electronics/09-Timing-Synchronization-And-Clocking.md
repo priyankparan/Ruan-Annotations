@@ -73,7 +73,9 @@ $$T_{\text{clk}} \ge t_{pcq} + t_{pd,\text{comb}} + t_{su} - t_{\text{skew}} + t
 
 The **hold constraint** (min-delay / early-mode analysis) requires that the *earliest* possible data transition launched by $R_1$ at the active clock edge does not race through the combinational logic and overwrite $D_2$ before $R_2$ finishes holding the *previous* cycle's data for duration $t_h$:
 
-$$t_{ccq} + t_{cd,\text{comb}} \ge t_h + t_{\text{skew}} + t_{\text{jitter}}$$
+$$t_{ccq} + t_{cd,\text{comb}} \ge t_h + t_{\text{skew}} \qquad (\text{adding } +t_{\text{jitter,diff}} \text{ only for differential clock-tree jitter})$$
+
+*(Note: Because launch at $R_1$ and capture at $R_2$ occur on the **same** clock edge in a single-clock-domain path, source/PLL period jitter shifts both edges together and cancels out of same-edge hold checks; only differential spatial jitter between the two clock branches degrades hold.)*
 
 **Critical Observation:** Notice that the clock period $T_{\text{clk}}$ **does not appear** in the hold-time inequality. Unlike setup violations—which can always be cured in the lab by slowing down the clock frequency ($T_{\text{clk}} \uparrow$)—a **hold violation is frequency-independent and fatal on fabricated silicon**.
 
@@ -95,7 +97,7 @@ $$f_{\max} = \frac{1}{T_{\text{clk},\min}} = \frac{1}{\max_{\text{all paths}} \l
 | Parameter | Domain of Variation | Primary Physical Causes | Impact on Setup Constraint | Impact on Hold Constraint |
 | :--- | :--- | :--- | :--- | :--- |
 | **Clock Skew ($t_{\text{skew}}$)** | Spatial (across chip) | Wire length mismatch, unequal fan-out, PVT gradient | Helps if $t_{\text{skew}} > 0$; hurts if $t_{\text{skew}} < 0$ | Hurts if $t_{\text{skew}} > 0$; helps if $t_{\text{skew}} < 0$ |
-| **Clock Jitter ($t_{\text{jitter}}$)** | Temporal (over time) | Oscillator phase noise, PLL noise, supply ripple | Always hurts (reduces effective $T_{\text{clk}}$) | Always hurts (effectively increases $t_h$) |
+| **Clock Jitter ($t_{\text{jitter}}$)** | Temporal (over time) | Oscillator phase noise, PLL noise, supply ripple | Always hurts (reduces effective $T_{\text{clk}}$) | Source period jitter cancels on same-edge hold; only differential branch jitter hurts |
 
 ### 9.1.5 Fixing violations
 

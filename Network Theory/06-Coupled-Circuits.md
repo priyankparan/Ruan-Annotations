@@ -180,7 +180,7 @@ $$L_{\text{eq,parallel}} = \frac{L_1 L_2 - M^2}{L_1 + L_2 \mp 2M}$$
 
 
 ![Figure 6.10](./assets/Figure-6.10.png)
-> *Figure 6.10: Mesh-analysis loop-current setup for magnetically coupled coils showing dot polarities and mutual-voltage terms $\\pm j\\omega M I_k$.*
+> *Figure 6.10: Mesh-analysis loop-current setup for magnetically coupled coils showing dot polarities and mutual-voltage terms $\pm j\omega M I_k$.*
 
 ### 6.2.6 Nodal analysis of coupled circuits
 
@@ -278,7 +278,7 @@ Any secondary circuit (including sources and impedances) can be referred entirel
 
 
 ![Figure 6.9](./assets/Figure-6.9.png)
-> *Figure 6.9: Air-core transformer primary equivalent circuit incorporating reflected impedance $Z_r = \\omega^2 M^2 / Z_{22}$ from the secondary loop.*
+> *Figure 6.9: Air-core transformer primary equivalent circuit incorporating reflected impedance $Z_r = \omega^2 M^2 / Z_{22}$ from the secondary loop.*
 
 ## 6.5 Tuned Coupled Circuits
 

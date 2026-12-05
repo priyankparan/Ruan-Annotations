@@ -73,7 +73,7 @@ For sufficiently large $T_0$ (greater than the duration of $x(t)$ so adjacent co
 $$\lim_{T_0 \to \infty} x_{T_0}(t) = x(t)$$
 
 ![Figure 5.1](./assets/Figure-5.1.png)
-> *Figure 5.1: (a) An aperiodic pulse x(t); (b) its periodic extension x_{T_0}(t) with period T_0; (c) as T_0 \to \infty, the neighbouring repetitions move away to \pm\infty, leaving x(t) isolated.*
+> *Figure 5.1: (a) An aperiodic pulse $x(t)$; (b) its periodic extension $x_{T_0}(t)$ with period $T_0$; (c) as $T_0 \to \infty$, the neighbouring repetitions move away to $\pm\infty$, leaving $x(t)$ isolated.*
 
 Because $x_{T_0}(t)$ is periodic with period $T_0$ and fundamental angular frequency $\omega_0 = \frac{2\pi}{T_0}$, it admits an exponential Fourier series representation:
 
@@ -106,7 +106,7 @@ Now take the limit as $T_0 \to \infty$:
 4. The Riemann sum $\sum_{n=-\infty}^{\infty} (\cdots)\,\omega_0$ converges to the definite integral $\int_{-\infty}^{\infty} (\cdots)\, d\omega$.
 
 ![Figure 5.2](./assets/Figure-5.2.png)
-> *Figure 5.2: Transition from the discrete line spectrum T_0 c_n = X(n\omega_0) with spacing \omega_0 = 2\pi/T_0 to the continuous spectrum X(\omega) as T_0 \to \infty and \omega_0 \to d\omega.*
+> *Figure 5.2: Transition from the discrete line spectrum $T_0 c_n = X(n\omega_0)$ with spacing $\omega_0 = 2\pi/T_0$ to the continuous spectrum $X(\omega)$ as $T_0 \to \infty$ and $\omega_0 \to d\omega$.*
 
 Applying these limits yields the **Inverse Continuous-Time Fourier Transform**:
 
@@ -164,7 +164,7 @@ This **conjugate symmetry** immediately implies:
 4. $\angle X(-\omega) = -\angle X(\omega)$ — the **phase spectrum is odd**.
 
 ![Figure 5.3](./assets/Figure-5.3.png)
-> *Figure 5.3: Illustration of conjugate symmetry for a real signal x(t): even magnitude spectrum |X(\omega)| = |X(-\omega)| and odd phase spectrum \angle X(-\omega) = -\angle X(\omega).*
+> *Figure 5.3: Illustration of conjugate symmetry for a real signal $x(t)$: even magnitude spectrum $|X(\omega)| = |X(-\omega)|$ and odd phase spectrum $\angle X(-\omega) = -\angle X(\omega)$.*
 
 ---
 
@@ -205,7 +205,7 @@ Yet we can assign them well-defined Fourier transforms by:
 
 
 ![Figure 5.20](./assets/Figure-5.20.png)
-> *Figure 5.20: Dirichlet integrability conditions illustrating absolutely integrable signals ($\\int |x(t)|dt < \\infty$) versus non-integrable signals requiring impulse transforms.*
+> *Figure 5.20: Dirichlet integrability conditions illustrating absolutely integrable signals ($\int |x(t)|dt < \infty$) versus non-integrable signals requiring impulse transforms.*
 
 ## 5.5 Fourier Transforms of Standard Signals
 
@@ -233,7 +233,7 @@ $$\int_{-\infty}^{\infty} \delta(t - t_0)\, e^{-j\omega t}\, dt = e^{-j\omega t_
 with $|X(\omega)| = 1$ and linear phase $\angle X(\omega) = -\omega t_0$.
 
 ![Figure 5.4](./assets/Figure-5.4.png)
-> *Figure 5.4: Unit impulse \delta(t) in the time domain and its flat magnitude spectrum |X(\omega)| = 1 and zero phase spectrum \angle X(\omega) = 0.*
+> *Figure 5.4: Unit impulse $\delta(t)$ in the time domain and its flat magnitude spectrum $|X(\omega)| = 1$ and zero phase spectrum $\angle X(\omega) = 0$.*
 
 ---
 
@@ -265,7 +265,7 @@ $$\boxed{e^{-at} u(t) \stackrel{\mathcal{F}}{\longleftrightarrow} \frac{1}{a + j
 *(Note: For $a \le 0$, $e^{-at}u(t)$ does not decay and its CTFT does not exist.)*
 
 ![Figure 5.5](./assets/Figure-5.5.png)
-> *Figure 5.5: Single-sided decaying exponential x(t) = e^{-at}u(t) (a > 0), its even magnitude spectrum |X(\omega)| = 1/\sqrt{a^2+\omega^2}, and its odd phase spectrum \angle X(\omega) = -\tan^{-1}(\omega/a).*
+> *Figure 5.5: Single-sided decaying exponential $x(t) = e^{-at}u(t)$ ($a > 0$), its even magnitude spectrum $|X(\omega)| = 1/\sqrt{a^2+\omega^2}$, and its odd phase spectrum $\angle X(\omega) = -\tan^{-1}(\omega/a)$.*
 
 ---
 
@@ -294,7 +294,7 @@ Notice that $X(\omega)$ is **real, even, and strictly positive** for all $\omega
 $$\boxed{e^{-a|t|} \stackrel{\mathcal{F}}{\longleftrightarrow} \frac{2a}{a^2 + \omega^2}, \qquad a > 0}$$
 
 ![Figure 5.6](./assets/Figure-5.6.png)
-> *Figure 5.6: Double-sided exponential x(t) = e^{-a|t|} (a > 0) and its purely real, positive, even Lorentzian spectrum X(\omega) = 2a/(a^2+\omega^2).*
+> *Figure 5.6: Double-sided exponential $x(t) = e^{-a|t|}$ ($a > 0$) and its purely real, positive, even Lorentzian spectrum $X(\omega) = 2a/(a^2+\omega^2)$.*
 
 ---
 
@@ -312,7 +312,7 @@ $$\boxed{e^{j\omega_0 t} \stackrel{\mathcal{F}}{\longleftrightarrow} 2\pi \delta
 - **Phase spectrum:** $0$ at $\omega = \omega_0$ (undefined elsewhere since $|X(\omega)| = 0$).
 
 ![Figure 5.7](./assets/Figure-5.7.png)
-> *Figure 5.7: Spectrum of the complex exponential e^{j\omega_0 t}: a single Dirac impulse 2\pi\delta(\omega - \omega_0) at \omega = \omega_0.*
+> *Figure 5.7: Spectrum of the complex exponential $e^{j\omega_0 t}$: a single Dirac impulse $2\pi\delta(\omega - \omega_0)$ at $\omega = \omega_0$.*
 
 ---
 
@@ -327,7 +327,7 @@ $$\boxed{1 \stackrel{\mathcal{F}}{\longleftrightarrow} 2\pi \delta(\omega)}$$
 Physically, a constant signal has zero rate of change, so **all** of its spectral content is concentrated at $\omega = 0$ (DC).
 
 ![Figure 5.8](./assets/Figure-5.8.png)
-> *Figure 5.8: Constant signal x(t) = 1 and its Fourier transform X(\omega) = 2\pi\delta(\omega), an impulse of weight 2\pi at the origin.*
+> *Figure 5.8: Constant signal $x(t) = 1$ and its Fourier transform $X(\omega) = 2\pi\delta(\omega)$, an impulse of weight $2\pi$ at the origin.*
 
 ---
 
@@ -366,7 +366,7 @@ $$X(\omega) = \lim_{a \to 0^+} \frac{-2j\omega}{a^2 + \omega^2} = \frac{-2j\omeg
 $$\boxed{\text{sgn}(t) \stackrel{\mathcal{F}}{\longleftrightarrow} \frac{2}{j\omega}}$$
 
 ![Figure 5.9](./assets/Figure-5.9.png)
-> *Figure 5.9: Signum function \text{sgn}(t), its approximating function e^{-a|t|}\text{sgn}(t), its magnitude spectrum |X(\omega)| = 2/|\omega|, and its phase spectrum \angle X(\omega) = -(\pi/2)\text{sgn}(\omega).*
+> *Figure 5.9: Signum function $\text{sgn}(t)$, its approximating function $e^{-a|t|}\text{sgn}(t)$, its magnitude spectrum $|X(\omega)| = 2/|\omega|$, and its phase spectrum $\angle X(\omega) = -(\pi/2)\text{sgn}(\omega)$.*
 
 ---
 
@@ -390,7 +390,7 @@ $$U(\omega) = \frac{1}{2}\big(2\pi\delta(\omega)\big) + \frac{1}{2}\left(\frac{2
 $$\boxed{u(t) \stackrel{\mathcal{F}}{\longleftrightarrow} \pi\delta(\omega) + \frac{1}{j\omega}}$$
 
 ![Figure 5.10](./assets/Figure-5.10.png)
-> *Figure 5.10: Unit step function u(t) = \frac{1}{2} + \frac{1}{2}\text{sgn}(t), its magnitude spectrum |U(\omega)| = \pi\delta(\omega) + 1/|\omega|, and its phase spectrum \angle U(\omega) = -(\pi/2)\text{sgn}(\omega).*
+> *Figure 5.10: Unit step function $u(t) = \frac{1}{2} + \frac{1}{2}\text{sgn}(t)$, its magnitude spectrum $|U(\omega)| = \pi\delta(\omega) + 1/|\omega|$, and its phase spectrum $\angle U(\omega) = -(\pi/2)\text{sgn}(\omega)$.*
 
 ---
 
@@ -420,7 +420,7 @@ $$\boxed{\text{rect}\!\left(\frac{t}{\tau}\right) \stackrel{\mathcal{F}}{\longle
 - **Phase spectrum:** Since $X(\omega)$ is real, $\angle X(\omega) = 0$ where $X(\omega) > 0$, and jumps to $\pm\pi$ in lobes where $X(\omega) < 0$.
 
 ![Figure 5.11](./assets/Figure-5.11.png)
-> *Figure 5.11: Rectangular pulse \text{rect}(t/\tau), its real spectrum X(\omega) = \tau\,\text{sinc}(\omega\tau/2\pi) showing zero crossings at \pm 2\pi/\tau, \pm 4\pi/\tau, its magnitude spectrum |X(\omega)|, and its phase spectrum alternating between 0 and \pm\pi.*
+> *Figure 5.11: Rectangular pulse $\text{rect}(t/\tau)$, its real spectrum $X(\omega) = \tau\,\text{sinc}(\omega\tau/2\pi)$ showing zero crossings at $\pm 2\pi/\tau, \pm 4\pi/\tau$, its magnitude spectrum $|X(\omega)|$, and its phase spectrum alternating between $0$ and $\pm\pi$.*
 
 ---
 
@@ -450,7 +450,7 @@ $$X(\omega) = \frac{1}{\tau}\left[\tau\,\frac{\sin(\omega\tau/2)}{\omega\tau/2}\
 $$\boxed{\Lambda\!\left(\frac{t}{\tau}\right) \stackrel{\mathcal{F}}{\longleftrightarrow} \tau\,\text{sinc}^2\!\left(\frac{\omega\tau}{2\pi}\right)}$$
 
 ![Figure 5.12](./assets/Figure-5.12.png)
-> *Figure 5.12: Triangular pulse \Lambda(t/\tau) of height 1 and support [-\tau, \tau], and its non-negative, real spectrum X(\omega) = \tau\,\text{sinc}^2(\omega\tau/2\pi) with zero phase everywhere.*
+> *Figure 5.12: Triangular pulse $\Lambda(t/\tau)$ of height $1$ and support $[-\tau, \tau]$, and its non-negative, real spectrum $X(\omega) = \tau\,\text{sinc}^2(\omega\tau/2\pi)$ with zero phase everywhere.*
 
 ---
 
@@ -466,7 +466,7 @@ $$X(\omega) = \frac{1}{2}\Big[2\pi\delta(\omega - \omega_0) + 2\pi\delta(\omega 
 $$\boxed{\cos(\omega_0 t) \stackrel{\mathcal{F}}{\longleftrightarrow} \pi\big[\delta(\omega - \omega_0) + \delta(\omega + \omega_0)\big]}$$
 
 ![Figure 5.13](./assets/Figure-5.13.png)
-> *Figure 5.13: Cosine wave \cos(\omega_0 t) and its real, even spectrum consisting of two positive impulses of area \pi at \omega = \pm\omega_0.*
+> *Figure 5.13: Cosine wave $\cos(\omega_0 t)$ and its real, even spectrum consisting of two positive impulses of area $\pi$ at $\omega = \pm\omega_0$.*
 
 ---
 
@@ -483,7 +483,7 @@ Notice that $X(\omega)$ is **purely imaginary and odd** (consistent with $\sin(\
 $$\boxed{\sin(\omega_0 t) \stackrel{\mathcal{F}}{\longleftrightarrow} j\pi\big[\delta(\omega + \omega_0) - \delta(\omega - \omega_0)\big]}$$
 
 ![Figure 5.14](./assets/Figure-5.14.png)
-> *Figure 5.14: Sine wave \sin(\omega_0 t), its magnitude spectrum (impulses of weight \pi at \pm\omega_0), and its phase spectrum (+\pi/2 at -\omega_0 and -\pi/2 at +\omega_0).*
+> *Figure 5.14: Sine wave $\sin(\omega_0 t)$, its magnitude spectrum (impulses of weight $\pi$ at $\pm\omega_0$), and its phase spectrum ($+\pi/2$ at $-\omega_0$ and $-\pi/2$ at $+\omega_0$).*
 
 ---
 
@@ -712,7 +712,7 @@ $$\mathcal{F}\{x(t)\cos(\omega_0 t)\} = \frac{1}{2}\mathcal{F}\{e^{j\omega_0 t}x
 Similarly, $\sin(\omega_0 t) = \frac{1}{2j}(e^{j\omega_0 t} - e^{-j\omega_0 t})$ gives $\frac{1}{2j}[X(\omega - \omega_0) - X(\omega + \omega_0)]$.
 
 ![Figure 5.15](./assets/Figure-5.15.png)
-> *Figure 5.15: Amplitude modulation in the frequency domain: a baseband spectrum X(\omega) of bandwidth B is shifted to +\omega_0 and -\omega_0 with half the amplitude when multiplied by \cos(\omega_0 t).*
+> *Figure 5.15: Amplitude modulation in the frequency domain: a baseband spectrum $X(\omega)$ of bandwidth $B$ is shifted to $+\omega_0$ and $-\omega_0$ with half the amplitude when multiplied by $\cos(\omega_0 t)$.*
 
 ---
 
@@ -854,7 +854,7 @@ $$\boxed{\sum_{n=-\infty}^{\infty} \delta(t - nT_0) \stackrel{\mathcal{F}}{\long
 An impulse train in time transforms to an impulse train in frequency!
 
 ![Figure 5.16](./assets/Figure-5.16.png)
-> *Figure 5.16: A periodic impulse train \sum \delta(t - nT_0) with spacing T_0 and its Fourier transform \omega_0 \sum \delta(\omega - k\omega_0) with spacing \omega_0 = 2\pi/T_0.*
+> *Figure 5.16: A periodic impulse train $\sum \delta(t - nT_0)$ with spacing $T_0$ and its Fourier transform $\omega_0 \sum \delta(\omega - k\omega_0)$ with spacing $\omega_0 = 2\pi/T_0$.*
 
 ---
 
@@ -871,7 +871,7 @@ Thus:
 - **Phase relation:** $\angle Y(\omega) = \angle H(\omega) + \angle X(\omega)$
 
 ![Figure 5.17](./assets/Figure-5.17.png)
-> *Figure 5.17: Block diagram of an LTI system in the time domain (y(t) = h(t) * x(t)) and in the frequency domain (Y(\omega) = H(\omega)X(\omega)).*
+> *Figure 5.17: Block diagram of an LTI system in the time domain ($y(t) = h(t) * x(t)$) and in the frequency domain ($Y(\omega) = H(\omega)X(\omega)$).*
 
 #### Systems Described by Linear Constant-Coefficient Differential Equations
 Many physical LTI systems (RLC circuits, mechanical spring-damper systems) are governed by:
@@ -926,7 +926,7 @@ Thus, the Hilbert transformer is an ideal **quadrature ($-90^\circ$) phase shift
 $$\mathcal{H}\{\cos(\omega_0 t)\} = \cos(\omega_0 t - \tfrac{\pi}{2}) = \sin(\omega_0 t), \qquad \mathcal{H}\{\sin(\omega_0 t)\} = \sin(\omega_0 t - \tfrac{\pi}{2}) = -\cos(\omega_0 t)$$
 
 ![Figure 5.18](./assets/Figure-5.18.png)
-> *Figure 5.18: Frequency response of the Hilbert transformer: flat all-pass magnitude |H_{\mathcal{H}}(\omega)| = 1 (\omega \ne 0) and phase \angle H_{\mathcal{H}}(\omega) = -(\pi/2)\text{sgn}(\omega).*
+> *Figure 5.18: Frequency response of the Hilbert transformer: flat all-pass magnitude $|H_{\mathcal{H}}(\omega)| = 1$ ($\omega \ne 0$) and phase $\angle H_{\mathcal{H}}(\omega) = -(\pi/2)\text{sgn}(\omega)$.*
 
 ### Key Properties of the Hilbert Transform
 1. **Double Hilbert Transform:** Applying $\mathcal{H}$ twice shifts positive frequencies by $-180^\circ$ and negative frequencies by $+180^\circ$, which negates the signal:
@@ -952,7 +952,7 @@ $$Z(\omega) = X(\omega) + j\big[-j\,\text{sgn}(\omega) X(\omega)\big] = \big[1 +
 - It allows us to uniquely define the **instantaneous envelope** $A(t) = |z(t)| = \sqrt{x^2(t) + \hat{x}^2(t)}$ and **instantaneous phase** $\theta(t) = \angle z(t) = \tan^{-1}(\hat{x}(t)/x(t))$ of any real bandpass signal, and is the mathematical foundation of **Single-Sideband (SSB)** modulation.
 
 ![Figure 5.19](./assets/Figure-5.19.png)
-> *Figure 5.19: Spectrum of a real signal X(\omega) (two-sided) vs. the spectrum of its analytic signal Z(\omega) = 2u(\omega)X(\omega) (one-sided, negative frequencies suppressed).*
+> *Figure 5.19: Spectrum of a real signal $X(\omega)$ (two-sided) vs. the spectrum of its analytic signal $Z(\omega) = 2u(\omega)X(\omega)$ (one-sided, negative frequencies suppressed).*
 
 ```mermaid
 flowchart TD

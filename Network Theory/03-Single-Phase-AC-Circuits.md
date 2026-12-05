@@ -66,7 +66,7 @@ where $V_m = N B A \omega$ is the peak induced voltage amplitude.
 
 
 ![Figure 3.12](./assets/Figure-3.12.png)
-> *Figure 3.12: Generation of single-phase sinusoidal EMF $e(t) = E_m \\sin(\\omega t)$ by a loop rotating at angular velocity $\\omega$ inside a uniform magnetic field.*
+> *Figure 3.12: Generation of single-phase sinusoidal EMF $e(t) = E_m \sin(\omega t)$ by a loop rotating at angular velocity $\omega$ inside a uniform magnetic field.*
 
 ### 3.1.2 Sinusoidal waveform: amplitude, frequency, period, phase
 
@@ -109,7 +109,7 @@ $$v(t) = V_m \cos(\omega t + \theta_v), \qquad i(t) = I_m \cos(\omega t + \theta
 
 
 ![Figure 3.13](./assets/Figure-3.13.png)
-> *Figure 3.13: Beginner guide to phase lead versus lag on sinusoidal waveforms (identifying which peak occurs earlier in time) and $0^\\circ$, $90^\\circ$, and $180^\\circ$ phase shifts.*
+> *Figure 3.13: Beginner guide to phase lead versus lag on sinusoidal waveforms (identifying which peak occurs earlier in time) and $0^\circ$, $90^\circ$, and $180^\circ$ phase shifts.*
 
 ## 3.2 Phasor Representation
 
@@ -225,7 +225,7 @@ Plotting $G$ horizontally and net susceptance $B = B_C + B_L$ vertically forms t
 
 
 ![Figure 3.7](./assets/Figure-3.7.png)
-> *Figure 3.7: Impedance triangle ($R, X, Z, \\theta$) and admittance triangle ($G, B, Y, -\\theta$) for inductive and capacitive single-phase AC loads.*
+> *Figure 3.7: Impedance triangle ($R, X, Z, \theta$) and admittance triangle ($G, B, Y, -\theta$) for inductive and capacitive single-phase AC loads.*
 
 ## 3.5 Series AC Circuits
 
@@ -276,7 +276,7 @@ $$\mathbf{Y} = G + j(B_C - B_L) = \frac{1}{R} + j\left(\omega C - \frac{1}{\omeg
 
 
 ![Figure 3.8](./assets/Figure-3.8.png)
-> *Figure 3.8: Parallel $R\\text{-}L$, $R\\text{-}C$, and $R\\text{-}L\\text{-}C$ AC circuits alongside their branch-current phasor diagrams ($\\mathbf{I}_R, \\mathbf{I}_L, \\mathbf{I}_C$) and total supply current $\\mathbf{I}$.*
+> *Figure 3.8: Parallel $R\text{-}L$, $R\text{-}C$, and $R\text{-}L\text{-}C$ AC circuits alongside their branch-current phasor diagrams ($\mathbf{I}_R, \mathbf{I}_L, \mathbf{I}_C$) and total supply current $\mathbf{I}$.*
 
 ### 3.6.4 Admittance method
 
@@ -328,7 +328,7 @@ $$P = S \cos\theta, \qquad Q = S \sin\theta, \qquad \tan\theta = \frac{Q}{P}$$
 
 
 ![Figure 3.9](./assets/Figure-3.9.png)
-> *Figure 3.9: AC power triangle ($P, Q, S, \\theta$) paired with instantaneous power waveform $p(t) = v(t)i(t)$ showing average active power $P$ and double-frequency oscillation.*
+> *Figure 3.9: AC power triangle ($P, Q, S, \theta$) paired with instantaneous power waveform $p(t) = v(t)i(t)$ showing average active power $P$ and double-frequency oscillation.*
 
 ### 3.7.4 Power factor and its improvement
 

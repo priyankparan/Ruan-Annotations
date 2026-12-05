@@ -1,7 +1,7 @@
 ---
 subject: "Solid State Electronic Devices"
 topic: 6
-status: figures-pending
+status: complete
 tags:
   - ec
   - solid-state-electronic-devices
@@ -469,11 +469,11 @@ where $C_{j0} = \varepsilon_s A / W_0$ is the zero-bias junction capacitance, an
 
 ### 6.6.6 Diffusion capacitance
 
-**Diffusion capacitance $C_d$** arises from the modulation of **stored excess minority carrier charge** $Q_{\text{diff}} = Q_p + Q_n = \tau_T I$ in the quasi-neutral regions as forward voltage changes by $dV_A$:
+**Diffusion capacitance $C_d$** arises from the modulation of **stored excess minority carrier charge** $Q_{\text{diff}} = Q_p + Q_n$ in the quasi-neutral regions under small-signal AC forward voltage variations. Solving the small-signal AC diffusion equation for a long-base $p^+n$ diode ($W_n \gg L_p$) at low frequency ($\omega\tau_p \ll 1$) gives an admittance $Y(\omega) = g_d\sqrt{1 + j\omega\tau_p} \approx g_d\left(1 + j\omega\frac{\tau_p}{2}\right)$, yielding:
 
-$$C_d = \frac{dQ_{\text{diff}}}{dV_A} = \frac{d(\tau_T I)}{dV_A} = \tau_T \frac{dI}{dV_A} = \tau_T g_d = \frac{\tau_T I_D}{\eta V_T}$$
+$$C_d = \frac{1}{2}\tau_p g_d = \frac{\tau_p I_D}{2\eta V_T} \qquad \text{(long-base } p^+n \text{ diode)}$$
 
-where $\tau_T$ is the effective minority carrier lifetime (or transit time in a short diode). Under reverse bias ($I_D \approx -I_0 \approx 0$), $C_d \approx 0$; under forward bias, $C_d$ grows **exponentially** with $V_A$ (linearly with $I_D$) and far exceeds $C_j$.
+For a short-base diode ($W \ll L_p$) with DC transit time $\tau_{tr} = W^2/(2D_p)$, the small-signal AC solution gives $C_d = \frac{2}{3}\tau_{tr} g_d$. In compact (SPICE) circuit models, this geometric factor is absorbed into an effective **transit-time parameter** $\tau_T$ (e.g., $\tau_T = \tau_p/2$ for a long $p^+n$ diode) so that $C_d = \tau_T g_d = \frac{\tau_T I_D}{\eta V_T}$. Under reverse bias ($I_D \approx -I_0 \approx 0$), $C_d \approx 0$; under forward bias, $C_d$ grows **exponentially** with $V_A$ (linearly with $I_D$) and far exceeds $C_j$.
 
 ### 6.6.7 Varactor behavior
 

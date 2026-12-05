@@ -131,7 +131,7 @@ $$\text{AF}_n(\psi) = \frac{1}{N}\left[\frac{\sin\!\left(\dfrac{N\psi}{2}\right)
 
 1. **First-Null Beamwidth ($\text{FNBW}$):** Setting $k = 1$ ($\psi_1 = \pm\frac{2\pi}{N}$) around the main-beam angle $\theta_0$ gives $\cos\theta_{\text{null},\pm} = \cos\theta_0 \pm \frac{\lambda}{N d}$.
    * **Broadside Array ($\theta_0 = 90^\circ$, $\alpha = 0$):**
-     $$\text{FNBW}_{\text{broadside}} = 2\arccos\!\left(\frac{\lambda}{N d}\right) \approx \frac{2\lambda}{N d} = \frac{2\lambda}{L}\ \text{rad} = \frac{114.6^\circ}{L/\lambda} \qquad (L = Nd \gg \lambda)$$
+     $$\text{FNBW}_{\text{broadside}} = \pi - 2\arccos\!\left(\frac{\lambda}{N d}\right) = 2\arcsin\!\left(\frac{\lambda}{N d}\right) \approx \frac{2\lambda}{N d} = \frac{2\lambda}{L}\ \text{rad} = \frac{114.6^\circ}{L/\lambda} \qquad (L = Nd \gg \lambda)$$
    * **Ordinary End-Fire Array ($\theta_0 = 0^\circ$ or $180^\circ$):**
      $$\text{FNBW}_{\text{end-fire}} = 2\arccos\!\left(1 - \frac{\lambda}{N d}\right) \approx 2\sqrt{\frac{2\lambda}{N d}} = 2\sqrt{\frac{2\lambda}{L}}\ \text{rad}$$
 2. **Half-Power Beamwidth ($\text{HPBW}$):** Setting $\frac{\sin(N\psi_h/2)}{N\sin(\psi_h/2)} = \frac{1}{\sqrt{2}}$ yields $\frac{N\psi_h}{2} \approx \pm 1.391\ \text{rad}$ for large $N$:
@@ -142,12 +142,12 @@ $$\text{AF}_n(\psi) = \frac{1}{N}\left[\frac{\sin\!\left(\dfrac{N\psi}{2}\right)
 
 ### 17.2.5 Directivity of a uniform array
 
-Integrating $|\text{AF}_n(\theta)|^2$ over $4\pi\ \text{sr}$ for a large $N$-element uniform linear array of isotropic elements ($L = Nd \gg \lambda$, spacing $d \ge \lambda/2$ without grating lobes) yields the **maximum directivity** $D_0$:
+Integrating $|\text{AF}_n(\theta)|^2$ over $4\pi\ \text{sr}$ for a large $N$-element uniform linear array of isotropic elements ($L = Nd \gg \lambda$, spaced below the grating-lobe limit: $d < \lambda$ for broadside, $d < \lambda/2$ for single-beam ordinary end-fire) yields the **maximum directivity** $D_0$:
 
 1. **Broadside Uniform Array ($\alpha = 0$):**
    $$D_{0,\text{broadside}} \approx 2\left(\frac{N d}{\lambda}\right) = \frac{2 L}{\lambda} \qquad \left(\text{exact } D_0 = N \text{ when } d = \frac{\lambda}{2}\right)$$
 2. **Ordinary End-Fire Uniform Array ($\alpha = \mp\beta d$):**
-   $$D_{0,\text{end-fire}} \approx 4\left(\frac{N d}{\lambda}\right) = \frac{4 L}{\lambda} \qquad \left(\text{exact } D_0 = 2N \text{ when } d = \frac{\lambda}{2}\right)$$
+   $$D_{0,\text{end-fire}} \approx 4\left(\frac{N d}{\lambda}\right) = \frac{4 L}{\lambda} \qquad \left(\text{valid for } d < \frac{\lambda}{2}\text{; at } d = \frac{\lambda}{2}\text{ a back-fire grating lobe forms at } \theta = 180^\circ\text{, giving exact } D_0 = N\right)$$
 
 *(Notice that an ordinary end-fire array has **twice ($+3\ \text{dB}$) the directivity** of a broadside array of the same length because it radiates a single conical pencil beam along one axis rather than a full $360^\circ$ toroidal fan beam around the array axis!)*
 

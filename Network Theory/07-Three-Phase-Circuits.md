@@ -159,7 +159,7 @@ and line current magnitude is $I_L = \sqrt{3}\, I_p = \frac{\sqrt{3}\, V_L}{\ver
 
 
 ![Figure 7.4](./assets/Figure-7.4.png)
-> *Figure 7.4: Balanced three-phase $Y\\text{-}Y$ and $Y\\text{-}\\Delta$ circuits alongside the single-phase per-phase equivalent circuit.*
+> *Figure 7.4: Balanced three-phase $Y\text{-}Y$ and $Y\text{-}\Delta$ circuits alongside the single-phase per-phase equivalent circuit.*
 
 ### 7.3.3 Per-phase analysis
 
@@ -219,7 +219,7 @@ Even though each individual phase pulsates at $2\omega$, the **total instantaneo
 
 
 ![Figure 7.9](./assets/Figure-7.9.png)
-> *Figure 7.9: Instantaneous power waveforms $p_a(t), p_b(t), p_c(t)$ in a balanced three-phase load summing to constant total power $p(t) = 3V_p I_p \\cos\\phi$.*
+> *Figure 7.9: Instantaneous power waveforms $p_a(t), p_b(t), p_c(t)$ in a balanced three-phase load summing to constant total power $p(t) = 3V_p I_p \cos\phi$.*
 
 ## 7.5 Unbalanced Three-Phase Loads
 
@@ -251,7 +251,7 @@ $$\mathbf{V}_{an} = \mathbf{V}_{aN} - \mathbf{V}_{nN}, \quad \mathbf{V}_{bn} = \
 
 
 ![Figure 7.5](./assets/Figure-7.5.png)
-> *Figure 7.5: Unbalanced three-phase three-wire star-connected load without neutral showing floating star point $N'$ and neutral-shift voltage phasor $\\mathbf{V}_{N'N}$.*
+> *Figure 7.5: Unbalanced three-phase three-wire star-connected load without neutral showing floating star point $N'$ and neutral-shift voltage phasor $\mathbf{V}_{N'N}$.*
 
 ### 7.5.4 Unbalanced delta load
 
@@ -349,7 +349,7 @@ Alternatively, a single wattmeter with its current coil in line $A$ and its pote
 
 
 ![Figure 7.7](./assets/Figure-7.7.png)
-> *Figure 7.7: Single-wattmeter reactive power measurement connection in a balanced three-phase three-wire circuit ($Q = \\sqrt{3}\\,W$).*
+> *Figure 7.7: Single-wattmeter reactive power measurement connection in a balanced three-phase three-wire circuit ($Q = \sqrt{3}\,W$).*
 
 ## 7.7 Phase-Sequence Indicators and Applications
 

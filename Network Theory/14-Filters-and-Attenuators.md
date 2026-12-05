@@ -99,7 +99,7 @@ For a **lossless reactive ($LC$) filter section**, $Z_1 = j X_1$ and $Z_2 = j X_
 
 
 ![Figure 14.11](./assets/Figure-14.11.png)
-> *Figure 14.11: Frequency variation of characteristic impedance $Z_0(\\omega)$ (real vs. imaginary) and propagation constants $\\alpha(\\omega), \\beta(\\omega)$ across passband and stopband.*
+> *Figure 14.11: Frequency variation of characteristic impedance $Z_0(\omega)$ (real vs. imaginary) and propagation constants $\alpha(\omega), \beta(\omega)$ across passband and stopband.*
 
 ### 14.1.6 Prototype filter sections
 
@@ -159,7 +159,7 @@ $$L_1 = \frac{(f_2 - f_1)R_0}{\pi f_1 f_2}, \quad C_1 = \frac{1}{4\pi(f_2 - f_1)
 
 
 ![Figure 14.6](./assets/Figure-14.6.png)
-> *Figure 14.6: Constant-$k$ T and $\\Pi$ filter sections for low-pass, high-pass, band-pass, and band-stop configurations.*
+> *Figure 14.6: Constant-$k$ T and $\Pi$ filter sections for low-pass, high-pass, band-pass, and band-stop configurations.*
 
 ### 14.2.5 Cut-off frequency and design impedance
 
@@ -205,7 +205,7 @@ Applying the exact same $Z_1' = m Z_1$ and $Z_2' = \frac{Z_2}{m} + \frac{1-m^2}{
 
 
 ![Figure 14.7](./assets/Figure-14.7.png)
-> *Figure 14.7: $m$-derived T and $\\Pi$ low-pass and high-pass filter sections showing the resonant shunt/series branch that produces infinite attenuation at $f_\\infty$.*
+> *Figure 14.7: $m$-derived T and $\Pi$ low-pass and high-pass filter sections showing the resonant shunt/series branch that produces infinite attenuation at $f_\infty$.*
 
 ### 14.3.4 Frequency of infinite attenuation
 
@@ -320,7 +320,7 @@ Starting from a normalized low-pass prototype $H_{\text{LP}}(s)$ ($\omega_c = 1\
 
 
 ![Figure 14.10](./assets/Figure-14.10.png)
-> *Figure 14.10: Frequency transformation mappings converting a normalized low-pass prototype ($\\omega_c = 1$) into high-pass, band-pass, and band-stop filters.*
+> *Figure 14.10: Frequency transformation mappings converting a normalized low-pass prototype ($\omega_c = 1$) into high-pass, band-pass, and band-stop filters.*
 
 ## 14.6 Attenuators
 

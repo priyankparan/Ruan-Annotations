@@ -1,7 +1,7 @@
 ---
 subject: "Solid State Electronic Devices"
 topic: 2
-status: figures-pending
+status: complete
 tags:
   - ec
   - solid-state-electronic-devices
@@ -110,7 +110,7 @@ $$\Delta E \, \Delta t \ge \frac{\hbar}{2}$$
 
 
 ![Figure 2.7](./assets/Figure-2.7.png)
-> *Figure 2.7: Photoelectric threshold energy and Bohr atomic energy-level transitions ($E_n = -13.6/n^2\\text{ eV}$) emitting or absorbing discrete photons.*
+> *Figure 2.7: Photoelectric threshold energy and Bohr atomic energy-level transitions ($E_n = -13.6/n^2\text{ eV}$) emitting or absorbing discrete photons.*
 
 ## 2.2 Atomic Models
 
@@ -268,7 +268,7 @@ $$\langle A \rangle = \int_{-\infty}^{\infty} \Psi^*(\mathbf{r}, t)\, \hat{A}\, 
 
 
 ![Figure 2.8](./assets/Figure-2.8.png)
-> *Figure 2.8: Quantum mechanical particle-in-a-1D-infinite-potential-well energy eigenstates $E_n$, wavefunctions $\\psi_n(x)$, and probability densities $|\\psi_n(x)|^2$.*
+> *Figure 2.8: Quantum mechanical particle-in-a-1D-infinite-potential-well energy eigenstates $E_n$, wavefunctions $\psi_n(x)$, and probability densities $|\psi_n(x)|^2$.*
 
 ## 2.4 Solutions to the Schrodinger Equation
 

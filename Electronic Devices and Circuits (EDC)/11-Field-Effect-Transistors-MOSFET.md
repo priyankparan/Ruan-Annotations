@@ -1,7 +1,7 @@
 ---
 subject: "Solid State Electronic Devices"
 topic: 11
-status: figures-pending
+status: complete
 tags:
   - ec
   - solid-state-electronic-devices
@@ -187,7 +187,7 @@ $$SS \equiv \left(\frac{d\log_{10} I_{D,\text{sub}}}{dV_{GS}}\right)^{-1} = n \l
 
 Applying a reverse body-to-source bias $V_{SB} > 0$ increases $V_T(V_{SB}) = V_{T0} + \gamma(\sqrt{2\phi_F + V_{SB}} - \sqrt{2\phi_F})$, which reduces gate overdrive $V_{GS} - V_T$ and lowers $I_D$ in both linear and saturation regions. For small AC body voltage variations $v_{bs}$, this is modeled by a **body transconductance** $g_{mb}$:
 
-$$g_{mb} = \left.\frac{\partial I_D}{\partial V_{BS}}\right|_{V_{GS}, V_{DS}} = -g_m \frac{\partial V_T}{\partial V_{SB}} = \frac{\gamma}{2\sqrt{2\phi_F + V_{SB}}} g_m = \chi_b g_m$$
+$$g_{mb} = \left.\frac{\partial I_D}{\partial V_{BS}}\right|_{V_{GS}, V_{DS}} = -g_m \frac{\partial V_T}{\partial V_{BS}} = g_m \frac{\partial V_T}{\partial V_{SB}} = \frac{\gamma}{2\sqrt{2\phi_F + V_{SB}}} g_m = \chi_b g_m$$
 
 where $\chi_b \approx 0.1\text{–}0.3$.
 

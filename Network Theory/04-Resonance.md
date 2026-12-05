@@ -125,7 +125,7 @@ $$BW = \Delta\omega = \omega_2 - \omega_1 = \frac{R}{L} = \frac{\omega_0}{Q} \qu
 
 
 ![Figure 4.10](./assets/Figure-4.10.png)
-> *Figure 4.10: Series $R\\text{-}L\\text{-}C$ selectivity curves comparing high-$Q$ and low-$Q$ current responses, half-power frequencies $f_1, f_2$ at $I_{\\max}/\\sqrt{2}$, and bandwidth $\\Delta f$.*
+> *Figure 4.10: Series $R\text{-}L\text{-}C$ selectivity curves comparing high-$Q$ and low-$Q$ current responses, half-power frequencies $f_1, f_2$ at $I_{\max}/\sqrt{2}$, and bandwidth $\Delta f$.*
 
 ### 4.1.7 Selectivity
 
@@ -159,7 +159,7 @@ Notice the exact geometric symmetry: $\sqrt{\omega_{C,\max} \, \omega_{L,\max}} 
 
 
 ![Figure 4.9](./assets/Figure-4.9.png)
-> *Figure 4.9: Capacitor voltage $V_C(\\omega)$ and inductor voltage $V_L(\\omega)$ curves in a series $R\\text{-}L\\text{-}C$ circuit peaking at $\\omega_C < \\omega_0$ and $\\omega_L > \\omega_0$ respectively.*
+> *Figure 4.9: Capacitor voltage $V_C(\omega)$ and inductor voltage $V_L(\omega)$ curves in a series $R\text{-}L\text{-}C$ circuit peaking at $\omega_C < \omega_0$ and $\omega_L > \omega_0$ respectively.*
 
 ## 4.2 Parallel Resonance
 
@@ -174,7 +174,7 @@ $$\mathbf{Y}(j\omega) = G + j\left(\omega C - \frac{1}{\omega L}\right) = \frac{
 
 
 ![Figure 4.5](./assets/Figure-4.5.png)
-> *Figure 4.5: Ideal parallel $R\\text{-}L\\text{-}C$ resonant circuit driven by current source $I_s$, showing total admittance $|Y(\\omega)|$ vs. frequency and the cancelling reactive branch currents $\\mathbf{I}_L, \\mathbf{I}_C$ at $\\omega_0$.*
+> *Figure 4.5: Ideal parallel $R\text{-}L\text{-}C$ resonant circuit driven by current source $I_s$, showing total admittance $|Y(\omega)|$ vs. frequency and the cancelling reactive branch currents $\mathbf{I}_L, \mathbf{I}_C$ at $\omega_0$.*
 
 ### 4.2.2 Practical parallel circuit (coil with capacitor)
 
@@ -201,7 +201,7 @@ At $\omega = \omega_r$, substituting $R_L^2 + \omega_r^2 L^2 = L/C$ into the rea
 
 $$Z_d = \frac{1}{\mathbf{Y}(j\omega_r)} = \frac{R_L^2 + \omega_r^2 L^2}{R_L} = \frac{L}{R_L C} \approx Q_{\text{coil}}^2 R_L \quad (\text{for } Q_{\text{coil}} \gg 1)$$
 
-Because $Z_d = \frac{L}{R_L C}$ is very large for small coil resistance $R_L$, a parallel tank circuit acts as a **rejector circuit** drawing minimum line current $I_{\min} = V / Z_d$ at resonance.
+Because $Z_d = \frac{L}{R_L C}$ is very large for small coil resistance $R_L$, a parallel tank circuit acts as a **rejector circuit** drawing small purely in-phase line current $I(\omega_r) = V / Z_d$ at unity-power-factor resonance *(note: in a low-$Q$ practical tank, exact maximum $|\mathbf{Z}(\omega)|$ and minimum line current occur at a slightly higher frequency $\omega_m = \omega_0\sqrt{\sqrt{1 + 2/Q_{\text{coil}}^2} - 1/Q_{\text{coil}}^2}$, which merges with $\omega_r$ for $Q_{\text{coil}} \gg 1$)*.
 
 ![Figure 4.2](./assets/Figure-4.2.png)
 > *Figure 4.2: Practical parallel tank circuit (lossy coil $R_L + j\omega L$ in parallel with capacitor $C$) showing (a) circuit schematic and branch current phasors at resonance, and (b) input impedance $|\mathbf{Z}(f)|$ peaking at dynamic impedance $Z_d = L/(R_L C)$ alongside line current dip $I(f)$.*
@@ -216,7 +216,7 @@ Thus, the circulating tank current between $L$ and $C$ is **$Q_{\text{coil}}$ ti
 
 
 ![Figure 4.12](./assets/Figure-4.12.png)
-> *Figure 4.12: Current magnification in a parallel $R\\text{-}L\\text{-}C$ tank showing circulating reactive currents $I_L \\approx Q I_s$ and $I_C \\approx Q I_s$ exceeding the small supply current $I_s$.*
+> *Figure 4.12: Current magnification in a parallel $R\text{-}L\text{-}C$ tank showing circulating reactive currents $I_L \approx Q I_s$ and $I_C \approx Q I_s$ exceeding the small supply current $I_s$.*
 
 ### 4.2.5 Q factor and bandwidth
 
@@ -228,7 +228,7 @@ If an external load resistor $R_{\text{load}}$ is connected in parallel across t
 
 
 ![Figure 4.6](./assets/Figure-4.6.png)
-> *Figure 4.6: Practical parallel tank circuit (lossy coil $R_L + j\\omega L$ in parallel with $C$) shunted by external load resistance $R_p$, illustrating reduced effective quality factor $Q_L$ and widened bandwidth.*
+> *Figure 4.6: Practical parallel tank circuit (lossy coil $R_L + j\omega L$ in parallel with $C$) shunted by external load resistance $R_p$, illustrating reduced effective quality factor $Q_L$ and widened bandwidth.*
 
 ### 4.2.7 Condition for resonance at all frequencies
 
@@ -251,7 +251,7 @@ $$R_L = R_C = \sqrt{\frac{L}{C}}$$
 
 
 ![Figure 4.7](./assets/Figure-4.7.png)
-> *Figure 4.7: Two-branch parallel $R_L\\text{-}L$ and $R_C\\text{-}C$ circuit satisfying $R_L = R_C = \\sqrt{L/C}$ for resonance at all frequencies ($\\text{Im}\\{Y(\\omega)\\} = 0$ for all $\\omega$).*
+> *Figure 4.7: Two-branch parallel $R_L\text{-}L$ and $R_C\text{-}C$ circuit satisfying $R_L = R_C = \sqrt{L/C}$ for resonance at all frequencies ($\text{Im}\{Y(\omega)\} = 0$ for all $\omega$).*
 
 ## 4.3 Comparison and Applications
 
@@ -274,7 +274,7 @@ In multi-element series-parallel networks (such as a series capacitor $C_s$ in s
 
 
 ![Figure 4.8](./assets/Figure-4.8.png)
-> *Figure 4.8: Hybrid series-parallel resonant topologies (such as series $L_1$ with parallel $L_2 \\parallel C$, and tapped tank circuits) exhibiting both series-resonant zero and parallel-resonant pole frequencies.*
+> *Figure 4.8: Hybrid series-parallel resonant topologies (such as series $L_1$ with parallel $L_2 \parallel C$, and tapped tank circuits) exhibiting both series-resonant zero and parallel-resonant pole frequencies.*
 
 ### 4.3.3 Applications in tuning and filtering
 

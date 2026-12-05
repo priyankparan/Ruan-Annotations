@@ -73,7 +73,7 @@ When a linear circuit contains independent sources at **distinct frequencies** $
 
 
 ![Figure 5.3](./assets/Figure-5.3.png)
-> *Figure 5.3: AC superposition with sources at different frequencies ($\\omega_1, \\omega_2$): separate phasor-domain circuits solved at each frequency before summing time-domain responses.*
+> *Figure 5.3: AC superposition with sources at different frequencies ($\omega_1, \omega_2$): separate phasor-domain circuits solved at each frequency before summing time-domain responses.*
 
 ## 5.2 Thevenin's Theorem for AC Circuits
 
@@ -167,7 +167,7 @@ This is identical to Case 4 above: fixing the impedance angle $\theta_L$ fixes t
 
 
 ![Figure 5.8](./assets/Figure-5.8.png)
-> *Figure 5.8: AC maximum power transfer when load impedance magnitude $|Z_L|$ varies at a fixed load phase angle $\\theta_L$, peaking at $|Z_L| = |Z_{th}|$.*
+> *Figure 5.8: AC maximum power transfer when load impedance magnitude $|Z_L|$ varies at a fixed load phase angle $\theta_L$, peaking at $|Z_L| = |Z_{th}|$.*
 
 ### 5.4.6 Efficiency at maximum power transfer
 
@@ -189,7 +189,7 @@ $$\eta = \frac{P_L}{P_{\text{Th}} + P_L} = \frac{I_L^2 R_L}{I_L^2 (R_{\text{Th}}
 
 
 ![Figure 5.7](./assets/Figure-5.7.png)
-> *Figure 5.7: AC maximum power transfer curves plotting load power $P_L$ and efficiency $\\eta$ versus load resistance $R_L$ and load reactance $X_L$.*
+> *Figure 5.7: AC maximum power transfer curves plotting load power $P_L$ and efficiency $\eta$ versus load resistance $R_L$ and load reactance $X_L$.*
 
 ## 5.5 Reciprocity, Substitution, and Millman's Theorems for AC
 
@@ -233,7 +233,7 @@ $$\mathbf{Z}_1 = \frac{\mathbf{Z}}{1 - \mathbf{K}}, \qquad \mathbf{Z}_2 = \frac{
 
 
 ![Figure 5.6](./assets/Figure-5.6.png)
-> *Figure 5.6: AC Miller's theorem splitting a bridging impedance $Z$ across a voltage-gain block ($K = \\mathbf{V}_2/\\mathbf{V}_1$) into decoupled shunt impedances $Z/(1-K)$ and $Z/(1-1/K)$.*
+> *Figure 5.6: AC Miller's theorem splitting a bridging impedance $Z$ across a voltage-gain block ($K = \mathbf{V}_2/\mathbf{V}_1$) into decoupled shunt impedances $Z/(1-K)$ and $Z/(1-1/K)$.*
 
 ## 5.7 AC Bridges
 

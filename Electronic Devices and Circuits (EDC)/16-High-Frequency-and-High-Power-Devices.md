@@ -1,7 +1,7 @@
 ---
 subject: "Solid State Electronic Devices"
 topic: 16
-status: figures-pending
+status: complete
 tags:
   - ec
   - solid-state-electronic-devices

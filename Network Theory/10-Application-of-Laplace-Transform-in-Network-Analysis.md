@@ -177,7 +177,7 @@ $$
 
 
 ![Figure 10.7](./assets/Figure-10.7.png)
-> *Figure 10.7: Periodic waveform $f(t) = f(t + T)$ decomposed into its first-period window $f_1(t)$ and time-shifted replicas for deriving $\\mathcal{L}\\{f(t)\\} = F_1(s)/(1 - e^{-sT})$.*
+> *Figure 10.7: Periodic waveform $f(t) = f(t + T)$ decomposed into its first-period window $f_1(t)$ and time-shifted replicas for deriving $\mathcal{L}\{f(t)\} = F_1(s)/(1 - e^{-sT})$.*
 
 ### 10.1.7 Transforms of singularity functions
 

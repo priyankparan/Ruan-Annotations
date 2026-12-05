@@ -97,7 +97,7 @@ $$\text{GBW} = \vert{}A_{v,\text{mid}}\vert{} \cdot \text{BW} \approx \vert{}A_{
 
 
 ![Figure 16.6](./assets/Figure-16.6.png)
-> *Figure 16.6: Complete amplifier Bode magnitude response showing low cutoff $f_L$, midband flat gain $A_{v,\\text{mid}}$, high cutoff $f_H$, bandwidth $\\text{BW}$, and gain-bandwidth product $\\text{GBW}$.*
+> *Figure 16.6: Complete amplifier Bode magnitude response showing low cutoff $f_L$, midband flat gain $A_{v,\text{mid}}$, high cutoff $f_H$, bandwidth $\text{BW}$, and gain-bandwidth product $\text{GBW}$.*
 
 ## 16.4 Decibel Scale for Gain (dB Voltage Gain and dB Power Gain)
 
@@ -127,7 +127,7 @@ Because cascaded amplifier stages multiply linear gains while frequency response
 
 
 ![Figure 16.8](./assets/Figure-16.8.png)
-> *Figure 16.8: Decibel voltage gain ($20\\log_{10}|A_v|$) and power gain ($10\\log_{10}|A_p|$) curves versus linear gain ratio showing $-3\\text{ dB}$ and $-20\\text{ dB/dec}$ landmarks.*
+> *Figure 16.8: Decibel voltage gain ($20\log_{10}|A_v|$) and power gain ($10\log_{10}|A_p|$) curves versus linear gain ratio showing $-3\text{ dB}$ and $-20\text{ dB/dec}$ landmarks.*
 
 ## 16.5 Low-Frequency Response: Effect of Coupling Capacitors ($C_{C1}$, $C_{C2}$) and Bypass Capacitor ($C_E$ / $C_S$)
 
@@ -297,7 +297,7 @@ $$f_T \approx \frac{3 \mu_n V_{OV}}{4\pi L^2}$$
 
 
 ![Figure 16.7](./assets/Figure-16.7.png)
-> *Figure 16.7: High-frequency hybrid-$\\pi$ BJT/MOSFET model ($C_\\pi, C_\\mu$ / $C_{gs}, C_{gd}$) and unity-gain transition frequency $f_T$ roll-off curve.*
+> *Figure 16.7: High-frequency hybrid-$\pi$ BJT/MOSFET model ($C_\pi, C_\mu$ / $C_{gs}, C_{gd}$) and unity-gain transition frequency $f_T$ roll-off curve.*
 
 ## 16.11 Multistage Frequency Response: Bandwidth Shrinkage in Cascaded Identical Stages
 

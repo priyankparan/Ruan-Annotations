@@ -138,7 +138,7 @@ The **BJT cascode current mirror** (Figure 20.2b) stacks two basic current mirro
 
 
 ![Figure 20.7](./assets/Figure-20.7.png)
-> *Figure 20.7: BJT cascode current mirror stacking four transistors to achieve ultra-high output resistance $r_{out} \\approx \\beta r_o / 2$.*
+> *Figure 20.7: BJT cascode current mirror stacking four transistors to achieve ultra-high output resistance $r_{out} \approx \beta r_o / 2$.*
 
 ## 20.6 Basic MOSFET Current Mirror and Transfer Ratio $W/L$ Scaling
 
@@ -234,7 +234,7 @@ Consider a Common-Source NMOS amplifier $M_1$ loaded by a PMOS current-source lo
 
 
 ![Figure 20.9](./assets/Figure-20.9.png)
-> *Figure 20.9: Common-source / common-emitter IC amplifier using a $p$-type current-mirror active load to achieve high single-stage gain $A_v = -g_m(r_{o1} \\parallel r_{o2})$.*
+> *Figure 20.9: Common-source / common-emitter IC amplifier using a $p$-type current-mirror active load to achieve high single-stage gain $A_v = -g_m(r_{o1} \parallel r_{o2})$.*
 
 ## 20.10 Constant-Current Source Steering Networks in Analog ICs
 

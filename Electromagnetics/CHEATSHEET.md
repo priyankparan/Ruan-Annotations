@@ -35,7 +35,7 @@ tags:
 - **Boundary Conditions (Electrostatic):** $E_{1t} = E_{2t}$, $\quad D_{1n} - D_{2n} = \rho_s$
 - **Biot-Savart & Ampère's Law:** $d\mathbf{H} = \dfrac{I\,d\mathbf{l}\times\hat{a}_R}{4\pi R^2}$, $\quad \oint_L \mathbf{H}\cdot d\mathbf{l} = I_{\text{enc}}$, $\quad \nabla\times\mathbf{H} = \mathbf{J}$
 - **Magnetic Flux & Energy:** $\mathbf{B} = \mu\mathbf{H}$, $\quad \nabla\cdot\mathbf{B} = 0$, $\quad W_m = \frac{1}{2}\int_v \mathbf{B}\cdot\mathbf{H}\,dv = \frac{1}{2}LI^2$
-- **Boundary Conditions (Magnetostatic):** $B_{1n} = B_{2n}$, $\quad \hat{a}_{n12}\times(\mathbf{H}_1 - \mathbf{H}_2) = \mathbf{K}$
+- **Boundary Conditions (Magnetostatic):** $B_{1n} = B_{2n}$, $\quad \hat{a}_{n21}\times(\mathbf{H}_1 - \mathbf{H}_2) = \mathbf{K}$ (where $\hat{a}_{n21}$ points from Medium 2 into Medium 1)
 
 ---
 

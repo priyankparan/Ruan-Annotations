@@ -212,7 +212,7 @@ $$Y_a = Y_{11} + Y_{12}, \qquad Y_b = Y_{22} + Y_{12}, \qquad Y_c = -Y_{12}$$
 
 
 ![Figure 12.5](./assets/Figure-12.5.png)
-> *Figure 12.5: Reciprocal two-port T-equivalent ($Z_1, Z_2, Z_3$) and $\\Pi$-equivalent ($Y_A, Y_B, Y_C$) networks with parameter conversion formulas.*
+> *Figure 12.5: Reciprocal two-port T-equivalent ($Z_1, Z_2, Z_3$) and $\Pi$-equivalent ($Y_A, Y_B, Y_C$) networks with parameter conversion formulas.*
 
 ### 12.4.3 Equivalent circuit from Z, Y, and h parameters
 

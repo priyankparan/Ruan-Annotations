@@ -146,7 +146,7 @@ Rectifier datasheets specify a **non-repetitive peak surge current rating ($I_{\
 
 
 ![Figure 4.7](./assets/Figure-4.7.png)
-> *Figure 4.7: Peak surge diode current $i_D(t)$ flowing during the brief conduction angle $\\theta_c$ when recharging the filter capacitor near the AC voltage peak.*
+> *Figure 4.7: Peak surge diode current $i_D(t)$ flowing during the brief conduction angle $\theta_c$ when recharging the filter capacitor near the AC voltage peak.*
 
 ## 4.5 Effect of Load Current and Capacitance on Ripple
 
@@ -265,7 +265,7 @@ Replacing the series resistor $R$ with a choke $L$ yields the **CLC $\pi$-filter
 
 
 ![Figure 4.9](./assets/Figure-4.9.png)
-> *Figure 4.9: Capacitor-input $\\pi$-section $RC$ and $LC$ rectifier filter topologies providing two-stage ripple attenuation.*
+> *Figure 4.9: Capacitor-input $\pi$-section $RC$ and $LC$ rectifier filter topologies providing two-stage ripple attenuation.*
 
 ## 4.10 Voltage Doubler (Half-Wave, Full-Wave)
 

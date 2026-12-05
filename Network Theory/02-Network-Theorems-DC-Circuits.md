@@ -182,7 +182,7 @@ $$V_{\text{Th}} = I_N R_N = I_N R_{\text{Th}}, \qquad I_N = \frac{V_{\text{Th}}}
 
 
 ![Figure 2.6](./assets/Figure-2.6.png)
-> *Figure 2.6: Norton equivalent circuit ($I_N \\parallel R_N$) and its direct source-transformation equivalence with the Thévenin circuit ($V_{th}$ in series with $R_{th}$).*
+> *Figure 2.6: Norton equivalent circuit ($I_N \parallel R_N$) and its direct source-transformation equivalence with the Thévenin circuit ($V_{th}$ in series with $R_{th}$).*
 
 ## 2.5 Maximum Power Transfer Theorem
 
@@ -297,7 +297,7 @@ In a balanced Wheatstone bridge ($R_1 R_4 = R_2 R_3$, $I_G = 0$), if a sensor ar
 
 
 ![Figure 2.9](./assets/Figure-2.9.png)
-> *Figure 2.9: Compensation theorem equivalent circuit replacing a resistance perturbation $\\Delta R$ with a compensating voltage source $V_c = I \\Delta R$ to compute incremental branch changes.*
+> *Figure 2.9: Compensation theorem equivalent circuit replacing a resistance perturbation $\Delta R$ with a compensating voltage source $V_c = I \Delta R$ to compute incremental branch changes.*
 
 ## 2.10 Tellegen's Theorem
 

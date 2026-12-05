@@ -70,7 +70,7 @@ tags:
 | **Z-Transform (Bilateral)** | $X(z) = \sum_{n=-\infty}^{\infty} x[n]z^{-n}$ | Long division / PFE / Residue | $\|z\| > \max\|p_k\|$ + includes $\|z\|=1$ ($\|p_k\| < 1$) |
 
 - **Initial Value Theorem:** $x(0^+) = \lim_{s\to\infty} sX(s)$ (Laplace) | $x[0] = \lim_{z\to\infty} X(z)$ (Z, causal).
-- **Final Value Theorem:** $x(\infty) = \lim_{s\to 0} sX(s)$ (poles in open LHP) | $x[\infty] = \lim_{z\to 1} (1-z^{-1})X(z)$ (poles inside $\|z\|<1$, simple pole at $z=1$ allowed).
+- **Final Value Theorem:** $x(\infty) = \lim_{s\to 0} sX(s)$ (poles of $sX(s)$ in open LHP; simple pole of $X(s)$ at $s=0$ allowed) | $x[\infty] = \lim_{z\to 1} (1-z^{-1})X(z)$ (poles inside $\|z\|<1$, simple pole at $z=1$ allowed).
 
 ---
 

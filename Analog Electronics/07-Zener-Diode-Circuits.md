@@ -66,7 +66,7 @@ Two distinct physical mechanisms govern reverse breakdown depending on the dopin
 
 
 ![Figure 7.5](./assets/Figure-7.5.png)
-> *Figure 7.5: Comparison of Zener breakdown (low $V_Z < 5\\text{ V}$, negative tempco) versus Avalanche breakdown ($V_Z > 6\\text{ V}$, positive tempco) in reverse $I$-$V$ characteristics.*
+> *Figure 7.5: Comparison of Zener breakdown (low $V_Z < 5\text{ V}$, negative tempco) versus Avalanche breakdown ($V_Z > 6\text{ V}$, positive tempco) in reverse $I$-$V$ characteristics.*
 
 ## 7.2 Zener I-V Characteristic
 

@@ -13,7 +13,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 1.5** (`assets/Figure-1.5.png`) — Optical rotary shaft encoder comparing standard binary encoding (showing multi-bit transition race ambiguity at boundary `011` to `100`) against 3-bit Gray code encoding (where every sector boundary changes only a single bit).
 - [x] **Figure 1.6** (`assets/Figure-1.6.png`) — Venn diagram representation of the Hamming $(7,4)$ code showing three intersecting parity circles ($p_1, p_2, p_4$) enclosing data bits ($d_1, d_2, d_3, d_4$) such that every bit position lies in a unique subset of parity circles.
 - [x] **Figure 1.7** (`assets/Figure-1.7.png`) — Bit-field layout of IEEE 754 Single Precision (32-bit: 1 sign bit, 8 exponent bits, 23 fraction bits) and Double Precision (64-bit: 1 sign bit, 11 exponent bits, 52 fraction bits).
-- [x] **Figure 1.8** (`assets/Figure-1.8.png`) — Positional radix-weight expansion ($d_n r^n + \\dots + d_0 r^0 + d_{-1} r^{-1}$) and repeated-division / repeated-multiplication base conversion diagram.
+- [x] **Figure 1.8** (`assets/Figure-1.8.png`) — Positional radix-weight expansion ($d_n r^n + \dots + d_0 r^0 + d_{-1} r^{-1}$) and repeated-division / repeated-multiplication base conversion diagram.
 - [x] **Figure 1.9** (`assets/Figure-1.9.png`) — 4-bit two's-complement number wheel showing wrap-around arithmetic and signed overflow detection when carry-in differs from carry-out of the MSB.
 - [x] **Figure 1.10** (`assets/Figure-1.10.png`) — 3-bit and 4-bit Gray code single-bit transition wheel showing why adjacent codes differ by only one bit to prevent multi-bit switching glitches.
 
@@ -70,7 +70,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 6.5** (`assets/Figure-6.5.png`) — IEEE-754 single-precision floating-point bit layout (sign, 8-bit exponent, 23-bit mantissa) and normalized floating-point adder datapath.
 - [x] **Figure 6.6** (`assets/Figure-6.6.png`) — Iterative restoring binary divider datapath (dividend/quotient shift register, divisor register, and trial subtractor).
 - [x] **Figure 6.7** (`assets/Figure-6.7.png`) — Logarithmic barrel shifter (mux-stage shift-by-1/2/4) and 4-to-2 priority encoder datapath blocks.
-- [x] **Figure 6.8** (`assets/Figure-6.8.png`) — Step-by-step carry ripple propagation from LSB to MSB ($C_0 \\to C_1 \\to C_2 \\to C_3 \\to C_4$) in a 4-bit ripple-carry adder.
+- [x] **Figure 6.8** (`assets/Figure-6.8.png`) — Step-by-step carry ripple propagation from LSB to MSB ($C_0 \to C_1 \to C_2 \to C_3 \to C_4$) in a 4-bit ripple-carry adder.
 
 ## [7. Latches and Flip-Flops](./07-Latches-And-Flip-Flops.md) (6 figures)
 
@@ -79,7 +79,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 7.3** (`assets/Figure-7.3.png`) — Standard IEEE schematic symbols for D latch, positive-edge-triggered D flip-flop, negative-edge-triggered D flip-flop with asynchronous* $\overline{\text{PRE}}/\overline{\text{CLR}}$*, JK flip-flop, T flip-flop, and clock-enabled D flip-flop.
 - [x] **Figure 7.4** (`assets/Figure-7.4.png`) — Flip-flop timing diagram illustrating the setup time (*$t_{su}$*), hold time (*$t_h$*), sampling aperture window, and clock-to-Q contamination (*$t_{ccq}$*) and propagation (*$t_{pcq}$*) delays.
 - [x] **Figure 7.5** (`assets/Figure-7.5.png`) — Internal functional block diagram of the 555 timer IC alongside external RC wiring configurations for Monostable (one-shot) and Astable (free-running oscillator) operation.
-- [x] **Figure 7.6** (`assets/Figure-7.6.png`) — Flip-flop conversions using excitation logic: $D \\to T$ (XOR gate), $D \\to JK$ (multiplexed next-state logic), and $JK \\to D$ (inverted $K = \\overline{D}$).
+- [x] **Figure 7.6** (`assets/Figure-7.6.png`) — Flip-flop conversions using excitation logic: $D \to T$ (XOR gate), $D \to JK$ (multiplexed next-state logic), and $JK \to D$ (inverted $K = \overline{D}$).
 
 ## [8. Registers, Counters, and Finite State Machines](./08-Registers-Counters-And-Finite-State-Machines.md) (8 figures)
 
@@ -131,7 +131,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 13.2** (`assets/Figure-13.2.png`) — Complete RTL design of Euclid's GCD processor showing the Datapath (registers A and B, operand multiplexers, subtractor, and comparator) alongside the 2-state ASMD Control Chart.
 - [x] **Figure 13.3** (`assets/Figure-13.3.png`) — Complete datapath architecture of the Mano Basic Computer showing the* $4096 \times 16$ *Memory, the eight CPU registers (`AR`, `PC`, `DR`, `AC`, `IR`, `TR`, `INPR`, `OUTR`), the 16-bit Common Bus (`S2:S0`), and the ALU feeding `AC` and `E`.
 - [x] **Figure 13.4** (`assets/Figure-13.4.png`) — Finite State Machine with Datapath (FSMD) partitioning showing control signals from FSM to datapath and status flags returning to the controller.
-- [x] **Figure 13.5** (`assets/Figure-13.5.png`) — Register-transfer operation ($R_2 \\leftarrow R_1 + R_3$) implemented with edge-triggered registers, tri-state/mux bus routing, and ALU.
+- [x] **Figure 13.5** (`assets/Figure-13.5.png`) — Register-transfer operation ($R_2 \leftarrow R_1 + R_3$) implemented with edge-triggered registers, tri-state/mux bus routing, and ALU.
 - [x] **Figure 13.6** (`assets/Figure-13.6.png`) — RTL datapath integrating a multi-port register file, ALU, status flags, and control-word multiplexers.
 
 ## [14. Instruction Set Architecture](./14-Instruction-Set-Architecture.md) (5 figures)

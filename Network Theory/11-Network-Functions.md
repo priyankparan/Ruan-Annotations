@@ -264,7 +264,7 @@ When a system has multiple LHP poles, the pole(s) closest to the $j\omega$-axis 
 
 
 ![Figure 11.10](./assets/Figure-11.10.png)
-> *Figure 11.10: Dominant-pole approximation in the $s$-plane contrasting slow poles near the $j\\omega$-axis (which govern settling) against fast far-left poles.*
+> *Figure 11.10: Dominant-pole approximation in the $s$-plane contrasting slow poles near the $j\omega$-axis (which govern settling) against fast far-left poles.*
 
 ## 11.5 Frequency Response from Pole-Zero Plot
 
@@ -320,7 +320,7 @@ For a transfer function with phase response $\phi(\omega) = \angle H(j\omega)$ (
 
 
 ![Figure 11.8](./assets/Figure-11.8.png)
-> *Figure 11.8: Phase delay $\\tau_p(\\omega) = -\\phi(\\omega)/\\omega$ and group delay $\\tau_g(\\omega) = -d\\phi(\\omega)/d\\omega$ plotted alongside the phase response $\\phi(\\omega)$.*
+> *Figure 11.8: Phase delay $\tau_p(\omega) = -\phi(\omega)/\omega$ and group delay $\tau_g(\omega) = -d\phi(\omega)/d\omega$ plotted alongside the phase response $\phi(\omega)$.*
 
 ### 11.5.4 Minimum-phase and non-minimum-phase functions
 
@@ -332,7 +332,7 @@ Consider two stable transfer functions $H_{\min}(s)$ and $H_{\text{non-min}}(s)$
 
 
 ![Figure 11.6](./assets/Figure-11.6.png)
-> *Figure 11.6: Comparison of minimum-phase (LHP zero) and non-minimum-phase (RHP zero) pole-zero plots having identical $|H(j\\omega)|$ but distinct phase lag $\\angle H(j\\omega)$.*
+> *Figure 11.6: Comparison of minimum-phase (LHP zero) and non-minimum-phase (RHP zero) pole-zero plots having identical $|H(j\omega)|$ but distinct phase lag $\angle H(j\omega)$.*
 
 ### 11.5.5 All-pass functions
 
@@ -344,7 +344,7 @@ $$
 
 
 ![Figure 11.5](./assets/Figure-11.5.png)
-> *Figure 11.5: First-order and lattice all-pass network topologies with symmetrical LHP pole ($-\\alpha$) and RHP zero ($+\\alpha$), showing constant $|H(j\\omega)|$ and lagging phase.*
+> *Figure 11.5: First-order and lattice all-pass network topologies with symmetrical LHP pole ($-\alpha$) and RHP zero ($+\alpha$), showing constant $|H(j\omega)|$ and lagging phase.*
 
 ## 11.6 Stability of Active and Passive Networks
 
@@ -408,7 +408,7 @@ Developed independently by Edward Routh (1877) and Adolf Hurwitz (1895), the **R
 
 
 ![Figure 11.7](./assets/Figure-11.7.png)
-> *Figure 11.7: Routh-Hurwitz $s$-plane root distribution (LHP, RHP, and symmetric $j\\omega$-axis roots) corresponding to sign changes and all-zero rows in the Routh array.*
+> *Figure 11.7: Routh-Hurwitz $s$-plane root distribution (LHP, RHP, and symmetric $j\omega$-axis roots) corresponding to sign changes and all-zero rows in the Routh array.*
 
 ### 11.6.5 Continued fraction test for Hurwitz polynomials
 

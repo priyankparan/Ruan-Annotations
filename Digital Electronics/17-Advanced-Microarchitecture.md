@@ -139,7 +139,7 @@ $$
 \text{CPI}_{\text{branch}} = f_{\text{branch}} \times (1 - \text{Accuracy}) \times P_{\text{br}}
 $$
 
-For example, if $20\%$ of instructions are branches ($f_{\text{branch}} = 0.20$) and $P_{\text{br}} = 15$ cycles, improving prediction accuracy from $90\%$ to $98\%$ cuts branch stall $\text{CPI}$ from $0.30$ down to $0.06$.
+Because modern deeply pipelined processors have large $P_{\text{br}}$ and high dynamic branch frequency $f_{\text{branch}}$, even small gains in predictor accuracy yield major reductions in stall $\text{CPI}$.
 
 ---
 

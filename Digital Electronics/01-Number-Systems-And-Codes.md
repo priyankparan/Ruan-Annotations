@@ -247,7 +247,7 @@ $$F_{\max} = \sum_{i=1}^{m} 2^{-i} = 1 - 2^{-m}$$
 
 
 ![Figure 1.8](./assets/Figure-1.8.png)
-> *Figure 1.8: Positional radix-weight expansion ($d_n r^n + \\dots + d_0 r^0 + d_{-1} r^{-1}$) and repeated-division / repeated-multiplication base conversion diagram.*
+> *Figure 1.8: Positional radix-weight expansion ($d_n r^n + \dots + d_0 r^0 + d_{-1} r^{-1}$) and repeated-division / repeated-multiplication base conversion diagram.*
 
 ## 1.3 Base Conversion
 

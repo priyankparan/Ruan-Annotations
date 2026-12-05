@@ -257,9 +257,7 @@ In a center-tap transformer, each half of the secondary winding conducts for onl
 ### 3. Full-Wave Bridge Rectifier
 In a bridge rectifier, the entire secondary winding carries bidirectional sinusoidal current during **both** half-cycles ($I_{s,\text{rms}} = I_m / \sqrt{2}$, $V_{s,\text{rms}} = V_m / \sqrt{2}$), eliminating core saturation and maximizing transformer utilization:
 
-$$\text{TUF}_{\text{Bridge}} = \frac{P_{\text{dc}}}{V_{s,\text{rms}} I_{s,\text{rms}}} = \frac{2 V_m^2 / (\pi^2 R_L)}{(V_m / \sqrt{2})(V_m / (\sqrt{2} R_L))} = \frac{4}{\pi^2} \text{? Wait: } \frac{(2/\pi)^2}{(1/\sqrt{2})^2} = \frac{8}{\pi^2} \approx 0.8106 \quad (81.1\%)$$
-
-*(Note: Because $P_{\text{dc}} = I_{\text{dc}}^2 R_L = \frac{4 V_m^2}{\pi^2 R_L}$ and $\text{VA}_{\text{sec}} = \frac{V_m^2}{2 R_L}$, the ratio is $\frac{4/\pi^2}{1/2} = \frac{8}{\pi^2} \approx 0.8106$.)*
+$$\text{TUF}_{\text{Bridge}} = \frac{P_{\text{dc}}}{V_{s,\text{rms}} I_{s,\text{rms}}} = \frac{4 V_m^2 / (\pi^2 R_L)}{(V_m / \sqrt{2})(V_m / (\sqrt{2} R_L))} = \frac{8}{\pi^2} \approx 0.8106 \quad (81.1\%)$$
 
 ---
 

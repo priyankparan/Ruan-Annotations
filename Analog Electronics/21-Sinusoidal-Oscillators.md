@@ -73,7 +73,7 @@ This complex identity splits into two real conditions known as the **Barkhausen 
 
 
 ![Figure 21.10](./assets/Figure-21.10.png)
-> *Figure 21.10: Barkhausen criterion positive-feedback loop ($|A\\beta| = 1, \\angle A\\beta = 0^\\circ$) and pole migration from RHP startup onto the $j\\omega$-axis.*
+> *Figure 21.10: Barkhausen criterion positive-feedback loop ($|A\beta| = 1, \angle A\beta = 0^\circ$) and pole migration from RHP startup onto the $j\omega$-axis.*
 
 ## 21.3 Mechanism of Oscillation Buildup and Amplitude Stabilization
 
@@ -206,8 +206,8 @@ In the **Hartley oscillator** (Figure 21.5a), $X_1$ and $X_2$ are **inductors** 
 3. **Feedback Ratio ($\beta$) and Minimum Amplifier Gain:**
    The inductive voltage divider feeds back a fraction $\beta$ of the tank voltage:
    $$|\beta| = \frac{X_1}{X_2} = \frac{L_1 + M}{L_2 + M} \xrightarrow{M=0} \frac{L_1}{L_2}$$
-   By the Barkhausen magnitude condition $|A_v \beta| \ge 1$, the required voltage gain (or BJT current gain $h_{fe}$) is:
-   $$|A_v| \ge \frac{L_2 + M}{L_1 + M} \xrightarrow{M=0} \frac{L_2}{L_1} \qquad \left( \text{or } h_{fe} \ge \frac{L_2}{L_1} \right)$$
+   By the Barkhausen magnitude condition $|A_v \beta| \ge 1$, the required voltage gain (or, since a lossless divider transforms current reciprocally, BJT current gain $h_{fe}$) is:
+   $$|A_v| \ge \frac{L_2 + M}{L_1 + M} \xrightarrow{M=0} \frac{L_2}{L_1} \qquad \left( \text{or } h_{fe} \ge \frac{L_1 + M}{L_2 + M} \xrightarrow{M=0} \frac{L_1}{L_2} \right)$$
 
 ---
 
@@ -229,14 +229,14 @@ In the **Colpitts oscillator** (Figure 21.5b), $X_1$ and $X_2$ are **capacitors*
 3. **Feedback Ratio ($\beta$) and Minimum Amplifier Gain:**
    The capacitive voltage divider feeds back a fraction $\beta$:
    $$|\beta| = \frac{|X_1|}{|X_2|} = \frac{1/(\omega_0 C_1)}{1/(\omega_0 C_2)} = \frac{C_2}{C_1}$$
-   Thus, sustained oscillation requires:
-   $$|A_v| \ge \frac{C_1}{C_2} \qquad \left( \text{or } h_{fe} \ge \frac{C_1}{C_2} \right)$$
+   Thus, sustained oscillation requires (with voltage and current gain ratios reciprocal for a lossless divider):
+   $$|A_v| \ge \frac{C_1}{C_2} \qquad \left( \text{or } h_{fe} \ge \frac{C_2}{C_1} \right)$$
 
 ---
 
 
 ![Figure 21.9](./assets/Figure-21.9.png)
-> *Figure 21.9: Colpitts $LC$ oscillator circuit using a capacitive voltage divider ($C_1, C_2$ with $L$) to set feedback ratio $\\beta = C_1 / C_2$.*
+> *Figure 21.9: Colpitts $LC$ oscillator circuit using a capacitive voltage divider ($C_1, C_2$ with $L$) to set feedback ratio $\beta = C_2 / C_1$.*
 
 ## 21.9 Clapp Oscillator: Series-Tuned Modification for Enhanced Frequency Stability
 

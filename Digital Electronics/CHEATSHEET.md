@@ -21,7 +21,7 @@ tags:
   - Sign-Magnitude / 1's Complement: $-(2^{n-1}-1)$ to $+(2^{n-1}-1)$ (two zeros)
   - 2's Complement: $-2^{n-1}$ to $+(2^{n-1}-1)$ (unique zero; negate via invert + 1)
 - **2's-Complement Overflow:** Occurs when adding two numbers of the same sign gives the opposite sign, or equivalently:
-  $$\text{Overflow} = C_{n-1} \oplus C_{n-2}$$
+  $$\text{Overflow} = C_n \oplus C_{n-1} \qquad (C_n = \text{MSB carry-out},\; C_{n-1} = \text{MSB carry-in})$$
 - **Gray Code (Binary $\leftrightarrow$ Gray):**
   - Binary $b_{n-1}\dots b_0 \to$ Gray: $g_{n-1} = b_{n-1},\quad g_i = b_{i+1} \oplus b_i$
   - Gray $\to$ Binary: $b_{n-1} = g_{n-1},\quad b_i = b_{i+1} \oplus g_i$

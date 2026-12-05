@@ -123,7 +123,7 @@ Shift micro-operations transfer shifted register contents either back into the s
 
 
 ![Figure 13.5](./assets/Figure-13.5.png)
-> *Figure 13.5: Register-transfer operation ($R_2 \\leftarrow R_1 + R_3$) implemented with edge-triggered registers, tri-state/mux bus routing, and ALU.*
+> *Figure 13.5: Register-transfer operation ($R_2 \leftarrow R_1 + R_3$) implemented with edge-triggered registers, tri-state/mux bus routing, and ALU.*
 
 ## 13.2 Datapath and Control Partition [Key]
 

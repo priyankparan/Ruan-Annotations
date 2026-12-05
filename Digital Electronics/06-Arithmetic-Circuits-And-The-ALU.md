@@ -177,7 +177,7 @@ such that $X + Y + Z = S + C$ (with $C_0 = 0$). Only after a tree of CSAs reduce
 
 
 ![Figure 6.8](./assets/Figure-6.8.png)
-> *Figure 6.8: Step-by-step carry ripple propagation from LSB to MSB ($C_0 \\to C_1 \\to C_2 \\to C_3 \\to C_4$) in a 4-bit ripple-carry adder.*
+> *Figure 6.8: Step-by-step carry ripple propagation from LSB to MSB ($C_0 \to C_1 \to C_2 \to C_3 \to C_4$) in a 4-bit ripple-carry adder.*
 
 ## 6.2 Multiplication
 

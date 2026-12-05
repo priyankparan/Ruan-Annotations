@@ -71,7 +71,7 @@ Tracks all figures referenced across Signals and System notes (`assets/Figure-X.
 - [x] **Figure 4.12** (`assets/Figure-4.12.png`) — Discrete power spectrum P_n = |c_n|^2 of the bipolar square wave, showing that 81.06% of the total power resides in the fundamental harmonic (n = \pm 1).
 - [x] **Figure 4.13** (`assets/Figure-4.13.png`) — Gibbs phenomenon for the bipolar square wave showing partial sums S_N(t) for N = 5, 15, and 50. As N increases, the ringing frequency increases and the overshoot compresses toward t = 0, but the peak overshoot remains fixed at ~8.95% (~9%) of the jump height \Delta = 2A.
 - [x] **Figure 4.14** (`assets/Figure-4.14.png`) — Visual summary of key CTFS properties: (a) time shifting x(t - t_0) preserves |c_n| while tilting the phase \angle c_n linearly, (b) time scaling x(\alpha t) stretches the frequency spacing to \alpha\omega_0 without changing c_n, and (c) differentiation multiplies high-frequency lines by jn\omega_0.
-- [x] **Figure 4.15** (`assets/Figure-4.15.png`) — Comparison of trigonometric ($a_n, b_n$), compact cosine-phase ($C_n, \\theta_n$), and two-sided complex exponential ($c_n$) Fourier series amplitude spectra.
+- [x] **Figure 4.15** (`assets/Figure-4.15.png`) — Comparison of trigonometric ($a_n, b_n$), compact cosine-phase ($C_n, \theta_n$), and two-sided complex exponential ($c_n$) Fourier series amplitude spectra.
 
 ## [Chapter 5: Fourier Transforms](./05-Fourier-Transforms.md) (20 figures)
 
@@ -94,7 +94,7 @@ Tracks all figures referenced across Signals and System notes (`assets/Figure-X.
 - [x] **Figure 5.17** (`assets/Figure-5.17.png`) — Block diagram of an LTI system in the time domain (y(t) = h(t) * x(t)) and in the frequency domain (Y(\omega) = H(\omega)X(\omega)).
 - [x] **Figure 5.18** (`assets/Figure-5.18.png`) — Frequency response of the Hilbert transformer: flat all-pass magnitude |H_{\mathcal{H}}(\omega)| = 1 (\omega \ne 0) and phase \angle H_{\mathcal{H}}(\omega) = -(\pi/2)\text{sgn}(\omega).
 - [x] **Figure 5.19** (`assets/Figure-5.19.png`) — Spectrum of a real signal X(\omega) (two-sided) vs. the spectrum of its analytic signal Z(\omega) = 2u(\omega)X(\omega) (one-sided, negative frequencies suppressed).
-- [x] **Figure 5.20** (`assets/Figure-5.20.png`) — Dirichlet integrability conditions illustrating absolutely integrable signals ($\\int |x(t)|dt < \\infty$) versus non-integrable signals requiring impulse transforms.
+- [x] **Figure 5.20** (`assets/Figure-5.20.png`) — Dirichlet integrability conditions illustrating absolutely integrable signals ($\int |x(t)|dt < \infty$) versus non-integrable signals requiring impulse transforms.
 
 ## [Chapter 6: Signal Transmission through Linear Systems](./06-Signal-Transmission-Through-Linear-Systems.md) (14 figures)
 
@@ -111,7 +111,7 @@ Tracks all figures referenced across Signals and System notes (`assets/Figure-X.
 - [x] **Figure 6.11** (`assets/Figure-6.11.png`) — Magnitude responses $|H(\omega)|$ and impulse responses $h(t)$ of the four ideal filters: (a) Ideal LPF, (b) Ideal HPF, (c) Ideal BPF, and (d) Ideal BSF.
 - [x] **Figure 6.12** (`assets/Figure-6.12.png`) — Paley-Wiener criterion comparison: (a) Ideal LPF ($|H(\omega)|=0$ on a band $\implies$ violates), (b) Gaussian filter ($|H(\omega)|=e^{-a\omega^2}$ decays too fast $\implies$ violates), and (c) Practical RC/Butterworth LPF ($|H(\omega)|$ decays algebraically $\implies$ satisfies).
 - [x] **Figure 6.13** (`assets/Figure-6.13.png`) — Unit step response $s(t) = (1 - e^{-t/(RC)})u(t)$ of a first-order RC low-pass filter, marking $t_{10\%} \approx 0.105 RC$, $t_{90\%} \approx 2.303 RC$, and the rise time $t_r = t_{90\%} - t_{10\%} \approx 2.2 RC$.
-- [x] **Figure 6.14** (`assets/Figure-6.14.png`) — Ideal brick-wall versus practical realizable magnitude $|H(j\\omega)|$ and linear-phase responses for LPF, HPF, BPF, and BSF systems.
+- [x] **Figure 6.14** (`assets/Figure-6.14.png`) — Ideal brick-wall versus practical realizable magnitude $|H(j\omega)|$ and linear-phase responses for LPF, HPF, BPF, and BSF systems.
 
 ## [Chapter 7: Convolution and Correlation of Signals](./07-Convolution-and-Correlation.md) (13 figures)
 
@@ -159,7 +159,7 @@ Tracks all figures referenced across Signals and System notes (`assets/Figure-X.
 - [x] **Figure 9.10** (`assets/Figure-9.10.png`) — Series R-L circuit in the time domain and s-domain, along with its unit-step current response i(t) = (1/R)(1 - e^{-t/τ})u(t) and unit-impulse current response h(t) = (1/L)e^{-t/τ}u(t) (τ = L/R).
 - [x] **Figure 9.11** (`assets/Figure-9.11.png`) — Series R-C circuit in the time domain and s-domain, along with its step responses v_C(t) = V_0(1 - e^{-t/τ})u(t) and i(t) = (V_0/R)e^{-t/τ}u(t) (τ = RC).
 - [x] **Figure 9.12** (`assets/Figure-9.12.png`) — Series R-L-C circuit in the time domain and s-domain, together with pole locations in the s-plane and normalized step responses v_C(t)/V_0 for overdamped (ζ > 1), critically damped (ζ = 1), and underdamped (0 < ζ < 1) regimes.
-- [x] **Figure 9.13** (`assets/Figure-9.13.png`) — Exponential weighting $e^{-\\sigma t}|x(t)|$ illustrating why $X(s)$ converges for $\\sigma > \\sigma_0$ (inside ROC) and diverges for $\\sigma < \\sigma_0$.
+- [x] **Figure 9.13** (`assets/Figure-9.13.png`) — Exponential weighting $e^{-\sigma t}|x(t)|$ illustrating why $X(s)$ converges for $\sigma > \sigma_0$ (inside ROC) and diverges for $\sigma < \sigma_0$.
 - [x] **Figure 9.14** (`assets/Figure-9.14.png`) — Partial-fraction pole-residue decomposition mapping real, repeated, and complex-conjugate $s$-plane poles to exponential/damped-sinusoid time components.
 - [x] **Figure 9.15** (`assets/Figure-9.15.png`) — Complete differential-equation time response $y(t) = y_{zi}(t) + y_{zs}(t)$ decomposing zero-input natural decay and zero-state forced response.
 
@@ -173,8 +173,8 @@ Tracks all figures referenced across Signals and System notes (`assets/Figure-X.
 - [x] **Figure 10.6** (`assets/Figure-10.6.png`) — Counterclockwise integration contour C in the z-plane lying inside an annular ROC r_1 < |z| < r_2, enclosing the origin and all poles with |p_k| ≤ r_1 (while excluding poles with |p_k| ≥ r_2).
 - [x] **Figure 10.7** (`assets/Figure-10.7.png`) — LTI system interconnections in the z-domain: (a) Cascade connection H_eq(z) = H_1(z)H_2(z), (b) Parallel connection H_eq(z) = H_1(z) + H_2(z), and (c) Negative feedback connection H_eq(z) = G(z) / [1 + G(z)H(z)].
 - [x] **Figure 10.8** (`assets/Figure-10.8.png`) — Stability and causality in the z-plane: (a) Causal and BIBO stable system — all poles strictly inside |z| = 1, ROC |z| > r_max contains the unit circle; (b) Causal and unstable system — a pole outside |z| = 1, ROC |z| > r_max excludes the unit circle; (c) Non-causal and BIBO stable system — poles inside and outside |z| = 1, annular ROC r_1 < |z| < r_2 contains the unit circle.
-- [x] **Figure 10.9** (`assets/Figure-10.9.png`) — Z-plane Regions of Convergence (ROC) for finite-duration right-sided ($z \\neq 0$), left-sided ($z \\neq \\infty$), and two-sided ($0 < |z| < \\infty$) sequences.
-- [x] **Figure 10.10** (`assets/Figure-10.10.png`) — Z-transform scaling property ($a^n x[n] \\leftrightarrow X(z/a)$) showing radial pole-zero scaling and angular rotation in the $z$-plane.
+- [x] **Figure 10.9** (`assets/Figure-10.9.png`) — Z-plane Regions of Convergence (ROC) for finite-duration right-sided ($z \neq 0$), left-sided ($z \neq \infty$), and two-sided ($0 < |z| < \infty$) sequences.
+- [x] **Figure 10.10** (`assets/Figure-10.10.png`) — Z-transform scaling property ($a^n x[n] \leftrightarrow X(z/a)$) showing radial pole-zero scaling and angular rotation in the $z$-plane.
 - [x] **Figure 10.11** (`assets/Figure-10.11.png`) — Discrete-time difference-equation stem plots comparing zero-input response $y_{zi}[n]$, zero-state response $y_{zs}[n]$, and total response $y[n]$.
 
 ## [Chapter 11: System Realization](./11-System-Realization.md) (5 figures)
@@ -198,4 +198,4 @@ Tracks all figures referenced across Signals and System notes (`assets/Figure-X.
 - [x] **Figure 12.9** (`assets/Figure-12.9.png`) — Modulation theorem: baseband spectrum $X(e^{j\omega})$ (bandlimited to $|\omega| \le \omega_m$) and the modulated spectrum $\frac{1}{2}[X(e^{j(\omega-\omega_0)}) + X(e^{j(\omega+\omega_0)})]$ of $x[n]\cos(\omega_0 n)$.
 - [x] **Figure 12.10** (`assets/Figure-12.10.png`) — Magnitude response $|H(e^{j\omega})|$ and phase response $\angle H(e^{j\omega})$ over $\omega \in [-\pi, \pi]$ for the first-order IIR system $H(e^{j\omega}) = \frac{1}{1 - ae^{-j\omega}}$ with $a = 0.8$ (low-pass) and $a = -0.8$ (high-pass).
 - [x] **Figure 12.11** (`assets/Figure-12.11.png`) — Magnitude response $|H(e^{j\omega})| = |\cos(\omega/2)|$ and linear phase response $\angle H(e^{j\omega}) = -\omega/2$ over $\omega \in [-\pi, \pi]$ for the 2-point moving average filter.
-- [x] **Figure 12.12** (`assets/Figure-12.12.png`) — Evaluating DTFT frequency response $H(e^{j\\omega})$ magnitude and phase geometrically from $z$-plane pole/zero vectors around the unit circle $|z| = 1$.
+- [x] **Figure 12.12** (`assets/Figure-12.12.png`) — Evaluating DTFT frequency response $H(e^{j\omega})$ magnitude and phase geometrically from $z$-plane pole/zero vectors around the unit circle $|z| = 1$.

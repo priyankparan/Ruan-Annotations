@@ -76,7 +76,7 @@ Electric circuit theory models electromagnetic energy transfer and signal proces
 
 
 ![Figure 1.17](./assets/Figure-1.17.png)
-> *Figure 1.17: Beginner intuition: conventional current versus electron flow, voltage as potential difference ($V_{AB} = V_A - V_B$), and reference ground node ($0\\text{ V}$).*
+> *Figure 1.17: Beginner intuition: conventional current versus electron flow, voltage as potential difference ($V_{AB} = V_A - V_B$), and reference ground node ($0\text{ V}$).*
 
 ### 1.1.2 Energy and sign conventions
 
@@ -158,7 +158,7 @@ $$f(\alpha x_1 + \beta x_2) = \alpha f(x_1) + \beta f(x_2)$$
 
 
 ![Figure 1.16](./assets/Figure-1.16.png)
-> *Figure 1.16: Lumped $R, L, C$ element model versus a distributed transmission-line model divided into differential $\\Delta x$ sections with per-unit-length $R', L', G', C'$.*
+> *Figure 1.16: Lumped $R, L, C$ element model versus a distributed transmission-line model divided into differential $\Delta x$ sections with per-unit-length $R', L', G', C'$.*
 
 ### 1.2.5 Time-variant and time-invariant elements
 
@@ -330,7 +330,7 @@ Formulated by Gustav Kirchhoff in 1845, **Kirchhoff's Current Law (KCL)** and **
 
 
 ![Figure 1.18](./assets/Figure-1.18.png)
-> *Figure 1.18: Visual KCL node-junction arrow balance ($\\sum I_{\\text{in}} = \\sum I_{\\text{out}}$) and KVL closed-loop walk ($\\sum V_{\\text{rise}} = \\sum V_{\\text{drop}}$).*
+> *Figure 1.18: Visual KCL node-junction arrow balance ($\sum I_{\text{in}} = \sum I_{\text{out}}$) and KVL closed-loop walk ($\sum V_{\text{rise}} = \sum V_{\text{drop}}$).*
 
 ### 1.5.3 Voltage and current division
 

@@ -413,7 +413,7 @@ When a system modifies $X(\omega)$ undesirably, we classify the resulting wavefo
 
 
 ![Figure 6.14](./assets/Figure-6.14.png)
-> *Figure 6.14: Ideal brick-wall versus practical realizable magnitude $|H(j\\omega)|$ and linear-phase responses for LPF, HPF, BPF, and BSF systems.*
+> *Figure 6.14: Ideal brick-wall versus practical realizable magnitude $|H(j\omega)|$ and linear-phase responses for LPF, HPF, BPF, and BSF systems.*
 
 ## 6.6 Distortionless Transmission through a System
 

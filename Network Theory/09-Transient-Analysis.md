@@ -95,7 +95,7 @@ $$\left.\frac{di_L}{dt}\right|_{t=0^+} = \frac{v_L(0^+)}{L}, \qquad \left.\frac{
 
 
 ![Figure 9.5](./assets/Figure-9.5.png)
-> *Figure 9.5: Initial ($t = 0^+$) and steady-state ($t \\to \\infty$) equivalent models of inductors and capacitors showing short/open replacements and initial-condition sources $i_L(0^-), v_C(0^-)$.*
+> *Figure 9.5: Initial ($t = 0^+$) and steady-state ($t \to \infty$) equivalent models of inductors and capacitors showing short/open replacements and initial-condition sources $i_L(0^-), v_C(0^-)$.*
 
 ## 9.2 Transient Response of First-Order Circuits (DC)
 
@@ -246,7 +246,7 @@ $$\alpha_{\text{parallel}} = \frac{1}{2 R C}, \qquad \omega_0 = \frac{1}{\sqrt{L
 
 
 ![Figure 9.6](./assets/Figure-9.6.png)
-> *Figure 9.6: Parallel $R\\text{-}L\\text{-}C$ second-order transient circuit compared with its dual series $R\\text{-}L\\text{-}C$ circuit, highlighting characteristic root damping $\\alpha = 1/(2RC)$.*
+> *Figure 9.6: Parallel $R\text{-}L\text{-}C$ second-order transient circuit compared with its dual series $R\text{-}L\text{-}C$ circuit, highlighting characteristic root damping $\alpha = 1/(2RC)$.*
 
 ### 9.3.7 Undamped (lossless) L-C circuit
 
@@ -256,7 +256,7 @@ $$v_C(t) = V_s(1 - \cos\omega_0 t) \quad (\text{step response}), \qquad i(t) = I
 
 
 ![Figure 9.7](./assets/Figure-9.7.png)
-> *Figure 9.7: Undamped (lossless) $L\\text{-}C$ tank circuit exhibiting sustained sinusoidal oscillation where $v_C(t)$ and $i_L(t)$ exchange energy $90^\\circ$ out of phase.*
+> *Figure 9.7: Undamped (lossless) $L\text{-}C$ tank circuit exhibiting sustained sinusoidal oscillation where $v_C(t)$ and $i_L(t)$ exchange energy $90^\circ$ out of phase.*
 
 ### 9.3.8 Settling time, rise time, and overshoot
 
@@ -273,7 +273,7 @@ For an underdamped second-order step response ($0 < \zeta < 1$, initially relaxe
 
 
 ![Figure 9.11](./assets/Figure-9.11.png)
-> *Figure 9.11: Underdamped second-order step response annotated with delay time $t_d$, rise time $t_r$, peak time $t_p$, maximum overshoot $\\%M_p$, and settling time $t_s$.*
+> *Figure 9.11: Underdamped second-order step response annotated with delay time $t_d$, rise time $t_r$, peak time $t_p$, maximum overshoot $\%M_p$, and settling time $t_s$.*
 
 ## 9.4 Sinusoidal Response
 
@@ -335,7 +335,7 @@ solved via the matrix exponential $\mathbf{x}(t) = e^{\mathbf{A}t}\mathbf{x}(0^+
 
 
 ![Figure 9.10](./assets/Figure-9.10.png)
-> *Figure 9.10: State-variable block diagram ($\\dot{\\mathbf{x}} = \\mathbf{A}\\mathbf{x} + \\mathbf{B}\\mathbf{u}$) for a second-order $R\\text{-}L\\text{-}C$ circuit using inductor current $i_L$ and capacitor voltage $v_C$ as state variables.*
+> *Figure 9.10: State-variable block diagram ($\dot{\mathbf{x}} = \mathbf{A}\mathbf{x} + \mathbf{B}\mathbf{u}$) for a second-order $R\text{-}L\text{-}C$ circuit using inductor current $i_L$ and capacitor voltage $v_C$ as state variables.*
 
 ### 9.5.4 Duality in transient analysis
 
