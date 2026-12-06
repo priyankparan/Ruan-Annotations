@@ -326,9 +326,9 @@ flowchart TD
     C --> D["Solve Linear Circuit for I_D (ON Diodes) and V_D (OFF Diodes)"]
     D --> E{"Check Consistency:
 1. Every ON diode has I_D > 0?
-2. Every OFF diode has V_D < V_gamma?"
-    E -- "Yes (All Valid)" --> F["Solution Found and Verified"]
-    E -- "No (Contradiction)" --> G["Flip State of Violating Diode(s) and Repeat"]
+2. Every OFF diode has V_D < V_gamma?"}
+    E -->|"Yes (All Valid)"| F["Solution Found and Verified"]
+    E -->|"No (Contradiction)"| G["Flip State of Violating Diode(s) and Repeat"]
 ```
 
 ### Consistency Conditions (Using the CVD Model with Threshold $V_\gamma$)
