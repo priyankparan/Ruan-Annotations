@@ -117,7 +117,7 @@ Unbiased clippers always slice waveforms at the $0\text{ V}$ reference axis. To 
   * The diode turns ON whenever $v_{\text{in}}(t) \le +V_B$, removing everything below $+V_B$ and leaving only the positive caps above $+V_B$.
 
 ### 3. Biased Series Clippers
-In a **biased series clipper**, the DC bias source $V_B$ is placed in series with the shunt load resistor $R_L$ (or in series with the main branch). When the series diode is OFF, no current flows through $R_L$, so $v_{\text{out}}$ is held constant at the bias voltage $V_B$; when the series diode is ON, $v_{\text{out}}(t) = v_{\text{in}}(t)$.
+In a **biased series clipper**, the DC bias source $V_B$ is placed in series with the shunt load resistor $R_L$. When the series diode is OFF, no current flows through $R_L$, so $v_{\text{out}}$ is held constant at the bias voltage $V_B$; when the series diode is ON, $v_{\text{out}}(t) = v_{\text{in}}(t)$. (If $V_B$ is instead placed in series with the main diode branch while $R_L$ goes to ground, then $v_{\text{out}} = 0$ when OFF and $v_{\text{out}}(t) = v_{\text{in}}(t) \pm V_B$ when ON.)
 
 ---
 
