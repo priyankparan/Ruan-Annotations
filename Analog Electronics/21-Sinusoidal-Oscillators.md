@@ -7,7 +7,7 @@ tags:
   - analog-electronics
 ---
 
-[[INDEX|← Syllabus]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|← Previous]] | [[22-Tuned-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
+[[INDEX|← Syllabus]] | [[20-IC-Biasing-Current-Mirrors-and-Active-Loads|← Previous]] | [[22-Tuned-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Shee[[04-Time-Domain-Analysis-of-Control-Systems]]t]]
 
 # 21. Sinusoidal Oscillators
 
