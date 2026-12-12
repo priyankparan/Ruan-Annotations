@@ -3,23 +3,23 @@
 A personal Obsidian study vault for **Electronics and Communication (EC)** engineering — featuring chapter-by-chapter Markdown notes, LaTeX derivations, Mermaid mind maps, exam cheatsheets, and verified textbook/circuit figures.
 
 ## Overview
-- **Completed Subjects:** 8 (`142` chapters, `1,119` PNG figures in per-subject `assets/` folders)
+- **Completed Subjects:** 8 (`142` chapters across core EC subjects)
 - **Vault Features:** `[[WikiLinks]]`, LaTeX equations (`$...$` / `$$...$$`), Mermaid concept maps, `INDEX.md` roadmaps, and `CHEATSHEET.md` quick reviews
 - **Progress Tracker:** [TRACKER.md](./TRACKER.md)
 
 ## Subjects
 
-| Subject | Folder | Chapters | Figures | Status |
-|---|---|---:|---:|---|
-| **Signals and Systems** | [Signals and System/](./Signals%20and%20System/) | 12 | 160 PNGs | Notes & figures complete |
-| **Analog Electronics** | [Analog Electronics/](./Analog%20Electronics/) | 24 | 200 PNGs | Notes & figures complete |
-| **Digital Electronics** | [Digital Electronics/](./Digital%20Electronics/) | 19 | 123 PNGs | Notes & figures complete |
-| **Electronic Devices and Circuits (EDC)** | [Electronic Devices and Circuits (EDC)/](./Electronic%20Devices%20and%20Circuits%20(EDC)/) | 18 | 129 PNGs | Notes & figures complete |
-| **Network Theory** | [Network Theory/](./Network%20Theory/) | 15 | 164 PNGs | Notes & figures complete |
-| **Electromagnetics** | [Electromagnetics/](./Electromagnetics/) | 20 | 173 PNGs | Notes & figures complete |
-| **Communications** | [Communications/](./Communications/) | 20 | 97 PNGs | Notes & figures complete |
-| **Control Systems** | [Control Systems/](./Control%20Systems/) | 14 | 73 PNGs | Notes & figures complete |
-| **Mathematics** | [Mathematics/](./Mathematics/) | — | — | Planned |
+| Subject | Folder | Chapters | Status |
+|---|---|---:|---|
+| **Signals and Systems** | [Signals and System/](./Signals%20and%20System/) | 12 | Notes & figures complete |
+| **Analog Electronics** | [Analog Electronics/](./Analog%20Electronics/) | 24 | Notes & figures complete |
+| **Digital Electronics** | [Digital Electronics/](./Digital%20Electronics/) | 19 | Notes & figures complete |
+| **Electronic Devices and Circuits (EDC)** | [Electronic Devices and Circuits (EDC)/](./Electronic%20Devices%20and%20Circuits%20(EDC)/) | 18 | Notes & figures complete |
+| **Network Theory** | [Network Theory/](./Network%20Theory/) | 15 | Notes & figures complete |
+| **Electromagnetics** | [Electromagnetics/](./Electromagnetics/) | 20 | Notes & figures complete |
+| **Communications** | [Communications/](./Communications/) | 20 | Notes & figures complete |
+| **Control Systems** | [Control Systems/](./Control%20Systems/) | 14 | Notes & figures complete |
+| **Mathematics** | [Mathematics/](./Mathematics/) | — | Planned |
 
 ---
 
