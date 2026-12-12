@@ -11,10 +11,6 @@ tags:
 
 # 3. Angle Modulation: Phase Modulation (PM) and Frequency Modulation (FM)
 
-> **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
-
----
-
 ```mermaid
 mindmap
   root((Angle Modulation PM and FM))

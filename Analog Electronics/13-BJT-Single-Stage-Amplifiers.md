@@ -10,10 +10,6 @@ tags:
 [[INDEX|← Syllabus]] | [[12-MOSFET-and-JFET-DC-Biasing|← Previous]] | [[14-MOSFET-Single-Stage-Amplifiers|Next →]] | [[CHEATSHEET|Cheat Sheet]]
 
 # 13. BJT Single-Stage Amplifiers
-> **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
-
----
-
 ```mermaid
 mindmap
   root((BJT Single-Stage Amplifiers))

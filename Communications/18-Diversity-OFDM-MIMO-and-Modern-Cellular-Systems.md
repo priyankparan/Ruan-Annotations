@@ -11,8 +11,6 @@ tags:
 
 # 18. Diversity, OFDM, MIMO, and Modern Cellular Systems
 
-> **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
-
 Chapter 17 left us with two severe wireless crises: (1) **deep multipath fades** crush single-antenna Rayleigh error rates from an exponential AWGN waterfall down to a brutal $1/(4\bar{\gamma})$ inverse-linear crawl, costing $>34\text{ dB}$ at $P_b = 10^{-5}$; and (2) **wideband frequency-selective channels** smear high-rate symbols across dozens of symbol periods, making traditional time-domain equalization computationally explosive.
 
 Over the past three decades, wireless engineers turned multipath from an enemy into an astonishing ally through **four pillar architectures** that power Wi-Fi, 4G LTE, and 5G NR today:

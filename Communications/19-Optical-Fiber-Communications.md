@@ -11,8 +11,6 @@ tags:
 
 # 19. Optical Fiber Communications
 
-> **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
-
 Every wireless cell tower, data center, and transoceanic internet cable rests on a single physical backbone: **optical fiber**. Why? Recall from Chapter 1 that information-carrying bandwidth scales with carrier frequency $f_c$. While copper twisted pairs struggle beyond a few hundred MHz and microwave radio operates around $1\text{–}60\text{ GHz}$, near-infrared light at $\lambda = 1550\text{ nm}$ oscillates at an astonishing carrier frequency of:
 $$f_c = \frac{c}{\lambda} = \frac{3 \times 10^8\text{ m/s}}{1.55 \times 10^{-6}\text{ m}} \approx \mathbf{193.5\text{ THz}}$$
 Even $1\%$ of that optical carrier represents nearly **$2\text{ THz}$ of usable bandwidth** inside a single strand of ultra-pure fused silica ($\text{SiO}_2$) thinner than a human hair—exhibiting attenuation as low as **$0.18\text{ dB/km}$** (allowing signals to travel $>100\text{ km}$ without electronic regeneration!) and complete immunity to electromagnetic interference (EMI). This chapter develops optical fiber communications from **ray optics and waveguide modes**, through **attenuation and dispersion physics**, to **optical sources, photodetectors, link budgets, EDFAs, and DWDM**.

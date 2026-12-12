@@ -11,10 +11,6 @@ tags:
 
 # 9. Baseband Pulse Transmission, Line Coding, ISI, Nyquist Criterion, and Equalization
 
-> **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
-
----
-
 ```mermaid
 mindmap
   root((Baseband Pulse Transmission and ISI))

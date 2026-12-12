@@ -11,8 +11,6 @@ tags:
 
 # 20. Satellite Communications
 
-> **How to read this file:** Math is written in LaTeX (`$...$` inline, `$$...$$` display). Wherever a figure is needed, you will see an image link `![Figure X.Y](./assets/Figure-X.Y.png)` followed by an italic caption. Drop the matching image file into `assets/` and it will render automatically.
-
 Fiber optics connects continents with terabits per second, and cellular towers blankets cities—yet oceans, deserts, polar regions, aircraft, ships, and remote rural villages lie completely outside terrestrial reach. A **communications satellite** acts as an elevated microwave repeater parked hundreds to tens of thousands of kilometers above Earth, enjoying an unobstructed Line-of-Sight (LOS) footprint spanning up to a third of the planet from a single spacecraft.
 
 Satellite engineering unites nearly every concept in this entire curriculum: **Keplerian orbital mechanics** determine delay, Doppler, and coverage; **microwave RF propagation and rain fading** constrain carrier frequencies; **link budgets** must overcome a staggering **$>200\text{ dB}$ free-space path loss** using ultra-sensitive $G/T$ ground stations and nonlinear Traveling-Wave Tube Amplifiers (TWTAs); and **multiple-access schemes** (FDMA, TDMA, CDMA, and multi-beam HTS) allocate scarce transponder power and bandwidth among thousands of Earth stations.
