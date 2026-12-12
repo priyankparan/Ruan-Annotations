@@ -1,6 +1,6 @@
 # Study Vault Tracker
 
-Central progress tracker for all subjects, chapters, cheatsheets, and figure assets in `My-Notes`.
+Central progress tracker for all subjects, chapters, cheatsheets, and figure assets in `Ruan-Annotations`.
 
 ## Summary
 
@@ -13,7 +13,7 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 | Network Theory | 15 / 15 chapters | `CHEATSHEET.md`, `INDEX.md` | 164 / 164 PNGs | Complete |
 | Electromagnetics | 20 / 20 chapters | `CHEATSHEET.md`, `INDEX.md` | 173 / 173 PNGs | Complete |
 | Communications | 20 / 20 chapters | `CHEATSHEET.md`, `INDEX.md` | 97 / 97 PNGs | Complete |
-| Control Systems | 0 | — | — | Planned |
+| Control Systems | 14 / 14 chapters | `CHEATSHEET.md`, `INDEX.md` | 73 / 73 PNGs | Complete |
 | Mathematics | 0 | — | — | Planned |
 
 ---
@@ -53,6 +53,10 @@ Central progress tracker for all subjects, chapters, cheatsheets, and figure ass
 - [x] `CHEATSHEET.md` and `INDEX.md`
 - [x] All 97 figures in `Communications/assets/` verified against `FIGURES-CHECKLIST.md`
 
+## Control Systems (`Control Systems/`)
+- [x] Chapters 01–14 Markdown notes
+- [x] `CHEATSHEET.md` and `INDEX.md`
+- [x] All 73 figures in `Control Systems/assets/` verified against `FIGURES-CHECKLIST.md`
+
 ## Upcoming Subjects
-- [ ] **Control Systems** (`Control Systems/`)
 - [ ] **Mathematics** (`Mathematics/`)
