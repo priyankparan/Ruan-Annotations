@@ -186,16 +186,16 @@ $$x[n] = \frac{1}{\sqrt{N}} \sum_{k=0}^{N-1} X_k e^{j\frac{2\pi}{N} k n} = \oper
 
 ```mermaid
 flowchart LR
-    BITS["Input Bits"] --> MAP["QAM Mapper<br/>S/P (N symbols X_k)"]
-    MAP --> IFFT["N-point<br/>IFFT"]
-    IFFT --> CP["Add Cyclic<br/>Prefix (N_CP)"]
-    CP --> DAC["P/S + DAC<br/>+ RF Upconv"]
-    DAC --> CH(("Multipath Channel<br/>h[n] + w[n]"))
-    CH --> ADC["RF Downconv<br/>+ ADC + S/P"]
-    ADC --> RMCP["Remove<br/>Cyclic Prefix"]
-    RMCP --> FFT["N-point<br/>FFT"]
-    FFT --> EQ["1-Tap FEQ<br/>X̂_k = Y_k / H_k"]
-    EQ --> DEMAP["QAM Demapper<br/>P/S -> Bits"]
+    BITS["Input Bits"] --> MAP["QAM Mapper — S/P (N symbols X_k)"]
+    MAP --> IFFT["N-point — IFFT"]
+    IFFT --> CP["Add Cyclic — Prefix (N_CP)"]
+    CP --> DAC["P/S + DAC — + RF Upconv"]
+    DAC --> CH(("Multipath Channel — h[n] + w[n]"))
+    CH --> ADC["RF Downconv — + ADC + S/P"]
+    ADC --> RMCP["Remove — Cyclic Prefix"]
+    RMCP --> FFT["N-point — FFT"]
+    FFT --> EQ["1-Tap FEQ — X̂_k = Y_k / H_k"]
+    EQ --> DEMAP["QAM Demapper — P/S -> Bits"]
 ```
 
 ### 18.2.3 Cyclic Prefix (CP): turning linear channel convolution into circular convolution for single-tap frequency-domain equalization

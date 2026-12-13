@@ -144,12 +144,12 @@ A satellite payload divides its wide allocated spectrum (e.g., $500\text{ MHz}$)
 
 ```mermaid
 flowchart LR
-    UP["Uplink RF<br/>(e.g. 14 GHz)"] --> LNA["Wideband<br/>LNA"]
-    LNA --> MIX["Frequency<br/>Translator<br/>(Downconvert)"]
-    MIX --> IMUX["IMUX<br/>(Channel Filter)"]
-    IMUX --> TWTA["TWTA / SSPA<br/>(High-Power Amp)"]
-    TWTA --> OMUX["OMUX<br/>(Combiner)"]
-    OMUX --> DN["Downlink RF<br/>(e.g. 12 GHz)"]
+    UP["Uplink RF — (e.g. 14 GHz)"] --> LNA["Wideband — LNA"]
+    LNA --> MIX["Frequency — Translator — (Downconvert)"]
+    MIX --> IMUX["IMUX — (Channel Filter)"]
+    IMUX --> TWTA["TWTA / SSPA — (High-Power Amp)"]
+    TWTA --> OMUX["OMUX — (Combiner)"]
+    OMUX --> DN["Downlink RF — (e.g. 12 GHz)"]
 ```
 
 ### 20.2.2 Microwave frequency bands (L, S, C, X, Ku, Ka) and trade-offs between antenna size and rain attenuation

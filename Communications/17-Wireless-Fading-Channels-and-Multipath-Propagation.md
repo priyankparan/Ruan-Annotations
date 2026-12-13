@@ -271,12 +271,12 @@ Small-scale fading has **two independent axes**:
 
 ```mermaid
 flowchart LR
-    CH["Small-Scale Multipath Channel"] --> TD["Time Dispersion<br/>(Multipath Delay Spread σ_τ)"]
-    CH --> FD["Frequency Dispersion<br/>(Doppler Spread B_D)"]
-    TD --> FLAT["Flat Fading<br/>B_s ≪ B_c , T_s ≫ σ_τ"]
-    TD --> FSEL["Frequency-Selective Fading<br/>B_s > B_c , T_s < σ_τ"]
-    FD --> SLOW["Slow Fading<br/>T_s ≪ T_c , B_s ≫ B_D"]
-    FD --> FAST["Fast Fading<br/>T_s > T_c , B_s < B_D"]
+    CH["Small-Scale Multipath Channel"] --> TD["Time Dispersion — (Multipath Delay Spread σ_τ)"]
+    CH --> FD["Frequency Dispersion — (Doppler Spread B_D)"]
+    TD --> FLAT["Flat Fading — B_s ≪ B_c , T_s ≫ σ_τ"]
+    TD --> FSEL["Frequency-Selective Fading — B_s > B_c , T_s < σ_τ"]
+    FD --> SLOW["Slow Fading — T_s ≪ T_c , B_s ≫ B_D"]
+    FD --> FAST["Fast Fading — T_s > T_c , B_s < B_D"]
 ```
 
 ![Figure 17.3](./assets/Figure-17.3.png)

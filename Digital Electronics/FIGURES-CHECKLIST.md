@@ -2,7 +2,7 @@
 
 Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 129 / 129 figures ready in `assets/`
+**Progress:** 136 / 136 figures ready in `assets/`
 
 ## [1. Number Systems and Codes](./01-Number-Systems-And-Codes.md) (10 figures)
 
@@ -61,7 +61,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 5.8** (`assets/Figure-5.8.png`) — Even/odd parity generator and checker circuit constructed from a cascaded XOR gate tree.
 - [x] **Figure 5.9** (`assets/Figure-5.9.png`) — Static-1 and static-0 combinational logic hazards (glitches) caused by unequal path delays and elimination via redundant consensus prime implicants.
 
-## [6. Arithmetic Circuits and the ALU](./06-Arithmetic-Circuits-And-The-ALU.md) (8 figures)
+## [6. Arithmetic Circuits and the ALU](./06-Arithmetic-Circuits-And-The-ALU.md) (12 figures)
 
 - [x] **Figure 6.1** (`assets/Figure-6.1.png`) — Four-bit Carry-Lookahead Adder (CLA) architecture showing the local $P_i/G_i$ generator array, two-level Carry-Lookahead Logic block, and final sum XOR gates.
 - [x] **Figure 6.2** (`assets/Figure-6.2.png`) — Comparison of 8-bit Parallel-Prefix Adder graphs: Kogge-Stone topology (minimum depth, dense wiring) versus Brent-Kung topology (minimum area and wiring, deeper tree).
@@ -71,8 +71,12 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 6.6** (`assets/Figure-6.6.png`) — Iterative restoring binary divider datapath (dividend/quotient shift register, divisor register, and trial subtractor).
 - [x] **Figure 6.7** (`assets/Figure-6.7.png`) — Logarithmic barrel shifter (mux-stage shift-by-1/2/4) and 4-to-2 priority encoder datapath blocks.
 - [x] **Figure 6.8** (`assets/Figure-6.8.png`) — Step-by-step carry ripple propagation from LSB to MSB ($C_0 \to C_1 \to C_2 \to C_3 \to C_4$) in a 4-bit ripple-carry adder.
+- [x] **Figure 6.9** (`assets/Figure-6.9.png`) — Architectural comparison of a $k$-bit Carry-Skip Adder block (using block-propagate bypass $P_{\text{block}}$) versus a $k$-bit Carry-Select Adder block (dual speculative $C_{\text{in}}=0/1$ adders feeding output multiplexers).
+- [x] **Figure 6.10** (`assets/Figure-6.10.png`) — Four-bit Carry-Save Adder (CSA) 3-to-2 reduction stage showing four disconnected Full Adders producing Sum vector $S$ and shifted Carry vector $C$ in $\mathcal{O}(1)$ time before a final Carry-Propagate Adder (CPA).
+- [x] **Figure 6.11** (`assets/Figure-6.11.png`) — Comparison of an area-efficient Sequential Shift-and-Add Multiplier datapath ($n$-bit adder reused over $m$ cycles) versus a $4 \times 4$ combinational Array Multiplier grid generating partial products $A_i B_j$ simultaneously.
+- [x] **Figure 6.12** (`assets/Figure-6.12.png`) — Cascaded $n$-bit ALU datapath constructed from 1-bit slices (showing `Binvert` $\to C_0$, MSB overflow/set-less-than feedback `Less` to slice $0$, and wide NOR `Zero` detection) alongside two-level Main-to-ALU control decoding.
 
-## [7. Latches and Flip-Flops](./07-Latches-And-Flip-Flops.md) (8 figures)
+## [7. Latches and Flip-Flops](./07-Latches-And-Flip-Flops.md) (11 figures)
 
 - [x] **Figure 7.1** (`assets/Figure-7.1.png`) — Cross-coupled inverter bistable loop alongside its overlaid Voltage Transfer Characteristics (VTCs), showing the two stable operating points (*$Q = 0$ *and* $Q = 1$*) and the unstable metastable intersection (*$V_M$*).
 - [x] **Figure 7.2** (`assets/Figure-7.2.png`) — Gate-level schematics and timing waveforms of the NOR SR latch, gated D latch (showing transparent window when* $EN = 1$ *and hold window when* $EN = 0$*), and edge-triggered Master-Slave D flip-flop.
@@ -82,6 +86,9 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 7.6** (`assets/Figure-7.6.png`) — Flip-flop conversions using excitation logic: $D \to T$ (XOR gate), $D \to JK$ (multiplexed next-state logic), and $JK \to D$ (inverted $K = \overline{D}$).
 - [x] **Figure 7.7** (`assets/Figure-7.7.png`) — Gate-level internals of a Master-Slave SR/JK flip-flop alongside timing waveforms demonstrating the "ones-catching" hazard caused by a transient input pulse during the active master clock window.
 - [x] **Figure 7.8** (`assets/Figure-7.8.png`) — Classic 6-NAND positive-edge-triggered D flip-flop schematic, internal SR flip-flop construction, and edge-triggered input-to-output timing waveforms for D, JK, and T flip-flops.
+- [x] **Figure 7.9** (`assets/Figure-7.9.png`) — Edge-triggered SR flip-flop gate-level schematic (pulse-steered NAND stages driving an output SR latch) alongside its clocked input-output timing waveform highlighting Set, Hold, Reset, and the forbidden $S=R=1$ region.
+- [x] **Figure 7.10** (`assets/Figure-7.10.png`) — Edge-triggered JK flip-flop gate-level schematic showing 3-input input steering NAND gates with $Q$ and $\overline{Q}$ cross-feedback, alongside a rising-edge timing waveform demonstrating Hold, Reset, Set, and Toggle.
+- [x] **Figure 7.11** (`assets/Figure-7.11.png`) — T (Toggle) flip-flop realizations from a JK flip-flop ($J=K=T$) and from a D flip-flop with XOR feedback ($D = T \oplus Q$), together with a divide-by-2 and cascaded divide-by-4 timing diagram.
 
 ## [8. Registers, Counters, and Finite State Machines](./08-Registers-Counters-And-Finite-State-Machines.md) (12 figures)
 

@@ -197,6 +197,25 @@ In classic **Master-Slave SR / JK Flip-Flops** built from two gated SR latches c
 ![Figure 7.7](./assets/Figure-7.7.png)
 > *Figure 7.7: Gate-level internals of a Master-Slave SR/JK flip-flop alongside timing waveforms demonstrating the "ones-catching" hazard caused by a transient input pulse during the active master clock window.*
 
+#### Clocked SR Flip-Flop (Edge-Triggered)
+
+Before introducing the D, JK, and T variants, the **Clocked SR (Set-Reset) Flip-Flop** replaces the level-sensitive enable of a gated SR latch with a rising-edge pulse detector (or master-slave pair) so state changes occur **strictly** on the active clock edge:
+
+$$Q^+ = S + \overline{R}Q \qquad (\text{constraint: } S \cdot R = 0)$$
+
+| Clock (`CLK`) | $S$ | $R$ | $Q^+$ | $\overline{Q}^+$ | Operating Mode |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| $\uparrow$ | $0$ | $0$ | $Q$ | $\overline{Q}$ | **Hold** (Memory preserved) |
+| $\uparrow$ | $0$ | $1$ | $0$ | $1$ | **Reset** (Clear to `0`) |
+| $\uparrow$ | $1$ | $0$ | $1$ | $0$ | **Set** (Preset to `1`) |
+| $\uparrow$ | $1$ | $1$ | `?` | `?` | **Forbidden / Indeterminate** (Both steering lines active; race on release) |
+| $0, \, 1, \, \downarrow$ | `X` | `X` | $Q$ | $\overline{Q}$ | **Hold (Opaque)** |
+
+* **Why SR Flip-Flops Are Upgraded to D and JK:** Leaving $S = R = 1$ undefined creates an illegal input state; forcing $R = \overline{S}$ creates the **D flip-flop**, while feeding $Q$/$\overline{Q}$ back into steering gates converts `11` into **Toggle** (the **JK flip-flop**).
+
+![Figure 7.9](./assets/Figure-7.9.png)
+> *Figure 7.9: Edge-triggered SR flip-flop gate-level schematic (pulse-steered NAND stages driving an output SR latch) alongside its clocked input-output timing waveform highlighting Set, Hold, Reset, and the forbidden $S=R=1$ region.*
+
 ### 7.3.2 D flip-flop
 
 The **D (Data / Delay) Flip-Flop** eliminates the forbidden $S = R = 1$ condition by driving the internal set and reset paths with complementary signals ($S = D$, $R = \overline{D}$). It captures $D$ at the active clock edge and holds it until the next active clock edge:
@@ -236,6 +255,9 @@ $$Q^+ = J\overline{Q} + \overline{K}Q$$
 > [!warning] Common Pitfall
 > Never apply $J = K = 1$ to a **level-sensitive** JK latch with a clock pulse wider than the internal propagation delay ($t_{\text{pw}} > t_{pd}$): the output will toggle repeatedly during the pulse, leaving $Q$ indeterminate (**race-around condition**). Always use edge-triggered or master-slave flip-flops.
 
+![Figure 7.10](./assets/Figure-7.10.png)
+> *Figure 7.10: Edge-triggered JK flip-flop gate-level schematic showing 3-input input steering NAND gates with $Q$ and $\overline{Q}$ cross-feedback, alongside a rising-edge timing waveform demonstrating Hold, Reset, Set, and Toggle.*
+
 ### 7.3.4 T flip-flop
 
 The **T (Toggle) Flip-Flop** has a single synchronous control input $T$, constructed either by tying the inputs of a JK flip-flop together ($J = K = T$) or by driving a D flip-flop through an XOR gate ($D = T \oplus Q$):
@@ -249,6 +271,9 @@ $$Q^+ = T \oplus Q = T\overline{Q} + \overline{T}Q$$
 | $0, \, 1, \, \downarrow$ | `X` | $Q$ | **Hold (Opaque)** |
 
 * **Frequency Division & Counters:** When $T = 1$ continuously, $Q$ changes state once per active clock edge, completing one full output cycle every two clock cycles ($f_{\text{out}} = f_{\text{clk}} / 2$) with an exact $50\%$ duty cycle regardless of the input clock's duty cycle. Cascading $n$ T flip-flops yields binary frequency division by $2^n$.
+
+![Figure 7.11](./assets/Figure-7.11.png)
+> *Figure 7.11: T (Toggle) flip-flop realizations from a JK flip-flop ($J=K=T$) and from a D flip-flop with XOR feedback ($D = T \oplus Q$), together with a divide-by-2 and cascaded divide-by-4 timing diagram.*
 
 > [!tip] Tip
 > Remember all four flip-flop characteristic equations from one unified form: start with $Q^+ = S + \overline{R}Q$ (with $SR = 0$), substitute $S = D, R = \overline{D}$ for D ($Q^+ = D$), substitute $S = J\overline{Q}, R = KQ$ for JK ($Q^+ = J\overline{Q} + \overline{K}Q$), and set $J = K = T$ for T ($Q^+ = T \oplus Q$).

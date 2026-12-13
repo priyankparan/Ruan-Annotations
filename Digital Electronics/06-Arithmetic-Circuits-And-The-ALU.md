@@ -112,7 +112,7 @@ A $k$-level hierarchical CLA adds $n$-bit operands in $\mathcal{O}(\log_4 n)$ ga
 A **Carry-Skip (Carry-Bypass) Adder** partitions an $n$-bit RCA into $n / k$ blocks of $k$ bits each and adds a 2-to-1 multiplexer across each block controlled by the block propagate signal $P_{\text{block}} = \prod_{j=0}^{k-1} P_j$:
 
 * When $P_{\text{block}} = 1$ (every bit in the block has $A_j \ne B_j$), the incoming carry $C_{\text{in, block}}$ bypasses the internal ripple chain directly through the MUX to $C_{\text{out, block}}$ in $1$ MUX delay instead of $k$ full-adder delays.
-
+* When $P_{\text{block}} = 0$, the carry generated or absorbed inside the block ($C_{\text{ripple, out}}$) passes through the `0` input of the bypass MUX as normal.
 * Worst-case delay occurs when a carry is generated in the first block, skips across the middle $(n/k - 2)$ blocks, and ripples through the last block:
 
 $$t_{\text{skip}} = t_{\text{setup}} + (k - 1) t_{\text{carry}} + \left(\frac{n}{k} - 2\right) t_{\text{MUX}} + (k - 1) t_{\text{carry}} + t_{\text{sum}}$$
@@ -121,15 +121,21 @@ Choosing optimal block width $k \approx \sqrt{n / 2}$ yields $\mathcal{O}(\sqrt{
 
 ### 6.1.5 Carry-select adder
 
-A **Carry-Select Adder** trades area for speed by duplicating the upper $k$-bit adder blocks:
+A **Carry-Select Adder** trades area ($\approx 2\times$ adder cells) for speed by duplicating the upper $k$-bit adder blocks to eliminate waiting for lower-block carry propagation:
 
-* One $k$-bit adder precomputes the sum and carry-out assuming $C_{\text{in}} = 0$.
+* **Speculative Path 0:** One $k$-bit adder precomputes $(S^{(0)}, C_{\text{out}}^{(0)})$ assuming $C_{\text{in}} = 0$.
+* **Speculative Path 1:** A parallel duplicate $k$-bit adder precomputes $(S^{(1)}, C_{\text{out}}^{(1)})$ assuming $C_{\text{in}} = 1$.
+* **Late-Arrival MUX Selection:** Once the true incoming carry $C_{\text{in}}$ arrives from the lower stage, an array of 2-to-1 multiplexers selects the correct precomputed sum and carry-out in a single MUX delay ($t_{\text{MUX}}$):
 
-* A parallel duplicate $k$-bit adder precomputes the sum and carry-out assuming $C_{\text{in}} = 1$.
-
-* Once the true incoming carry $C_{\text{in}}$ arrives from the lower stage, an array of 2-to-1 multiplexers selects the correct precomputed sum and carry-out in a single MUX delay ($t_{\text{MUX}}$).
+$$S = C_{\text{in}} \cdot S^{(1)} + \overline{C_{\text{in}}} \cdot S^{(0)}, \qquad C_{\text{out}} = C_{\text{in}} \cdot C_{\text{out}}^{(1)} + \overline{C_{\text{in}}} \cdot C_{\text{out}}^{(0)}$$
 
 Using variable block sizes ($4, 4, 5, 6, 7, \dots$ bits) that match the increasing arrival time of the select carry produces a **square-root carry-select adder** with $\mathcal{O}(\sqrt{n})$ delay.
+
+> [!important] Key Fact
+> **Carry-Skip** keeps area near $\mathcal{O}(n)$ by only bypassing blocks when $P_{\text{block}} = 1$, whereas **Carry-Select** doubles adder hardware in upper blocks so *every* input combination resolves in a single $t_{\text{MUX}}$ once the lower carry arrives.
+
+![Figure 6.9](./assets/Figure-6.9.png)
+> *Figure 6.9: Architectural comparison of a $k$-bit Carry-Skip Adder block (using block-propagate bypass $P_{\text{block}}$) versus a $k$-bit Carry-Select Adder block (dual speculative $C_{\text{in}}=0/1$ adders feeding output multiplexers).*
 
 ### 6.1.6 Conditional-sum adder
 
@@ -162,6 +168,12 @@ $$S_i = X_i \oplus Y_i \oplus Z_i, \qquad C_{i+1} = X_i Y_i + Y_i Z_i + X_i Z_i$
 
 such that $X + Y + Z = S + C$ (with $C_0 = 0$). Only after a tree of CSAs reduces $k$ operands down to $2$ final vectors is a single fast Carry-Propagate Adder (CPA, such as a CLA) used at the very end.
 
+> [!tip] Tip
+> Think of a CSA as a **3:2 bit compressor**: every column computes its local sum bit and carry-out to the next-higher column independently with **zero horizontal carry propagation** between Full Adders.
+
+![Figure 6.10](./assets/Figure-6.10.png)
+> *Figure 6.10: Four-bit Carry-Save Adder (CSA) 3-to-2 reduction stage showing four disconnected Full Adders producing Sum vector $S$ and shifted Carry vector $C$ in $\mathcal{O}(1)$ time before a final Carry-Propagate Adder (CPA).*
+
 ### 6.1.9 Comparison
 
 | Adder Architecture | Time Complexity (Delay) | Area / Gate Complexity | Fan-In / Wiring Overhead | Best Use Case | 
@@ -183,21 +195,32 @@ Multiplying an $n$-bit multiplicand $A$ by an $m$-bit multiplier $B$ produces an
 
 ### 6.2.1 Sequential shift-and-add
 
-A **sequential multiplier** reuses a single $n$-bit adder over $m$ clock cycles to minimize silicon area:
+A **sequential shift-and-add multiplier** reuses a single $n$-bit adder over $m$ clock cycles to minimize silicon area:
+
+```mermaid
+flowchart LR
+    INIT["Load A, B and Clear Acc"] --> TEST{"Multiplier LSB B0 == 1?"}
+    TEST -->|"Yes"| ADD["Acc = Acc + A"]
+    TEST -->|"No"| SHIFT["Logical Right Shift (Cout, Acc, B)"]
+    ADD --> SHIFT
+    SHIFT --> CNT{"Count == m cycles?"}
+    CNT -->|"No"| TEST
+    CNT -->|"Yes"| DONE["Product Ready in (Acc, B)"]
+```
 
 1. Initialize an $(n + m)$-bit product register with `0` in the upper $n$ bits (Accumulator $Acc$) and the $m$-bit multiplier $B$ in the lower $m$ bits.
-
 2. In each of the $m$ clock cycles, inspect the LSB of the multiplier register ($B_0$): if $B_0 = 1$, add multiplicand $A$ into $Acc$; if $B_0 = 0$, add $0$.
-
 3. Shift the combined $\{C_{\text{out}}, Acc, B\}$ register **right** by $1$ bit (shifting out the used multiplier bit $B_0$ and shifting in the next partial-product bit).
 
 ### 6.2.2 Array multiplier
 
 An **array multiplier** unrolls the $m$ sequential steps into a two-dimensional combinational grid of $n \times m$ AND gates (forming all $m$ partial products $p_{i,j} = A_i B_j$ simultaneously) and $m - 1$ rows of Carry-Save / Ripple Adders:
 
-* **Latency:** $\mathcal{O}(n + m)$ full-adder delays (diagonal carry propagation plus final row ripple).
+* **Critical Path:** Runs diagonally down the $m - 1$ partial-product carry-save rows and horizontally across the final row's $n$-bit adder, giving $\mathcal{O}(n + m)$ full-adder delays.
+* **Layout Advantage:** Highly regular, rectangular VLSI floorplan with short nearest-neighbor routing, making it straightforward to insert pipeline registers between rows for single-cycle throughput.
 
-* **Layout:** Highly regular, rectangular VLSI floorplan ideal for pipelining.
+![Figure 6.11](./assets/Figure-6.11.png)
+> *Figure 6.11: Comparison of an area-efficient Sequential Shift-and-Add Multiplier datapath ($n$-bit adder reused over $m$ cycles) versus a $4 \times 4$ combinational Array Multiplier grid generating partial products $A_i B_j$ simultaneously.*
 
 ### 6.2.3 Signed multiplication
 
@@ -405,7 +428,13 @@ A modular **1-bit ALU slice** (for bit $i$) integrates bitwise logic gates and a
 
 ### 6.5.2 n-bit ALU
 
-An $n$-bit ALU cascades $n$ 1-bit ALU slices horizontally by connecting $C_{i+1}$ to $C_i$ (or accelerating the carry chain with a Carry-Lookahead Generator) and sets the LSB carry-in $C_0 = \text{Binvert}$.
+An **$n$-bit ALU** cascades $n$ modular 1-bit ALU slices horizontally by wiring carry-out $C_{i+1}$ of slice $i$ to carry-in $C_i$ of slice $i + 1$ (or replacing the ripple carry chain with hierarchical 4-bit CLA `74182` lookahead units for $\mathcal{O}(\log_4 n)$ delay):
+
+* **Subtraction Control:** Setting `Binvert = 1` simultaneously inverts every $B_i$ bit and drives the LSB carry-in $C_0 = 1$, computing $A + \overline{B} + 1 = A - B$.
+* **MSB Slice Extensions:** Slice $n - 1$ additionally computes signed overflow $V = C_n \oplus C_{n-1}$ and `Less` ($S_{n-1} \oplus V$), feeding `Less` back to slice $0$'s `Less` multiplexer input for `SLT`, while an $n$-input NOR across all result bits drives the `Zero` ($Z$) flag.
+
+> [!warning] Common Pitfall
+> Do not test signed $A < B$ using only the MSB result sign bit $S_{n-1}$: when subtraction overflows ($V = 1$), $S_{n-1}$ flips to the wrong polarity. Always use $\text{Less} = S_{n-1} \oplus V$.
 
 ### 6.5.3 Typical operations
 
@@ -446,7 +475,24 @@ $$Z = \overline{\text{Result}_{n-1} + \text{Result}_{n-2} + \dots + \text{Result
 
 ### 6.5.6 ALU control encoding
 
-In multi-level processor control (such as MIPS and RISC-V), control decoding is split into two stages: a **Main Decoder** produces a compact 2-bit `ALUOp` signal (`00` for load/store address add, `01` for branch subtract, `10` for R-type/I-type ALU instruction), and a dedicated **ALU Decoder** combines `ALUOp` with instruction `funct` fields to generate the final `ALUControl` lines.
+In multi-level processor control (such as MIPS and RISC-V), control decoding is split into two stages to keep the Main Control Unit small and instruction-format-independent:
+
+```mermaid
+flowchart LR
+    OP["Opcode (from Instruction)"] --> MAIN["Main Decoder"]
+    MAIN -->|"2-bit ALUOp"| ALUD["ALU Decoder"]
+    FN["funct3 / funct7 Fields"] --> ALUD
+    ALUD -->|"ALUControl (Ainv, Binv, Op)"| ALU["n-Bit ALU"]
+```
+
+| `ALUOp` | Instruction Class | `funct` Dependence | Resulting `ALUControl` | ALU Operation |
+| :---: | :--- | :--- | :---: | :--- |
+| `00` | Load / Store (`lw`, `sw`) | Ignored (`X`) | `0_0_10` (`ADD`) | Base + offset address |
+| `01` | Conditional Branch (`beq`, `bne`) | Ignored (`X`) | `0_1_10` (`SUB`) | Compare via `Zero` flag |
+| `10` | R-Type / I-Type ALU | Decoded (`ADD`, `SUB`, `AND`, `OR`, `SLT`) | Operation-specific | Register arithmetic/logic |
+
+![Figure 6.12](./assets/Figure-6.12.png)
+> *Figure 6.12: Cascaded $n$-bit ALU datapath constructed from 1-bit slices (showing `Binvert` $\to C_0$, MSB overflow/set-less-than feedback `Less` to slice $0$, and wide NOR `Zero` detection) alongside two-level Main-to-ALU control decoding.*
 
 ### 6.5.7 74181 ALU and 74182 lookahead carry unit
 

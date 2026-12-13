@@ -208,12 +208,12 @@ PMD becomes a major impairment at ultra-high per-channel rates ($\ge 40\text{–
 
 ```mermaid
 flowchart LR
-    DATA["Digital Data"] --> DRV["Laser / LED<br/>Driver"]
-    DRV --> TX["Optical Source<br/>(LD / LED)"]
-    TX --> FIBER["Optical Fiber<br/>(Loss α, Disp D)"]
-    FIBER --> AMP["EDFA<br/>(All-Optical 1550 nm)"]
-    AMP --> RX["Photodetector<br/>(PIN / APD)"]
-    RX --> TIA["TIA + Clock/Data<br/>Recovery -> Bits"]
+    DATA["Digital Data"] --> DRV["Laser / LED — Driver"]
+    DRV --> TX["Optical Source — (LD / LED)"]
+    TX --> FIBER["Optical Fiber — (Loss α, Disp D)"]
+    FIBER --> AMP["EDFA — (All-Optical 1550 nm)"]
+    AMP --> RX["Photodetector — (PIN / APD)"]
+    RX --> TIA["TIA + Clock/Data — Recovery -> Bits"]
 ```
 
 ### 19.3.1 Light-Emitting Diodes (LEDs: spontaneous emission) vs. Laser Diodes (LDs: stimulated emission, coherence, linewidth, threshold current)
