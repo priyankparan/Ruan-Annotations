@@ -155,6 +155,19 @@ Because a D latch remains **transparent** during the entire half-cycle while `EN
 
 A **flip-flop** is an **edge-triggered** bistable memory element that samples its data inputs and updates its state **only** at the discrete instant of an active clock transition (rising edge or falling edge), remaining completely opaque before and after the edge.
 
+```mermaid
+flowchart LR
+    CLK["Master Clock (CLK)"] --> EDGE["Edge-Detector or Master-Slave Stage"]
+    IN["Inputs (S R D J K T)"] --> STEER["Steering Logic"]
+    STEER --> CORE["Bistable Core (Q and Q_bar)"]
+    EDGE --> CORE
+    ASYNC["Async Controls (PRE_n CLR_n)"] --> CORE
+    CORE --> OUT["Registered Output Q"]
+```
+
+> [!important] Key Fact
+> Unlike a level-sensitive latch (which stays transparent throughout the entire active clock half-cycle), an edge-triggered flip-flop isolates its output from input glitches before and after the active clock transition—provided $D$ stays stable across the $[t_{\text{clk}} - t_{su}, \; t_{\text{clk}} + t_h]$ aperture window.
+
 ### 7.3.1 Master-slave construction
 
 A positive-edge-triggered **Master-Slave D Flip-Flop** cascades two level-sensitive D latches in series driven by **complementary clock phases**:
@@ -162,42 +175,83 @@ A positive-edge-triggered **Master-Slave D Flip-Flop** cascades two level-sensit
 * **Master Latch (Leading):** Controlled by $\overline{\text{CLK}}$ (transparent when $\text{CLK} = 0$, opaque when $\text{CLK} = 1$).
 * **Slave Latch (Trailing):** Controlled by $\text{CLK}$ (opaque when $\text{CLK} = 0$, transparent when $\text{CLK} = 1$).
 
+```mermaid
+flowchart LR
+    D["Data In D"] --> M["Master D-Latch (EN = CLK_bar)"]
+    M -->|"Qm"| S["Slave D-Latch (EN = CLK)"]
+    S --> Q["Output Q"]
+    CLK["CLK"] --> INV["NOT Gate"] -->|"CLK_bar"| M
+    CLK --> S
+```
+
 **Operation Across a Rising Clock Edge (`0 -> 1`):**
-1. While $\text{CLK} = 0$: The Master latch tracks $D$, while the Slave latch is locked and holds the previous output $Q$.
-2. At the rising edge $\text{CLK}: 0 \to 1$: The Master latch immediately locks the instantaneous value of $D$, and the Slave latch simultaneously opens to pass that locked Master value to $Q$.
+1. While $\text{CLK} = 0$: The Master latch tracks $D$ ($Q_m = D$), while the Slave latch is locked and holds the previous output $Q$.
+2. At the rising edge $\text{CLK}: 0 \to 1$: The Master latch immediately locks the instantaneous value of $D$, and the Slave latch simultaneously opens to pass that locked Master value $Q_m$ to $Q$.
 3. While $\text{CLK} = 1$: Because the Master latch is opaque, subsequent changes or glitches on $D$ cannot reach the Slave latch until the next clock cycle.
 
-*(Note: Modern CMOS standard-cell libraries implement pulse-triggered or transmission-gate edge-triggered D flip-flops—such as the classic 6-NAND positive-edge-triggered DFF—to avoid the "ones-catching" vulnerability of older master-slave JK designs.)*
+#### Master-Slave SR and JK Flip-Flops & the "Ones-Catching" Hazard
+In classic **Master-Slave SR / JK Flip-Flops** built from two gated SR latches clocked by $\text{CLK}$ (Master) and $\overline{\text{CLK}}$ (Slave) with feedback from $Q$/$\overline{Q}$:
+* While $\text{CLK} = 1$, the Master SR latch remains open. If a brief positive glitch occurs on $J$ while $Q = 0$ (or on $K$ while $Q = 1$) and then returns to `0` before $\text{CLK}$ falls, the Master latch **latches that transient `1`** and transfers it to the Slave on the falling edge—a flaw known as **ones-catching**.
+* **Modern True Edge-Triggered Construction (6-NAND DFF):** Standard-cell libraries eliminate ones-catching using three cross-coupled SR NAND latches (classic 6-NAND positive-edge-triggered D flip-flop) or CMOS transmission-gate master-slave stages where the Master stage is transparent on $\text{CLK} = 0$ and samples only at the rising edge.
+
+![Figure 7.7](./assets/Figure-7.7.png)
+> *Figure 7.7: Gate-level internals of a Master-Slave SR/JK flip-flop alongside timing waveforms demonstrating the "ones-catching" hazard caused by a transient input pulse during the active master clock window.*
 
 ### 7.3.2 D flip-flop
 
-The **D (Data / Delay) Flip-Flop** captures the value of $D$ at the active clock edge and holds it until the next active clock edge:
+The **D (Data / Delay) Flip-Flop** eliminates the forbidden $S = R = 1$ condition by driving the internal set and reset paths with complementary signals ($S = D$, $R = \overline{D}$). It captures $D$ at the active clock edge and holds it until the next active clock edge:
 
 $$Q^+ = D$$
 
-Because $Q^+$ is independent of the present state $Q$, the D flip-flop acts as a 1-bit synchronous register stage or unit-cycle delay element ($z^{-1}$).
+| Clock (`CLK`) | $D$ | $Q^+$ | $\overline{Q}^+$ | Operating Mode |
+| :---: | :---: | :---: | :---: | :--- |
+| $\uparrow$ | $0$ | $0$ | $1$ | **Load `0` (Reset)** |
+| $\uparrow$ | $1$ | $1$ | $0$ | **Load `1` (Set)** |
+| $0, \, 1, \, \downarrow$ | `X` | $Q$ | $\overline{Q}$ | **Hold (Opaque)** |
+
+* **Gate-Level 6-NAND Positive-Edge-Triggered DFF:** Built from three interconnected NAND latches—an upper input latch, a lower input latch, and the output SR NAND latch:
+  * When $\text{CLK} = 0$: Both intermediate steering lines stay at `1`, locking the output latch in Hold while the input latches track $D$.
+  * At $\text{CLK}: 0 \to 1$: One steering line drops to `0` based on the setup-time snapshot of $D$, updating the output latch and simultaneously disabling the opposing steering latch so further changes on $D$ while $\text{CLK} = 1$ are ignored.
+* **System Role:** Because $Q^+$ depends solely on $D$, the D flip-flop acts as a 1-bit synchronous register stage or unit-cycle delay element ($z^{-1}$).
+
+![Figure 7.8](./assets/Figure-7.8.png)
+> *Figure 7.8: Classic 6-NAND positive-edge-triggered D flip-flop schematic, internal SR flip-flop construction, and edge-triggered input-to-output timing waveforms for D, JK, and T flip-flops.*
 
 ### 7.3.3 JK flip-flop
 
-The **JK Flip-Flop** generalizes the SR flip-flop by feeding $Q$ and $\overline{Q}$ back into the input steering gates ($D = J\overline{Q} + \overline{K}Q$), converting the forbidden `11` state into a deterministic **Toggle** operation:
+The **JK Flip-Flop** is the universal edge-triggered flip-flop. It generalizes the clocked SR flip-flop by feeding $Q$ and $\overline{Q}$ back into two 3-input input steering gates ($S_{\text{int}} = J\overline{Q}, \; R_{\text{int}} = KQ$), converting the forbidden `11` input into a deterministic **Toggle** operation:
 
 $$Q^+ = J\overline{Q} + \overline{K}Q$$
 
-| $J$ | $K$ | $Q^+$ | Flip-Flop Operation |
-| :---: | :---: | :---: | :--- |
-| $0$ | $0$ | $Q$ | **Hold** (No change) |
-| $0$ | $1$ | $0$ | **Reset** (Clear to `0`) |
-| $1$ | $0$ | $1$ | **Set** (Preset to `1`) |
-| $1$ | $1$ | $\overline{Q}$ | **Toggle** (Invert current state) |
+| Clock (`CLK`) | $J$ | $K$ | $Q^+$ | Flip-Flop Operation |
+| :---: | :---: | :---: | :---: | :--- |
+| $\uparrow$ | $0$ | $0$ | $Q$ | **Hold** (No change) |
+| $\uparrow$ | $0$ | $1$ | $0$ | **Reset** (Clear to `0`) |
+| $\uparrow$ | $1$ | $0$ | $1$ | **Set** (Preset to `1`) |
+| $\uparrow$ | $1$ | $1$ | $\overline{Q}$ | **Toggle** (Invert current state) |
+| $0, \, 1, \, \downarrow$ | `X` | `X` | $Q$ | **Hold (Opaque)** |
+
+* **Why Race-Around Is Eliminated:** Unlike a level-sensitive gated JK latch (where $J = K = 1$ causes continuous oscillation while the enable pulse is HIGH — the **race-around condition**), an edge-triggered or master-slave JK flip-flop samples $Q$ and $\overline{Q}$ once at the active edge, allowing **at most one toggle per clock period**.
+
+> [!warning] Common Pitfall
+> Never apply $J = K = 1$ to a **level-sensitive** JK latch with a clock pulse wider than the internal propagation delay ($t_{\text{pw}} > t_{pd}$): the output will toggle repeatedly during the pulse, leaving $Q$ indeterminate (**race-around condition**). Always use edge-triggered or master-slave flip-flops.
 
 ### 7.3.4 T flip-flop
 
-The **T (Toggle) Flip-Flop** has a single control input $T$ (formed by tying $J = K = T$, or feeding $D = T \oplus Q$ into a D flip-flop):
+The **T (Toggle) Flip-Flop** has a single synchronous control input $T$, constructed either by tying the inputs of a JK flip-flop together ($J = K = T$) or by driving a D flip-flop through an XOR gate ($D = T \oplus Q$):
 
 $$Q^+ = T \oplus Q = T\overline{Q} + \overline{T}Q$$
 
-* When $T = 0$: $Q^+ = Q$ (**Hold**).
-* When $T = 1$: $Q^+ = \overline{Q}$ (**Toggle**). Feeding a periodic clock of frequency $f_{\text{clk}}$ into a T flip-flop with $T = 1$ produces a square wave of frequency $f_{\text{clk}} / 2$ with an exact $50\%$ duty cycle (**frequency divider**).
+| Clock (`CLK`) | $T$ | $Q^+$ | Operating Mode |
+| :---: | :---: | :---: | :--- |
+| $\uparrow$ | $0$ | $Q$ | **Hold** (State preserved) |
+| $\uparrow$ | $1$ | $\overline{Q}$ | **Toggle** (State complemented) |
+| $0, \, 1, \, \downarrow$ | `X` | $Q$ | **Hold (Opaque)** |
+
+* **Frequency Division & Counters:** When $T = 1$ continuously, $Q$ changes state once per active clock edge, completing one full output cycle every two clock cycles ($f_{\text{out}} = f_{\text{clk}} / 2$) with an exact $50\%$ duty cycle regardless of the input clock's duty cycle. Cascading $n$ T flip-flops yields binary frequency division by $2^n$.
+
+> [!tip] Tip
+> Remember all four flip-flop characteristic equations from one unified form: start with $Q^+ = S + \overline{R}Q$ (with $SR = 0$), substitute $S = D, R = \overline{D}$ for D ($Q^+ = D$), substitute $S = J\overline{Q}, R = KQ$ for JK ($Q^+ = J\overline{Q} + \overline{K}Q$), and set $J = K = T$ for T ($Q^+ = T \oplus Q$).
 
 ### 7.3.5 Asynchronous controls
 

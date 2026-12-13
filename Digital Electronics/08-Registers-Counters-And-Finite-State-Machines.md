@@ -66,14 +66,110 @@ $$
 
 ### 8.1.2 Shift registers
 
-A **shift register** connects $n$ flip-flops in a chain where the output $Q_i$ of stage $i$ feeds the data input $D_{i+1}$ (or $D_{i-1}$) of the adjacent stage, shifting stored bits by one position on every clock edge. Depending on how data enters and exits, shift registers operate in four primary modes:
+A **shift register** connects $n$ edge-triggered D flip-flops in a cascade where the output $Q_i$ of one stage drives the data input of its neighbor, advancing stored bits by one bit position per active clock edge. Depending on whether data enters and exits **serially** (one bit per clock) or **in parallel** (all $n$ bits in a single clock cycle), shift registers are classified into four primary architectures:
 
-| Mode | Acronym | Data Entry | Data Exit | Primary Application |
-| :--- | :---: | :--- | :--- | :--- |
-| **Serial-In, Serial-Out** | **SISO** | $1$ bit/clock | $1$ bit/clock (after $n$ cycles) | Programmable digital delay line ($z^{-n}$) |
-| **Serial-In, Parallel-Out** | **SIPO** | $1$ bit/clock | All $n$ bits simultaneously | Serial-to-parallel receiver (UART, SPI RX) |
-| **Parallel-In, Serial-Out** | **PISO** | All $n$ bits in $1$ cycle | $1$ bit/clock | Parallel-to-serial transmitter (UART, SPI TX) |
-| **Parallel-In, Parallel-Out** | **PIPO** | All $n$ bits in $1$ cycle | All $n$ bits simultaneously | Pipeline buffer / multi-bit storage register |
+| Mode | Acronym | Data Entry | Data Exit | Shift Latency (n-bit) | Extra Control Logic | Primary Application |
+| :--- | :---: | :--- | :--- | :---: | :--- | :--- |
+| **Serial-In, Serial-Out** | **SISO** | $1$ bit/clock | $1$ bit/clock | $n$ cycles (input-to-output) | None (direct chain) | Programmable digital delay line ($z^{-n}$) |
+| **Serial-In, Parallel-Out** | **SIPO** | $1$ bit/clock | All $n$ bits simultaneously | $n$ cycles to fill | Optional output latch | Serial-to-parallel receiver (UART, SPI RX) |
+| **Parallel-In, Serial-Out** | **PISO** | All $n$ bits in $1$ cycle | $1$ bit/clock | $1$ load + $(n-1)$ shifts | $2:1$ MUX per stage (`SHIFT/LOAD_n`) | Parallel-to-serial transmitter (UART, SPI TX) |
+| **Parallel-In, Parallel-Out** | **PIPO** | All $n$ bits in $1$ cycle | All $n$ bits simultaneously | $1$ clock cycle | Optional `LOAD` / `EN` MUX | Pipeline buffer / multi-bit storage register |
+
+#### 8.1.2.1 Serial-In, Serial-Out (SISO) Shift Register
+
+In an $n$-bit **SISO** shift register, $n$ D flip-flops are wired in a pure linear cascade with **no external combinational logic** between stages. Data enters solely at the first stage (`DATA_IN`) and emerges solely from the final stage (`DATA_OUT`).
+
+```mermaid
+flowchart LR
+    DIN["Serial In (D_in)"] --> FF0["DFF 0 (Q0)"]
+    FF0 --> FF1["DFF 1 (Q1)"]
+    FF1 --> FF2["DFF 2 (Q2)"]
+    FF2 --> FF3["DFF n-1 (Qn-1)"]
+    FF3 --> DOUT["Serial Out (D_out)"]
+```
+
+* **Next-State Equations (Right-Shift Convention):**
+  $$D_{n-1} = D_{\text{in}}, \qquad D_i = Q_{i+1} \quad \text{for } i = 0, 1, \dots, n-2, \qquad D_{\text{out}} = Q_0$$
+* **Timing & Latency:** An input bit applied before clock edge $k$ reaches `DATA_OUT` after exactly **$n$ active clock edges**, implementing an exact **$n$-cycle pure time delay** ($z^{-n}$, or $n \cdot T_{\text{clk}}$ seconds). Loading and then shifting out an entire $n$-bit word serially takes $2n - 1$ clock cycles (or $n$ cycles per word in continuous streaming).
+* **Applications:** Fixed digital delay lines, bit-stream synchronization pipelines, and serial arithmetic delay elements.
+
+![Figure 8.9](./assets/Figure-8.9.png)
+> *Figure 8.9: Four-bit Serial-In, Serial-Out (SISO) shift register schematic using four cascaded D flip-flops alongside a cycle-by-cycle timing diagram showing $n = 4$ clock-cycle propagation delay from $D_{\text{in}}$ to $D_{\text{out}}$.*
+
+#### 8.1.2.2 Serial-In, Parallel-Out (SIPO) Shift Register
+
+A **SIPO** shift register uses the exact same cascaded flip-flop chain as SISO, but brings every intermediate flip-flop output $Q_{n-1}, \dots, Q_0$ out to parallel output pins so an entire $n$-bit word can be read simultaneously after $n$ shift clocks.
+
+```mermaid
+flowchart LR
+    DIN["Serial In (D_in)"] --> FF3["DFF n-1 (Qn-1)"]
+    FF3 --> FF2["DFF 2 (Q2)"]
+    FF2 --> FF1["DFF 1 (Q1)"]
+    FF1 --> FF0["DFF 0 (Q0)"]
+    FF3 --> P3["Out n-1"]
+    FF2 --> P2["Out 2"]
+    FF1 --> P1["Out 1"]
+    FF0 --> P0["Out 0"]
+```
+
+* **Next-State & Output Equations:**
+  $$D_{n-1} = D_{\text{in}}, \qquad D_i = Q_{i+1} \quad (0 \le i \le n-2), \qquad Q_{\text{parallel}}[n-1:0] = \{Q_{n-1}, \dots, Q_1, Q_0\}$$
+* **Operation & Output Stability:** It requires **$n$ clock cycles** to shift in a complete $n$-bit frame. During intermediate shift cycles ($1$ to $n-1$), the parallel pins ripple with partially shifted bits. In practical interfaces (e.g., `74HC595` or UART/SPI receivers), a secondary **parallel storage (output) register** latches $Q[n-1:0]$ on a `LATCH` / `DATA_VALID` pulse once all $n$ bits arrive so downstream logic never observes half-shifted intermediate data.
+* **Applications:** Microcontroller GPIO port expanders (`74HC595`), LED matrix column/row drivers, and UART/SPI serial-to-parallel receiver deserializers.
+
+> [!warning] Common Pitfall
+> Reading a raw SIPO shift register's parallel outputs while bits are still shifting causes transient garbage values on downstream buses. Always double-buffer the parallel outputs with an output latch (or gate downstream reads with a `FRAME_READY` flag) until all $n$ clock cycles complete.
+
+![Figure 8.10](./assets/Figure-8.10.png)
+> *Figure 8.10: Four-bit Serial-In, Parallel-Out (SIPO) shift register showing serial shifting across four D flip-flops, parallel output taps $Q_3\text{--}Q_0$, and an optional output storage latch preventing mid-shift ripple.*
+
+#### 8.1.2.3 Parallel-In, Serial-Out (PISO) Shift Register
+
+A **PISO** shift register accepts an $n$-bit parallel word $P[n-1:0]$ in a single clock cycle and then shifts it out one bit per clock cycle onto a single serial output line. Each flip-flop stage (except the input-most stage) is preceded by a **2-to-1 multiplexer** controlled by a mode line `SHIFT / LOAD_n` ($\text{SH}/\overline{\text{LD}}$).
+
+```mermaid
+flowchart LR
+    P["Parallel Inputs P0..Pn-1"] --> MUX["2:1 MUX Array (SHIFT or LOAD_n)"]
+    PREV["Previous Stage Q(i+1)"] --> MUX
+    CTRL["Mode Control (SHIFT / LOAD_n)"] --> MUX
+    MUX --> FF["D Flip-Flop Stage i (Qi)"]
+    FF --> NEXT["To Next Stage or Serial Out"]
+```
+
+* **Next-State Equation for Stage $i$:**
+  $$D_i = (\text{SH}/\overline{\text{LD}}) \cdot Q_{i+1} + \overline{(\text{SH}/\overline{\text{LD}})} \cdot P_i$$
+  *(For the MSB stage $n-1$ when shifting right: $D_{n-1} = (\text{SH}/\overline{\text{LD}}) \cdot D_{\text{serial\_fill}} + \overline{(\text{SH}/\overline{\text{LD}})} \cdot P_{n-1}$, where $D_{\text{serial\_fill}}$ is typically tied to `0` or an idle level.)*
+* **Operating Sequence:**
+  1. **Load Phase ($\text{SH}/\overline{\text{LD}} = 0$):** On one active clock edge (or asynchronously in preset/clear designs like `74HC165`), all $n$ flip-flops simultaneously capture $P[n-1:0]$. Output $Q_0$ immediately presents the first bit (`LSB` in right-shift order).
+  2. **Shift Phase ($\text{SH}/\overline{\text{LD}} = 1$):** Over the next **$n - 1$ clock cycles**, the stored bits march down the chain, appearing sequentially on `SERIAL_OUT` ($Q_0$).
+* **Total Serialization Time:** $1$ load cycle + $(n - 1)$ shift cycles = **$n$ clock cycles** per word.
+* **Applications:** Parallel-to-serial transmitters (UART TX, SPI MOSI, I²S audio serialization) and reading many parallel switches/sensors into a microcontroller over 1 data pin (`74HC165`).
+
+> [!important] Key Fact
+> Unlike SISO and SIPO (which are pure flip-flop chains), **PISO requires $(n - 1)$ 2-to-1 multiplexers** (or $n$ if the leading stage supports serial fill) to switch cleanly between loading parallel data $P_i$ and shifting neighbor data $Q_{i+1}$ on a shared clock.
+
+![Figure 8.11](./assets/Figure-8.11.png)
+> *Figure 8.11: Four-bit Parallel-In, Serial-Out (PISO) shift register schematic showing 2-to-1 `SHIFT/LOAD_n` steering multiplexers before each D flip-flop and a timing waveform showing 1-cycle parallel load followed by 3 shift cycles.*
+
+#### 8.1.2.4 Parallel-In, Parallel-Out (PIPO) Register
+
+A **PIPO** register has **no serial shift path** between adjacent flip-flops: each stage $i$ loads its own parallel input $P_i$ independently and drives its own parallel output $Q_i$ on the very same clock edge.
+
+```mermaid
+flowchart LR
+    PI["Parallel Inputs P0..Pn-1"] --> ENM["Optional LOAD Enable MUX"]
+    ENM --> DFF["n Independent D Flip-Flops"]
+    DFF --> QO["Parallel Outputs Q0..Qn-1"]
+    DFF -->|"Hold Path (LOAD=0)"| ENM
+```
+
+* **Next-State & Output Equations:**
+  $$D_i = \text{EN} \cdot P_i + \overline{\text{EN}} \cdot Q_i \quad (\text{or } D_i = P_i \text{ if always enabled}), \qquad Q_{\text{out}}[n-1:0] = \{Q_{n-1}, \dots, Q_0\}$$
+* **Timing & Throughput:** Every bit transfers from input to output in **exactly $1$ clock cycle** (latency $= 1 \, T_{\text{clk}}$, maximum throughput $= n$ bits per clock cycle), at the cost of requiring $n$ input pins and $n$ output pins.
+* **Applications:** CPU general-purpose registers, pipeline stage registers (`IF/ID`, `ID/EX`, etc.), memory data buffers, and the parallel output holding latch paired with a SIPO deserializer.
+
+![Figure 8.12](./assets/Figure-8.12.png)
+> *Figure 8.12: Four-bit Parallel-In, Parallel-Out (PIPO) register schematic with synchronous `LOAD` enable multiplexers and a 1-clock-cycle parallel capture timing waveform.*
 
 ![Figure 8.1](./assets/Figure-8.1.png)
 > *Figure 8.1: Four-bit Universal Shift Register (`74194` architecture) built from four D flip-flops and four 4-to-1 mode multiplexers controlled by $(S_1, S_0)$ for Hold, Shift-Right, Shift-Left, and Parallel-Load.*

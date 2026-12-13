@@ -2,7 +2,7 @@
 
 Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X.Y.png`).
 
-**Progress:** 123 / 123 figures ready in `assets/`
+**Progress:** 129 / 129 figures ready in `assets/`
 
 ## [1. Number Systems and Codes](./01-Number-Systems-And-Codes.md) (10 figures)
 
@@ -72,7 +72,7 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 6.7** (`assets/Figure-6.7.png`) — Logarithmic barrel shifter (mux-stage shift-by-1/2/4) and 4-to-2 priority encoder datapath blocks.
 - [x] **Figure 6.8** (`assets/Figure-6.8.png`) — Step-by-step carry ripple propagation from LSB to MSB ($C_0 \to C_1 \to C_2 \to C_3 \to C_4$) in a 4-bit ripple-carry adder.
 
-## [7. Latches and Flip-Flops](./07-Latches-And-Flip-Flops.md) (6 figures)
+## [7. Latches and Flip-Flops](./07-Latches-And-Flip-Flops.md) (8 figures)
 
 - [x] **Figure 7.1** (`assets/Figure-7.1.png`) — Cross-coupled inverter bistable loop alongside its overlaid Voltage Transfer Characteristics (VTCs), showing the two stable operating points (*$Q = 0$ *and* $Q = 1$*) and the unstable metastable intersection (*$V_M$*).
 - [x] **Figure 7.2** (`assets/Figure-7.2.png`) — Gate-level schematics and timing waveforms of the NOR SR latch, gated D latch (showing transparent window when* $EN = 1$ *and hold window when* $EN = 0$*), and edge-triggered Master-Slave D flip-flop.
@@ -80,8 +80,10 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 7.4** (`assets/Figure-7.4.png`) — Flip-flop timing diagram illustrating the setup time (*$t_{su}$*), hold time (*$t_h$*), sampling aperture window, and clock-to-Q contamination (*$t_{ccq}$*) and propagation (*$t_{pcq}$*) delays.
 - [x] **Figure 7.5** (`assets/Figure-7.5.png`) — Internal functional block diagram of the 555 timer IC alongside external RC wiring configurations for Monostable (one-shot) and Astable (free-running oscillator) operation.
 - [x] **Figure 7.6** (`assets/Figure-7.6.png`) — Flip-flop conversions using excitation logic: $D \to T$ (XOR gate), $D \to JK$ (multiplexed next-state logic), and $JK \to D$ (inverted $K = \overline{D}$).
+- [x] **Figure 7.7** (`assets/Figure-7.7.png`) — Gate-level internals of a Master-Slave SR/JK flip-flop alongside timing waveforms demonstrating the "ones-catching" hazard caused by a transient input pulse during the active master clock window.
+- [x] **Figure 7.8** (`assets/Figure-7.8.png`) — Classic 6-NAND positive-edge-triggered D flip-flop schematic, internal SR flip-flop construction, and edge-triggered input-to-output timing waveforms for D, JK, and T flip-flops.
 
-## [8. Registers, Counters, and Finite State Machines](./08-Registers-Counters-And-Finite-State-Machines.md) (8 figures)
+## [8. Registers, Counters, and Finite State Machines](./08-Registers-Counters-And-Finite-State-Machines.md) (12 figures)
 
 - [x] **Figure 8.1** (`assets/Figure-8.1.png`) — Four-bit Universal Shift Register (`74194` architecture) built from four D flip-flops and four 4-to-1 mode multiplexers controlled by $(S_1, S_0)$ for Hold, Shift-Right, Shift-Left, and Parallel-Load.
 - [x] **Figure 8.2** (`assets/Figure-8.2.png`) — Comparison of a 4-bit Ring Counter (4 states, direct feedback $D_3 = Q_0$) and a 4-bit Johnson Counter (8 glitch-free states, inverted feedback $D_3 = \overline{Q_0}$).
@@ -91,6 +93,10 @@ Tracks all figures referenced across Digital Electronics notes (`assets/Figure-X
 - [x] **Figure 8.6** (`assets/Figure-8.6.png`) — Huffman model of an asynchronous sequential circuit showing combinational logic with direct feedback delay paths and race/hazard considerations.
 - [x] **Figure 8.7** (`assets/Figure-8.7.png`) — Practical counter and shift-register applications: ripple frequency-divider chain, 4-bit Johnson counter waveform, and PISO/SIPO serial-link conversion.
 - [x] **Figure 8.8** (`assets/Figure-8.8.png`) — Moore versus Mealy FSM block diagrams and timing waveforms illustrating Moore synchronous output changes versus Mealy immediate input-dependent transitions.
+- [x] **Figure 8.9** (`assets/Figure-8.9.png`) — Four-bit Serial-In, Serial-Out (SISO) shift register schematic using four cascaded D flip-flops alongside a cycle-by-cycle timing diagram showing $n = 4$ clock-cycle propagation delay from $D_{\text{in}}$ to $D_{\text{out}}$.
+- [x] **Figure 8.10** (`assets/Figure-8.10.png`) — Four-bit Serial-In, Parallel-Out (SIPO) shift register showing serial shifting across four D flip-flops, parallel output taps $Q_3\text{--}Q_0$, and an optional output storage latch preventing mid-shift ripple.
+- [x] **Figure 8.11** (`assets/Figure-8.11.png`) — Four-bit Parallel-In, Serial-Out (PISO) shift register schematic showing 2-to-1 `SHIFT/LOAD_n` steering multiplexers before each D flip-flop and a timing waveform showing 1-cycle parallel load followed by 3 shift cycles.
+- [x] **Figure 8.12** (`assets/Figure-8.12.png`) — Four-bit Parallel-In, Parallel-Out (PIPO) register schematic with synchronous `LOAD` enable multiplexers and a 1-clock-cycle parallel capture timing waveform.
 
 ## [9. Timing, Synchronization, and Clocking](./09-Timing-Synchronization-And-Clocking.md) (6 figures)
 
