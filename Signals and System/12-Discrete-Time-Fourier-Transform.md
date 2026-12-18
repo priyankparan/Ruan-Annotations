@@ -703,10 +703,10 @@ The system **scales the amplitude** by $|H(e^{j\omega_0})|$ and **shifts the pha
 flowchart LR
   A["LCCDE or Impulse Response h[n]"] --> B["DTFT or Z-Transform on |z| = 1"]
   B --> C["Frequency Response H(ejw) = B(ejw) / A(ejw)"]
-  C --> D["Magnitude Response |H(ejw)|"]
+  C --> D["Magnitude Response |"H(ejw)"|"]
   C --> E["Phase Response angle H(ejw)"]
   E --> F["Group Delay -d/dw angle H(ejw)"]
-  D --> G["Sinusoidal Output Amplitude A |H(ejw0)|"]
+  D --> G["Sinusoidal Output Amplitude A |"H(ejw0)"|"]
   E --> H["Sinusoidal Output Phase phi + angle H(ejw0)"]
 ```
 

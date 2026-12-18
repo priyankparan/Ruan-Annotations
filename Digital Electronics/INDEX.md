@@ -512,7 +512,7 @@
   - 12.6.3 Tri-state and bidirectional ports
   - 12.6.4 User-defined primitives
   - 12.6.5 Delays, delta cycles, event scheduling
-  - 12.6.6 File I/O and $readmem in testbenches
+  - 12.6.6 File I/O and `$readmem` in testbenches
   - 12.6.7 Synthesis coding rules for FPGA/ASIC
 
 ### [[13-Register-Transfer-Level-Design|13. Register Transfer Level Design]]

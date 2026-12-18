@@ -551,7 +551,7 @@ flowchart LR
     CONV -->|"Fourier Transform"| FCONV["Product: X1(w) X2(w)"]
     CORR -->|"Fourier Transform"| FCORR["Cross-ESD: X1(w) X2*(w)"]
     CORR -->|"Set x1 = x2 = x"| ACF["Autocorrelation: R(tau) = x(tau) * x*(-tau)"]
-    ACF -->|"Wiener-Khinchin FT Pair"| PSD["ESD Psi_x(w) = |X(w)|^2 or PSD S_x(w)"]
+    ACF -->|"Wiener-Khinchin FT Pair"| PSD["ESD Psi_x(w) = |"X(w)"|^2 or PSD S_x(w)"]
     ACF -->|"Evaluate at tau = 0"| EP["Total Energy E or Avg Power P"]
     CORR -->|"LTI System h(t) = x2*(-t)"| MF["Matched Filter Output y(t) = R12(t)"]
 ```

@@ -534,7 +534,7 @@ In an event-driven HDL simulator, multiple zero-delay assignments occurring at t
 4. **Observed Region:** Evaluates concurrent SystemVerilog Assertions (`assert property`) using settled signal values.
 5. **Reactive & Postponed Regions:** Executes testbench program checks and `$strobe` / `$monitor` displays after all delta cycles at time $t$ have converged.
 
-### 12.6.6 File I/O and $readmem in testbenches
+### 12.6.6 File I/O and `$readmem` in testbenches
 
 * **`$readmemh` / `$readmemb`:** Preloads ROMs, instruction memories, and test-vector arrays directly from ASCII hex or binary files (`initial $readmemh("firmware.hex", imem);`)—synthesizable in FPGA flows for initializing Block RAM contents.
 * **Procedural File I/O:** `$fopen`, `$fscanf`, `$fwrite`, and `$fclose` stream large stimulus datasets and log simulation outputs to disk.

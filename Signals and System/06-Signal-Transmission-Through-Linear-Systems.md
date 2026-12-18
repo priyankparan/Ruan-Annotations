@@ -447,7 +447,7 @@ flowchart LR
   TD --> Y["Output Signal y(t) or Y(w)"]
   FD --> Y
   FD --> D{"Distortionless Conditions?"}
-  D -->|"1. Constant Gain"| M["Magnitude |H(w)| = K"]
+  D -->|"1. Constant Gain"| M["Magnitude |"H(w)"| = K"]
   D -->|"2. Linear Phase"| P["Phase theta(w) = -w td"]
   M --> DT["Exact Scaled and Delayed Replica: y(t) = K x(t - td)"]
   P --> DT
@@ -651,7 +651,7 @@ Let us examine what makes the Paley-Wiener integral $\int_{-\infty}^{\infty} \fr
 
 ```mermaid
 flowchart TD
-  H["Desired Magnitude Response |H(w)|"] --> PW{"Satisfies Paley-Wiener Integral?"}
+  H["Desired Magnitude Response |"H(w)"|"] --> PW{"Satisfies Paley-Wiener Integral?"}
   PW -->|"No: Zero on finite band (Ideal LPF/HPF/BPF)"| NC1["Non-Causal: sinc(t) extends to t less than 0"]
   PW -->|"No: Decays too fast (Gaussian Filter)"| NC2["Non-Causal: Gaussian tail for t less than 0"]
   PW -->|"Yes: Non-zero almost everywhere and algebraic decay"| CA["Physically Realizable Causal Filter"]
